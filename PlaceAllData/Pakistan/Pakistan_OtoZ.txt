@@ -1,0 +1,172 @@
+Oghi, 34.5167, 73.0167
+Okara, 30.8167, 73.4500
+Ormara, 25.2000, 64.6333
+Pabbi, 34.0167, 71.7833
+Pail, 32.6333, 72.4500
+Pakpattan, 30.3500, 73.4000
+Panjgur, 26.9667, 64.1000
+Panjpai, 29.9167, 66.5000
+Parachinar, 33.9000, 70.1000
+Pasni, 25.2667, 63.4667
+Pasrur, 32.2667, 74.6667
+Pattoki, 31.0167, 73.8500
+Peshawar, 34.0167, 71.5500
+Peshmal, 35.4333, 72.6000
+Pezu, 32.3167, 70.7333
+Phalia, 32.4333, 73.5833
+Phariaro, 27.2000, 68.9833
+Phularwan, 32.3667, 73.0000
+Phulra, 34.3333, 73.0500
+Pidarak, 25.8500, 63.2333
+Piffgal, 36.1500, 73.1167
+Pind Dadan Khan, 32.5833, 73.0500
+Pindi Bhattian, 31.9000, 73.2667
+Pindi Gheb, 33.2333, 72.2667
+Piplan, 32.2833, 71.3500
+Pir jo Goth, 27.6000, 68.6167
+Pir Mahal, 30.7667, 72.4333
+Pishin, 30.5833, 67.0000
+Qamr-ud-Din Karez, 31.6500, 68.4167
+Qasimwala, 30.1500, 73.8333
+Qila Abdullah, 30.7167, 66.6333
+Qila Didar Singh, 32.1333, 74.0167
+Qila Ladgasht, 27.9000, 62.9500
+Qila Saifullah, 30.7167, 68.3500
+Qila Sobha Singh, 32.2333, 74.7667
+Quetta, 30.2000, 67.0000
+Rahim ki Bazar, 24.3167, 69.1500
+Rahimyar Khan, 28.4167, 70.3000
+Rahwali, 32.2500, 74.1667
+Raiwind, 31.2500, 74.2167
+Raja Jang, 31.2167, 74.2667
+Rajanpur, 29.1000, 70.3167
+Rakhni, 30.0500, 69.9167
+Rangpur, 30.5167, 71.5667
+Rasul, 32.7000, 73.5667
+Rasulnagar, 32.3333, 73.7833
+Ratodero, 27.8000, 68.3000
+Rattu, 35.1333, 74.8000
+Rawala Kot, 33.8667, 73.7667
+Rawalpindi, 33.6000, 73.0667
+Regiwar, 25.9500, 65.7333
+Renala Khurd, 30.8833, 73.6000
+Risalpur Cantonment, 34.0667, 72.0000
+Rohri, 27.6833, 68.9000
+Rungani, 26.6333, 65.7167
+Rustam, 34.3500, 72.2833
+Sadda, 33.7000, 70.3333
+Sadiqabad, 28.3000, 70.1333
+Sahiwal(Punjab), 31.9667, 72.3333
+Sahiwal(Montgomery,Punjab), 30.6667, 73.1000
+Saidu, 34.7500, 72.3500
+Saindak, 29.2833, 61.5667
+Sakesar, 32.5500, 71.9333
+Sakhi Sarwar, 29.9833, 70.3000
+Sakrand, 26.1333, 68.2667
+Salambek, 28.3000, 65.1500
+Samasata, 29.3500, 71.5500
+Samawari, 28.5667, 66.7667
+Sambaza, 31.8167, 69.3333
+Sambrial, 32.4667, 74.3500
+Samundri, 31.0667, 72.9667
+Sanawan, 30.3167, 70.9833
+Sanghar, 26.0333, 68.9500
+Sangla, 31.7167, 73.3833
+Sanjawi, 30.2833, 68.3500
+Sarai Naurang, 32.8333, 70.7833
+Sardar Chah, 27.9667, 64.8333
+Sargodha, 32.0833, 72.6667
+Sehwan, 26.4333, 67.8667
+Shabqadar, 34.2167, 71.5667
+Shah Kot, 31.5667, 73.4833
+Shahbandar, 24.1667, 67.9000
+Shahbaz Kalat, 26.7000, 63.9667
+Shahdadkot, 27.8500, 67.9000
+Shahdadpur, 25.9333, 68.6167
+Shahdara, 31.6333, 74.3000
+Shahpur(Balochistan), 28.7167, 68.4167
+Shahpur(Punjab), 32.2833, 72.4333
+Shahpur Chakar, 26.1500, 68.6500
+Shaighalu, 31.1833, 68.8167
+Shakardarra, 33.2333, 71.5000
+Shakargarh, 32.2667, 75.1667
+Sharan Jogizai, 31.0333, 68.5500
+Sharqpur, 31.4667, 74.1000
+Shekhupura, 31.7000, 73.9833
+Sher Qila, 36.1000, 74.0500
+Sher Shah, 30.1000, 71.3500
+Shikarpur, 27.9500, 68.6333
+Shinawari, 33.5333, 70.8000
+Shorkot, 30.8333, 72.0667
+Shorkot Road, 30.7833, 72.2500
+Shujaabad, 29.8833, 71.3000
+Sialkot, 32.5000, 74.5167
+Siari, 34.9333, 76.7333
+Sibi, 29.5500, 67.8833
+Sillanwali, 31.8333, 72.5500
+Singal, 36.1000, 73.8833
+Skardu, 35.3000, 75.6167
+Sodhra, 32.4667, 74.1833
+Sonmiani, 25.4333, 66.6000
+Sui, 28.6167, 69.3167
+Sujawal, 24.6000, 68.0833
+Sukkur, 27.7000, 68.8667
+Sulaiman Khel, 33.6833, 71.0167
+Suntsar, 25.5167, 62.0000
+Surab, 28.4833, 66.2667
+Surtanahu, 26.3667, 70.0000
+Swabi, 34.1167, 72.4667
+Takht-i-Bhai, 34.2833, 71.9333
+Tal, 34.9167, 72.2167
+Talagang, 32.9167, 72.4167
+Talamba, 30.5333, 72.2333
+Talhar, 24.8833, 68.8167
+Tanda, 32.7000, 74.3667
+Tandlianwala, 31.0333, 73.1333
+Tando Adam, 25.7667, 68.6667
+Tando Allahyar, 25.4667, 68.7167
+Tando Bago, 24.7833, 68.9667
+Tando Muhammad Khan, 25.1333, 68.5333
+Tangi, 34.3000, 71.6667
+Tank, 32.2167, 70.3833
+Tarbela, 34.1333, 72.8167
+Tatta, 24.7500, 67.9167
+Taunsa, 30.7000, 70.6500
+Taxila, 33.7333, 72.8167
+Teru, 36.1833, 72.7500
+Thak, 30.5333, 70.2167
+Thal, 33.3667, 70.5500
+Thana, 28.9167, 63.7500
+Thanedarwala, 32.6000, 71.1167
+Thano Bula Khan, 25.3667, 67.8333
+Thul, 28.2333, 68.7667
+Toba Tek Singh, 30.9667, 72.4833
+Toi Sar, 31.1000, 69.9000
+Tolti, 35.0333, 76.1000
+Trand, 34.6333, 72.9833
+Triman, 29.6333, 69.0833
+Turbat, 25.9833, 63.0667
+Ubauro, 28.1667, 69.7333
+Uch, 29.2333, 71.0500
+Umarkot, 25.3667, 69.7333
+Uthal, 25.8000, 66.6167
+Utmanzai, 34.1833, 71.7667
+Vihari, 30.0333, 72.3500
+Vihowa, 31.1333, 70.5000
+Wad, 27.3500, 66.3667
+Wagah, 31.6000, 74.5500
+Wah, 33.8000, 72.7000
+Warah, 27.4500, 67.8000
+Warburton, 31.5500, 73.8333
+Warcha, 32.4167, 71.9833
+Warsak, 34.1667, 71.4167
+Wasawewala, 30.4667, 73.6667
+Washuk, 27.7333, 64.8000
+Wazirabad, 32.4500, 74.1167
+Yakmach, 28.7500, 63.8500
+Yarik, 32.1000, 70.7833
+Yasin, 33.9500, 72.5000
+Yazman, 29.1333, 71.7500
+Zafarwal, 32.3500, 74.9000
+Zawa, 28.0667, 66.3833
+Ziarat, 30.3833, 67.7167

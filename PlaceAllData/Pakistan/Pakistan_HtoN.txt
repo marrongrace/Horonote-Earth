@@ -1,0 +1,206 @@
+Hab Nadi Chowki, 25.0167, 66.8833
+Hadali, 32.3000, 72.2000
+Hafizabad, 32.0667, 73.6833
+Hyderabad, 25.3667, 68.3667
+Isa Khel, 32.6833, 71.2833
+Ishkuman, 36.5333, 73.8167
+Islamabad, 33.7000, 73.1667
+Islamkot, 24.7000, 70.1833
+Ispikan, 26.2333, 62.2000
+Jabbi, 33.1333, 72.6333
+Jabori, 34.6000, 73.2667
+Jacobabad, 28.2833, 68.4333
+Jagan, 28.0833, 68.5000
+Jahanabad, 32.1833, 72.4833
+Jahangira, 33.9667, 72.2167
+Jahania, 30.0333, 71.8167
+Jajjha, 28.7500, 70.5667
+Jalalpur, 32.6333, 74.2000
+Jalalpur Pirwala, 29.5000, 71.2167
+Jamesabad, 25.2833, 69.2500
+Jampur, 29.6500, 70.6000
+Jand, 33.4333, 72.0167
+Jaranwala, 31.3333, 73.4333
+Jassar, 32.1000, 74.9500
+Jati, 24.3500, 68.2667
+Jatoi Janubi, 29.5167, 70.8500
+Jebri, 27.3000, 65.7333
+Jhal, 28.2833, 67.4500
+Jhal Jhao, 26.3000, 65.5833
+Jhang Maghiana, 31.2667, 72.3167
+Jhansi Post, 33.8667, 71.4000
+Jhawarian, 32.3667, 72.6333
+Jhelum, 32.9333, 73.7333
+Jhok Rind, 31.4500, 70.4333
+Jiwani, 25.0500, 61.7500
+Johi, 26.6833, 67.6167
+Jun Kharchanai, 36.8667, 75.0167
+Jungshahi, 24.8500, 67.7667
+Kabir Kili, 33.1833, 71.3167
+Kabirwala, 30.4000, 71.8667
+Kagan, 34.7833, 73.5333
+Kahna, 31.3667, 74.3667
+Kahror Pakka, 29.6167, 71.9167
+Kahuta, 33.5833, 73.3833
+Kalabagh, 32.9667, 71.5667
+Kalam, 35.5333, 72.5833
+Kalat, 29.0333, 66.5833
+Kalchas, 29.3500, 69.7000
+Kallar Kahar, 32.7833, 72.7000
+Kalri, 31.6500, 72.5500
+Kalur Kot, 32.1500, 71.2667
+Kamalia, 30.7333, 72.6500
+Kambar, 27.6000, 68.0000
+Kamoke, 31.9667, 74.2167
+Kandahu, 27.5500, 69.4000
+Kandhkot, 28.2333, 69.1833
+Kandiaro, 27.0667, 68.2167
+Kandrach, 25.4833, 65.4833
+Kanganpur, 30.7667, 74.1333
+Kappar, 25.3167, 62.7000
+Karachi, 24.8667, 67.0500
+Karatschi > Karachi, 24.8667, 67.0500
+Karor, 31.2167, 70.9500
+Kashmor, 28.4333, 69.5833
+Kasur, 31.1167, 74.4500
+Katlang, 34.3667, 72.0833
+Keti Bandar, 24.1333, 67.4500
+Khairpur(Sindh), 27.5333, 68.7667
+Khairpur(Punjab), 29.5833, 72.2333
+Khanewal, 30.3000, 71.9333
+Khangah Dogran, 31.8333, 73.6167
+Khangarh(Punjab,Muzaffargarh), 29.9167, 71.1667
+Khangarh(Punjab,Rahim Yar Khan), 28.3667, 71.7167
+Khanozai, 30.6167, 67.3167
+Khanpur, 28.6500, 70.6500
+Khapalu, 35.1667, 76.3333
+Kharak, 33.1167, 71.1000
+Kharan, 28.5833, 65.4167
+Kharian, 32.8167, 73.8667
+Khaur, 33.2667, 72.4667
+Khewari, 26.6000, 68.8667
+Khewra, 32.6500, 73.0167
+Khipro, 25.8333, 69.3667
+Khudian, 30.9833, 74.2833
+Khurli, 28.9833, 65.8667
+Khushab, 32.3000, 72.3500
+Khuzdar, 27.8000, 66.6167
+Kingri, 30.4500, 69.8167
+Kinjar Khas, 29.9167, 70.9667
+Kohak, 25.7333, 62.5500
+Kohat, 33.5833, 71.4333
+Kot Addu, 30.4667, 70.9667
+Kot Chutta, 29.8833, 70.6500
+Kot Mumin, 32.1833, 73.0333
+Kot Radha Kishan, 31.1667, 74.1000
+Kot Sultan, 30.7667, 70.9333
+Kotli, 33.5167, 73.9167
+Kotri, 25.3667, 68.3000
+Kotri Allahrakhio, 24.4000, 67.8333
+Kulachi, 31.9333, 70.4500
+Kundian, 32.4500, 71.4667
+Kunjah, 32.5333, 73.9833
+Kurram, 30.1000, 66.5167
+Lahor, 34.0500, 72.3667
+Lahore, 31.5833, 74.3000
+Lahri, 29.1833, 68.2167
+Lakaband, 31.0000, 69.5000
+Lakki, 32.6000, 70.9167
+Lala Musa, 32.7000, 73.9667
+Lalian, 31.8167, 72.8000
+Landi Kotal, 34.1000, 71.1500
+Larkana, 27.5500, 68.2167
+Lasht, 36.8000, 73.0167
+Latambar, 33.1167, 70.8667
+Lawrencepur, 33.8333, 72.5000
+Lehtar, 33.7000, 73.4333
+Leiah, 30.9667, 70.9333
+Liaquatpur, 28.9333, 70.9500
+Liari, 25.6833, 66.4833
+Lillah Bharwanah, 32.5667, 72.7500
+Lodhran, 29.5333, 71.6333
+Loe Agra, 34.5833, 71.7167
+Lora, 33.8833, 73.2833
+Loralai, 30.3667, 68.6000
+Luddan, 29.9000, 72.5667
+Luliani, 31.2500, 74.4167
+Lyallpur > Faisalabad, 31.4167, 73.0833
+Mailsi, 29.8000, 72.1833
+Makhad, 33.1333, 71.7333
+Malakand, 34.5667, 71.9333
+Malakwal, 32.5667, 73.2167
+Mananwala, 31.5833, 73.6833
+Mand, 26.1167, 62.0500
+Mandi Bahauddin, 32.5833, 73.5000
+Mandi Burewala, 30.1500, 72.6833
+Mandi Sadiqganj, 30.1667, 73.7333
+Mandra, 33.3667, 73.2333
+Mangla, 33.1167, 73.6500
+Mankera, 31.3833, 71.4333
+Mansar, 33.9000, 72.3167
+Mansehra, 34.3333, 73.2000
+Manzai, 30.1167, 68.8667
+Manzil, 29.2500, 63.0833
+Mardan, 34.2000, 72.0333
+Mashki Chah, 29.0167, 62.4500
+Mastuj, 36.2833, 72.5167
+Mastung, 29.8000, 66.8500
+Matanni, 33.8000, 71.5667
+Matiari, 25.6000, 68.4500
+Matli, 25.0333, 68.6500
+McLeodganj, 30.2500, 73.7000
+McLeodganj Road, 30.1500, 73.7333
+Mehar, 27.1833, 67.8167
+Mekhtar, 30.4667, 69.3667
+Mian Channun, 30.4500, 72.3667
+Miani, 32.5333, 73.0667
+Mianwali, 32.5833, 71.5500
+Minchinabad, 30.1667, 73.5667
+Mingaora, 34.7833, 72.3667
+Minimarg, 34.7833, 75.0833
+Miram Shah, 33.0167, 70.0667
+Miran, 31.4000, 70.7167
+Mirpur, 33.1833, 73.7667
+Mirpur Batoro, 24.7333, 68.2667
+Mirpur Bibiwari, 28.5333, 67.7333
+Mirpur Khas, 25.5333, 69.0000
+Mirpur Sakro, 24.5500, 67.6167
+Misgar, 36.7833, 74.7833
+Mitha Tiwana, 32.2500, 72.1167
+Mithi, 24.7333, 69.8000
+Mochh, 32.7500, 71.5167
+Montgomery > Sahiwal, 30.6667, 73.1000
+Moro, 26.6667, 68.0000
+Mowshera, 34.0167, 71.9833
+Multan, 30.1833, 71.4833
+Murgha Faqirzai, 30.1833, 67.8000
+Murgha Kibzai, 30.7333, 69.4167
+Muridke, 31.8000, 74.2667
+Murree, 33.9000, 73.4000
+Musa Khel, 32.6333, 71.7333
+Musa Khel Bazar, 30.8667, 69.8167
+Musazai, 30.3833, 66.5333
+Muzaffarabad, 34.3667, 73.4667
+Muzaffargarh, 30.0667, 71.2000
+Nag, 27.4000, 65.1333
+Nagar Parkar, 24.3667, 70.7500
+Nagrai, 34.3833, 72.6833
+Nahakki, 34.4167, 71.3333
+Naka Kharari, 25.2500, 66.7333
+Nankana Sahib, 31.4500, 73.7000
+Naokot, 24.8500, 69.4500
+Narang, 31.9000, 74.5167
+Narowal, 32.1167, 73.4167
+Nasirabad, 28.3833, 68.4000
+Nathia Gali, 34.0667, 73.4000
+Nauroz Kalat, 28.7833, 65.6333
+Naushahro Firoz, 26.8333, 68.1167
+Nawa Kot, 28.3333, 71.3667
+Nawabshah, 26.2500, 68.4167
+Nawan Kot, 31.1000, 71.5333
+Nawashahr, 34.1667, 73.2667
+Nirwano, 26.3667, 62.7167
+Nok Kundi, 28.7667, 62.7667
+Nowshera, 34.0167, 71.9833
+Nurpur, 31.8833, 71.9000
+Nushki, 29.5500, 66.0167
