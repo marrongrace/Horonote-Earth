@@ -1,0 +1,237 @@
+Iberia, 40.6703, -82.8436
+Idaho, 39.0881, -83.1419
+Ideal, 39.9800, -81.5328
+Idlewild, 40.5508, -84.4939
+Idlewood, 39.1486, -84.4742
+Iler, 41.1850, -83.3194
+Ilesboro, 39.4347, -82.4533
+Immergrun, 41.6892, -83.4222
+Independence(Cuyahoga), 41.3944, -81.6408
+Independence(Defiance), 41.2833, -84.3333
+Indian Camp, 40.0944, -81.6458
+Indian Hill, 39.1808, -84.3453
+Indian Knolls, 39.1781, -84.2747
+Indian Ridge, 39.2333, -84.5333
+Indianview, 39.2219, -84.3011
+Industry, 41.0772, -81.1944
+Infant of Prague Villa, 40.9936, -81.5206
+Ingle Mann, 39.8500, -84.8000
+Ingleside Hospital, 41.5039, -81.6253
+Ingomar, 39.7119, -84.5000
+Ink, 41.1167, -83.1667
+Inlet, 41.6536, -84.1853
+Ira, 41.1814, -81.5844
+Iradale, 41.1333, -81.5667
+Ireland, 39.2556, -81.7717
+Iron City, 40.3667, -83.7667
+Irondale(Jefferson), 40.5717, -80.7267
+Irondale(Muskingum), 40.1167, -82.0333
+Ironspot, 39.8186, -82.0614
+Ironton, 38.5367, -82.6831
+Ironton Junction, 39.0964, -82.5569
+Ironville, 41.6758, -83.4756
+Irville, 40.0492, -82.1272
+Irvington, 39.8406, -84.2603
+Irwin, 40.1225, -83.4894
+Island Creek, 40.4167, -80.6667
+Island View, 40.5161, -83.8861
+Isle Saint George, 41.7167, -82.8167
+Isleta, 40.2700, -81.6717
+Israel, 39.6167, -84.7667
+Ithaca, 39.9372, -84.5533
+Ivorydale, 39.1775, -84.4964
+Ivorydale Junction, 39.1700, -84.5042
+Jackson(Wayne), 40.9603, -81.8994
+Jackson(Jackson), 39.0519, -82.6367
+Jackson Center(Mahoning), 41.1000, -80.8667
+Jackson Center(Shelby), 40.4333, -84.0500
+Jackson Heights(Jackson), 39.0314, -82.6281
+Jackson Heights(Jefferson), 40.1833, -80.6833
+Jackson Lake, 38.9000, -82.5833
+Jackson Special, 39.9933, -81.5736
+Jacksonburgh, 39.5383, -84.5025
+Jacksontown, 39.9594, -82.4131
+Jacksonville(Adams), 38.9081, -83.4400
+Jacksonville(Athens), 39.4750, -82.0819
+Jacksonville(Clark), 39.9586, -83.8647
+Jacktown, 39.5000, -84.3833
+Jacobsburg, 39.9650, -80.9044
+Jaite, 41.2883, -81.5739
+James Cancer Hospital and Research Institute, 39.9953, -83.0175
+Jamestown, 39.6581, -83.7350
+Jasper, 39.0500, -83.0500
+Jasper Mills, 39.5186, -83.5206
+Jaybird, 38.9394, -83.2983
+Jays, 40.1000, -84.6333
+Jaysville, 40.0481, -84.5992
+Jeddo, 40.4667, -80.6000
+Jeddoe, 41.2769, -81.1450
+Jefferson(Ashtabula), 41.7386, -80.7700
+Jefferson(Fairfield), 39.8139, -82.7608
+Jefferson(Wayne), 40.8017, -82.0231
+Jefferson Estates, 39.5667, -82.9525
+Jefferson Heights, 40.3167, -80.6500
+Jeffersonville, 39.6536, -83.5639
+Jelloway, 40.5367, -82.3003
+Jenera, 40.8997, -83.7269
+Jenkins Addition, 39.9167, -82.0167
+Jep, 38.6333, -82.6667
+Jericho(Butler), 39.5478, -84.6744
+Jericho(Monroe), 39.6175, -81.1064
+Jerome, 40.1664, -83.1758
+Jeromesville, 40.8042, -82.1958
+Jerry City, 41.2539, -83.6044
+Jersey, 40.0536, -82.7233
+Jerusalem, 39.8517, -81.0925
+Jessup, 39.0250, -83.5331
+Jethro, 40.6333, -80.5833
+Jewell, 41.3258, -84.2856
+Jewett, 40.3678, -81.0056
+Jewish Hospital, 39.1367, -84.4997
+Jewish Hospital Evendale Medical Center, 39.2556, -84.4236
+Jewish Hospital of Cincinnti, 39.1367, -84.4997
+Jewish Hospital-Kenwood, 39.2056, -84.3806
+Jewish Womens Hospital, 41.5097, -81.6164
+Jimtown(Columbiana), 40.8203, -80.5347
+Jimtown(Vinton), 39.3533, -82.7231
+Jobs, 39.5003, -82.1792
+Joetown, 39.6656, -81.9261
+Johnson(Champaign), 40.1333, -83.9833
+Johnson(Fayette), 39.5472, -83.3306
+Johnson Corners, 41.6164, -83.6653
+Johnsons Corners, 41.0167, -81.6333
+Johnston(Trumbull), 41.3886, -80.6658
+Johnston(Tuscarawas), 40.5453, -81.3697
+Johnstown, 40.1536, -82.6853
+Johnsville, 39.7453, -84.4236
+Joint Township District Memorial Hospital, 40.5444, -84.3708
+Jones, 40.2744, -83.0147
+Jones City, 40.8814, -84.1817
+Jones Corner, 38.8197, -83.2925
+Jones Farm, 39.2464, -84.3394
+Jonesboro, 39.3019, -83.8253
+Jonestown(Jackson), 39.0950, -82.6325
+Jonestown(Van Wert), 40.7714, -84.5142
+Joppa, 39.1528, -81.7986
+Jordanville, 40.7697, -80.7564
+Joy, 39.4703, -81.9411
+Joy(Mount Joy), 38.9514, -83.1736
+Joyce, 40.4550, -81.5031
+Jug Run, 40.2119, -80.7478
+Jugs Corners, 40.6808, -82.6456
+Jumbo, 40.5950, -83.7581
+Jump, 40.6158, -83.7944
+Junction, 41.1931, -84.4586
+Junction City, 39.7211, -82.2989
+Junior Furnace, 38.6231, -82.8092
+Justus, 40.7044, -81.5792
+Kaiser Foundation Hospital, 41.4042, -81.7744
+Kalida, 40.9828, -84.1994
+Kamms Corner, 41.4503, -81.8181
+Kanauga, 38.8422, -82.1472
+Kansas, 41.2450, -83.2847
+Kauke, 40.7108, -81.9825
+Kay Subdivision, 39.5833, -84.3000
+Keene, 40.3450, -81.8683
+Keith, 39.6567, -81.5631
+Kelleys Island, 41.5969, -82.7103
+Kelloggsville, 41.8567, -80.6175
+Kemp, 40.7236, -84.2233
+Kendall Heights, 40.8242, -81.5081
+Kendeigh Corner, 41.3786, -82.2528
+Kenilworth, 41.4622, -80.7375
+Kenmore, 41.0500, -81.5667
+Kennard, 40.1931, -83.6797
+Kennedy Heights, 39.1856, -84.4083
+Kennonsburg, 39.9150, -81.3758
+Kennvale, 38.6486, -83.1367
+Keno, 39.0981, -81.8633
+Kenricksville, 39.5511, -84.1656
+Kenridge, 39.2503, -84.3750
+Kensington, 40.7353, -80.9567
+Kent, 41.1536, -81.3581
+Kenton, 40.6469, -83.6097
+Kenwood(Hamilton), 39.2106, -84.3672
+Kenwood(Lucas), 41.6667, -83.6000
+Kenwood(Harrison), 40.2167, -80.8667
+Kenwood Hills, 39.1672, -84.3822
+Kenwood Knolls, 39.2167, -84.3753
+Kerr(Gallia), 38.8728, -82.2608
+Kerr(Monroe), 39.7761, -81.1350
+Kerr Corner, 40.4192, -83.2489
+Kessler, 39.9667, -84.3333
+Kettering, 39.6894, -84.1689
+Kettering Medical Center, 39.6964, -84.1931
+Kettering Memorial Hospital, 39.6964, -84.1931
+Kettlersville, 40.4389, -84.2614
+Key, 39.9750, -80.8703
+Keystone(Hocking), 39.0100, -82.4486
+Keystone(Jackson), 38.9881, -82.6092
+Kidron, 40.7408, -81.7450
+Kieferville, 41.1003, -84.2067
+Kilbourne, 40.3300, -82.9575
+Kile, 40.1167, -83.2667
+Kileville, 40.1044, -83.2108
+Kilgore, 40.4642, -81.0019
+Killbuck, 40.4950, -81.9847
+Kilmer, 39.6033, -81.3786
+Kilvert, 39.3453, -81.8825
+Kimball, 41.3094, -82.7019
+Kimberly, 39.4272, -82.2153
+Kimbolton, 40.1528, -81.5722
+Kincaid Springs, 39.1022, -83.2644
+Kinderhook, 39.5747, -83.0683
+King Corners, 41.2608, -80.7408
+King Mines, 39.9833, -81.4500
+Kingman, 39.5008, -83.9400
+Kings Corners, 40.6500, -82.6217
+Kings Mills, 39.3556, -84.2486
+Kings Mine, 39.9900, -81.4847
+Kingsbury, 39.1114, -82.0058
+Kingscreek, 40.1611, -83.7250
+Kingsgate, 39.2333, -84.5333
+Kingston, 39.4739, -82.9108
+Kingsville, 41.8908, -80.6764
+Kingsville-on-the-Lake, 41.9233, -80.7031
+Kingsway, 41.4175, -83.1356
+Kinnickinnick, 39.3500, -83.0000
+Kinsey, 39.8539, -84.2928
+Kinsman(Trumbull), 41.4439, -80.5889
+Kinsman(Belmont), 40.1336, -80.9047
+Kiousville, 39.7972, -83.2947
+Kipling, 39.9961, -81.5008
+Kipton, 41.2681, -82.3022
+Kirby, 40.8131, -83.4186
+Kirbyville, 39.1264, -83.9772
+Kirkersville, 39.9594, -82.5958
+Kirkpatrick, 40.6886, -83.0086
+Kirkwood(Belmont), 40.0833, -81.1833
+Kirkwood(Shelby), 40.2161, -84.1972
+Kirkwood Heights, 40.0833, -80.7500
+Kirtland, 41.6289, -81.3617
+Kirtland Hills, 41.6239, -81.3072
+Kitchen, 38.8697, -82.5428
+Kitts Hill, 38.5614, -82.5775
+Kiwanis Lake, 41.4333, -81.2167
+Klee, 40.0167, -80.7500
+Klines Corner, 41.1833, -80.6647
+Klocks Crossing, 39.2567, -83.8375
+Klondike(Delaware), 40.2719, -83.1442
+Klondike(Trumbull), 41.3300, -80.7797
+Klondyke, 40.6333, -80.5833
+Knockemstiff, 39.2678, -83.1192
+Knollwood, 39.7500, -84.0667
+Knollwood Village, 39.6217, -82.8997
+Knox(Vinton), 39.2661, -82.2858
+Knox(Knox), 40.4575, -82.5294
+Knox Community Hospital, 40.3986, -82.4522
+Knoxdale, 41.1981, -84.6753
+Knoxville, 40.4922, -80.6808
+Kolmont, 40.3122, -80.6611
+Kossuth, 40.6594, -84.3481
+Kreitzer Corner, 39.7597, -84.4431
+Krumroy, 41.0150, -81.4733
+Kunkle, 41.6367, -84.4953
+Kyger, 38.9814, -82.1550
+Kyles, 39.4161, -84.4078
+Kylesburg, 39.9667, -82.4667

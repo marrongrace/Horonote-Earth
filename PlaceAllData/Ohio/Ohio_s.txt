@@ -1,0 +1,570 @@
+Sabina, 39.4886, -83.6369
+Sagamore Hills, 41.3167, -81.5667
+Sagamore Hills Hospital, 41.3469, -81.5647
+Sahara Sands, 40.8000, -81.5167
+Salem, 39.6825, -82.3356
+Salem, 40.9008, -80.8569
+Salem Center, 39.0528, -82.2739
+Salem Community Hospital, 40.9003, -80.8325
+Salem Dartmouth Hospital, 39.7731, -84.2161
+Salem Heights(Hamilton), 39.0717, -84.3783
+Salem Heights(Columbiana), 40.9008, -80.8911
+Salesville, 39.9733, -81.3369
+Saline, 40.5333, -80.7000
+Salineville, 40.6225, -80.8381
+Salisbury, 39.0500, -82.0500
+Salow Corners, 41.2136, -80.5489
+Salt Lick, 39.6167, -82.2000
+Salt Rock, 40.6667, -83.2500
+Salt Run, 40.2492, -80.6633
+Saltair, 38.9264, -84.1422
+Saltillo(Perry), 39.7944, -82.1492
+Saltillo(Holmes), 40.5208, -81.8478
+Samantha, 39.2833, -83.5919
+Samaritan Hospital, 40.8594, -82.3106
+Sampleville, 39.7428, -84.5764
+San Margherita, 39.9944, -83.0867
+San Toy, 39.6389, -82.0353
+Sand Beach, 41.6097, -83.0958
+Sand Fork, 38.7089, -82.3886
+Sand Hill(Erie), 41.3614, -82.7556
+Sand Hill(Scioto), 38.6956, -82.8553
+Sand Ridge, 39.4333, -82.1000
+Sand Run, 39.5150, -82.2375
+Sand Run Junction, 39.5178, -82.2614
+Sandburr Corners, 41.6103, -83.7378
+Sandhill, 39.3789, -81.3878
+Sandusky, 41.4489, -82.7081
+Sandy Corners, 40.0800, -83.1583
+Sandy Hill, 40.2919, -83.1472
+Sandy Springs, 38.6114, -83.2981
+Sandyville, 40.6403, -81.3725
+Santa Fe, 40.4914, -83.9942
+Sarahsville, 39.8072, -81.4681
+Sardinia, 39.0078, -83.8086
+Sardis, 39.6228, -80.9128
+Sargents, 39.0033, -83.0231
+Saundersville, 38.6600, -82.3564
+Savageville, 39.1389, -82.7192
+Savannah, 40.9653, -82.3653
+Saville Estates, 39.7667, -84.1000
+Savona, 39.9894, -84.6617
+Sawyerwood, 41.0378, -81.4411
+Saybrook, 41.8275, -80.8719
+Saybrook Medical Center, 41.8489, -80.8317
+Saybrook-on-the-Lake, 41.8728, -80.8869
+Sayler Park, 39.1125, -84.6892
+Sayre, 39.6844, -82.0589
+Schauers Acres, 39.8833, -84.0333
+Schlegels Grove, 41.3919, -83.0875
+Schley, 39.4428, -81.2553
+Schoenbrunn, 40.4639, -81.4111
+Schooley, 39.2656, -82.8700
+Schrader, 39.3081, -82.9144
+Schumm, 40.7564, -84.7275
+Scienceville, 41.1136, -80.6169
+Scio, 40.3958, -81.0850
+Scioto, 40.2803, -83.1408
+Scioto Furnace, 38.7986, -82.7650
+Scioto Memorial Hospital, 38.7528, -82.9783
+Scioto Village, 40.1931, -83.1428
+Sciotodale, 38.7547, -82.8689
+Sciotoville, 38.7581, -82.8914
+Scipio(Butler), 39.3919, -84.8183
+Scipio(Seneca), 41.0989, -82.9586
+Scotch Ridge, 41.4167, -83.4667
+Scotland, 41.5225, -81.3617
+Scott, 40.9897, -84.5833
+Scott Corners, 40.0744, -82.6056
+Scottown, 38.5503, -82.3889
+Scotts Crossing, 40.8178, -84.2728
+Scroggsfield, 40.5778, -80.9611
+Scrub Ridge, 38.8669, -83.3931
+Scudder, 40.5747, -84.7464
+Seal(Pike), 39.0833, -82.9667
+Seal(Wyandot), 40.8769, -83.1506
+Seaman, 38.9419, -83.5725
+Seamersville, 40.9322, -84.4169
+Sebastian, 40.4442, -84.5167
+Sebring, 40.9228, -81.0192
+Secedar Corners, 41.1667, -80.6000
+Sedalia, 39.7500, -83.4833
+Sedamsville, 39.0933, -84.5731
+Sedan, 38.9475, -83.1183
+Sego, 39.8472, -82.2078
+Seilcrest Acres, 39.2333, -84.3333
+Selby General Hospital, 39.4403, -81.4444
+Selby Hospital, 39.4158, -81.4511
+Sellers Point, 39.9000, -82.5500
+Selma, 39.7867, -83.7086
+Senecaville, 39.9342, -81.4625
+Senior, 39.3858, -84.0894
+Sentinel, 41.6347, -80.7217
+Seton Hospital, 39.1014, -84.5214
+Seven Hills(Hamilton), 39.2333, -84.5333
+Seven Hills(Cuyahoga), 41.3953, -81.6764
+Seven Mile, 39.4800, -84.5519
+Seventeen, 40.3561, -81.4558
+Seville, 41.0100, -81.8625
+Seward, 41.6997, -84.0364
+Sewellsville, 40.0981, -81.2133
+Shackleton, 39.1756, -83.6781
+Shade, 39.2258, -82.0386
+Shade River, 39.0683, -81.8144
+Shademoore, 39.1381, -84.3683
+Shadeville, 39.8322, -83.0033
+Shady Bend, 40.2678, -81.6406
+Shady Glen(Ross), 39.3500, -83.0000
+Shady Glen(Jefferson), 40.4800, -80.6400
+Shady Grove, 39.7033, -83.6422
+Shadyside(Belmont), 39.9708, -80.7508
+Shadyside(Columbiana), 40.6333, -80.5833
+Shaker Crossing, 39.6833, -84.1500
+Shaker Heights, 41.4739, -81.5372
+Shalersville, 41.2389, -81.2314
+Shandon, 39.3264, -84.7147
+Shane, 40.4775, -80.8044
+Shanesville, 40.5111, -81.6533
+Shannon(Muskingum), 40.0842, -82.0886
+Shannon(Sandusky), 41.4117, -83.0789
+Sharon(Jackson), 39.0611, -82.6733
+Sharon(Franklin), 40.0911, -82.9569
+Sharon(Noble), 39.7361, -81.5656
+Sharon Center, 41.0997, -81.7358
+Sharon Hills, 40.0833, -83.0167
+Sharon Park(Allen), 40.7333, -84.1500
+Sharon Park(Butler), 39.4000, -84.5500
+Sharon West, 41.2333, -80.5167
+Sharonville, 39.2681, -84.4133
+Sharpeye, 40.1061, -84.7469
+Sharps Crossing, 40.1511, -84.7325
+Sharpsburg(Mercer), 40.3678, -84.7097
+Sharpsburg(Morgan), 39.4358, -81.9117
+Shartz Road, 39.5833, -84.3000
+Shauck(Johnsville), 40.6208, -82.6619
+Shaw Sanitarium, 41.0164, -81.4308
+Shawnee, 39.6047, -82.2117
+Shawnee Hills(Delaware), 40.1578, -83.1342
+Shawnee Hills(Greene), 39.6528, -83.7869
+Shawnee Meadows, 40.7000, -84.1333
+Shawtown(Hancock), 41.1081, -83.8719
+Shawtown(Morrow), 40.4833, -82.9642
+Shawville, 41.3667, -82.1000
+Shay, 39.5103, -81.2172
+Sheffield, 41.4211, -82.0964
+Sheffield Center, 41.8236, -80.6644
+Sheffield Lake, 41.4875, -82.1017
+Shelby, 40.8814, -82.6619
+Shell Beach, 39.9203, -82.4867
+Sheltering Arms Hospital, 39.3367, -82.1131
+Shenandoah, 40.9117, -82.4994
+Shepard, 40.0000, -82.9333
+Shepherdstown, 40.1589, -80.9436
+Sheridan, 38.4689, -82.6006
+Sherman(Summit), 41.0167, -81.6333
+Sherman(Huron), 41.1667, -82.8000
+Sherman Corners, 41.2383, -81.7856
+Sherritts, 38.6925, -82.5208
+Sherrodsville, 40.4947, -81.2431
+Sherwood, 41.2872, -84.5536
+Sherwood Village, 39.0844, -84.3647
+Shillings Mill, 41.0583, -80.9861
+Shiloh(Clermont), 39.2300, -84.1089
+Shiloh(Richland), 40.9667, -82.6006
+Shiloh(Brown), 38.9886, -83.9608
+Shiloh(Montgomery), 39.8186, -84.2286
+Shiltown, 41.0581, -80.9275
+Shinrock, 41.3461, -82.5214
+Shipp, 41.7822, -80.5358
+Shively, 40.5967, -84.6478
+Shively Corners, 41.1169, -80.7772
+Shore, 41.6167, -81.5167
+Shoreland, 41.7644, -81.2275
+Short Creek, 40.1833, -80.9167
+Short Hills, 39.6833, -84.1500
+Short Line Junction, 41.4222, -81.7969
+Shreve, 40.6814, -82.0219
+Shriners Burn Institute, 39.1372, -84.5058
+Shunk, 41.3636, -84.0389
+Shyville, 39.0075, -82.9858
+Siam, 41.0847, -82.8783
+Sidney, 40.2842, -84.1556
+Signal, 40.7983, -80.6594
+Silica, 41.6814, -83.7422
+Silo, 41.3089, -81.2814
+Silver Creek(Hardin), 40.5764, -83.6783
+Silver Creek(Greene), 39.6500, -83.7333
+Silver Creek(Medina), 41.0167, -81.7333
+Silver Lake, 41.1589, -81.4544
+Silver Run, 38.9764, -82.0911
+Silverton, 39.1928, -84.4006
+Simons, 41.5333, -80.5333
+Singing Hills, 39.6667, -84.2500
+Sinking Spring, 39.0728, -83.3869
+Sippo, 40.8164, -81.6014
+Sippo Heights, 40.8053, -81.5025
+Sitka, 39.4478, -81.3386
+Siverly, 39.3489, -82.5000
+Six Corners, 41.3247, -84.7097
+Six Mile, 39.7464, -84.3106
+Six Point, 39.7236, -80.9983
+Six Points, 41.2825, -83.5547
+Sixteen Mile Stand, 39.2728, -84.3275
+Skeels Crossroads, 40.5736, -84.7847
+Skit, 40.3389, -80.9575
+Skyline Acres, 39.2286, -84.5669
+Slabtown, 40.7889, -84.0519
+Slate Mills, 39.3506, -83.0572
+Slater, 40.5278, -84.0733
+Slaters, 39.7656, -81.5394
+Slickaway, 38.6836, -83.7464
+Sligo, 39.4417, -83.9203
+Slocum, 38.7664, -82.8425
+Slocum Heights, 38.7706, -82.8497
+Slocums, 38.7667, -82.9833
+Slough, 39.7994, -82.7617
+Smith Corners, 40.9906, -80.5850
+Smith Mill, 39.9275, -81.8553
+Smithfield, 40.2708, -80.7817
+Smithville(Wayne), 40.8622, -81.8619
+Smithville(Wyandot), 40.8964, -83.2314
+Smoketown, 40.6725, -81.5389
+Smoky Corners, 39.0217, -83.3569
+Smyrna, 40.1717, -81.2439
+Snively, 40.7556, -81.6708
+Snodes, 40.9592, -80.9939
+Snowville, 39.1681, -82.0911
+Snyders Mill, 39.9353, -83.8625
+Snyderville, 39.9011, -83.9136
+Soaptown, 41.1425, -80.8269
+Socialville, 39.3194, -84.3317
+Sodom, 41.1819, -80.6428
+Solon, 41.3897, -81.4414
+Somerdale, 40.5664, -81.3608
+Somerford, 39.9667, -83.5000
+Somers, 39.6167, -84.6500
+Somerset, 39.8069, -82.2972
+Somerton, 39.9011, -81.1369
+Somerville, 39.5631, -84.6386
+Sonora, 39.9842, -81.9044
+South Akron, 41.0614, -81.5169
+South Amherst, 41.3558, -82.2539
+South Arlington, 41.0500, -81.5000
+South Bay, 40.4933, -82.5200
+South Beach, 39.1825, -83.4769
+South Bloomfield, 39.7183, -82.9869
+South Bloomingville, 39.4186, -82.5994
+South Charleston, 39.8253, -83.6344
+South Clippinger, 39.1761, -84.3500
+South Condit, 40.2478, -82.7894
+South Delta, 41.5553, -84.0000
+South Enon Estates, 39.8667, -83.9333
+South Euclid, 41.5231, -81.5186
+South Excello, 39.4833, -84.4167
+South Highlands, 39.5019, -84.3781
+South Hill Park, 41.6294, -83.6989
+South Kingman, 39.4500, -83.8333
+South Lebanon, 39.3708, -84.2133
+South Logan, 39.5289, -82.4083
+South Lorain, 41.4389, -82.1367
+South Madison, 41.7253, -81.0503
+South Milford, 39.1547, -84.2883
+South Mount Vernon, 40.3817, -82.4925
+South New Lyme, 41.5817, -80.7772
+South Newbury, 41.4392, -81.2081
+South Olive, 39.6689, -81.4864
+South Park(Wyandot), 40.8164, -83.2867
+South Park(Cuyahoga), 41.3667, -81.6667
+South Perry, 39.4967, -82.6711
+South Plymouth, 39.5800, -83.5867
+South Point, 38.4178, -82.5864
+South Russell, 41.4314, -81.3656
+South Salem, 39.3361, -83.3067
+South Shore Park, 41.6869, -83.4050
+South Side(Mahoning), 41.0694, -80.6642
+South Side(Tuscarawas), 40.4769, -81.4497
+South Solon, 39.7378, -83.6133
+South Vernon, 40.4000, -82.4833
+South Vienna, 39.9269, -83.6125
+South Warsaw, 40.6583, -84.0325
+South Webster, 38.8133, -82.7269
+South West Hubbard, 41.1667, -80.6000
+South Woodbury, 40.4197, -82.8569
+South Zanesville, 39.8992, -82.0064
+Southbrook, 39.6833, -84.1500
+Southdale, 39.6833, -84.1500
+Southern Hills, 39.6833, -84.1500
+Southern Hills Hospital, 38.7369, -82.9972
+Southern Knoll, 39.5167, -84.7333
+Southington, 41.3083, -80.9561
+Southland, 41.4000, -81.7667
+Southland Shopping Center, 40.5833, -83.1167
+Southside Medical Center, 41.0967, -80.6586
+Southview Hospital, 39.6356, -84.2039
+Southwest, 40.7333, -82.5167
+Southwest Community Hospital, 41.3700, -81.8317
+Southwest General Hospital, 41.3700, -81.8317
+Southworth, 40.7639, -84.3400
+Spanker, 39.8581, -84.2453
+Spargursville, 39.2253, -83.1672
+Sparta, 40.3947, -82.7006
+Speaker's Addition, 40.3667, -80.6500
+Specht, 40.6481, -81.0147
+Speidel, 40.0019, -81.1136
+Spellacy, 40.5939, -82.2128
+Spellman Crossing, 39.1675, -83.2742
+Spencer(Muskingum), 40.0667, -81.9000
+Spencer(Medina), 41.1003, -82.1233
+Spencer Station, 39.9625, -81.2722
+Spencerville, 40.7089, -84.3536
+Spiller, 38.9936, -81.8400
+Spokane, 41.3903, -80.8497
+Spore, 40.8631, -83.0394
+Sprague, 39.6789, -81.2178
+Spratt, 39.8722, -81.7331
+Spreng, 40.7808, -82.1564
+Sprigg, 38.7000, -83.6333
+Spring Grove, 40.6272, -80.6183
+Spring Meadows, 39.2183, -84.5292
+Spring Mill, 40.8100, -82.5897
+Spring Mountain, 40.4086, -82.0508
+Spring Valley(Geauga), 41.3561, -81.3400
+Spring Valley(Lucas), 41.6056, -83.7308
+Spring Valley(Lorain), 41.3667, -82.1000
+Spring Valley(Greene), 39.6089, -84.0078
+Springboro, 39.5522, -84.2333
+Springbrook, 41.4317, -82.8867
+Springcreek, 40.1667, -84.1833
+Springdale, 39.2869, -84.4853
+Springfield, 39.9242, -83.8089
+Springhills, 40.2556, -83.8697
+Springside, 38.7500, -82.8500
+Springvale, 39.2272, -84.1958
+Springview Hospital, 39.9247, -83.7589
+Springville(Seneca), 41.0097, -83.3867
+Springville(Wayne), 40.7361, -82.0328
+Springwood, 39.5167, -84.7333
+Sprucevale, 40.7069, -80.5819
+Squires, 41.2553, -83.3517
+Squirrel Town, 38.6972, -83.3794
+St Albans, 40.0833, -82.6000
+St Alexis Hospital, 41.4700, -81.6550
+St Alexis Medical Center, 41.4700, -81.6550
+St Anns Hospital(Franklin,Westerville), 40.1128, -82.9486
+St Anns Hospital(Cuyahoga), 41.4911, -81.6008
+St Anns Hospital(Franklin,Columbus), 39.9600, -82.9581
+St Anthonys Hospital, 39.9706, -82.9633
+St Bernard, 39.1669, -84.4986
+St Charles, 39.3914, -84.7425
+St Charles Hospital, 41.6358, -83.4853
+St Clairsville, 40.0806, -80.9003
+St Elizabeth Hospital Medical Center, 41.1139, -80.6569
+St Elizabeths Hospital(Montgomery), 39.7481, -84.2006
+St Elizabeths Hospital(Mahoning), 41.1139, -80.6569
+St Elizabeths Medical Center, 39.7481, -84.2006
+St Francis Hospital, 39.1267, -84.5606
+St Francis Of Oak Ridge Hospital, 41.2622, -83.0525
+St Francis-Saint George Hospital, 39.1353, -84.6069
+St George Hospital, 39.1431, -84.6128
+St Henry, 40.4175, -84.6397
+St Joe, 40.0203, -80.8042
+St John and West Shore Hospital, 41.4356, -81.9439
+St John Hospital, 41.4808, -81.7397
+St John of God Hospital, 41.4808, -81.7397
+St Johns(Auglaize), 40.5558, -84.0836
+St Johns(Maria Stein PO,Mercer), 40.4075, -84.4739
+St Johns Hospital(Cuyahoga), 41.4808, -81.7397
+St Johns Hospital(Jefferson), 40.3678, -80.6586
+St Johns Medical Center, 40.3678, -80.6586
+St Joseph(Portage), 41.0272, -81.2994
+St Joseph(Williams), 41.4667, -84.7500
+St Joseph(Mercer), 40.4264, -84.7394
+St Joseph Hospital, 39.2603, -84.4094
+St Joseph Riverside Hospital, 41.2461, -80.8336
+St Josephs Hospital, 41.4508, -82.1675
+St Josephs Infant Home and Maternity Hospital, 39.1658, -84.4697
+St Louisville, 40.1728, -82.4189
+St Lukes Hospital(Cuyahoga), 41.4847, -81.6064
+St Lukes Hospital(Lucas), 41.5572, -83.6819
+St Martin, 39.2144, -83.8933
+St Marys, 40.5422, -84.3894
+St Paris, 40.1283, -83.9597
+St Pauls, 39.7472, -82.9128
+St Peters, 40.4503, -84.7461
+St Rita Hospital, 40.7408, -84.1175
+St Ritas Medical Center, 40.7408, -84.1175
+St Rosa, 40.4075, -84.5167
+St Sebastian, 40.4333, -84.4833
+St Stephens, 41.0228, -82.9583
+St Thomas Hospital, 41.0972, -81.5136
+St Thomas Medical Center, 41.0972, -81.5136
+St Vincent Medical Center, 41.6678, -83.5422
+St Vincents Hospital(Lucas), 41.6678, -83.5422
+St Vincents Hospital(Cuyahoga), 41.4967, -81.6742
+St Wendelin, 40.4667, -84.5667
+Stafford, 39.7133, -81.2764
+Stanberry Park, 39.0928, -84.3936
+Standardsburg, 41.2175, -82.7053
+Standley, 41.2675, -84.2275
+Stanhope, 41.4983, -80.6042
+Stanley, 41.5919, -83.5186
+Stanleyville, 39.4719, -81.4114
+Stanwood, 40.7583, -81.6339
+Starbucktown, 39.4764, -83.7867
+Stark Corners, 40.3106, -82.8467
+Stark County Infirmary, 40.8272, -81.3847
+Starr, 39.3969, -82.3611
+Starrs Corners, 41.0244, -80.7117
+Station 15(Philadelphia Rd), 40.3886, -81.2597
+Staunton(Miami), 40.0400, -84.1808
+Staunton(Fayette), 39.4753, -83.4833
+Steam Corners, 40.6811, -82.6644
+Steamburg, 41.7139, -80.6183
+Steamtown, 39.8164, -81.3600
+Steel Point, 40.0197, -84.5472
+Steel Run, 39.4936, -81.2631
+Steinersville, 39.8689, -80.8314
+Stella, 39.3486, -82.5519
+Stelvideo, 40.1519, -84.5511
+Stemple, 40.6181, -81.0897
+Sterling, 40.9675, -81.8486
+Sterling Heights, 39.5833, -84.3000
+Steuben, 41.1047, -82.6872
+Steubenville, 40.3697, -80.6342
+Stewart, 39.3081, -81.8947
+Stewartsville, 40.0119, -80.8583
+Stillwater, 40.3233, -81.3086
+Stillwater Junction, 39.7806, -84.2694
+Stillwater Sanitarium, 39.8419, -84.2567
+Stillwell, 40.4606, -82.0944
+Stiversville, 39.1000, -81.7667
+Stock Yards, 39.1500, -84.5500
+Stockdale, 38.9564, -82.8583
+Stockham, 38.7444, -83.0325
+Stockport, 39.5483, -81.7931
+Stockton, 39.3225, -84.5039
+Stone, 39.7833, -81.9089
+Stone Creek, 40.3972, -81.5622
+Stonelick, 39.1225, -84.1903
+Stoneville, 41.5564, -80.9628
+Stoney Hill, 41.1358, -81.6681
+Stony Prairie, 41.3667, -83.1500
+Stony Ridge(Mahoning), 41.0911, -80.8036
+Stony Ridge(Wood), 41.5103, -83.5072
+Stonyrill, 39.5000, -84.3833
+Storms, 39.2386, -83.1803
+Stouder Memorial Hospital, 40.0339, -84.2189
+Stoudertown, 39.8675, -82.6914
+Stout, 38.6639, -83.3792
+Stoutsville, 39.6047, -82.8292
+Stovertown, 39.8414, -81.9869
+Stow, 41.1594, -81.4406
+Straitsville, 39.5947, -82.2458
+Strasburg, 40.5947, -81.5269
+Stratford, 40.2561, -83.0636
+Stratford Manor, 39.1672, -84.4100
+Stratton, 40.5217, -80.6264
+Streetsboro, 41.2392, -81.3461
+Stringer, 40.2328, -80.6625
+Stringtown(Brown), 39.1175, -83.9872
+Stringtown(Highland), 39.2347, -83.4883
+Stringtown(Montgomery), 39.8181, -84.3122
+Stringtown(Muskingum), 40.0289, -82.0142
+Stringtown(Clermont), 38.8222, -84.0983
+Stringtown(Perry), 39.7453, -82.0883
+Stringtown(Pickaway), 39.5033, -82.7742
+Stringtown(Athens), 39.3014, -81.9864
+Stringtown(Wayne), 40.6833, -81.9922
+Strongsville, 41.3144, -81.8358
+Stroup Corners, 41.3833, -80.9833
+Stroups, 41.3392, -80.9356
+Struthers, 41.0525, -80.6081
+Stryker, 41.5036, -84.4142
+Stuart Manor, 40.3667, -80.6500
+Success, 39.1350, -81.8325
+Suffield, 41.0231, -81.3475
+Suffield Station, 41.0217, -81.3731
+Sugar Bush Knolls, 41.2000, -81.3500
+Sugar Creek, 39.3822, -82.0792
+Sugar Creek Station, 40.5031, -81.6411
+Sugar Grove(Fiarfield), 39.6264, -82.5486
+Sugar Grove(Miami), 40.0794, -84.3525
+Sugar Grove(Scioto), 38.7119, -83.0611
+Sugar Grove(Jefferson), 40.5078, -80.6572
+Sugar Grove Hill, 39.9167, -83.8333
+Sugar Ridge, 41.4289, -83.6225
+Sugar Rock, 41.5656, -82.8558
+Sugar Tree Ridge, 39.0703, -83.6619
+Sugar Valley, 39.6922, -84.7131
+Sugarcreek, 40.5000, -81.6167
+Suiter, 38.5903, -82.4250
+Sullivan, 41.0281, -82.2222
+Sulphur Grove, 39.8608, -84.1047
+Sulphur Lick, 39.3628, -83.1178
+Sulphur Springs(Crawford), 40.8708, -82.8772
+Sulphur Springs(Perry), 39.6006, -82.1664
+Summerfield, 39.7967, -81.3361
+Summerford, 39.9333, -83.4917
+Summerside, 39.1047, -84.2883
+Summerside Estates, 39.1228, -84.2847
+Summersville, 40.4000, -83.4111
+Summit(Ross), 39.3500, -83.0000
+Summit(Trumbull), 41.1439, -80.7225
+Summit(Hamilton), 39.1267, -84.6219
+Summit(Monroe), 39.7667, -81.2167
+Summit Station, 39.9969, -82.7522
+Summithill, 39.2181, -83.1133
+Summitville, 40.6781, -80.8864
+Sumner, 39.1392, -81.9267
+Sun Valley, 39.9333, -82.8833
+Sunaire, 39.0961, -84.6283
+Sunbury(Montgomery), 39.6131, -84.3658
+Sunbury(Delaware), 40.2425, -82.8592
+Sundale(Clermont), 39.2208, -84.2681
+Sundale(Muskingum), 39.9772, -81.7917
+Sunfish, 39.0333, -83.2000
+Sunny Acres, 40.3667, -80.6500
+Sunny Acres Sanatorium, 41.4417, -81.5017
+Sunny Acres Skilled Nursing Facility, 41.4417, -81.5017
+Sunny Acres Tuberculosis Hospital, 41.4417, -81.5017
+Sunny Meade, 40.0167, -81.5833
+Sunnyland, 39.9039, -83.8494
+Sunnyside, 41.4225, -82.3106
+Sunrise, 38.4889, -82.5472
+Sunsbury, 39.8333, -81.0333
+Sunset Beach, 41.1136, -80.9719
+Sunset Harbor, 41.4211, -82.9183
+Sunset Heights, 40.0997, -80.7828
+Sunset Point, 41.7333, -81.2333
+Sunshine, 38.7156, -83.3156
+Sunshine Park, 40.3667, -80.6500
+Superior(Scioto), 38.6786, -82.7075
+Superior(Williams), 41.5667, -84.6333
+Surfside, 41.6333, -81.4167
+Surrey Hill, 41.2167, -80.7833
+Sutton, 39.0167, -81.9167
+Swan, 39.3500, -82.4667
+Swan Creek(Hulton), 41.5333, -83.9333
+Swan Creek(Gallia), 38.5939, -82.2022
+Swander, 41.0953, -83.0933
+Swanders, 40.3606, -84.1731
+Swanktown, 39.8708, -84.3786
+Swans, 40.0625, -82.3500
+Swanson, 40.3797, -80.8886
+Swanton, 41.5886, -83.8911
+Swartz Mill, 39.6322, -82.4942
+Swazey, 39.7639, -81.2878
+Swickards Additions, 40.3667, -80.6500
+Swift, 39.5536, -81.7164
+Switzer, 39.8358, -80.8892
+Switzerland, 39.8167, -80.9000
+Sybene, 38.4194, -82.5039
+Sycamore(Hamilton), 39.2833, -84.3169
+Sycamore(Wyandot), 40.9497, -83.1708
+Sycamore Hospital, 39.6372, -84.2486
+Sycamore Valley, 39.6664, -81.2436
+Sychar Road, 40.4000, -82.4833
+Sylvania, 41.7189, -83.7131
+Symmes, 39.2469, -84.2964
+Symmes Corner, 39.3378, -84.5697
+Syracuse, 38.9975, -81.9742

@@ -1,0 +1,188 @@
+Dabel, 39.7167, -84.1333
+Dadsville, 39.7333, -84.5333
+Dague, 41.0628, -84.5803
+Dailyville, 39.1500, -83.0000
+Dairy, 39.6525, -80.9806
+Dale, 39.4889, -81.7667
+Dalewood, 39.3333, -84.4167
+Daleyville, 39.1067, -83.0539
+Dallas, 40.7167, -83.0500
+Dallasburg, 39.2722, -84.1914
+Dalrymple Corners, 40.4022, -82.6100
+Dalton, 40.7989, -81.6956
+Dalzell, 39.5647, -81.3042
+Daman Park, 39.5000, -84.3833
+Damascus(Henry), 41.3833, -83.9500
+Damascus(Mahoning), 40.9019, -80.9553
+Danbury, 41.4992, -82.8303
+Danville(Knox), 40.4475, -82.2603
+Danville(Highland), 39.1447, -83.7381
+Danville(Meigs), 39.0253, -82.2564
+Darby Crest, 39.9167, -83.1667
+Darbydale, 39.8536, -83.1831
+Darbyville, 39.6969, -83.1139
+Darlington(Muskingum), 39.8811, -82.0333
+Darlington(Richland), 40.5864, -82.6047
+Darnell, 40.0717, -83.9367
+Darrowville, 41.2025, -81.4406
+Darrtown, 39.4956, -84.6614
+Dart, 39.4861, -81.2744
+Dartmouth Hospital North, 39.7731, -84.2161
+Darwin, 39.1461, -82.0236
+Davisville, 39.0978, -82.6122
+Dawn, 40.2169, -84.5789
+Dawson, 40.2606, -84.3197
+Day Heights, 39.1667, -84.3000
+Dayton, 39.7589, -84.1917
+Dayton Mental Health Center, 39.7381, -84.1614
+Dayton State Hospital, 39.7381, -84.1614
+Dayton View, 39.7833, -84.2333
+De Graff, 40.3119, -83.9158
+Deacon Creek Corner, 41.3917, -80.8339
+Deaconess Hospital(Cuyahoga), 41.4406, -81.7056
+Deaconess Hospital(Hamilton), 39.1294, -84.5217
+Deadman Crossing, 39.2725, -82.9281
+Deandale, 40.3092, -80.6167
+Deavertown, 39.7342, -82.0381
+Decatur, 38.8156, -83.7039
+Decaturville, 39.3347, -81.7550
+Decker, 39.7594, -81.1908
+DeCliff, 40.6075, -83.3422
+Decrow Corners, 40.1936, -82.5992
+Deep Run, 40.1667, -80.7000
+Deer Park, 39.2053, -84.3947
+Deerfield, 41.0244, -81.0503
+Deering, 38.5033, -82.5833
+Deersville, 40.3075, -81.1867
+Defiance, 41.2844, -84.3558
+Defiance Hospital, 41.2842, -84.3414
+DeForest, 41.2028, -80.7797
+DeForest Junction, 41.2053, -80.7908
+Dekalb, 40.8925, -82.7728
+Delano, 39.4069, -82.9556
+Delaware, 40.2986, -83.0681
+Delhi, 39.0950, -84.6053
+Delhi Hills, 39.0928, -84.6128
+Delightful, 41.2861, -80.9253
+Delisle, 40.0194, -84.5742
+Dell, 39.4125, -81.3567
+Dellroy, 40.5544, -81.1997
+Delmont, 39.6828, -82.6808
+Delphi, 41.0311, -82.6078
+Delphos, 40.8500, -84.3500
+Delta, 41.5736, -84.0053
+Denmark(Ashtabula), 41.7500, -80.7000
+Denmark(Morrow), 40.5867, -82.9181
+Denmark Center, 41.7517, -80.6681
+Dennison, 40.3933, -81.3339
+Denson, 41.7056, -84.1483
+Dent, 39.1858, -84.6514
+Denver, 39.1931, -83.0558
+Depew, 40.2328, -84.1153
+Depot, 41.1667, -81.2667
+Derby, 39.7686, -83.2058
+Derwent, 39.9231, -81.5444
+Deshler, 41.2075, -83.8992
+Dettmer Hospital, 40.0867, -84.2264
+Deucher, 39.4664, -81.1969
+Deunquat, 40.9283, -83.1314
+Devil Town, 40.8453, -81.9736
+Devola, 39.4736, -81.4792
+Deweyville, 41.1317, -83.8200
+Dexter, 39.0872, -82.2131
+Dexter City, 39.6578, -81.4722
+Deyarmonville, 40.2117, -80.7617
+Dialton, 40.0272, -83.9406
+Diamond, 41.0989, -81.0231
+Digby, 41.2944, -83.7092
+Dille, 40.0000, -80.7667
+Dilles Bottom, 39.9225, -80.7819
+Dillionvale, 39.2211, -84.4008
+Dillon Falls, 39.9728, -82.0561
+Dillonvale(), 40.1964, -80.7753
+Dillonvale(), 39.2000, -84.4167
+Dills, 39.2433, -83.2169
+Dilworth, 41.4333, -80.6167
+Dinsmore, 40.4333, -84.1667
+Dipple, 40.2022, -83.3169
+Dixie, 39.6519, -82.2497
+Dixie Heights, 39.5000, -84.3833
+Dixon(Preble), 39.6833, -84.7500
+Dixon(Van Wert), 40.9506, -84.8044
+Dixonville, 40.6333, -80.5833
+Dlworth, 41.4472, -80.6661
+Doanville, 39.4350, -82.1914
+Dobbston, 38.5536, -82.4261
+Doctors Hospital(Cuyahoga), 41.5006, -81.5908
+Doctors Hospital(Franklin), 39.9839, -83.0086
+Doctors Hospital West, 39.9528, -83.1375
+Dodds, 39.4939, -84.1533
+Dodgeville, 41.5856, -80.7969
+Dodo, 39.9833, -83.9928
+Dodson(Highland), 39.2167, -83.8000
+Dodson(Montgomery), 39.8506, -84.4433
+Dodsonville, 39.2022, -83.8147
+Doherty, 39.8089, -81.3094
+Dola, 40.7831, -83.6928
+Dolly Varden, 39.8425, -83.6925
+Doneys, 39.9667, -82.8667
+Donnelsville, 39.9183, -83.9486
+Donnersville, 40.1189, -80.9828
+Dorcas, 38.9722, -81.8897
+Dorema, 40.4503, -82.5747
+Dornbusch, 39.2472, -84.6019
+Dorninton, 41.0206, -84.2172
+Dorset, 41.6803, -80.6675
+Douglas, 40.9422, -84.3008
+Dover, 40.5206, -81.4742
+Dowling, 41.4783, -83.5936
+Downard, 39.0956, -82.4692
+Downington, 39.2333, -82.2000
+Doylestown, 40.9700, -81.6967
+Drake, 40.0208, -81.9925
+Drakes, 39.5939, -82.1272
+Drakesburg, 41.2356, -81.1347
+Dresden, 40.1214, -82.0108
+Drexel, 39.7464, -84.2867
+Driftwood(Lake), 41.8528, -81.0025
+Driftwood(Ashtabula), 41.0167, -80.9500
+Drinkle, 39.5911, -82.7283
+Dry Ridge, 39.2592, -84.6192
+Dry Run(Columbiana), 40.6333, -80.5833
+Dry Run(Scioto), 38.7772, -83.0289
+Dublin(Franklin), 40.0992, -83.1142
+Dublin(Mahoning), 41.0031, -80.7858
+Ducat, 41.2831, -83.6700
+Duchouquet, 40.6167, -84.1500
+Duck Creek, 41.1656, -80.8867
+Dudley(Hardin), 40.6000, -83.4833
+Dudley(Noble), 39.7006, -81.5089
+Duffy, 39.6439, -80.8722
+Duke, 38.9989, -83.2336
+Dull, 40.7642, -84.6667
+Dumontville, 39.7772, -82.6164
+Dunbar, 39.3594, -81.7419
+Dunbridge, 41.4581, -83.6103
+Duncan Falls, 39.8719, -81.9094
+Duncanwood, 40.1981, -80.9497
+Dundas, 39.2036, -82.4803
+Dundee, 40.5867, -81.6083
+Dungannon(Columbiana), 40.7342, -80.8789
+Dungannon(Noble), 39.6150, -81.5725
+Dunglen, 40.1953, -80.7997
+Dunham, 39.3347, -81.6281
+Dunham Hospital(Branch Hospital Hamilton County Tuberculosis Sanatorium), 39.1248, -84.5898
+Dunkinsville, 38.8558, -83.4714
+Dunkirk, 40.7892, -83.6433
+Dunlap, 39.2922, -84.6181
+Dunlap Memorial Hospital, 40.8319, -81.7639
+Dupont, 41.0564, -84.3044
+Durant, 39.7503, -81.9108
+Durbin(Mercer), 40.5600, -84.7083
+Durbin(Clark), 39.9117, -83.8911
+Durgan, 39.0081, -82.3669
+Dutch Corners, 40.5111, -81.0378
+Dutch Ridge, 41.6425, -83.9550
+Duvall(Champaign), 39.7586, -81.4853
+Duvall(Pickaway), 39.7719, -82.9578
+Dyesville, 39.1281, -82.2300

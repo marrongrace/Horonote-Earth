@@ -1,0 +1,481 @@
+Mabee Corner, 38.9028, -82.7211
+Macedon, 40.4794, -84.7525
+Macedonia(Summit), 41.3136, -81.5086
+Macedonia(Butler), 39.3486, -84.7958
+Mack, 39.1581, -84.6497
+Macksburg, 39.6322, -81.4567
+Mackstown, 40.1450, -82.8828
+Macochee Castle, 40.2581, -83.7169
+Macon, 38.9650, -83.7283
+Madden Corners, 41.2106, -80.7406
+Maddox, 38.6833, -83.6000
+Madeira, 39.1908, -84.3636
+Madison, 41.7711, -81.0500
+Madison County Hospital, 39.8925, -83.4542
+Madison Hill, 40.7844, -81.9333
+Madison Lake, 39.8708, -83.3797
+Madison Mills, 39.6536, -83.3397
+Madison-on-the-Lake, 41.8000, -81.0667
+Madisonburg, 40.8578, -81.9258
+Madisonville, 39.1575, -84.3911
+Madisonville Medical Center, 39.1606, -84.3914
+Magnetic Springs, 40.3528, -83.2614
+Magnolia, 40.6511, -81.2992
+Magruder Hospital, 41.5056, -82.9331
+Magruder Memorial Hospital, 41.5056, -82.9331
+Mahoning, 41.2589, -81.0489
+Maineville, 39.3150, -84.2208
+Mainsville, 39.7122, -82.2422
+Malaga, 39.8547, -81.1494
+Malinta, 41.3225, -84.0381
+Mallet Creek, 41.1672, -81.9256
+Malta, 39.6492, -81.8622
+Malvern, 40.6917, -81.1814
+Manara, 39.6025, -83.3131
+Manchester(Adams), 38.6881, -83.6094
+Manchester(Summit), 40.9369, -81.5694
+Mandale, 41.0167, -84.2833
+Manhattan, 40.3667, -80.6500
+Mannhassett Village, 39.3667, -84.2833
+Mansfield, 40.7583, -82.5156
+Mansfield General Hospital, 40.7522, -82.5283
+Mantua, 41.2839, -81.2242
+Mantua Center, 41.3097, -81.2450
+Mantua Corners, 41.3103, -81.2214
+Maple, 38.9033, -84.0356
+Maple Corner, 39.6083, -83.9067
+Maple Grove(Ross), 39.3731, -83.1044
+Maple Grove(Geauga), 41.4000, -81.1083
+Maple Grove(Seneca), 41.2147, -83.2258
+Maple Heights(Cuyahoga), 41.4153, -81.5661
+Maple Heights(Noble), 39.7500, -81.5167
+Maple Lake, 40.4333, -80.7667
+Maple Ridge, 40.9231, -81.0511
+Maple Valley, 41.0839, -81.5703
+Mapleshade, 38.8214, -82.1767
+Mapleton, 40.7458, -81.2464
+Maplewood, 40.3761, -84.0258
+Marathon, 39.1447, -84.0064
+Marble Cliff, 39.9867, -83.0617
+Marble Furnace, 38.9500, -83.4000
+Marblehead, 41.5333, -82.7333
+Marchand, 40.8833, -81.4000
+Marcy(Cuyahoga), 41.4333, -81.6167
+Marcy(Pickaway), 39.7517, -82.8286
+Marengo, 40.4008, -82.8108
+Margaret Blue Sanitarium, 39.9547, -82.0131
+Margaretta, 41.4167, -82.8000
+Maria Stein, 40.4078, -84.4933
+Mariemont, 39.1450, -84.3744
+Marietta, 39.4153, -81.4550
+Marietta Memorial Hospital, 39.4317, -81.4653
+Marine Hospital, 41.4922, -81.5983
+Marion, 40.5886, -83.1286
+Marion General Hospital, 40.5708, -83.1286
+Mark Center, 41.2889, -84.6311
+Marl City, 40.4325, -83.6867
+Marlain Acres, 39.2325, -84.5042
+Marlan Acres, 39.2333, -84.5333
+Marlboro, 40.9511, -81.2142
+Marne, 40.0711, -82.3094
+Marquand Mills, 40.1458, -81.7975
+Marquis, 40.9881, -80.7642
+Marr, 39.6286, -81.2258
+Marseilles, 40.7014, -83.3928
+Marshall, 39.1519, -83.4850
+Marshallville, 40.9022, -81.7342
+Martel, 40.6689, -82.9103
+Martin, 41.5575, -83.3367
+Martins Ferry, 40.0958, -80.7247
+Martinsburg, 40.2697, -82.3542
+Martinsville(Holmes), 40.6144, -81.8681
+Martinsville(Clinton), 39.3239, -83.8150
+Mary Ann, 40.1500, -82.3167
+Mary Rutan Hospital, 40.3692, -83.7564
+Marygrove, 41.5833, -83.9000
+Maryknoll Hospital, 39.2767, -84.4803
+Marymount Hospital, 41.4211, -81.5981
+Marysville(Guernsey), 39.9472, -81.6036
+Marysville(Union), 40.2364, -83.3672
+Mason, 39.3600, -84.3100
+Mason Heights, 39.3667, -84.2833
+Massie, 39.4833, -84.0333
+Massieville, 39.2650, -82.9669
+Massillon, 40.7967, -81.5217
+Massillon Community Hospital, 40.8061, -81.5175
+Massillon State Hospital, 40.7661, -81.5053
+Masury, 41.2111, -80.5381
+Matville, 39.7639, -83.1003
+Maud, 39.3553, -84.3903
+Maumee, 41.5628, -83.6539
+Maustown, 39.4056, -84.4517
+Maximo, 40.8764, -81.1722
+Maxtown, 40.1000, -82.9333
+Maxville, 39.6178, -82.3339
+May Hill, 39.0128, -83.5081
+May-Green Shopping Center, 41.5167, -81.5333
+Maybee, 40.7789, -82.6214
+Mayfield(Butler), 39.4947, -84.3728
+Mayfield(Cuyahoga), 41.5519, -81.4394
+Mayfield Heights, 41.5192, -81.4581
+Mayflower Village, 40.8003, -81.5528
+Maynard, 40.1233, -80.8794
+Maysville(Coshocton), 40.1542, -81.8000
+Maysville(Allen), 40.7325, -83.8800
+Maysville(Muskingum), 39.8961, -82.0342
+Maysville(Wayne), 40.6972, -81.7928
+Maysville(Hocking), 39.5497, -82.3211
+McArthur, 39.2464, -82.4786
+McAvan, 39.3922, -81.5742
+McCance, 40.6978, -81.8842
+McCartyville, 40.3947, -84.2558
+McClaimsville, 39.7286, -83.2717
+McClainville, 40.0233, -80.7931
+McClintocksburg, 41.1833, -80.9833
+McClure, 41.3714, -83.9419
+McComb, 41.1075, -83.7928
+McConnelsville, 39.6486, -81.8533
+McCoppin Mill, 39.1825, -83.4386
+McCormick, 38.7667, -82.1833
+McCracken Corners, 40.9167, -80.8500
+McCuneville, 39.6289, -82.2344
+McCutchenville, 40.9906, -83.2594
+McDaniel Crossroad, 38.7572, -82.4789
+McDermott, 38.8347, -83.0650
+McDonald(Trumbull), 41.1636, -80.7244
+McDonald(Muskingum), 39.8625, -81.8472
+McDonaldsville, 40.8875, -81.4792
+McFarlands Corners, 41.4117, -81.3383
+McGaw, 38.6378, -83.2247
+McGill, 41.0189, -84.7742
+McGonigle, 39.4458, -84.6831
+McGuffey, 40.6928, -83.7856
+McGuffey Heights, 41.1267, -80.5875
+McIntyre, 40.3067, -80.7814
+McKay, 40.7058, -82.2431
+McKays Corners, 41.0242, -80.6344
+McKean, 40.1667, -82.5167
+McKendree, 39.7858, -83.2719
+McKinley Heights, 41.1836, -80.7175
+McLean, 40.3667, -84.3500
+McLeish, 39.5350, -82.1022
+McLuney, 39.7403, -82.1025
+McMorran, 40.3894, -83.8483
+McVitty, 40.7617, -83.5375
+McWhorters Acres, 39.4167, -84.5833
+McZena, 40.6667, -82.1167
+Mead, 39.9667, -80.8333
+Meade, 39.5047, -82.8769
+Meadow Lawn, 39.5000, -84.3833
+Meadowbrook, 39.9978, -82.0353
+Meadowbrook Lake, 41.1667, -81.4667
+Mecca, 41.3894, -80.7372
+Mechanic, 40.4833, -81.8667
+Mechanicsburg(Monroe), 39.6461, -81.0844
+Mechanicsburg(Crawford), 40.9000, -82.7667
+Mechanicsburg(Wayne), 40.8167, -81.9333
+Mechanicsburg(Champaign), 40.0719, -83.5564
+Mechanicstown, 40.6186, -80.9514
+Mechanicsville, 41.7547, -80.8947
+Med-Center Hospital, 40.5700, -83.1208
+Medina, 41.1383, -81.8639
+Medina Community Hospital, 41.1378, -81.8383
+Medway, 39.8833, -84.0333
+Meeker, 40.6436, -83.3058
+Meigs(Meigs), 39.1658, -81.8975
+Meigs(Morgan), 39.6903, -81.7753
+Meigs Memorial Hospital, 39.0378, -82.0456
+Meigsville, 39.6333, -81.7500
+Melbern, 41.4669, -84.6514
+Melmore, 41.0239, -83.1094
+Melody Lake, 39.9167, -82.0167
+Melrose, 41.0922, -84.4197
+Melvin, 39.4733, -83.7178
+Memorial Hospital(Clinton), 39.4439, -83.8400
+Memorial Hospital(Erie), 41.4358, -82.7119
+Memorial Hospital(Sandusky), 41.3389, -83.1347
+Memorial Hospital of Geneva, 41.7994, -80.9622
+Memorial Hospital of Union County, 40.2292, -83.3681
+Memphis, 39.4097, -83.6094
+Mendon, 40.6733, -84.5189
+Mentor, 41.6661, -81.3397
+Mentor Headlands, 41.7397, -81.3119
+Mentor Medical Park Clinic, 41.6642, -81.3467
+Mentor-on-the-Lake, 41.7050, -81.3606
+Mentzer, 40.5967, -83.5817
+Mercer, 40.6550, -84.5856
+Mercer County Joint Township Community Hospital, 40.4803, -84.6394
+Mercerville, 38.6625, -82.2719
+Mercy Hospital(Franklin), 39.9325, -82.9956
+Mercy Hospital(Seneca), 41.1119, -83.1992
+Mercy Hospital(Lucas), 41.6594, -83.5567
+Mercy Hospital(Stark), 40.8042, -81.3744
+Mercy Hospital of Fairfield, 39.3122, -84.5172
+Mercy Hospital of Hamilton, 39.4022, -84.5614
+Mercy Medical Center, 39.9414, -83.8111
+Mercy Memorial Hospital, 40.1078, -83.7300
+Mercycrest Hospital, 39.9414, -83.8111
+Meredith, 40.3861, -83.1317
+Mermill, 41.3333, -83.6500
+Merriam, 39.8033, -81.9000
+Merritt, 39.0283, -81.8511
+Mesopotamia, 41.4583, -80.9553
+Metamora, 41.7117, -83.9097
+Metham, 40.3678, -81.9850
+Metzger, 39.3936, -82.9558
+Mexico, 40.9864, -83.1933
+Meyers Lake, 40.8125, -81.4167
+Miami, 39.2167, -84.7000
+Miami Grove, 39.2347, -84.3069
+Miami Heights, 39.1650, -84.7206
+Miami University, 39.5167, -84.7333
+Miami Villa, 39.8472, -84.1700
+Miamisburg, 39.6428, -84.2867
+Miamitown, 39.2158, -84.7042
+Miamiville, 39.2125, -84.2994
+Mid City, 39.7500, -84.1833
+Middle Bass, 41.6833, -82.8333
+Middle Point, 40.8500, -84.4500
+Middleboro, 39.3506, -84.0417
+Middlebourne, 40.0511, -81.3367
+Middlebranch, 40.8900, -81.3289
+Middleburg(Champaign), 39.6744, -81.3897
+Middleburg(Jefferson), 40.4547, -80.8806
+Middleburg(Logan), 40.2925, -83.5825
+Middleburg Heights, 41.3614, -81.8131
+Middlebury(Knox), 40.5167, -82.5833
+Middlebury(Van Wert), 40.8461, -84.7461
+Middlefield, 41.4619, -81.0739
+Middleport, 39.0017, -82.0489
+Middleton(Columbiana), 40.8433, -80.6514
+Middleton(Hocking), 39.0811, -82.4925
+Middleton Corner, 39.5806, -83.8617
+Middletown(Champaign), 40.1917, -83.6192
+Middletown(Crawford), 40.7736, -82.7919
+Middletown(Butler), 39.5150, -84.3983
+Middletown Regional Hospital, 39.5089, -84.3761
+Midland, 39.3061, -83.9111
+Midpark, 41.4000, -81.7667
+Midtown, 39.9167, -82.0167
+Midvale, 40.4378, -81.3733
+Midway(Belmont), 40.1242, -80.9083
+Midway(Darke), 39.9556, -84.4647
+Midway(Miami), 40.0925, -84.2147
+Midway(Madison), 39.7333, -83.4778
+Midway(Meigs), 39.1231, -82.0083
+Midway Mall, 41.3667, -82.1000
+Mifflin, 40.7739, -82.3644
+Mifflinville, 40.0353, -82.9531
+Milan, 41.2975, -82.6056
+Miley Crossroads, 40.6242, -82.0881
+Milford, 39.1753, -84.2944
+Milford Center, 40.1786, -83.4356
+Mill, 40.3833, -81.3333
+Mill Grove, 39.6011, -81.7131
+Mill Rock, 40.7981, -80.5917
+Millbrook, 40.7272, -82.0083
+Millbury, 41.5661, -83.4247
+Millcreek, 40.2167, -83.2333
+Millcreek Psychiatric Center for Children, 39.1872, -84.4800
+Milledgeville, 39.5928, -83.5875
+Miller(Knox), 40.3167, -82.5000
+Miller(Lawrence), 38.5367, -82.3019
+Miller City, 41.1028, -84.1314
+Miller Grove, 40.0067, -84.4642
+Millers Corners(Franklin), 40.1111, -82.7047
+Millers Corners(Holmes), 40.5989, -81.7811
+Millersburg, 40.5544, -81.9181
+Millersport, 39.9000, -82.5342
+Millerstown, 40.1569, -83.9214
+Millersville, 41.3119, -83.2814
+Millertown, 39.5997, -82.0972
+Millfield, 39.4328, -82.0969
+Millport(Columbiana), 40.7000, -80.8867
+Millport(Pickaway), 39.7156, -82.9731
+Mills, 38.8492, -82.2356
+Millsboro, 40.7500, -82.5167
+Millsbury, 41.5667, -83.4333
+Millville(Mahoning), 40.9058, -80.8067
+Millville(Butler), 39.3892, -84.6544
+Millwood(Guernsey), 39.9667, -81.2833
+Millwood(Knox), 40.4500, -82.2667
+Milton Center, 41.3167, -83.8333
+Miltonsburg, 39.8167, -81.1667
+Miltonville, 39.5008, -84.4608
+Mina, 41.4539, -84.7111
+Mineral, 39.3239, -82.2647
+Mineral City, 40.6011, -81.3614
+Mineral Ridge, 41.1400, -80.7692
+Mineral Springs, 38.8869, -83.3294
+Minersville, 39.0225, -81.9936
+Minerton, 39.0667, -82.4039
+Minerva, 40.7297, -81.1056
+Minerva Junction, 40.7117, -81.1517
+Minerva Park, 40.0764, -82.9439
+Minford, 38.8589, -82.8622
+Mingo, 40.2081, -83.6383
+Mingo Junction, 40.3217, -80.6100
+Minnehan Bend, 39.2106, -83.1528
+Minster, 40.3931, -84.3761
+Misco, 39.7278, -82.0739
+Mishler, 40.9994, -81.3619
+Mississinawa, 40.3167, -84.7500
+Mitchaw, 41.7019, -83.7622
+Mitiwanga, 41.3839, -82.4647
+Mizers, 40.2772, -81.5814
+Moats, 41.3317, -84.5258
+Modest, 39.1931, -84.1072
+Modoc, 39.4683, -82.1300
+Moffitt Heights, 40.7783, -81.5744
+Mogadore, 41.0464, -81.3981
+Mohawk, 40.3333, -82.0500
+Mohawk Village, 40.3250, -82.0797
+Mohicanville, 40.7281, -82.1914
+Moline, 41.5586, -83.5114
+Molly Stark Hospital, 40.8814, -81.2492
+Momeneetown, 41.6597, -83.4097
+Monclova, 41.5586, -83.7331
+Monclova Gardens, 41.5833, -83.6667
+Monday Creek, 39.5819, -82.2753
+Monfort Heights, 39.2167, -84.5833
+Monnett, 40.7175, -83.0400
+Mononcue, 40.8272, -83.2686
+Monroe(Butler), 39.4403, -84.3622
+Monroe(Greene), 39.6772, -83.8650
+Monroe(Jackson), 38.8564, -82.6292
+Monroe Center, 41.8444, -80.5717
+Monroe Mills, 40.4167, -82.3333
+Monroefield, 39.8206, -81.2025
+Monroeville(Huron), 41.2442, -82.6964
+Monroeville(Jefferson), 40.5978, -80.8378
+Monterey(Mercer), 40.4506, -84.7839
+Monterey(Putnam), 40.9500, -84.3500
+Monterey(Clermont), 39.1336, -84.0814
+Montezuma, 40.4889, -84.5486
+Montgomery, 39.2281, -84.3542
+Montgomery Heights, 39.2367, -84.3569
+Monticello, 40.6975, -84.4256
+Montpelier, 41.5833, -84.6167
+Montra, 40.4319, -84.0950
+Montrose, 41.1356, -81.6375
+Montville, 41.6072, -81.0506
+Moons, 39.5667, -83.5167
+Moore Junction, 39.3792, -81.4986
+Moorefield(Harrison), 40.1997, -81.1711
+Moorefield(Clark), 39.9167, -83.8000
+Moores Fork, 39.1964, -84.0228
+Moores Junction, 39.7031, -82.1164
+Mooresville, 39.3278, -82.8514
+Moraine, 39.7061, -84.2194
+Moreland, 40.7125, -81.9444
+Moreland Corners, 40.0253, -82.7000
+Moreland Hills, 41.4478, -81.4278
+Morgan Center(Gallia), 38.9831, -82.2675
+Morgan Center(Knox), 40.2806, -82.4175
+Morgan Place, 39.8636, -84.2853
+Morgan Run, 40.2814, -81.7944
+Morgandale, 41.2656, -80.7831
+Morgansville, 39.6500, -81.8667
+Morgantown(Pike), 39.1294, -83.1983
+Morgantown(Mahoning), 40.9733, -80.6325
+Morganville, 39.6322, -81.9547
+Morges, 40.6353, -81.2458
+Morning Sun, 39.6333, -84.6500
+Morningview, 40.1386, -80.7942
+Morral, 40.6878, -83.2125
+Morris, 40.4333, -82.5000
+Morris Apartments, 39.8333, -84.2167
+Morrisons, 39.9167, -82.0167
+Morristown(Athens), 39.4144, -82.1206
+Morristown(Belmont), 40.0631, -81.0744
+Morrisville, 39.3553, -83.8028
+Morrow, 39.3544, -84.1272
+Morrow County Hospital, 40.5481, -82.8506
+Mortimer(North Findlay), 41.1094, -83.6503
+Moscow, 38.8569, -84.2292
+Moss Run, 39.4736, -81.3150
+Moulton, 40.5561, -84.2972
+Moultrie, 40.7964, -81.0711
+Mound Crossing, 39.5061, -82.6231
+Mound View, 41.6667, -83.4000
+Moundbuilders, 40.1167, -82.4333
+Moundsville, 39.7500, -81.5167
+Mount Adams, 39.1092, -84.4961
+Mount Air, 40.1325, -83.0364
+Mount Airy, 39.1914, -84.5703
+Mount Airy Center, 39.1667, -84.5814
+Mount Auburn, 39.1181, -84.5036
+Mount Blanchard, 40.8983, -83.5561
+Mount Blanco, 39.1883, -82.2631
+Mount Carmel(Sandusky), 41.2711, -82.9369
+Mount Carmel(Clermont), 39.1167, -84.3500
+Mount Carmel Heights, 39.1183, -84.3011
+Mount Carmel Hospital, 39.9569, -83.0217
+Mount Carmel Hospital East, 39.9772, -82.8428
+Mount Carrick, 39.7522, -81.0469
+Mount Cory, 40.9367, -83.8225
+Mount Eaton, 40.6944, -81.7033
+Mount Ephraim, 39.8472, -81.4181
+Mount Everett, 39.4500, -81.4667
+Mount Forest Trails, 39.0992, -84.2994
+Mount Gilead, 40.5492, -82.8275
+Mount Healthy, 39.2336, -84.5458
+Mount Healthy Heights, 39.2333, -84.5333
+Mount Holly(Warren), 39.5717, -84.0325
+Mount Holly(Clermont), 39.0128, -84.1814
+Mount Hope, 40.6239, -81.7847
+Mount Jefferson, 40.2500, -84.3333
+Mount Joy, 38.8667, -83.1833
+Mount Liberty, 40.3467, -82.6303
+Mount Lookout, 39.1289, -84.4303
+Mount Olive, 38.8867, -84.0919
+Mount Orab, 39.0275, -83.9197
+Mount Perry, 39.8786, -82.2200
+Mount Pisgah, 38.9836, -84.2319
+Mount Pleasant(Stark), 40.9078, -81.4056
+Mount Pleasant(Jefferson), 40.1753, -80.7981
+Mount Pleasant(Sandusky), 41.2667, -82.8500
+Mount Pleasant(Vinton), 39.3928, -82.4569
+Mount Repose, 39.2006, -84.2244
+Mount Saint John, 39.7186, -84.0997
+Mount Saint Joseph, 39.1000, -84.6500
+Mount Saint Marys Hospital, 39.4633, -82.2433
+Mount Sinai, 39.1425, -82.7986
+Mount Sinai Hospital, 41.5097, -81.6164
+Mount Sinai Medical Center, 41.5097, -81.6164
+Mount Sterling, 39.7194, -83.2653
+Mount Summit, 39.0886, -84.3300
+Mount Union, 40.9014, -81.1061
+Mount Vernon, 40.3933, -82.4858
+Mount Vernon Development Center, 40.4131, -82.4450
+Mount Vernon State Hospital, 40.4131, -82.4450
+Mount Victory, 40.5344, -83.5206
+Mount Washington, 39.0875, -84.3864
+Mount Zion, 39.8747, -81.5250
+Mountview, 39.1153, -84.6628
+Mountville, 39.5181, -81.9858
+Mowrystown, 39.0383, -83.7486
+Moxahala, 39.6625, -82.1364
+Moxahala Park, 39.9167, -82.0167
+Mudsock(Gallia), 38.7667, -82.3833
+Mudsock(Franklin), 40.0022, -83.1822
+Muhlenberg, 39.7000, -83.1167
+Mulberry, 39.1933, -84.2422
+Mulberry Grove, 40.1025, -84.3297
+Mule Town, 38.8667, -82.8633
+Muncie Hollow, 41.3858, -83.0847
+Mungen, 41.2747, -83.6500
+Munks Corners, 39.9178, -82.9169
+Munroe Falls, 41.1444, -81.4400
+Munson, 41.5333, -81.2500
+Munson Hill, 41.8019, -80.8342
+Muntanna, 40.9758, -84.3011
+Murdock, 39.2919, -84.2061
+Murlin Heights, 39.8578, -84.1994
+Murray City, 39.5114, -82.1636
+Museville, 39.7886, -81.7983
+Musselman, 39.3681, -83.1425
+Muttonville, 39.6581, -84.6858
+Mutual, 40.0786, -83.6369
+Myers, 40.7711, -81.1328
+Myersville, 40.9761, -81.4239

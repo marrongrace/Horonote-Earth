@@ -1,0 +1,260 @@
+Tabor, 40.5531, -81.1528
+Taborville, 41.3617, -81.2956
+Tacoma, 39.9972, -81.1467
+Taft, 39.2000, -84.4167
+Talawanda Springs, 39.5789, -84.8039
+Talbert Hospital, 41.4853, -81.6494
+Tallmadge, 41.1014, -81.4419
+Tama, 40.6331, -84.6189
+Tampico, 40.0486, -84.7931
+Tappan, 40.3572, -81.2078
+Tarlton, 39.5558, -82.7761
+Tate, 38.9667, -84.0833
+Tatmans, 39.6000, -82.0833
+Tawawa, 40.2361, -84.0278
+Taylor, 40.3500, -83.3833
+Taylor Corners, 41.1169, -80.7944
+Taylor Creek, 40.5500, -83.6833
+Taylor Farm Acres, 40.8333, -81.5333
+Taylor Station, 39.9878, -82.8431
+Taylors Creek, 39.2106, -84.6742
+Taylorsburg, 39.8328, -84.2933
+Taylorsville(Highland), 39.0772, -83.7342
+Taylorsville(Montgomery), 39.8642, -84.1664
+Taylortown(Richland), 40.8578, -82.6103
+Taylortown(Jefferson), 40.4608, -80.6581
+Teakwood Acres, 39.2067, -84.5422
+Tedrow, 41.6033, -84.2061
+Teegarden, 40.8228, -80.8289
+Temperanceville, 39.9078, -81.2297
+Tennyson, 39.0544, -83.1225
+Terminal Junction, 40.1000, -80.7333
+Terrace Park, 39.1592, -84.3072
+Terre Haute, 40.0494, -83.8781
+Terry Acres, 39.8000, -84.0167
+Texas(Crawford), 40.9500, -83.1000
+Texas(Henry), 41.4236, -83.9517
+Thacher, 39.5636, -82.8842
+Thackery, 40.0556, -83.9189
+Thatcher, 39.6167, -82.9500
+The Avenue, 41.2333, -80.5333
+The Bend, 41.2839, -84.5156
+The Eastern, 40.4969, -80.8961
+The Highlands, 39.2128, -84.2711
+The Pines, 39.1147, -84.6289
+The Plains, 39.3689, -82.1325
+The Point, 39.2314, -83.3481
+Thelma, 41.6458, -84.2294
+Thelma City, 40.9167, -81.1000
+Thivener, 38.7361, -82.2453
+Thomas Hospital, 39.7350, -84.2556
+Thomastown, 41.0439, -81.4864
+Thompson, 41.6900, -81.0517
+Thompson Place, 40.6333, -80.5833
+Thorn, 39.9000, -82.4333
+Thornport, 39.9131, -82.4111
+Thornville, 39.8964, -82.4203
+Thorny Acres, 39.5000, -84.3833
+Thorps, 39.8800, -83.7072
+Three Forks, 39.6908, -81.5342
+Three Locks, 39.2531, -82.9092
+Thrifton, 39.3433, -83.3669
+Thurman, 38.9000, -82.4458
+Thurston, 39.8403, -82.5461
+Tibbetts Corners, 41.1817, -80.7175
+Tick Ridge, 39.3589, -81.7164
+Tiffin, 41.1144, -83.1781
+Tiffin Development Center, 41.1314, -83.1611
+Tiffin State Hospital, 41.1314, -83.1611
+Tilton Crossroads, 40.1697, -82.2433
+Tiltonsville, 40.1667, -80.7000
+Timberlake, 41.6658, -81.4433
+Timken Mercy Medical Center, 40.8125, -81.3953
+Tinney, 41.3128, -83.3114
+Tipp City, 39.9583, -84.1722
+Tippecanoe, 40.2697, -81.2869
+Tipton, 41.0192, -84.6697
+Tiro, 40.9056, -82.7728
+Tiverton, 40.4181, -82.1383
+Tobasco, 39.0683, -84.2978
+Tobias, 40.6883, -83.0664
+Toboso, 40.0564, -82.2183
+Tod, 40.8500, -83.1000
+Todds, 39.5247, -81.8469
+Toledo, 41.6639, -83.5553
+Toledo Hospital, 41.6719, -83.5950
+Toledo Insane Asylum, 41.6197, -83.6033
+Toledo Junction, 40.8128, -82.6161
+Toledo Mental Health Center, 41.6197, -83.6033
+Toledo State Hospital, 41.6197, -83.6033
+Tom Corwin, 39.0989, -82.5783
+Tomlison Addition, 38.8858, -82.9739
+Tontogany, 41.4192, -83.7408
+Toots Crossroads, 40.5389, -81.0683
+Top-of-the-Ridge, 39.1961, -84.2678
+Torch, 39.2394, -81.7492
+Toronto, 40.4642, -80.6011
+Totts Corners, 40.9881, -80.7981
+Town and Country Estates, 39.6833, -84.1500
+Township School Scotch Ridge, 41.4025, -83.5233
+Townwood, 41.1094, -83.9006
+Tradersville, 39.9997, -83.4986
+Trail, 40.5903, -81.7064
+Trail Run, 39.5500, -81.0667
+Tranquility, 38.9625, -83.5331
+Trebeins, 39.7056, -83.9853
+Tremont City, 40.0111, -83.8361
+Tremont Sanitarium, 39.2103, -84.5458
+Trenton, 39.4808, -84.4578
+Tri-Village, 40.0000, -83.0500
+Triadelphia, 39.6997, -81.9656
+Trimble, 39.4847, -82.0792
+Trinway, 40.1411, -82.0100
+Triumph, 41.4911, -80.7472
+Trombley, 41.2539, -83.6453
+Tropic, 39.7375, -82.0714
+Trotwood, 39.7972, -84.3114
+Trowbridge, 41.5800, -83.2811
+Troy, 40.0394, -84.2033
+Troyton, 40.3942, -83.0803
+Truetown, 39.4497, -82.1083
+Trumbull, 41.6781, -80.9542
+Trumbull Memorial Hospital, 41.2361, -80.7994
+Truro, 39.9339, -82.8836
+Tucson, 39.3564, -82.8261
+Tulip, 38.7344, -83.4150
+Tunnel, 39.4500, -81.4667
+Tunnel Hill, 40.2547, -82.0492
+Tuppers Plains, 39.1686, -81.8467
+Turkey Foot Corner, 41.6725, -80.8364
+Turpin Hills, 39.1100, -84.3800
+Tuscarawas, 40.3947, -81.4072
+Tusculum, 39.1228, -84.4283
+Twenty Mile Stand, 39.3064, -84.2800
+Twightwee, 39.2519, -84.2867
+Twin Cities Hospital, 40.4017, -81.3367
+Twin Lakes(Allen), 40.7167, -84.1000
+Twin Lakes(Portage), 41.1667, -81.3500
+Twin Valley, 38.7903, -82.9525
+Twinsburg, 41.3125, -81.4403
+Twinsburg Heights, 41.3333, -81.4500
+Tylers Corners, 40.0956, -82.6631
+Tylersville, 39.3575, -84.4214
+Tymochtee, 40.9492, -83.2703
+Tyndall, 40.2172, -81.8822
+Tyrone, 40.2528, -81.9781
+Tyrrell, 41.2722, -80.6364
+Uhrichsville, 40.3931, -81.3467
+Union, 39.8978, -84.3064
+Union City, 40.1994, -84.8053
+Union Corners, 40.0792, -84.4903
+Union Depot, 41.0772, -81.5172
+Union Furnace, 39.4617, -82.3564
+Union Hospital, 40.5142, -81.4558
+Union Landing Siding, 38.5167, -82.6500
+Union Park, 39.3028, -84.4108
+Union Plains, 39.0333, -83.9333
+Union Ridge, 40.7744, -80.5758
+Union Station, 40.0214, -82.5128
+Unionport, 40.3500, -80.8500
+Uniontown(Belmont), 40.1306, -80.9919
+Uniontown(Stark), 40.9750, -81.4083
+Unionvale, 40.2722, -80.9272
+Unionville(Columbiana), 40.8553, -80.7375
+Unionville(Lake), 41.7803, -81.0031
+Unionville(Morgan), 39.6286, -81.7242
+Unionville(Washington), 39.4522, -81.4581
+Unionville Center, 40.1383, -83.3400
+Uniopolis, 40.6022, -84.0867
+Unity(Adams), 38.8917, -83.5233
+Unity(Columbiana), 40.8647, -80.5597
+University Heights, 41.4978, -81.5375
+University Hospital, 39.9950, -83.0181
+University Hospitals, 41.5067, -81.6058
+University View, 40.0000, -83.0500
+Upland Heights, 40.1589, -80.7242
+Upper, 38.5500, -82.6500
+Upper Arlington(Franklin), 40.0000, -83.0667
+Upper Arlington(Butler), 39.5161, -84.3764
+Upper Dayton View, 39.7833, -84.2333
+Upper Lowell, 39.5356, -81.5219
+Upper Sandusky, 40.8272, -83.2814
+Upton, 41.4150, -83.0114
+Urban Hill, 40.8472, -81.6189
+Urbana, 40.1083, -83.7525
+Urbancrest, 39.8975, -83.0869
+Utica(Licking), 40.2342, -82.4514
+Utica(Warren), 39.4975, -84.1603
+Utley, 39.3869, -81.9100
+Utopia, 38.7761, -84.0572
+Vadis, 39.9247, -80.8267
+Vails Corners, 40.3647, -82.7536
+Vales Mills, 39.1778, -82.3147
+Valley, 40.8656, -80.9483
+Valley City, 41.2378, -81.9317
+Valley City Station, 41.2383, -81.9008
+Valley Crossing, 39.8889, -82.9492
+Valley Ford, 39.1667, -82.2447
+Valley Glen, 40.3089, -80.6856
+Valley Hi, 40.3500, -83.6833
+Valley Juction, 39.1697, -84.7750
+Valley Junction, 40.5844, -81.3847
+Valley View(Franklin), 39.9656, -83.0725
+Valley View(Cuyahoga), 41.3603, -81.5983
+Valley View(Jefferson), 40.3553, -80.7644
+Valley View(Scioto), 38.7719, -83.0156
+Valley View Heights, 39.1206, -84.2919
+Valley View Village, 39.9167, -82.0167
+Valleydale, 39.2000, -84.4833
+Valleywood, 39.7228, -84.0750
+Vallonia, 39.9603, -80.8300
+Van, 40.5025, -83.6153
+Van Buren, 41.1386, -83.6494
+Van Meter, 39.0422, -83.0269
+Van Wert, 40.8694, -84.5842
+Van Wert County Hospital, 40.8506, -84.5783
+Vanatta, 40.1258, -82.4294
+Vanburen, 40.1167, -82.4333
+Vandalia, 39.8906, -84.1989
+Vanderhoof, 39.2019, -81.8611
+Vandervorts Corners, 39.4447, -83.9889
+Vanlue, 40.9753, -83.4792
+Vauces, 39.2703, -82.8900
+Vaughnsville, 40.8817, -84.1506
+Vega, 38.9167, -82.4500
+Venedocia, 40.7864, -84.4569
+Venice, 41.4458, -82.7706
+Venice Heights, 41.2528, -80.7408
+Vera Cruz, 39.1719, -83.9625
+Vermilion, 41.4219, -82.3647
+Vermilion-on-the-Lake, 41.4283, -82.3239
+Vermona, 39.1094, -84.2853
+Vernon(Lawrence), 38.7117, -82.6400
+Vernon(Richland), 40.9000, -82.6167
+Vernon(Trumbull), 41.3864, -80.5689
+Vernon Heights, 40.5833, -83.1167
+Vernon Junction, 40.8503, -82.6875
+Verona, 39.9033, -84.4856
+Versailles, 40.2225, -84.4844
+Vesuvius Furnace, 38.6061, -82.6292
+Veterans Administration, 39.7667, -84.2000
+Veterans Hospital, 39.1394, -84.5083
+Veterans Memorial Hospital, 39.0378, -82.0456
+Veto, 39.3417, -81.6725
+Vickery, 41.3819, -82.9350
+Vicksville, 39.5494, -82.0236
+Victory Camp, 40.1811, -82.9317
+Vienna, 41.2378, -80.6644
+Vigo, 39.2478, -82.7931
+Viking Village, 39.0978, -84.2997
+Villa, 39.9653, -83.7586
+Villa Nova, 40.5453, -84.4247
+Vincent, 39.3753, -81.6697
+Vincent, 41.4203, -82.1161
+Vine Street, 41.6333, -81.4167
+Vinton(Gallia), 38.9764, -82.3417
+Vinton(Vinton), 39.2442, -82.4369
+Violet, 39.8833, -82.7667
+Virginia, 40.1833, -81.9500
+Volunteer Bay, 41.3986, -82.4203
+Vulcan, 41.6508, -83.6094

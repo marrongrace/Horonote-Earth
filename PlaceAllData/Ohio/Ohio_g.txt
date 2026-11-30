@@ -1,0 +1,255 @@
+Gabels Corner, 41.3272, -83.1969
+Gage, 38.7961, -82.3978
+Gageville, 41.8456, -80.6658
+Gahanna, 40.0192, -82.8794
+Galatea, 41.1778, -83.6447
+Galaxy Acres, 39.2408, -84.5811
+Galena, 40.2150, -82.8800
+Galetown, 41.2664, -82.9967
+Galion, 40.7336, -82.7900
+Galion Community Hospital, 40.7314, -82.8017
+Gallia, 38.7667, -82.3833
+Gallipolis, 38.8097, -82.2025
+Galloway, 39.9131, -83.1625
+Gallup, 41.1883, -84.0292
+Gambier, 40.3756, -82.3972
+Gambrinus, 40.7719, -81.4189
+Ganges, 40.9061, -82.5614
+Gann, 40.4694, -82.1942
+Gano, 39.3022, -84.4083
+Garden(Lucas), 41.6042, -83.7964
+Garden(Athens), 39.2078, -81.9764
+Garden Acres(Clark), 39.9500, -83.7833
+Garden Acres(Richland), 40.7833, -82.5000
+Garden City, 38.7078, -82.8539
+Garden Isle, 41.0069, -82.0186
+Garden Terrace, 40.3667, -80.6500
+Gardner, 40.9819, -82.7439
+Garfield(Jackson), 39.1236, -82.6200
+Garfield(Mahoning), 40.9183, -80.9553
+Garfield Heights, 41.4169, -81.6061
+Garland, 39.9347, -84.3694
+Garrettsville, 41.2842, -81.0967
+Gasper, 39.6833, -84.6333
+Gast Corner, 40.4500, -83.2217
+Gasville, 39.5289, -81.3181
+Gates Hospital, 41.3667, -82.0969
+Gates Memorial Hospital, 41.3667, -82.0969
+Gates Mills, 41.5175, -81.4036
+Gath, 39.0633, -83.8042
+Gatton Rock, 40.6019, -82.4742
+Gavers, 40.7069, -80.8058
+Gaysport(Blue Rock P O), 39.8028, -81.8908
+Geauga Lake, 41.3444, -81.3819
+Geeburg, 41.0489, -80.8386
+Gem, 39.6639, -81.4264
+Gem Beach, 41.5694, -82.8225
+General Hospital(Summit,North), 41.1328, -81.5111
+General Hospital(Summit,South), 41.0786, -81.5317
+Geneva(Ashtabula), 41.8050, -80.9483
+Geneva(Fairfield), 39.6619, -82.4336
+Geneva-on-the-Lake, 41.8594, -80.9542
+Genntown, 39.4603, -84.1708
+Genoa(Ottawa), 41.5181, -83.3592
+Genoa(Stark), 40.7828, -81.4667
+Genterville, 40.0647, -81.5300
+Genung Corners, 41.7897, -81.0489
+Geography Hall, 41.1194, -80.5708
+Georges Run, 40.3006, -80.6256
+Georgesville, 39.8908, -83.2219
+Georgetown(Fayette), 39.4381, -83.5092
+Georgetown(Guernsey), 40.0033, -81.5903
+Georgetown(Harrison), 40.2075, -80.9208
+Georgetown(Brown), 38.8644, -83.9042
+Georgetown(Preble), 39.9014, -84.5411
+Gepharts, 38.7867, -82.7944
+Gerald, 41.4569, -84.1442
+German, 39.0028, -82.9056
+German Hospital, 41.4503, -81.8242
+Germano, 40.4083, -80.9472
+Germantown(Montgomery), 39.6261, -84.3694
+Germantown(Washington), 39.5839, -81.3178
+Getaway, 38.4867, -82.4681
+Gettysburg(Preble), 39.8406, -84.7206
+Gettysburg(Darke), 40.1114, -84.4953
+Getwell Hospital, 39.1292, -84.4972
+Geyer, 40.5083, -84.0639
+Ghent, 41.1583, -81.6369
+Gibisonville, 39.4997, -82.5667
+Gibson(Guernsey), 39.9764, -81.4133
+Gibson(Mercer), 40.3833, -84.7500
+Gibsonburg, 41.3844, -83.3206
+Gieringer, 39.1978, -84.7372
+Gilbert, 40.0214, -81.9767
+Gilboa, 41.0181, -83.9219
+Gilead, 40.5500, -82.8333
+Gillia, 38.8303, -82.5178
+Gillivan, 39.9886, -83.3369
+Gilmore, 40.2908, -81.4406
+Ginger Hill, 40.9728, -80.5694
+Ginghamsburg, 39.9297, -84.1994
+Girard, 41.1539, -80.7017
+Girton, 41.2836, -83.3597
+Gist Settlement, 39.3158, -83.6472
+Givens, 39.0531, -82.9244
+Glade, 39.0133, -82.7828
+Gladstone, 39.7436, -83.6850
+Glandorf, 41.0289, -84.0792
+Glasgow(Tuscarawas), 40.3086, -81.5508
+Glasgow(Columbiana), 40.6578, -80.6900
+Glass, 39.5486, -81.1294
+Glass Rock, 39.8772, -82.2892
+Glen Ebon, 39.4042, -82.1908
+Glen Echo, 40.0044, -83.7969
+Glen Este, 39.0989, -84.2581
+Glen Jean, 39.1128, -82.9775
+Glen Karn, 40.0097, -84.7919
+Glen Nell, 39.1475, -82.6214
+Glen Ridge Acres, 39.1028, -84.2675
+Glen Robbins, 40.1611, -80.7433
+Glen Roy, 39.1125, -82.5797
+Glen Run, 40.1950, -80.7458
+Glen Summitt, 38.9469, -82.3242
+Glenbeigh Hospital, 41.4344, -81.8247
+Glencoe(Belmont), 40.0081, -80.8878
+Glencoe(Hamilton), 39.2333, -84.5333
+Glendale(Lawrence), 38.5667, -82.7603
+Glendale(Hamilton), 39.2706, -84.4594
+Glendon, 39.5083, -83.5508
+Glenford, 39.8881, -82.3172
+Glengary Heights, 40.1000, -82.9333
+Glenmary, 39.2667, -84.4833
+Glenmont, 40.5200, -82.0975
+Glenmoor, 40.6661, -80.6233
+Glenmore, 40.7847, -84.6983
+Glenns Run, 40.1000, -80.7333
+Glenville Hospital, 41.5992, -81.5486
+Glenwillow, 41.3617, -81.4697
+Glenwood(Champaign), 39.8672, -81.5742
+Glenwood(Preble), 39.7333, -84.5333
+Gloria Glens Park, 41.0583, -81.8981
+Glouster, 39.5031, -82.0847
+Glynwood, 40.5828, -84.3161
+Gnadenhutten, 40.3583, -81.4344
+Goddard Corners, 40.0600, -82.6117
+Goes, 39.7667, -83.9161
+Golda, 40.1275, -81.1767
+Golden Corners, 40.9150, -81.9819
+Golden Gate, 41.5167, -81.5167
+Goldsboro, 39.1169, -82.5681
+Golf Manor, 39.1872, -84.4464
+Golfway Acres, 39.2075, -84.5661
+Gomer, 40.8450, -84.1872
+Good Hope, 39.4472, -83.3650
+Good Samaritan Hospital(Montgomery), 39.7881, -84.2344
+Good Samaritan Hospital(Muskingum), 39.9547, -82.0131
+Good Samaritan Hospital(Erie), 41.4456, -82.7117
+Good Samaritan Hospital(Hamilton), 39.1397, -84.5214
+Goodland Acres, 40.6744, -81.2611
+Goodwin, 39.6797, -80.9117
+Goodyear Heights, 41.0781, -81.4678
+Gordon, 39.9306, -84.5086
+Gore, 39.5803, -82.2950
+Gorham, 41.6667, -84.3167
+Goshen(Clermont), 39.2333, -84.1614
+Goshen(Tuscarawas), 40.4436, -81.4100
+Gould(Ashtabula), 41.7489, -80.6225
+Gould(Jefferson), 40.3175, -80.6536
+Gould(Lucas), 41.6033, -83.6114
+Gould Park, 40.0686, -82.8983
+Goulds, 40.3167, -80.6500
+Grace Hospital, 41.4803, -81.6928
+Gracey, 39.4386, -81.2944
+Grady Memorial Hospital, 40.3053, -83.0897
+Grafton, 41.2725, -82.0547
+Graham, 39.6567, -81.2022
+Graham Corners, 40.1869, -82.0883
+Grand, 40.6667, -83.3500
+Grand Prairie, 40.6667, -83.1167
+Grand Rapids, 41.4119, -83.8644
+Grand River, 41.7361, -81.2814
+Grandview, 39.5081, -81.0822
+Grandview Heights(Franklin), 39.9797, -83.0408
+Grandview Heights(Champaign), 40.1856, -83.9703
+Grandview Homes, 40.7167, -84.1000
+Grandview Hospital, 39.7686, -84.2022
+Grange Hall, 39.6333, -83.1853
+Granger, 41.1556, -81.7319
+Grant(Grants Station), 40.7106, -83.5681
+Grant Hospital, 39.9606, -82.9919
+Granville, 40.0681, -82.5197
+Grape Grove, 39.7164, -83.6817
+Grassy Point, 40.5592, -83.5869
+Gratiot, 39.9511, -82.2161
+Gratis, 39.6478, -84.5272
+Grayson, 39.9950, -84.1444
+Graysville, 39.6656, -81.1739
+Graytown, 41.5428, -83.2611
+Greasy Ridge, 38.6453, -82.4211
+Great Bend, 38.9531, -81.8156
+Great Western, 40.0728, -80.9850
+Green Acres, 39.5000, -84.3833
+Green Camp, 40.5319, -83.2106
+Green Creek, 41.3000, -83.0167
+Green Hills, 39.8000, -84.0167
+Green Springs, 41.2561, -83.0517
+Green Valley(Knox), 40.4000, -82.4833
+Green Valley(Lawrence), 38.5511, -82.7053
+Greenbrier, 39.6389, -81.1175
+Greenbush(Brown), 39.0753, -83.9253
+Greenbush(Preble), 39.6014, -84.4986
+Greencastle, 39.7739, -82.7608
+Greendale, 39.5419, -82.2756
+Greene, 41.4619, -80.7467
+Greene Center, 41.4617, -80.7625
+Greene Memorial Hospital, 39.7000, -83.9278
+Greenfield, 39.3519, -83.3828
+Greenfield Area Medical Center, 39.3486, -83.3881
+Greenfield Village, 39.2036, -84.5247
+Greenford, 40.9439, -80.7917
+Greenhills, 39.2681, -84.5231
+Greenland, 39.4450, -83.1206
+Greenmount, 39.6833, -84.1500
+Greens Run, 39.4644, -82.1139
+Greens Store, 39.0667, -82.6500
+Greensburg, 40.9317, -81.4650
+Greentown(Jefferson), 40.2514, -80.7686
+Greentown(Stark), 40.9275, -81.4028
+Greentree Corners, 39.4625, -84.2672
+Greenview, 39.8167, -84.2500
+Greenville, 40.1028, -84.6331
+Greenwich, 41.0300, -82.5158
+Greenwood, 39.9247, -81.4619
+Greenwood Acres, 40.8361, -81.5189
+Greer, 40.5222, -82.2003
+Greggs, 39.0714, -82.9575
+Greggs Hill, 39.0944, -82.9731
+Gregory, 40.2403, -83.0131
+Grelton, 41.3417, -83.9997
+Gretna, 40.3467, -83.8586
+Griffin, 39.9231, -81.9264
+Griffith(Hamiltom), 39.1500, -84.7333
+Griffith(Monroe), 39.7208, -81.1050
+Griggs, 41.7333, -80.7833
+Grimms Bridge, 40.6761, -80.5414
+Grodis Corner, 41.6042, -83.2606
+Groesbeck, 39.2231, -84.5869
+Grooms, 39.0203, -83.2753
+Grosvenor, 39.3328, -82.1311
+Groton, 41.3500, -82.7833
+Grove City, 39.8814, -83.0931
+Grove City Country Club, 39.8506, -83.0714
+Groveport, 39.8522, -82.8858
+Grover Hill, 41.0192, -84.4767
+Guerne, 40.7633, -81.8961
+Guernsey, 40.1817, -81.5925
+Guernsey Memorial Hospital, 40.0411, -81.5775
+Guilford, 40.7917, -80.8664
+Guilford, 41.0167, -81.8167
+Gunnerville, 39.5836, -83.7628
+Gurneyville, 39.5147, -83.8769
+Gustavus, 41.4619, -80.6658
+Gutman, 40.5194, -84.0439
+Guyan, 38.6333, -82.3000
+Guysville, 39.2900, -81.9236
+Gypsum, 41.4933, -82.8758

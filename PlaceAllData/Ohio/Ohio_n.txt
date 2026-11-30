@@ -1,0 +1,255 @@
+Nace Corner, 39.0672, -83.3625
+Naceville, 39.0833, -83.3833
+Nankin, 40.9214, -82.2819
+Napier, 39.3736, -81.7169
+Napoleon, 41.3922, -84.1253
+Narva, 40.3172, -80.9622
+Nasby, 41.6303, -83.6114
+Nash Corners, 39.6167, -82.9500
+Nashport, 40.0706, -82.1758
+Nashville(Darke), 40.0919, -84.7444
+Nashville(Holmes), 40.5961, -82.1122
+Nashville(Miami), 39.9653, -84.2797
+National Road, 39.9667, -82.4667
+Navarre, 40.7244, -81.5222
+Naylor, 40.9183, -80.9731
+Neals Corner, 38.9628, -83.9742
+Neapolis, 41.4928, -83.8733
+Nease Settlement, 39.0217, -81.9556
+Neave, 40.0333, -84.6500
+Needfull, 39.1042, -83.8594
+Needmore(Allen), 40.8500, -84.3333
+Needmore(Darke), 40.1958, -84.5028
+Neel, 38.7706, -83.7153
+Neelysville, 39.6269, -81.7778
+Neffs, 40.0272, -80.8153
+Negley, 40.7900, -80.5392
+Nellie, 40.3364, -82.0681
+Nelson, 41.3100, -81.0517
+Nelsonville, 39.4586, -82.2319
+Neptune, 40.6031, -84.4917
+Nettle Lake, 41.6792, -84.7233
+Nevada, 40.8192, -83.1306
+Neville, 38.8100, -84.2122
+New Albany(Mahoning), 40.9422, -80.8361
+New Albany(Franklin), 40.0811, -82.8089
+New Alexander, 40.7500, -81.0333
+New Alexandria, 40.2906, -80.6794
+New Antioch, 39.4072, -83.7461
+New Athens, 40.1847, -80.9958
+New Baltimore(Hamilton), 39.2647, -84.6675
+New Baltimore(Stark), 40.9844, -81.2497
+New Bavaria, 41.2036, -84.1683
+New Bedford, 40.4447, -81.7653
+New Bloomington, 40.5833, -83.3167
+New Boston, 38.7522, -82.9369
+New Bremen, 40.4369, -84.3797
+New Buffalo, 40.9881, -80.7125
+New Burlington(Clinton), 39.5619, -83.9656
+New Burlington(Hamilton), 39.2594, -84.5572
+New California, 40.1561, -83.2367
+New Carlisle, 39.9361, -84.0256
+New Castle(Belmont), 39.8908, -81.0758
+New Castle(Lawrence), 38.5167, -82.6500
+New Chicago, 39.7319, -84.2586
+New Cleveland, 41.0167, -84.0500
+New Concord, 39.9936, -81.7342
+New Cumberland(Tuscarawas), 40.6167, -81.3833
+New Cumberland(Jefferson), 40.5000, -80.6000
+New Dover, 40.2467, -83.3047
+New England(Athens), 39.3339, -81.9411
+New England(Stark), 40.7961, -81.5017
+New Floodwood, 39.4136, -82.1881
+New Franklin, 40.7983, -81.0922
+New Garden, 40.7953, -80.9264
+New Germany, 39.7747, -84.0800
+New Guilford, 40.2908, -82.1617
+New Hagerstown, 40.4433, -81.1872
+New Hampshire, 40.5561, -83.9528
+New Harmony, 39.0136, -84.0122
+New Harrisburg, 40.6214, -81.1461
+New Harrison, 40.1122, -84.5175
+New Haven(Huron), 41.0317, -82.6817
+New Haven(Hamilton), 39.2756, -84.7408
+New Holland, 39.5539, -83.2569
+New Hope(Brown), 38.9639, -83.9125
+New Hope(Preble), 39.7917, -84.7133
+New Jasper, 39.6542, -83.8194
+New Jerusalem, 40.3739, -83.6575
+New Knoxville, 40.4936, -84.3147
+New Lebanon, 39.7453, -84.3850
+New Lexington(Perry), 39.7139, -82.2086
+New Lexington(Preble), 39.7600, -84.5339
+New Liberty, 40.8500, -80.5333
+New London, 41.0833, -82.4000
+New London Hospital, 41.0847, -82.4003
+New Lyme, 41.6047, -80.7811
+New Lyme Station, 41.5903, -80.8458
+New Madison, 39.9678, -84.7092
+New Mansfield, 39.3239, -82.2200
+New Market, 39.1353, -83.6689
+New Marshfield, 39.3167, -82.2167
+New Martinsburg, 39.3967, -83.4639
+New Matamoras, 39.5244, -81.0672
+New Miami, 39.4347, -84.5369
+New Middleton, 40.8644, -80.9153
+New Middletown, 40.9500, -80.5667
+New Milford(Rootstown Station), 41.1047, -81.2147
+New Moorefield, 39.9919, -83.7172
+New Moscow, 40.2667, -81.8667
+New Palestine, 39.0086, -84.3050
+New Paris, 39.8569, -84.7933
+New Petersburg, 39.2622, -83.4450
+New Philadelphia, 40.4897, -81.4458
+New Pittsburg(Hocking), 39.5144, -82.1956
+New Pittsburg(Wayne), 40.8392, -82.1003
+New Pittsburgh, 40.9958, -82.7311
+New Plymouth, 39.3847, -82.3964
+New Plymouth Heights, 38.6500, -82.8667
+New Princeton, 40.3875, -82.0614
+New Reading, 39.8092, -82.3500
+New Richland, 40.4858, -83.7733
+New Richmond, 38.9486, -84.2800
+New Riegel, 41.0514, -83.3186
+New Rochester, 41.3625, -83.5075
+New Rome, 39.9517, -83.1422
+New Rumley, 40.4017, -81.0311
+New Salem, 39.8478, -82.4725
+New Salisbury, 40.5500, -80.7167
+New Somerset, 40.4667, -80.6000
+New Springfield, 40.9172, -80.6064
+New Stark, 40.8333, -83.6500
+New Straitsville, 39.5778, -82.2378
+New Strasburg, 39.6519, -82.7628
+New Town, 39.5208, -82.1708
+New Vienna, 39.3236, -83.6911
+New Washington, 40.9622, -82.8544
+New Waterford, 40.8450, -80.6147
+New Way, 40.1542, -82.5736
+New Weston, 40.3372, -84.6433
+New Westville, 39.8225, -84.7925
+New Winchester, 40.7189, -82.9192
+Newark, 40.0581, -82.4014
+Newbern, 40.2514, -84.2411
+Newberry, 40.1333, -84.3833
+Newburgh Heights, 41.4500, -81.6636
+Newburgh State Hospital, 41.4378, -81.6186
+Newbury, 41.4667, -81.2500
+Newcastle, 40.3350, -82.1658
+Newcomerstown, 40.2722, -81.6061
+Newell, 40.2603, -80.8364
+Newell Run, 39.3869, -81.2678
+Newfain, 39.1197, -83.3175
+Newkirk, 39.4056, -84.7878
+Newman(Marion), 40.4500, -83.1833
+Newman(Stark), 40.8311, -81.5653
+Newmans, 40.4842, -83.1914
+Newport(Madison), 39.8350, -83.4653
+Newport(Shelby), 40.3500, -84.3667
+Newport(Tuscarawas), 40.3592, -81.3431
+Newport(Washington), 39.3908, -81.2269
+Newton Falls, 41.1883, -80.9783
+Newtonsville, 39.1819, -84.0864
+Newtown(Hamilton), 39.1244, -84.3617
+Newtown(Jefferson), 40.2000, -80.7667
+Newville, 40.6303, -82.3856
+Ney, 41.3811, -84.5228
+Nicholsville, 38.9583, -84.1694
+Nile, 38.7000, -83.1500
+Niles, 41.1828, -80.7656
+Niles Beach, 41.6864, -83.3700
+Niles Junction, 41.1711, -80.8033
+Nimishillen, 40.8500, -81.2667
+Nimisila, 40.9333, -81.6333
+Nineveh, 40.0489, -84.5453
+Nipgen, 39.1911, -83.1494
+Noble, 41.6000, -81.5167
+Normandy Heights, 39.3667, -84.5500
+Norris, 39.9667, -84.3333
+Norristown, 40.6653, -80.9517
+North, 40.3833, -81.1000
+North Akron, 41.1078, -81.5106
+North Auburn, 40.9675, -82.7922
+North Baltimore, 41.1828, -83.6783
+North Bend, 39.1525, -84.7481
+North Benton, 40.9850, -81.0128
+North Benton Station, 40.9933, -81.0217
+North Berne, 39.7056, -82.4986
+North Bloomfield, 41.4642, -80.8686
+North Brewster, 40.7206, -81.5975
+North Bristol, 41.4089, -80.8692
+North Canton, 40.8758, -81.4025
+North Clippinger, 39.1833, -84.3667
+North College Hill, 39.2183, -84.5508
+North Condit, 40.2500, -82.8500
+North Creek, 41.1464, -84.2194
+North Dayton, 39.7833, -84.1667
+North Eaton, 41.3133, -81.9814
+North Fairfield, 41.1039, -82.6119
+North Feesburg, 38.9167, -83.9833
+North Findlay, 41.1094, -83.6503
+North Fork Village, 39.3358, -83.0292
+North Georgetown, 40.8500, -80.9833
+North Greenfield, 40.3775, -83.5894
+North Hampton, 39.9833, -83.9333
+North Hill, 41.1000, -81.5167
+North Hills, 39.5333, -82.4000
+North Hills Estates, 39.2119, -84.5239
+North Hospital, 39.1933, -84.5419
+North Houston, 40.2500, -84.3333
+North Industry, 40.7389, -81.3669
+North Jackson, 41.1000, -80.8575
+North Kenova, 38.4333, -82.5500
+North Kingman, 39.5106, -83.9431
+North Kingsville, 41.9058, -80.6906
+North Lawrence, 40.8397, -81.6286
+North Lewisburg, 40.2231, -83.5575
+North Liberty, 40.5375, -82.4083
+North Lima, 40.9483, -80.6592
+North Madison, 41.8019, -81.0492
+North Monroeville, 41.2500, -82.7000
+North Moreland, 38.7631, -82.9361
+North Mount Vernon, 40.4061, -82.4775
+North Olmsted, 41.4156, -81.9236
+North Perry, 41.7833, -81.1500
+North Randall, 41.4347, -81.5258
+North Richmond, 41.7144, -80.5689
+North Ridgeville, 41.3703, -82.0453
+North Robinson, 40.7833, -82.8500
+North Royalton, 41.3136, -81.7247
+North Sagamore Heights, 39.2128, -84.4083
+North Salem, 40.1433, -81.5458
+North Side, 41.1181, -80.6469
+North Side Hospital, 41.1347, -80.6575
+North Star, 40.3247, -84.5706
+North Summit Shopping Center, 41.3167, -81.5000
+North Uniontown, 39.2000, -83.6167
+North Woodbury, 40.6667, -82.5000
+North Zanesville, 39.9786, -82.0036
+Northampton, 41.1667, -81.5333
+Northbrook, 39.2464, -84.5836
+Northeastern Ohio General Hospital, 41.8183, -81.0475
+Northern Ohio Lunatic Asylum, 41.4378, -81.6186
+Northfield, 41.3450, -81.5286
+Northfield Center, 41.3142, -81.5394
+Northland, 40.0667, -82.9667
+Northmoor, 39.8500, -84.3000
+Northridge(Clark), 39.9917, -83.7786
+Northridge(Montgomery), 39.8075, -84.1969
+Northup, 38.7819, -82.2839
+Northville, 40.1819, -83.8122
+Northwest(Franklin), 40.0500, -83.0833
+Northwest(Williams), 41.6667, -84.7500
+Northwood(Logan), 40.4728, -83.7325
+Northwood(Wood), 41.6108, -83.5361
+Norton, 40.4339, -83.0739
+Norton, 41.0333, -81.6500
+Norwalk, 41.2425, -82.6158
+Norwich, 39.9850, -81.7917
+Norwood(Hamilton), 39.1556, -84.4597
+Norwood(Washington), 39.4192, -81.4333
+Nottingham, 40.2500, -81.1667
+Nova, 41.0289, -82.3047
+Novelty, 41.4947, -81.3408
+Nunda, 40.5353, -82.3603
+Nutwood, 41.3111, -80.6364

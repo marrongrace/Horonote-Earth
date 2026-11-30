@@ -1,0 +1,287 @@
+La Croft, 40.6458, -80.5981
+La Grange, 38.5167, -82.6500
+La Mar Heights, 39.3119, -82.1033
+La Rue, 40.5833, -83.3833
+Lacarne, 41.5158, -83.0422
+Ladd, 38.9872, -83.1808
+Lafayette(Madison), 39.9375, -83.4067
+Lafayette(Allen), 40.7603, -83.9486
+Lafayette(Medina), 41.1333, -81.8667
+LaFeuille Terrace, 39.1356, -84.5906
+Lafferty, 40.1117, -81.0194
+Lagrange, 41.2372, -82.1200
+Laings, 39.7169, -81.0125
+Lake Cable, 40.8600, -81.4486
+Lake County Crippled Children and Adults Hospital, 41.7281, -81.2978
+Lake County Hospital, 41.6251, -81.4333
+Lake County Memorial Hospital, 41.7228, -81.2425
+Lake County Memorial Hospital West, 41.6256, -81.4331
+Lake County Mental Retardation Center, 41.6481, -81.3581
+Lake Fork, 40.7492, -82.1417
+Lake Lucerne, 41.4050, -81.3383
+Lake Milton, 41.0994, -80.9706
+Lake o' Springs, 40.8000, -81.3167
+Lake Park Hospital, 41.7089, -83.6911
+Lake Slagle, 40.8781, -81.4564
+Lake Sylvan, 39.9167, -83.6167
+Lake View, 40.4989, -82.5261
+Lake View Heights, 39.1072, -83.0306
+Lakeland(Lucas), 41.6600, -83.2578
+Lakeland(Noble), 39.8869, -81.3742
+Lakeland Beach, 40.6642, -82.1056
+Lakeland Institute, 41.4375, -82.2425
+Lakeline, 41.6594, -81.4544
+Lakemont Landing, 41.6731, -83.2806
+Lakemore, 41.0208, -81.4361
+Lakeside(Ottawa), 41.5431, -82.7492
+Lakeside(Butler), 39.5000, -84.3833
+Lakeside(Fairfield), 39.9219, -82.5178
+Lakeview(Noble), 39.9219, -81.4333
+Lakeview(Logan), 40.4833, -83.9333
+Lakeview(Summit), 40.9981, -81.5236
+Lakeville, 40.6561, -82.1272
+Lakewood, 41.4819, -81.7983
+Lakewood Hospital, 41.4842, -81.7978
+Lamb Corners, 40.1069, -83.1925
+Lamira, 40.0242, -80.9881
+Lancaster, 39.7136, -82.5994
+Lancaster-Fairfield Hospital, 39.7175, -82.5772
+Landeck, 40.8011, -84.3881
+Landin Park, 40.1356, -84.2706
+Landis, 40.0542, -84.5031
+Lane, 41.7508, -81.1814
+Langsville, 39.0469, -82.1817
+Lanier, 39.7000, -84.5500
+Lansing, 40.0756, -80.7903
+Laporte, 41.3306, -82.0778
+Lapperell, 39.1303, -83.2781
+Lashley, 39.9186, -81.4006
+Latcha, 41.5442, -83.4536
+Latham, 39.0989, -83.2467
+Lathrop, 39.4228, -81.9156
+Latimer, 41.3567, -80.6181
+Lattasburg, 40.8786, -82.1086
+Lattasville, 39.3481, -83.2064
+Latty, 41.0886, -84.5853
+Laura, 39.9947, -84.4081
+Laurel(Hocking), 39.5000, -82.5667
+Laurel(Clermont), 38.9500, -84.2833
+Laurel Ridge, 40.8667, -81.3333
+Laurelville, 39.4733, -82.7394
+Laurelwood Hospital, 41.6244, -81.4333
+Lawco, 38.6394, -82.7022
+Lawndale, 40.7858, -81.5419
+Lawrence Furnace, 38.6442, -82.6744
+Lawrenceville, 39.9867, -83.8786
+Lawshe, 38.9406, -83.4697
+Lawyerdale Estates, 39.1047, -84.3517
+Layhigh, 39.3617, -84.6961
+Layland, 40.4361, -81.9669
+Layman, 39.4033, -81.7244
+Le Sourdsville, 39.4403, -84.4300
+Leaper, 38.6822, -82.2703
+Leavittsburg, 41.2478, -80.8772
+Leavittsville, 40.5136, -81.1964
+Lebanon(Monroe), 39.6078, -81.2733
+Lebanon(Warren), 39.4353, -84.2031
+Lecta, 38.6692, -82.3772
+Lee Road, 41.4500, -81.5833
+Lees Creek, 39.4200, -83.6494
+Leesburg, 39.3450, -83.5531
+Leesville(Carroll), 40.4517, -81.2122
+Leesville(Crawford), 40.7953, -82.7883
+Leetonia, 40.8772, -80.7556
+Lehmkuhl Landing, 40.3881, -84.2958
+Leipsic, 41.0983, -83.9847
+Leipsic Junction, 41.1064, -83.9781
+Leistville, 39.5297, -82.8389
+Leith, 39.4553, -81.1506
+Lelan, 39.4333, -84.2000
+Lemert, 40.8942, -83.0936
+Lemon, 39.4883, -84.3378
+Lemoyne, 41.4958, -83.4742
+Lena, 40.1408, -84.0322
+Lenox, 41.6800, -80.7619
+Leo, 39.1481, -82.6692
+Leon, 41.6536, -80.6161
+Leonardsburg, 40.3575, -82.9897
+Lerado, 39.1747, -84.0083
+Lesmil, 39.1583, -82.5708
+Lester, 41.1808, -81.9381
+Letart, 38.9167, -81.8833
+Letart Falls, 38.8928, -81.9242
+Levanna, 38.7664, -83.8839
+Lewis, 38.8333, -84.0000
+Lewis Addition, 40.3667, -80.6500
+Lewis Center, 40.1983, -83.0103
+Lewisburg, 39.8461, -84.5397
+Lewistown, 40.4222, -83.8847
+Lewisville, 39.7653, -81.2186
+Lexington(Stark), 40.9619, -81.1047
+Lexington(Richland), 40.6786, -82.5825
+Leyda, 40.6711, -81.1344
+Liars Corner, 39.3997, -82.1044
+Liberty, 39.7167, -84.2500
+Liberty Center, 41.4433, -84.0089
+Liberty Plaza, 41.1333, -80.6333
+Lick, 39.0500, -82.6167
+Licking County Memorial Hospital, 40.0481, -82.4508
+Licking County Sanitarium, 40.0986, -82.4475
+Licking Memorial Hospital, 40.0481, -82.4508
+Licking View, 39.9539, -82.0333
+Lickskillet, 39.2500, -82.8097
+Liebs Island, 39.9000, -82.5500
+Liggett Crossing, 40.3628, -80.9208
+Lightsville, 40.2853, -84.7128
+Lilly Chapel, 39.8889, -83.2817
+Lima(Allen), 40.7425, -84.1053
+Lima(Meigs), 39.0642, -82.1200
+Lima Correctional Institute, 40.7817, -84.1006
+Lima Memorial Hospital, 40.7358, -84.0858
+Lima State Hospital, 40.7817, -84.1006
+Lima State Hospital for the Criminal Insane, 40.7817, -84.1006
+Limaville, 40.9819, -81.1486
+Lime City, 41.5350, -83.5669
+Limecrest, 39.9167, -83.8000
+Limerick, 39.1250, -82.7503
+Limestone, 41.5525, -83.2125
+Limestone City, 39.9119, -83.8767
+Lincoln, 40.4667, -82.8500
+Lincoln Heights(Hamilton), 39.2389, -84.4556
+Lincoln Heights(Meigs), 39.0264, -82.0489
+Lincoln Heights(Richland), 40.7714, -82.4844
+Lincoln Heights Health Center, 39.2436, -84.4556
+Lincoln Memorial Hospital, 39.9450, -82.9069
+Lincoln Village, 39.9500, -83.1167
+Lincolnville, 39.0986, -83.4019
+Lindair Estates, 39.9167, -83.8000
+Lindale, 38.9833, -84.2167
+Lindentree, 40.6050, -81.3011
+Lindenwald, 39.3722, -84.5592
+Lindsey, 41.4189, -83.2214
+Linndale, 41.4467, -81.7672
+Linnville(Lawrence), 38.5564, -82.4789
+Linnville(Licking), 39.9553, -82.3419
+Linton Mills, 40.1739, -81.6936
+Linwood, 39.1214, -84.4147
+Linworth, 40.0833, -83.0167
+Lippincott, 40.1936, -83.7756
+Lisbon(Clark), 39.8608, -83.6353
+Lisbon(Columbiana), 40.7719, -80.7683
+Lisman, 38.6361, -82.6806
+Litchfield, 41.1678, -82.0231
+Lithopolis, 39.8028, -82.8064
+Little Center, 39.4822, -83.8697
+Little Chicago, 39.7222, -82.9528
+Little Farms, 39.9500, -83.1167
+Little Hocking, 39.2606, -81.7000
+Little Mountain, 41.6350, -81.2739
+Little Richmond, 39.7742, -84.4444
+Little Sandusky, 40.7386, -83.2153
+Little Walnut, 39.6842, -82.9711
+Little Washington, 40.6958, -82.4728
+Little York(Montgomer), 39.8586, -84.2581
+Little York(Summit), 41.3500, -81.5333
+Livingston, 39.9333, -82.8833
+Livingston Avenue Medical Center, 39.9486, -82.9556
+Lloyd Corners, 40.0139, -82.4033
+Lloydsville, 40.0714, -80.9958
+Lock, 40.2714, -82.6108
+Lock Port, 41.5497, -84.3900
+Lock Two, 40.4333, -84.3667
+Lockbourne, 39.8092, -82.9725
+Lockbourne Base, 39.8167, -82.9500
+Lockington, 40.2081, -84.2339
+Lockland, 39.2333, -84.4667
+Locks, 39.3500, -83.0000
+Lockville, 39.8186, -82.7336
+Lockville Station, 39.8336, -82.7442
+Lockwood, 41.4614, -80.8472
+Lockwood Corners, 41.0006, -81.5606
+Locust Corner, 39.0247, -84.2756
+Locust Fork, 39.4369, -81.5169
+Locust Grove(Adams), 38.9883, -83.3781
+Locust Grove(Licking), 40.0028, -82.4378
+Locust Grove(Mahoning), 40.9439, -80.7642
+Locust Lake, 39.0264, -84.2333
+Locust Point, 41.5167, -83.1333
+Locust Ridge, 38.9919, -84.0072
+Lodi, 41.0333, -82.0122
+Logan, 39.5400, -82.4072
+Logansville, 40.3456, -83.9306
+Logtown, 40.7842, -80.7936
+Lombardsville, 38.8208, -83.1331
+London(Madison), 39.8864, -83.4483
+London(Richland), 40.9103, -82.6294
+Londonderry(Guernsey), 40.2000, -81.2667
+Londonderry(Ross), 39.2667, -82.7906
+Long, 40.0781, -84.7981
+Long Beach, 41.6142, -83.1122
+Long Bottom, 39.0861, -81.8039
+Long Run, 40.1950, -80.8158
+Longley, 41.2225, -83.4211
+Longstreth, 39.4333, -82.2333
+Longview Asylum, 39.1886, -84.4750
+Longview Heights, 39.3025, -82.0883
+Longview State Hospital, 39.1886, -84.4750
+Longvue, 39.4500, -81.4667
+Loomis, 40.0286, -81.0086
+Lorain, 41.4528, -82.1825
+Lorain Community Hospital, 41.4361, -82.2378
+Loramie, 40.2333, -84.3667
+Lordstown, 41.1656, -80.8578
+Lore City, 39.9847, -81.4586
+Losantville Triangle, 39.1283, -84.5022
+Lost Creek Addition, 40.7167, -84.1000
+Lostcreek, 40.0833, -84.0667
+Lottridge, 39.2272, -81.8975
+Louden, 39.0267, -83.4528
+Loudon, 40.5694, -81.5011
+Loudonville, 40.6353, -82.2333
+Louisville(Stark), 40.8372, -81.2597
+Louisville(Adams), 38.9928, -83.4644
+Loveland, 39.2667, -84.2667
+Loveland Park, 39.2997, -84.2633
+Lovell, 40.8906, -83.3317
+Low Gap(Coshocton), 40.2444, -81.6311
+Low Gap(Vinton), 39.3417, -82.5456
+Lowell(Seneca), 41.2069, -83.0553
+Lowell(Washington), 39.5333, -81.5167
+Lowellville, 41.0353, -80.5367
+Lower Newport, 39.3519, -81.3453
+Lower Salem, 39.5611, -81.3967
+Loyal Oak, 41.0167, -81.6333
+Loys Corners, 41.1847, -80.6922
+Lucas, 40.7000, -82.4167
+Lucasburg, 39.9544, -81.5694
+Lucasville, 38.8794, -82.9969
+Lucerne, 40.4625, -82.6286
+Luckey, 41.4506, -83.4875
+Ludington, 39.5936, -82.1606
+Ludlow, 39.5881, -81.6514
+Ludlow Falls, 39.9981, -84.3389
+Lugbill Addition, 41.5167, -84.3000
+Luhrig, 39.3333, -82.1833
+Luke Chute, 39.5381, -81.7197
+Lumberton, 39.5569, -83.8489
+Lunda, 40.3647, -83.5117
+Luray(Licking), 39.9578, -82.5317
+Luray(Fayette), 39.5769, -83.5147
+Lutheran Medical Center, 41.4872, -81.7078
+Luttrell, 39.5847, -83.6497
+Lybrand, 40.3167, -83.2372
+Lykens, 40.9650, -83.0169
+Lyme, 41.2500, -82.8000
+Lynchburg(Highland), 39.2417, -83.7914
+Lynchburg(Columbiana), 40.7411, -80.9994
+Lyndhurst, 41.5200, -81.4889
+Lyndon, 39.3525, -83.3122
+Lynn(Hardin), 40.6333, -83.7167
+Lynn(Marion), 40.4989, -83.1072
+Lynns Corners, 41.0425, -80.7372
+Lynnview, 39.2361, -84.5569
+Lynx, 38.7731, -83.4131
+Lyons, 41.6994, -84.0703
+Lyra, 38.7383, -82.7378
+Lytle, 39.5608, -84.1350
+Lytton, 41.6572, -83.9553

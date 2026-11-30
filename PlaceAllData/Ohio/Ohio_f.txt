@@ -1,0 +1,225 @@
+Fair Oaks(Clermont), 39.0833, -84.1833
+Fair Oaks(Scioto), 38.7806, -82.8386
+Fairborn, 39.8208, -84.0194
+Fairdale, 40.0147, -81.6208
+Fairfax(Highland), 39.0478, -83.5875
+Fairfax(Hamilton), 39.1453, -84.3933
+Fairfield(Butler), 39.3458, -84.5606
+Fairfield(Jefferson), 40.4400, -80.8147
+Fairfield Beach, 39.9158, -82.4753
+Fairfield County Mental Health and Retardation Center, 39.7417, -82.5858
+Fairhaven, 39.6389, -84.7717
+Fairhill Mental Health Center, 41.4925, -81.5994
+Fairhope, 40.8289, -81.2989
+Fairlawn, 41.1239, -81.6136
+Fairmount, 39.1278, -84.5536
+Fairplay(Butler), 39.3369, -84.5958
+Fairplay(Jefferson), 40.3628, -80.8161
+Fairpoint, 40.1203, -80.9331
+Fairport, 41.7500, -81.2667
+Fairport Harbor, 41.7500, -81.2833
+Fairview(Adams), 38.8072, -83.6481
+Fairview(Fayette), 39.4797, -83.3053
+Fairview(Guernsey), 39.9019, -81.5544
+Fairview(Highland), 39.2044, -83.7303
+Fairview(Montgomery), 39.7864, -84.2211
+Fairview(Muskingum), 39.9258, -82.0669
+Fairview Corners, 40.2739, -83.2153
+Fairview General Hospital, 41.4503, -81.8242
+Fairview Heights(Jefferson), 40.4667, -80.6000
+Fairview Heights(Washington), 39.4500, -81.4667
+Fairview Lanes, 41.4500, -82.7333
+Fairview Park, 41.4414, -81.8644
+Fairview Park Hospital, 41.4503, -81.8242
+Fairway View Estates, 40.7333, -84.1500
+Fairwind Acres, 39.2439, -84.3586
+Falls Junction, 41.3567, -81.4667
+Fallsburg, 40.2028, -82.2361
+Fallsview Psychiatric Hospital, 41.1325, -81.4772
+Far Hills, 39.7167, -84.1667
+Fargo, 40.3581, -82.8314
+Farmdale, 41.4369, -80.6083
+Farmer, 41.3831, -84.6306
+Farmers, 39.3217, -83.7636
+Farmerstown, 40.4872, -81.7258
+Farmersville, 39.6794, -84.4292
+Farmington(Belmont), 40.1086, -80.8231
+Farmington(Trumbull), 41.3906, -80.9547
+Farnham, 41.9003, -80.5719
+Farrington, 40.1056, -84.2314
+Fashion Heights, 39.1139, -84.6164
+Fawcett, 38.8669, -83.4053
+Faxon Hills, 39.1325, -84.4378
+Fay, 39.4681, -81.2789
+Fayette, 41.6733, -84.3269
+Fayette County Memorial Hospital, 39.5481, -83.4272
+Fayetteville, 39.1867, -83.9322
+Fearing, 39.4833, -81.4000
+Federal, 39.4519, -81.9894
+Federal Reserve(Cuyahoga), 41.4833, -81.6667
+Federal Reserve(Hamilton), 39.1500, -84.5000
+Feed Springs, 40.3492, -81.2533
+Feesburg, 38.8783, -83.9989
+Felicity, 38.8389, -84.0964
+Fernald, 39.2756, -84.6897
+Fernbank, 39.1256, -84.7025
+Fernell Heights, 39.1117, -84.2889
+Fernwood, 40.3342, -80.7078
+Ferristown, 39.2358, -83.9239
+Ferry(Greene), 40.6000, -83.9833
+Ferry(Montgomery), 39.5803, -84.1044
+Fiat, 40.4133, -81.6619
+Fields, 41.3683, -81.9978
+Fields Terrace, 38.4500, -82.4667
+Filburns Island, 40.3694, -84.3442
+Fillmore, 39.3033, -81.7453
+Fincastle, 38.9917, -83.7147
+Findlay, 41.0442, -83.6500
+Findley Gardens, 40.4667, -80.6000
+Finney, 39.1189, -84.7886
+Finneytown, 39.2003, -84.5206
+Firebrick, 38.8392, -82.6456
+Firelands Community Hospital, 41.4358, -82.7119
+Firemans Park, 39.9269, -82.4433
+Fireside, 41.2264, -82.9119
+Firestone Park, 41.0350, -81.5164
+Fishback, 41.5000, -82.8667
+Fisher, 39.2792, -82.1450
+Fisher-Titus Memorial Hospital, 41.2256, -82.6036
+Fitch(Lucas), 41.6964, -83.5908
+Fitch(Mahoning), 41.0906, -80.5450
+Fitchville, 41.0947, -82.4886
+Five Corners, 40.3169, -82.5911
+Five Forks(Columbiana), 40.6628, -80.9100
+Five Forks(Guernsey), 40.0081, -81.6014
+Five Forks(Lawrence), 38.6144, -82.5608
+Five Points(Ashland), 40.8219, -82.3933
+Five Points(Athens), 39.3522, -82.2264
+Five Points(Browns), 38.9883, -83.7700
+Five Points(Mahoning), 40.9586, -80.6425
+Five Points(Meigs), 39.0553, -81.9714
+Five Points(Miami), 39.9197, -84.4156
+Five Points(Champaign), 40.1008, -83.5439
+Five Points(Pickaway), 39.6744, -83.1803
+Five Points(Trumbull), 41.3114, -80.5192
+Five Points(Warren), 39.5686, -84.1931
+Five Points(Wood), 41.5075, -83.5942
+Fivemile, 39.1056, -83.9314
+Flag, 39.6864, -81.3050
+Flat Iron, 39.5322, -84.2489
+Flat Ridge, 40.1303, -81.6733
+Flat Rock, 41.2358, -82.8603
+Flatiron, 39.7453, -82.0978
+Fleatown, 39.9931, -82.4047
+Fleetwood Addition, 40.2500, -83.3667
+Fleetwood Park, 40.2508, -83.3656
+Fleming, 39.3917, -81.6108
+Fleming Falls, 40.8006, -82.4433
+Fletcher, 40.1447, -84.1125
+Flicks Corners, 41.0989, -81.0019
+Flint, 40.1272, -83.0058
+Floodwood, 39.4333, -82.2333
+Flora, 39.1647, -81.9783
+Florence(Champaign), 39.7578, -81.5314
+Florence(Erie), 41.3233, -82.4139
+Florence(Madison), 39.8478, -83.5472
+Florence(Belmont), 40.1194, -80.7156
+Florida, 41.3219, -84.2044
+Flower Hospital(Lucas,North West), 41.7119, -83.6928
+Flower Hospital(Lucas,South East), 41.6831, -83.5553
+Flushing, 40.1494, -81.0664
+Fly, 39.5647, -81.0086
+Folsom, 39.0950, -83.5928
+Footville, 41.6617, -80.9783
+Foraker, 40.6775, -83.7417
+Forest, 40.8017, -83.5106
+Forest City Hospital, 41.5386, -81.6131
+Forest Hill, 41.0964, -81.4925
+Forest Hills(Clark), 39.9167, -83.8000
+Forest Hills(Pike), 39.1092, -83.0100
+Forest Hills Estates, 39.0861, -84.3219
+Forest Park(Hamilton), 39.2903, -84.5042
+Forest Park(Montgomery), 39.7833, -84.2167
+Forest Park(Ottawa), 41.5447, -83.3789
+Forest View, 40.3667, -80.6500
+Forestdale, 38.5022, -82.6036
+Forestville, 39.0750, -84.3450
+Forgy, 39.9131, -83.9917
+Fort Brown, 41.1119, -84.4203
+Fort Fizzle, 40.4928, -82.0931
+Fort Hamilton-Hughes Memorial Hospital Center, 39.4158, -84.5725
+Fort Jefferson, 40.0264, -84.6553
+Fort Jennings, 40.9064, -84.2967
+Fort Loramie, 40.3514, -84.3739
+Fort McKinley, 39.7975, -84.2536
+Fort Meigs Place, 41.5667, -83.5833
+Fort Miami Addition, 41.5833, -83.6667
+Fort Recovery, 40.4128, -84.7764
+Fort Seneca, 41.2092, -83.1689
+Fort Shawnee, 40.6867, -84.1378
+Foster, 39.3192, -84.2531
+Fosterville(Mahoning), 41.0769, -80.6758
+Fosterville(Preble), 39.6258, -84.7033
+Fostoria, 41.1569, -83.4169
+Fostoria City Hospital, 41.1631, -83.4239
+Fountain Park, 40.1650, -83.5542
+Fountain Square, 39.1011, -84.5103
+Four Corners, 40.5075, -82.3811
+Fourmans Corners, 40.0200, -84.5178
+Fourmile House Corner, 41.3728, -83.1767
+Fowler, 41.3111, -80.6558
+Fowlers Mill, 41.5275, -81.2561
+Fox(Carroll), 40.6000, -80.9000
+Fox(Pickaway), 39.6433, -83.0125
+Fox Acres, 39.1956, -84.5700
+Fox Chase, 40.1000, -82.9333
+Foxhunter Lane, 39.2358, -84.3167
+Foxtown, 39.6686, -81.0122
+Frampton, 40.2272, -82.2064
+Frank, 41.1897, -82.8581
+Frankfort(Ross), 39.4014, -83.1808
+Frankfort(Lucas), 41.6439, -83.8564
+Franklin, 39.5589, -84.3042
+Franklin County Infirmary, 39.9283, -82.9425
+Franklin Furnace, 38.6450, -82.8489
+Franklin Junction, 41.6719, -84.4144
+Franklin Square, 40.8561, -80.7919
+Frazeysburg, 40.1172, -82.1194
+Frazier, 39.8792, -81.9789
+Frederick(Miami), 39.9253, -84.2744
+Frederick(Scioto), 38.8111, -82.7778
+Fredericksburg, 40.6767, -81.8706
+Fredericksdale, 39.8031, -81.4269
+Fredericktown(Columbiana), 40.7139, -80.5481
+Fredericktown(Knox), 40.4811, -82.5408
+Fredonia, 40.1519, -82.5200
+Fredricksburg, 41.0672, -80.9772
+Freeburg, 40.8336, -81.1483
+Freedom, 41.2361, -81.1492
+Freedom Station, 41.2056, -81.1478
+Freeland, 39.8811, -81.7756
+Freemans Gardens, 41.6414, -83.6078
+Freeport, 40.2106, -81.2664
+Fremont, 41.3503, -83.1219
+Frenchtown(Seneca), 41.0289, -83.3436
+Frenchtown(Darke), 40.2464, -84.5239
+Fresno, 40.3325, -81.7417
+Friendship, 38.6978, -83.0939
+Friendsville, 41.0272, -81.9658
+Fritchleys Corners, 40.6342, -81.2139
+Frontier Park, 39.2167, -84.5833
+Frontier Town, 41.0333, -80.6333
+Frost, 39.2767, -81.8297
+Fruit Hill, 39.0756, -84.3644
+Fruitdale, 39.3017, -83.3397
+Fryburg(Auglaize), 40.5150, -84.1489
+Fryburg(Holmes), 40.6136, -81.8256
+Frys Corners, 40.0481, -84.6306
+Frytown, 39.7169, -84.2739
+Fulda, 39.7244, -81.4158
+Fullertown, 41.4925, -81.2986
+Fulton, 40.4625, -82.8289
+Fulton County Health Center, 41.5417, -84.1353
+Fultonham, 39.8556, -82.1417
+Funk, 40.7531, -82.1164
+Fursville, 40.0031, -82.7164

@@ -1,0 +1,130 @@
+O'Bleness Memorial Hospital, 39.3269, -82.1139
+O'Connell Unit Good Samaritan Hospital, 39.1353, -84.5206
+O'Connor Landing, 40.5167, -83.7333
+O'Connor Point, 40.4967, -83.8522
+Oak, 39.7411, -80.9397
+Oak Grove, 39.4486, -81.4667
+Oak Harbor, 41.5000, -83.1500
+Oak Hill(Jackson), 38.9000, -82.5833
+Oak Hill(Knox), 40.4142, -82.2411
+Oak Knoll, 40.5611, -83.1458
+Oak Park, 40.2517, -80.9989
+Oak Ridge, 40.8397, -81.5047
+Oak Run, 39.8167, -83.3500
+Oakdale(Athens), 39.5217, -82.0942
+Oakdale(Hamilton), 39.2111, -84.6058
+Oakdale(Montgomery), 39.6833, -84.1500
+Oakdale(Stark), 40.8000, -81.5167
+Oakfield(Perry), 39.6592, -82.1161
+Oakfield(Trumbull), 41.4089, -80.8500
+Oakgrove, 40.1406, -81.2286
+Oakland(Clinton), 39.4828, -83.9128
+Oakland(Butler), 39.5067, -84.4003
+Oakland(Fairfield), 39.5983, -82.7567
+Oakland(Jackson), 39.0842, -82.7131
+Oakland Farm, 40.7544, -83.7839
+Oakland Park, 40.0500, -82.9667
+Oakley, 39.1536, -84.4250
+Oakley Square, 39.1511, -84.4336
+Oakshade, 41.6689, -84.1522
+Oakthorpe, 39.8056, -82.4361
+Oakview, 40.6939, -84.2103
+Oakwood(Cuyahoga), 41.3858, -81.4889
+Oakwood(Montgomery), 39.7253, -84.1742
+Oakwood(Paulding), 41.0956, -84.3806
+Oakwood Sanitarium, 41.4778, -81.7422
+Oberlin, 41.2939, -82.2175
+Oberlin Beach, 41.3828, -82.5078
+Obetz, 39.8789, -82.9508
+Oceola, 40.8447, -83.0939
+Oco, 40.1097, -80.9978
+Octa, 39.6039, -83.6131
+Odell, 40.1508, -81.4769
+Ogden, 39.4308, -83.9114
+Ogontz, 41.3439, -82.4594
+Ohio City, 40.7714, -84.6156
+Ohio Furnace, 38.6028, -82.7847
+Ohio Institute of Oxygen Therapy, 41.5953, -81.5511
+Ohio Junction, 40.1000, -80.7333
+Ohio State Hospital, 39.3197, -82.1097
+Ohio Valley Hospital, 40.3547, -80.6250
+Ohltown, 41.1283, -80.7853
+Okeana, 39.3478, -84.7675
+Oklahoma, 39.7864, -84.6339
+Okolona, 41.3553, -84.2178
+Old Fort, 41.2333, -83.1500
+Old Gore, 39.5775, -82.3050
+Old Plymouth Heights, 38.6500, -82.8667
+Old Straitsville, 39.5833, -82.2333
+Old Washington, 40.0386, -81.4447
+Old West End, 41.6667, -83.5500
+Oldtown, 39.7303, -83.9378
+Oldtown Flats, 38.9967, -81.8425
+Olena, 41.1544, -82.5411
+Olive, 39.7500, -81.5167
+Olive Branch, 39.0839, -84.2253
+Olive Furnace, 38.7617, -82.6300
+Olive Green(Delaware), 40.3192, -82.8303
+Olive Green(Noble), 39.7439, -81.6150
+Oliver, 38.9000, -83.5000
+Olivesburg, 40.8858, -82.4289
+Olivett, 40.0219, -81.1381
+Olmsted Falls, 41.3750, -81.9083
+Olszeski, 40.1944, -80.7889
+Omar, 41.1242, -82.8714
+Omega, 39.1517, -82.9103
+Oneida(Butler), 39.4783, -84.3903
+Oneida(Carroll), 40.6986, -81.1492
+Ontario, 40.7594, -82.5903
+Opperman, 39.8906, -81.6008
+Oran, 40.2911, -84.3217
+Orange(Cuyahoga), 41.4497, -81.4808
+Orange(Coshocton), 40.2881, -81.6831
+Orange(Delaware), 40.1742, -83.0081
+Orangeburg, 39.8386, -84.7469
+Orangeville, 41.3392, -80.5192
+Orbiston, 39.4856, -82.1686
+Orchard Beach, 41.4064, -82.4094
+Orchard Island, 40.4797, -83.8853
+Orchard Park Heights, 40.7000, -82.5333
+Oregon, 41.6436, -83.4869
+Oregonia, 39.4508, -84.0961
+Oreton, 39.1639, -82.4128
+Oreville, 39.5847, -82.2689
+Orient, 39.8028, -83.1519
+Orland, 39.3828, -82.4239
+Orpheus, 38.9631, -82.4583
+Orrville, 40.8436, -81.7642
+Orwell, 41.5350, -80.8683
+Osborn Corners, 41.2017, -81.6789
+Osceola, 39.3417, -84.0553
+Osgood, 40.3397, -84.4953
+Osnaburg, 40.7833, -81.2667
+Osteopathic Hospital, 41.1167, -80.6444
+Ostrander, 40.2661, -83.2128
+Otis Hospital, 40.5492, -84.5650
+Otsego(Wood), 41.4475, -83.7792
+Otsego(Muskingum), 40.1214, -81.7650
+Ottawa, 41.0192, -84.0472
+Ottawa Hills, 41.6642, -83.6433
+Ottawa Valley Hospital, 40.7222, -84.1425
+Otter, 40.2758, -83.4192
+Otterbein(Darke), 39.9458, -84.6717
+Otterbein(Warren), 39.4461, -84.2781
+Otto C Epp Memorial Hospital, 39.2056, -84.3806
+Ottokee, 41.6022, -84.1344
+Ottoville, 40.9322, -84.3389
+Otway, 38.8664, -83.1875
+Our Lady of Mercy Hospital(Hamilton,South), 39.0856, -84.3486
+Our Lady of Mercy Hospital(Hamilton,North), 39.1492, -84.3692
+Outville, 39.9950, -82.5958
+Overlook, 39.7667, -84.1000
+Overlook Hills, 40.3836, -80.6922
+Overpeck, 39.4508, -84.5144
+Overton, 40.8647, -82.0103
+Owens, 40.5203, -83.1581
+Owens Hill, 39.9167, -82.0167
+Owensville(Clermont), 39.1225, -84.1358
+Owensville(Scioto), 38.8511, -83.0403
+Oxford, 39.5069, -84.7453
+Ozark, 39.8267, -81.0819

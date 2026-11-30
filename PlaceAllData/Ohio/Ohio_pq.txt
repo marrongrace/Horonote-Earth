@@ -1,0 +1,281 @@
+Padanaram, 41.6536, -80.5369
+Paddison Hills, 39.0806, -84.3606
+Padua, 40.4167, -84.7667
+Page Manor, 39.7658, -84.1097
+Paget, 40.3208, -83.0125
+Pagetown, 40.3572, -82.8183
+Pageville, 39.1667, -82.1367
+Paine Crossing, 39.5536, -82.2583
+Painesville, 41.7244, -81.2458
+Painesville-on-the-Lake, 41.7667, -81.2311
+Paint Valley, 40.5858, -82.0058
+Painters Creek, 40.0356, -84.4694
+Paintersville, 39.5856, -83.8197
+Palermo, 40.4900, -81.1547
+Palestine, 40.0494, -84.7433
+Palmyra(Portage), 41.0989, -81.0517
+Palmyra(Knox), 40.5444, -82.5406
+Palos, 39.5319, -82.0733
+Pancoastburg, 39.6242, -83.2656
+Pandora, 40.9481, -83.9611
+Panhandle, 40.3586, -80.8689
+Panhandle Corners, 40.0767, -82.6889
+Pansy, 39.3431, -83.9525
+Paradise, 40.9736, -80.7078
+Paradise Hill, 40.9000, -82.3667
+Paris(Portage), 41.1664, -81.0514
+Paris(Stark), 40.7975, -81.1650
+Park Layne, 39.9333, -84.0333
+Park Place, 39.2392, -84.4717
+Park Ridge Acres, 39.9064, -83.8708
+Parkdale, 39.2833, -84.5167
+Parkertown, 41.3439, -82.7872
+Parkman, 41.3706, -81.0653
+Parks Corner, 41.6111, -81.3283
+Parks Mills, 40.0356, -82.9317
+Parkview, 41.4286, -81.8694
+Parkview Heights, 39.2000, -84.5333
+Parkview Hospital, 41.6611, -83.5511
+Parkwood Hospital, 41.5992, -81.5486
+Parlett, 40.3075, -80.8631
+Parma, 41.4047, -81.7231
+Parma Community General Hospital, 41.3814, -81.7317
+Parma Heights, 41.3900, -81.7597
+Parral, 40.5611, -81.4972
+Parrott, 39.6142, -83.5317
+Pasadena, 39.6833, -84.1500
+Pasco, 40.2833, -84.1008
+Pataskala, 39.9956, -82.6744
+Patmos, 40.9736, -80.9061
+Patriot, 38.7667, -82.3833
+Patten Mills, 39.4572, -81.7817
+Patterson, 40.7806, -83.5258
+Pattersonville, 40.7333, -81.0833
+Pattin Addition, 39.4500, -81.4667
+Pattonville, 39.0317, -82.4975
+Pattytown, 40.0219, -84.4136
+Paulding, 41.1381, -84.5806
+Pavonia, 40.7500, -82.5167
+Pawnee, 41.0675, -82.0769
+Paxton, 39.2333, -83.2333
+Payne, 41.0775, -84.7272
+Paynes Corner, 41.2369, -80.6175
+Pearl(Chili Station), 40.3686, -81.7267
+Pearlbrook, 41.4500, -81.7000
+Pease, 40.0833, -80.7667
+Pebble, 39.1333, -83.1333
+Peck, 39.1561, -83.0164
+Pecks Corners, 41.5839, -81.3492
+Pedro, 38.6303, -82.6675
+Pee Pee, 39.1333, -83.0167
+Peebles, 38.9489, -83.4058
+Pekin(Carroll), 40.7169, -81.1225
+Pekin(Jefferson), 40.4286, -80.6625
+Pekin(Warren), 39.5028, -84.1994
+Pemberton, 40.2947, -84.0325
+Pemberville, 41.4108, -83.4611
+Penfield, 41.1686, -82.1214
+Penfield Junction, 41.4253, -82.1600
+Peniel, 38.8039, -82.5339
+Peninsula, 41.2411, -81.5528
+Penn View, 41.6167, -80.6000
+Pennsville, 39.5753, -81.8556
+Peoli, 40.2272, -81.4386
+Peoples Hospital, 40.7586, -82.4914
+Peoria(Union), 40.3139, -83.4458
+Peoria(Butler), 39.4333, -84.8172
+Pepper Pike, 41.4783, -81.4639
+Perintown, 39.1333, -84.2333
+Perkins, 41.4000, -82.7000
+Perkins Corners, 41.1031, -80.7117
+Perry, 41.7603, -81.1411
+Perry Addition, 38.9103, -82.8719
+Perry Center, 41.2097, -83.4783
+Perry Heights, 40.7953, -81.4736
+Perrysburg, 41.5569, -83.6272
+Perrysburg Heights, 41.5667, -83.5833
+Perrysville(Carroll), 40.4647, -81.0947
+Perrysville(Ashland), 40.6575, -82.3117
+Perryton, 40.1444, -82.2011
+Peru, 41.1700, -82.6425
+Petersburg(Carroll), 40.5667, -81.0833
+Petersburg(Jackson), 38.9897, -82.7444
+Petersburg(Mahoning), 40.9125, -80.5306
+Petersburgh, 40.5139, -81.1125
+Petrea, 39.0733, -82.6008
+Petroleum, 41.2011, -80.5369
+Pettisville, 41.5306, -84.2297
+Pfeiffer Station, 39.5167, -81.3000
+Phalanx, 41.2608, -80.9789
+Pharisburg, 40.3453, -83.3036
+Pherson, 39.6558, -83.1197
+Phillipsburg, 39.9044, -84.4017
+Philo, 39.8611, -81.9069
+Philothea, 40.4506, -84.6536
+Phoneton, 39.8969, -84.1353
+Pickaway, 39.5333, -82.9167
+Pickerington, 39.8842, -82.7536
+Pickrelltown, 40.2997, -83.6603
+Piedmont, 40.1833, -81.2000
+Pierce, 39.0333, -84.2667
+Pierpont, 41.7492, -80.5686
+Pigeon Run, 40.7489, -81.5731
+Pigeye, 39.9219, -84.3119
+Pigtown, 40.5636, -81.0536
+Pike County Hospital, 39.1158, -83.0042
+Piketon, 39.0681, -83.0144
+Pikeville, 39.3500, -83.4000
+Pine Gap, 38.9567, -83.3142
+Pine Grove(Jackson), 39.1714, -82.7000
+Pine Grove(Lawrence), 38.6081, -82.7050
+Pine Valley, 40.2042, -80.7675
+Pinegrove, 39.1639, -81.8261
+Pinehurst, 39.4500, -81.4667
+Piney Fork, 40.2500, -80.8333
+Pinhook, 40.6822, -82.3783
+Pink, 38.7525, -83.2639
+Pinkerman, 38.8383, -82.7697
+Pioneer, 41.6800, -84.5531
+Pipesville, 40.3506, -82.3114
+Piqua, 40.1447, -84.2425
+Piqua Memorial Medical Center, 40.1544, -84.2481
+Pisgah, 39.3183, -84.3689
+Pitchin, 39.8428, -83.7625
+Pitsburg, 39.9833, -84.4833
+Pitt, 40.7667, -83.2500
+Pittsburgh Junction, 40.3500, -81.0000
+Pittsfield, 41.2369, -82.2192
+Placid Meadows, 39.1011, -84.6097
+Plain City, 40.1075, -83.2675
+Plainfield, 40.2094, -81.7197
+Plainview, 39.6789, -81.1056
+Plainville, 39.1419, -84.3600
+Plankton, 40.9500, -83.1833
+Planktown, 40.9575, -82.5858
+Plano, 39.4908, -83.2867
+Plantation Acres, 39.2000, -84.5333
+Plants, 38.9667, -81.9167
+Plantsville, 39.4522, -81.8758
+Plattsburg, 39.8961, -83.6117
+Plattsville, 40.2322, -84.0775
+Playhouse Square, 41.5000, -81.6833
+Pleasant, 39.8667, -83.1833
+Pleasant Bend, 41.1803, -84.1900
+Pleasant City, 39.9036, -81.5456
+Pleasant Corners, 39.8439, -83.1269
+Pleasant Grove(Ross), 39.2286, -83.1322
+Pleasant Grove(Muskingum), 39.9519, -81.9592
+Pleasant Heights, 40.6322, -80.5892
+Pleasant Hill(Miami), 40.0517, -84.3444
+Pleasant Hill(Athens), 39.3333, -82.0833
+Pleasant Hill(Fiarfield), 39.6714, -82.5081
+Pleasant Hill(Jefferson), 40.4200, -80.6586
+Pleasant Hills, 39.2358, -84.5250
+Pleasant Home, 40.9156, -82.1092
+Pleasant Plain, 39.2794, -84.1122
+Pleasant Ridge, 39.1833, -84.4247
+Pleasant Run, 39.2997, -84.5636
+Pleasant Run Farms, 39.2833, -84.5167
+Pleasant Valley(Coshocton), 40.2456, -81.8542
+Pleasant Valley(Cuyahoga), 41.3594, -81.6878
+Pleasant Valley(Pike), 39.0611, -83.0931
+Pleasant Valley(Ross), 39.3725, -83.0403
+Pleasant View(Stark), 40.8311, -81.3417
+Pleasant View(Fayette), 39.6650, -83.6333
+Pleasanton, 39.2406, -82.0933
+Pleasantville, 39.8097, -82.5222
+Plumwood, 40.0081, -83.4156
+Plymouth(Ashtabul), 41.8258, -80.7461
+Plymouth(Huron), 40.9956, -82.6672
+Plymouth Center, 41.8369, -80.7542
+Poast Town, 39.5472, -84.3833
+Poast Town Heights, 39.5836, -84.3833
+Poetown, 38.9167, -83.9833
+Point, 39.9333, -83.0500
+Point Isabel, 38.8944, -84.1317
+Point Place, 41.7189, -83.4794
+Point Pleasant, 38.8944, -84.2339
+Point Rock, 39.1414, -82.2967
+Pointview, 40.9444, -80.8975
+Poland, 41.0242, -80.6150
+Poland Center, 41.0239, -80.5675
+Polk, 40.9444, -82.2156
+Polkadotte, 38.5842, -82.3742
+Polo, 40.1822, -84.3558
+Polyclinic Hospital, 41.5011, -81.6442
+Pomeroy, 39.0275, -82.0339
+Pond Run, 38.6636, -83.1267
+Pontiac, 41.1889, -82.7250
+Poplar Grove, 39.0439, -83.3050
+Poplar Ridge, 40.0753, -84.5456
+Port Clinton, 41.5119, -82.9378
+Port Homer, 40.4667, -80.6000
+Port Jefferson, 40.3286, -84.0944
+Port Union, 39.3328, -84.4633
+Port Washington, 40.3333, -81.5167
+Port William, 39.5519, -83.7864
+Portage, 41.3267, -83.6508
+Portage Lakes, 41.0000, -81.5333
+Porter, 38.9167, -82.3000
+Porterfield, 39.3000, -81.5667
+Portersville, 39.6747, -82.0311
+Portland, 39.1000, -81.7667
+Portsmouth, 38.7317, -82.9978
+Portsmouth Mental Receiving Hospital, 38.7525, -82.9708
+Possum Woods, 39.9167, -83.8000
+Post Town, 39.7808, -84.3117
+Postboy, 40.2269, -81.5844
+Potsdam, 39.9633, -84.4175
+Pottersburg, 40.2661, -83.5008
+Pottery Addition, 40.4022, -80.6253
+Poulton, 39.6075, -81.1214
+Powell(Coshocton), 40.3058, -81.7019
+Powell(Delaware), 40.1578, -83.0753
+Powellsville, 38.6667, -82.7836
+Powers, 41.6833, -84.3333
+Powhatan Point, 39.8600, -80.8156
+Powhattan, 40.0422, -83.6900
+Pratts, 40.9225, -83.5044
+Pratts Fork, 39.1922, -82.0172
+Prattsville, 39.2386, -82.3914
+Pravo, 40.5192, -80.8328
+Pravo, 40.5192, -80.8328
+Prentiss, 41.1525, -84.0183
+Presbyterian Hospital, 39.1014, -84.5214
+Preston Addition, 38.8881, -82.9608
+Price Hill, 39.1100, -84.5758
+Pricetown(Highland), 39.1431, -83.8019
+Pricetown(Trumbull), 41.1000, -81.0000
+Pride, 39.2336, -82.8958
+Primrose, 41.6803, -84.4369
+Princeton, 39.3883, -84.4539
+Pritchard, 41.1342, -81.0083
+Proctor, 41.1667, -81.2667
+Proctorville, 38.4369, -82.3772
+Prospect, 40.4503, -83.1886
+Providence, 41.4183, -83.8731
+Providence Hospital(Hamilton), 39.2047, -84.5708
+Providence Hospital(Erie), 41.4369, -82.7122
+Provident, 40.0947, -80.9092
+Provincial Point, 39.1167, -84.3500
+Public Square, 41.4500, -81.7333
+Pulaski, 41.5106, -84.5078
+Pulaskiville, 40.5339, -82.7103
+Pulse, 39.0333, -83.9333
+Pultney, 40.0167, -80.8000
+Puntenneyville, 38.6667, -83.3833
+Puritan, 39.1586, -82.4892
+Puritas Park, 41.4333, -81.8000
+Purity, 40.2003, -82.3386
+Pusheta, 40.5167, -84.1667
+Put-in-Bay, 41.6542, -82.8208
+Putnam Place, 39.4500, -81.4667
+Pymatuning Park, 41.6167, -80.6000
+Pyrmont, 39.8119, -84.4608
+Pyro, 38.9242, -82.5325
+Quaker City, 39.9700, -81.2994
+Quaker Hill, 40.9167, -81.0500
+Qualey, 39.3547, -81.7586
+Queen Acres, 39.3947, -84.6397
+Queensboro, 40.5181, -81.2217
+Quincy, 40.2992, -83.9689

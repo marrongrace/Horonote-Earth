@@ -1,0 +1,433 @@
+Wabash, 40.5456, -84.7500
+Wacker Heights, 39.7431, -82.5783
+Waco, 40.7786, -81.3472
+Wade, 39.4406, -81.1728
+Wade Park Veterans Hospital, 41.5133, -81.6139
+Wadsworth, 41.0256, -81.7300
+Waggoner Place, 41.5667, -83.5833
+Wagram, 39.9567, -82.7306
+Wahlsburg, 38.9136, -83.9028
+Wainwright(Hocking), 39.1222, -82.4897
+Wainwright(Tuscarawas), 40.4186, -81.4292
+Waite Hill, 41.6186, -81.3842
+Wakefield(Darke), 40.1417, -84.6142
+Wakefield(Pike), 38.9703, -83.0200
+Wakeman, 41.2544, -82.3997
+Walbridge, 41.5878, -83.4933
+Waldo, 40.4589, -83.0772
+Wales Corners, 41.3156, -82.9028
+Walhonding(Coshocton), 40.3594, -82.1469
+Walhonding(Guernsey), 39.9044, -81.4975
+Wallace Heights, 40.4581, -80.6300
+Wallace Mills, 38.8583, -82.7972
+Walnut, 39.7094, -82.8519
+Walnut Creek, 40.5414, -81.7219
+Walnut Grove(Logan), 40.4272, -83.6233
+Walnut Grove(Hardin), 40.7181, -83.6239
+Walnut Hill, 40.7814, -81.5008
+Walnut Hills(Stark), 40.8000, -81.5167
+Walnut Hills(Hamilton), 39.1269, -84.4842
+Walnut Hills(Jackson), 39.0667, -82.6500
+Walnut Hills-Evanston Medical Center, 39.1331, -84.4761
+Walnutrun, 39.8833, -83.4500
+Walser, 39.9131, -82.3547
+Walton, 40.6392, -83.7656
+Walton Hills, 41.3656, -81.5614
+Wamsley, 38.8292, -83.2769
+Wapakoneta, 40.5678, -84.1936
+Ward, 39.5167, -82.2333
+Ward Town, 38.7500, -83.8333
+Wardwood Acres, 39.2419, -84.5914
+Warner, 39.5628, -81.4183
+Warnock, 40.0225, -80.9375
+Warren, 41.2375, -80.8186
+Warren General Hospital, 41.2308, -80.7775
+Warrensburg, 40.3058, -83.1686
+Warrensville, 41.4333, -81.5000
+Warrensville Heights, 41.4350, -81.5364
+Warrensville Sanitarium, 41.4417, -81.5017
+Warrenton, 40.1919, -80.6803
+Warrentown, 40.0689, -81.4886
+Warsaw, 40.3353, -82.0069
+Warsaw Junction, 40.3289, -82.0122
+Warwick(Tuscarawas), 40.4000, -81.4167
+Warwick(Summit), 40.9333, -81.6333
+Washington Court House, 39.5364, -83.4392
+Washington Hall, 40.5733, -81.0447
+Washington Mills, 39.6475, -84.0469
+Washingtonville, 40.9003, -80.7642
+Watch Farm Acres, 39.0644, -84.3794
+Watch Hill, 39.0636, -84.3717
+Waterford(Knox), 40.5433, -82.6189
+Waterford(Washington), 39.5422, -81.6400
+Waterloo(Athens), 39.3333, -82.2333
+Waterloo(Franklin), 39.8397, -82.7850
+Waterloo(Lawrence), 38.7014, -82.4739
+Waterloo(Carrol), 40.5153, -81.0708
+Watertown, 39.4658, -81.6333
+Waterville, 41.5008, -83.7183
+Watheys, 40.6514, -81.0225
+Watkins, 40.2125, -83.2469
+Watson, 41.1894, -83.1053
+Wattsville, 40.5733, -80.9331
+Wauseon, 41.5492, -84.1417
+Waverly, 39.1267, -82.9856
+Waverly Gables, 39.1158, -83.0067
+Way, 39.6411, -81.1836
+Wayland, 41.1606, -81.0714
+Wayne(Ashtabula), 41.5344, -80.6667
+Wayne(Wayne), 41.3014, -83.4736
+Wayne General Hospital, 40.8375, -81.7842
+Wayne Hospital, 40.0883, -84.6347
+Wayne Lakes Park, 40.0231, -84.6619
+Waynesburg(Crawford), 40.9603, -82.7925
+Waynesburg(Stark), 40.6678, -81.2575
+Waynesfield, 40.6006, -83.9753
+Waynesville, 39.5297, -84.0867
+Weathersfield, 41.1667, -80.7500
+Weaver Station, 40.1000, -84.6333
+Weavers, 40.0264, -84.6783
+Weavers Corners, 41.2017, -82.8247
+Webb, 39.9547, -80.7786
+Webb Summit, 39.5864, -82.3619
+Webertown, 39.2356, -83.8375
+Webster(Wood), 41.4500, -83.5333
+Webster(Darke), 40.1867, -84.4781
+Weems(Smithfield Station), 40.2861, -80.7544
+Wegee, 39.9622, -80.7697
+Weilersville, 40.8397, -81.8617
+Welcome, 40.5461, -82.0219
+Weller, 40.9333, -82.4500
+Wellington, 41.1689, -82.2181
+Wellington Community Hospital, 41.1647, -82.2083
+Wellington Park, 39.2333, -84.5333
+Wellman, 39.4825, -84.0325
+Wells, 40.2667, -80.6833
+Wellston, 39.1233, -82.5331
+Wellsville, 40.6028, -80.6492
+Welsh, 39.1506, -82.1731
+Welshfield, 41.3869, -81.1425
+Welshtown, 39.0275, -81.9958
+Wendelin, 40.3992, -84.6900
+Wengerlawn, 39.8167, -84.4167
+Wernert, 41.7000, -83.6000
+Wesley(Washington), 39.4167, -81.8000
+Wesley(Muskingum), 39.9247, -82.1758
+West, 40.7667, -81.0333
+West Akron, 41.0744, -81.5478
+West Alexandria, 39.7444, -84.5322
+West Andover, 41.6067, -80.6122
+West Austintown, 41.0997, -80.7933
+West Bass Lake, 41.6056, -81.1781
+West Bedford, 40.2592, -82.0767
+West Bellaire, 40.0167, -80.7500
+West Belpre, 39.3000, -81.5667
+West Berlin, 40.2556, -83.0128
+West Brookfield, 40.7958, -81.5711
+West Canaan, 40.9450, -81.9939
+West Carlisle(Coshocton), 40.2289, -82.1183
+West Carlisle(Lorain), 41.3667, -82.1000
+West Carrollton, 39.6717, -84.2528
+West Charleston, 39.9231, -84.1336
+West Chesapeake, 38.4500, -82.4667
+West Chester(Butler), 39.3303, -84.4083
+West Chester(Tuscarawas), 40.2336, -81.3444
+West Clarksfield, 41.1906, -82.4275
+West Covington, 40.1128, -84.3597
+West Delta, 41.5731, -84.0219
+West Elkton, 39.5878, -84.5544
+West End, 41.8667, -80.8167
+West Enon Estates, 39.8667, -83.9333
+West Fairport, 41.7500, -81.2833
+West Farmington, 41.3906, -80.9736
+West Florence, 39.7439, -84.7606
+West Independence, 41.0767, -83.4411
+West Jackson, 40.4842, -83.3786
+West Jefferson(Madison), 39.9447, -83.2689
+West Jefferson(Williams), 41.5719, -84.5567
+West Junction, 39.2181, -82.7683
+West Lafayette, 40.2753, -81.7511
+West Lakeville, 41.9333, -80.6000
+West Lancaster, 39.6228, -83.6097
+West Lebanon, 40.7244, -81.6678
+West Leipsic, 41.1072, -84.0025
+West Liberty(Logan), 40.2522, -83.7558
+West Liberty(Morrow), 40.3778, -82.8908
+West Liberty(Crawford), 40.8622, -82.7761
+West Lodi, 41.1642, -82.9383
+West Logan, 39.5389, -82.4286
+West London, 39.8833, -83.4500
+West Manchester, 39.9025, -84.6264
+West Mansfield, 40.4019, -83.5453
+West Marietta, 39.4500, -81.4667
+West Marysville, 40.4000, -82.4833
+West Mecca, 41.3903, -80.7767
+West Middletown, 39.5236, -84.4181
+West Millgrove, 41.2439, -83.4914
+West Milton, 39.9625, -84.3281
+West Newton, 40.6539, -83.8928
+West Oberlin, 41.3000, -82.2167
+West Park(Cuyahoga), 41.4667, -81.7833
+West Park(Hancock), 41.0183, -83.6747
+West Park(Stark), 40.7831, -81.5300
+West Park(Jefferson), 40.3667, -80.6500
+West Point(Columbiana), 40.7083, -80.7025
+West Point(Morrow), 40.6392, -82.7850
+West Portsmouth, 38.7583, -83.0292
+West Powhatan, 39.8667, -80.8167
+West Richfield, 41.2394, -81.6553
+West Rushville, 39.7639, -82.4475
+West Salem, 40.9714, -82.1100
+West Shore Osteopathic Hospital, 41.4825, -81.8767
+West Side, 41.1022, -80.6894
+West Sonora, 39.8889, -84.5411
+West Steels Corners, 41.1808, -81.5367
+West Toledo, 41.7000, -83.5667
+West Town, 40.5833, -83.1167
+West Union, 38.7944, -83.5453
+West Unity, 41.5861, -84.4350
+West View, 41.3603, -81.9028
+West Warren, 41.2333, -80.8500
+West Wheeling, 40.0608, -80.7425
+West Williamsfield, 41.5333, -80.6083
+West Woodville, 39.3000, -83.9833
+Westarado, 40.7739, -81.5456
+Westboro, 39.2814, -83.9106
+Western Hills, 39.1167, -84.6167
+Western Reserve Estates, 41.2642, -81.4108
+Western Reserve Psychiatric Center, 41.3486, -81.5753
+Western Star, 41.0256, -81.6881
+Westerville, 40.1261, -82.9292
+Westfall, 39.5581, -82.9992
+Westfield(Columbiana), 40.6333, -80.5833
+Westfield(Morrow), 40.4322, -82.9819
+Westfield Center, 41.0264, -81.9333
+Westhill Heights, 41.0289, -80.8350
+Westhope, 41.2983, -83.9411
+Westlake, 41.4553, -81.9181
+Westland, 39.5503, -81.8994
+Westminster, 40.6933, -83.9803
+Weston, 41.3447, -83.7972
+Westville(Mahoning), 40.9014, -80.9942
+Westville(Champaign), 40.1094, -83.8381
+Westville Lake, 40.9167, -81.0167
+Westwood(Jefferson), 40.3667, -80.6500
+Westwood(Wayne), 40.7814, -81.9600
+Westwood(Hamilton), 39.1486, -84.5994
+Westwood Estates, 40.3667, -80.6500
+Wetsel, 40.9467, -84.4361
+Weyers, 41.3736, -82.7675
+Weymouth, 41.1856, -81.7944
+Wharton, 40.8614, -83.4617
+Wheat Ridge, 38.8842, -83.5033
+Wheatville, 39.6881, -84.5761
+Wheelers Mill, 38.8275, -82.8500
+Wheelersburg, 38.7303, -82.8556
+Wheeling Creek, 40.0678, -80.7797
+Wherrys Crossroads, 40.6169, -81.1033
+Whetstone, 40.7667, -82.9000
+Whigville, 39.8275, -81.3739
+Whipple, 39.5222, -81.4147
+Whipple Heights, 40.8161, -81.4339
+Whisler, 39.4867, -82.8200
+Whistler, 39.4833, -82.9167
+White Cottage, 39.8717, -82.0978
+White Eyes, 40.3333, -81.7333
+White Fox, 41.1842, -82.3536
+White Oak(Fayette), 39.6889, -83.3444
+White Oak(Hamilton), 39.2131, -84.5994
+White Oak(Brown), 39.0158, -83.8769
+White Oak Meadows, 39.2272, -84.5997
+White Oak Valley, 38.9200, -83.9269
+White Oaks, 40.3667, -80.6500
+White Pond, 41.1000, -81.6333
+White Sulphur, 40.2767, -83.1575
+Whitehall, 39.9667, -82.8856
+Whitehouse, 41.5189, -83.8039
+Whites, 39.7047, -82.5911
+Whites Corner, 39.6375, -84.1100
+Whites Landing, 41.4297, -82.9011
+Whitetree, 39.2133, -84.4239
+Whiteville, 41.7117, -83.9764
+Whitewater, 39.2000, -84.7667
+Whitfield, 39.6733, -84.2761
+Whitney, 40.0131, -80.9289
+Wick, 41.5342, -80.6475
+Wickliffe(Lake), 41.6053, -81.4536
+Wickliffe(Mahoning), 41.1025, -80.7289
+Widowville, 40.7494, -82.3167
+Wiggonsville, 38.9294, -84.0944
+Wightmans Grove, 41.4225, -83.0519
+Wilberforce, 39.7161, -83.8778
+Wilbren, 39.7253, -82.1781
+Wildare, 41.3486, -80.8114
+Wildbrook Acres, 39.2428, -84.5203
+Wildwood, 39.5000, -84.3833
+Wilgus, 38.6217, -82.4575
+Wilhelm Corner, 41.2656, -80.7747
+Wilkesville, 39.0744, -82.3261
+Wilkins, 41.5972, -83.8456
+Wilkins Corners, 40.1167, -82.4333
+Wilkins Run, 40.1297, -82.3442
+Willard, 41.0531, -82.7264
+Willetsville, 39.2525, -83.7028
+Williams Center, 41.4289, -84.6103
+Williams Corner, 39.1725, -84.1608
+Williamsburg, 39.0542, -84.0531
+Williamsdale, 39.4411, -84.5300
+Williamsfield, 41.5333, -80.5708
+Williamsport(Morrow), 40.5794, -82.7300
+Williamsport(Pickaway), 39.5858, -83.1206
+Williamsport(Columbiana), 40.7239, -80.6361
+Williamstown, 40.8339, -83.6508
+Williston, 41.6036, -83.3400
+Willobee, 41.6333, -81.4167
+Willoughby, 41.6397, -81.4067
+Willoughby Hills, 41.5983, -81.4186
+Willow, 41.4667, -81.6500
+Willow Brook Heights, 40.8667, -81.3333
+Willow Crest, 40.9733, -80.6508
+Willow Grove(Columbiana), 40.8858, -80.9006
+Willow Grove(Belmont), 40.0167, -80.7500
+Willow Lakes, 39.9167, -82.0167
+Willow Wood, 38.5611, -82.4681
+Willowdell, 40.3064, -84.4539
+Willowick, 41.6331, -81.4689
+Willowville, 39.0956, -84.2483
+Wills, 40.0167, -81.3833
+Wills Creek, 40.1800, -81.8508
+Willshire, 40.7486, -84.7911
+Willshire Heights, 39.5833, -84.3000
+Wilmer, 41.3964, -82.6958
+Wilmington, 39.4453, -83.8286
+Wilmot, 40.6558, -81.6322
+Wilson, 39.8567, -81.0669
+Wilson Hospital, 40.2872, -84.1686
+Wilson Memorial Hospital, 40.2872, -84.1686
+Wiltondale, 39.1667, -83.3500
+Winameg, 41.6269, -84.0650
+Winchester(Adams), 38.9417, -83.6508
+Winchester(Jackson), 38.9869, -82.5392
+Windchester Hills, 41.2833, -84.3333
+Windfall, 41.1364, -81.7858
+Windham, 41.2350, -81.0494
+Windsor(Ashtabula), 41.5350, -80.9344
+Windsor(Richland), 40.8083, -82.4356
+Windsor(Warren), 39.2847, -84.0500
+Windsor Hospital, 41.4353, -81.3903
+Windsor Mills, 41.5350, -80.9625
+Winesburg, 40.6164, -81.6953
+Winfield, 40.5486, -81.5586
+Wingett Run, 39.5367, -81.2433
+Wingston, 41.2697, -83.7278
+Winkle, 39.1167, -83.7167
+Winklepleck Grove, 40.5233, -81.6136
+Winklers Mill, 39.6836, -80.9333
+Winona, 40.8281, -80.8964
+Winterdale, 40.3667, -80.6500
+Winterset, 40.1039, -81.4167
+Wintersville, 40.3753, -80.7039
+Winton Place, 39.1742, -84.5158
+Winton Terrace, 39.1822, -84.5119
+Wintondale, 39.2144, -84.5147
+Wisterman, 41.1236, -84.2378
+Withamsville, 39.0622, -84.2883
+Wittens, 39.5900, -80.9800
+Wolf, 40.3217, -81.5717
+Wolf Creek, 39.4794, -81.7322
+Wolf Run, 40.4672, -80.8894
+Wolfcale, 40.8881, -84.7608
+Wolfhurst, 40.0692, -80.7839
+Wolfpen, 39.0753, -82.0778
+Womens General Hospital, 41.5050, -81.6183
+Womens Hospital, 41.5050, -81.6183
+Wonderland, 40.0167, -82.8833
+Wood County Hospital, 41.3753, -83.6658
+Woodbourne, 39.6500, -84.2000
+Woodington, 40.1783, -84.6778
+Woodland, 40.4789, -83.2575
+Woodland Park, 39.1972, -84.0686
+Woodlawn, 39.2519, -84.4703
+Woodlyn, 39.5700, -83.1142
+Woodmere, 41.4622, -81.4808
+Woodruff Hospital(Cuyahoga), 41.5039, -81.6253
+Woodruff Hospital(Lucas), 41.6594, -83.5525
+Woodruff Memorial Institute, 41.5039, -81.6253
+Woods, 39.5167, -84.7333
+Woodsdale, 39.4344, -84.4758
+Woodsfield, 39.7625, -81.1156
+Woodside, 41.3522, -83.4664
+Woodside Receiving Hospital, 41.0736, -80.6389
+Woodstock, 40.1739, -83.5275
+Woodview Park, 40.2622, -83.3572
+Woodville(Clermont), 39.2550, -84.0111
+Woodville(Sandusky), 41.4514, -83.3658
+Woodville Gardens, 41.5919, -83.4506
+Woodworth, 40.9881, -80.6636
+Wooster, 40.8050, -81.9353
+Wooster Community Hosital, 40.8206, -81.9331
+Wooster Heights, 40.7678, -82.4653
+Worstville, 41.0817, -84.6706
+Worthington, 40.0931, -83.0181
+Wortley, 39.9589, -81.9786
+Wren, 40.8008, -84.7753
+Wright-Patterson A F B, 39.7833, -84.0500
+Wright-Patterson Medical Center, 39.8053, -84.0375
+Wrightstown, 39.4761, -81.9736
+Wrightsville, 38.7028, -83.5122
+Wrightview, 39.8000, -84.0167
+Wrightview Heights, 39.8000, -84.0167
+Wrightville, 39.8608, -83.2478
+Wyandot, 40.7314, -83.1197
+Wyandot Memorial Hospital, 40.8406, -83.2800
+Wyoming, 39.2311, -84.4658
+Wyoming Meadows, 39.2403, -84.4950
+Xavier, 39.1500, -84.4833
+Xenia, 39.6847, -83.9297
+Yale(Portage), 41.0625, -81.0986
+Yale(Ottawa), 41.6000, -83.3333
+Yankee Hills, 41.2342, -80.5494
+Yankee Lake, 41.2667, -80.5678
+Yankeeburg, 39.3803, -81.3433
+Yankeetown(Brown), 38.9394, -84.0203
+Yankeetown(Darke), 39.9297, -84.7222
+Yankeetown(Fayette), 39.6614, -83.2683
+Yarico, 38.6617, -82.4083
+Yates Corners, 41.4631, -81.2889
+Yatesville, 39.6778, -83.4494
+Yellow Creek, 40.5744, -80.6678
+Yellow Springs, 39.8064, -83.8869
+Yellowbud, 39.5042, -83.0097
+Yellowtown, 39.7014, -82.0683
+Yelverton, 40.5486, -83.7103
+Yoder, 40.6872, -84.0711
+Yondota, 41.6383, -83.3122
+York, 40.2581, -80.8647
+York Center, 40.4078, -83.4533
+Yorkshire, 40.3253, -84.4956
+Yorktown, 40.4467, -81.5156
+Yorkville, 40.1544, -80.7106
+Yost, 39.9086, -82.3328
+Youba, 39.2333, -81.7500
+Young Hickory, 39.7794, -81.7494
+Youngs, 38.8986, -83.2061
+Youngs Corners, 41.1361, -81.7353
+Youngstown, 41.0997, -80.6497
+Youngsville, 38.9228, -83.5675
+Zahns Corners, 39.0606, -82.9625
+Zaleski, 39.2822, -82.3950
+Zane, 40.2833, -83.6000
+Zanesfield, 40.3383, -83.6772
+Zanesville, 39.9403, -82.0133
+Zanesville City Hospital, 39.9747, -82.0164
+Zanesville Terrace, 39.8994, -82.0339
+Zann's Corners, 39.1500, -83.0000
+Zeno, 39.7983, -81.7336
+Zenz City, 40.4167, -84.7667
+Zimmer, 39.9067, -82.8983
+Zimmerman, 39.7278, -84.0575
+Ziontown, 39.8536, -82.3622
+Zoar(Tuscarawas), 40.6142, -81.4225
+Zoar(Warren), 39.3508, -84.1917
+Zoarville, 40.5844, -81.3894
+Zone, 41.6228, -84.3281
