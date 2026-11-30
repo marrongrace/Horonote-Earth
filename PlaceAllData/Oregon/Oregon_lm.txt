@@ -1,0 +1,280 @@
+La Grande, 45.3247, -118.0867
+La Pine, 43.6706, -121.5025
+Labish Village, 45.0194, -122.9711
+Lacomb, 44.5853, -122.7422
+Ladd, 45.4167, -122.6689
+Ladd Hill, 45.2744, -122.8550
+Ladds Circle, 45.5086, -122.6481
+Lafayette, 45.2444, -123.1136
+Lake Grove, 45.4167, -122.7000
+Lake of the Woods, 42.3789, -122.2111
+Lake Oswego, 45.4208, -122.6694
+Lake Shore, 42.2167, -121.8833
+Lakebrook, 45.0283, -123.0492
+Lakecreek, 42.4225, -122.6250
+Lakeside, 43.5758, -124.1739
+Lakeview, 42.1889, -120.3447
+Lakewood, 45.4167, -122.7000
+Lakin Place, 44.4350, -120.5850
+Lamm Crossing, 42.8933, -121.6917
+Lancaster(Malheur), 44.1147, -117.3633
+Lancaster(Lane), 44.2531, -123.1944
+Langdon, 42.7761, -123.5714
+Langell, 42.2333, -121.1167
+Langell Valley, 42.0097, -121.2278
+Langlois, 42.9236, -124.4497
+Langrell, 44.9058, -117.1450
+Larson Place, 42.8108, -122.6239
+Larwood, 44.7000, -122.8500
+Latham, 43.7756, -123.0611
+Latourell, 45.5408, -122.2200
+Latourell Falls, 45.6333, -121.9500
+Laurel, 45.4186, -122.9906
+Laurel Grove, 43.0258, -124.4136
+Laurelhurst, 45.5264, -122.6217
+Laurelwood, 45.4231, -123.0797
+Laurelwood Academy, 45.4333, -123.1333
+Lava, 43.9219, -121.4142
+Lawen, 43.4431, -118.8000
+Leaburg, 44.1075, -122.6758
+Lebanon, 44.5367, -122.9058
+Lee, 43.1333, -124.1833
+Lee Thomas Crossing, 42.6047, -120.8492
+Lee's Camp, 45.4500, -122.5000
+Lehman Hot Springs, 45.1531, -118.6608
+Leland, 42.6386, -123.4397
+Lena, 45.4000, -119.2808
+Leneve, 43.2064, -124.2725
+Lents, 45.4800, -122.5661
+Lents Junction, 45.4767, -122.5536
+Lenz(Hood River), 45.6297, -121.5231
+Lenz(Klamath), 42.9381, -121.8186
+Leona, 43.6953, -123.2881
+Lewis, 45.6908, -117.0936
+Lewis And Clark, 46.1167, -123.8500
+Lewisburg, 44.6292, -123.2403
+Lewisville, 44.7883, -123.3442
+Lexington, 45.4453, -119.6833
+Libby, 43.3378, -124.2328
+Liberal, 45.1931, -122.5844
+Liberty(Linn), 44.4000, -122.6000
+Liberty(Marion), 44.8883, -123.0592
+Lilleas, 46.1050, -123.6969
+Lime, 44.4067, -117.3103
+Lincoln(Jackson), 42.1089, -122.4019
+Lincoln(Polk), 45.0200, -123.0828
+Lincoln Beach, 44.8506, -124.0456
+Lincoln City, 44.9583, -124.0167
+Lindbergh, 46.0750, -122.9050
+Link, 44.7589, -123.3892
+Linnemann, 45.4886, -122.4689
+Linnton, 45.5989, -122.7858
+Linslaw, 44.0006, -123.6828
+Little Albany, 44.4167, -123.9000
+Little Alps, 44.9658, -118.1819
+Little Valley, 43.8964, -117.5106
+Lockhart Crossing, 44.1694, -118.2281
+Lockit, 45.4986, -120.8361
+Locoda, 46.1625, -123.1461
+Locust Grove, 45.5989, -120.7878
+Logan, 45.3436, -122.4217
+Logsden, 44.7433, -123.7931
+London, 43.8000, -123.0667
+London Springs, 43.6347, -123.0900
+Lone Elder, 45.2306, -122.6797
+Lone Pine, 42.5556, -121.6186
+Lone Rock Place, 42.3100, -121.5814
+Lone Star, 44.5775, -122.3219
+Lone Tree, 45.2861, -118.0219
+Lonerock, 45.0892, -119.8819
+Long Creek, 44.7142, -119.1031
+Long Pass, 44.5056, -122.8717
+Long Tom, 44.0497, -123.3883
+Long Tom Station, 44.1889, -123.4528
+Looking Glass, 45.7097, -117.8383
+Lookingglass, 43.1786, -123.4850
+Lorane, 43.8378, -123.2378
+Lorella, 42.1372, -121.2714
+Lost River, 42.0458, -121.6294
+Lostine, 45.4875, -117.4314
+Louis Juvenile Hospital, 45.5286, -122.4942
+Love Station, 42.3444, -123.5669
+Lowell, 43.9186, -122.7825
+Lower Bridge, 44.3500, -121.1833
+Luce Place, 43.8900, -123.6553
+Lukarilla, 45.8275, -123.6006
+Lunnville, 45.3506, -123.1736
+Luse, 43.9961, -117.0736
+Luther, 45.4608, -122.5850
+Lyons, 44.7747, -122.6139
+Mabel, 44.2147, -122.8258
+Mack Landing, 44.8594, -123.9461
+Macksburg, 45.2139, -122.6600
+Macleay, 44.9081, -122.8861
+Madras, 44.6336, -121.1283
+Madras Station, 44.6500, -121.1328
+Mahan, 45.5317, -122.9919
+Malheur City, 44.4131, -117.7239
+Malheur Junction, 43.9958, -116.9703
+Malin, 42.0128, -121.4075
+Malone, 42.0197, -121.5583
+Manhattan Beach, 45.6306, -123.9403
+Manning, 45.6650, -123.1625
+Manzanita, 45.7186, -123.9339
+Maple Grove, 44.7783, -123.3442
+Mapleton, 44.0314, -123.8569
+Maplewood, 45.4700, -122.7289
+Marcola, 44.1725, -122.8594
+Marial, 42.7125, -123.8878
+Marion, 44.7492, -122.9411
+Marion Forks, 44.6156, -121.9469
+Market, 43.3333, -124.2333
+Marlene Village, 45.5169, -122.8178
+Marmot, 45.3967, -122.1144
+Marquam, 45.0733, -122.6858
+Marquam Hill, 45.4992, -122.6883
+Marshall Place, 42.9886, -122.9519
+Marshland, 46.1114, -123.2844
+Martin Manor, 45.5000, -122.7833
+Marval, 44.6231, -123.5617
+Marylhurst, 45.4000, -122.6500
+Mason Additions, 44.3000, -120.8500
+Massinger Corner, 45.2519, -122.4967
+Maupin, 45.1753, -121.0803
+Maxville, 45.7461, -117.5558
+May Park, 45.3333, -118.0667
+Mayger, 46.1636, -123.1069
+Mayville, 45.0825, -120.1911
+Maywood, 44.0544, -123.2981
+Maywood Park, 45.5500, -122.5667
+Mazama, 43.0072, -121.8106
+McBee, 45.6494, -118.8750
+McCormac, 43.3403, -124.1967
+McCormmach, 45.7481, -118.7444
+McCoy, 45.0422, -123.2153
+McCredie Springs, 43.7100, -122.2878
+McDermitt, 41.9978, -117.7172
+McDonald, 45.5889, -120.4089
+McEwen, 44.7008, -118.1036
+McKay, 45.4997, -118.6147
+McKee, 45.1500, -122.8500
+McKee Bridge, 42.3167, -122.9667
+McKenzie, 44.1333, -122.4500
+McKenzie Bridge, 44.1753, -122.1628
+McKinley, 43.1889, -124.0250
+McLean Place, 42.4114, -118.6228
+McLeod, 42.6625, -122.6867
+McMinnville, 45.2103, -123.1975
+McNary, 45.9194, -119.2881
+McNulty, 45.8406, -122.8406
+Meacham, 45.5067, -118.4203
+Meacham Corner, 45.6942, -123.0644
+Meadow View, 44.2167, -123.2000
+Meadowbrook, 45.4833, -122.7333
+Mecca, 44.7714, -121.2072
+Meda, 45.1467, -123.9147
+Medford, 42.3267, -122.8744
+Medical Springs, 45.0172, -117.6275
+Mehama, 44.7903, -122.6181
+Melco Landing, 44.8558, -123.9661
+Melrose, 43.2478, -123.4578
+Melrose Acres, 44.3000, -120.8500
+Melville, 46.0603, -123.8422
+Menefee, 45.4275, -122.6439
+Meridian Park Hospital, 45.3792, -122.7403
+Merle, 45.5433, -122.8989
+Merlin, 42.5175, -123.4186
+Merlin Sanitarium, 42.5036, -123.4208
+Merrill, 42.0253, -121.5994
+Messner, 45.8494, -119.6789
+Metolius, 44.5867, -121.1772
+Metzger, 45.4467, -122.7578
+Middle Grove, 44.9700, -122.9642
+Middle Siuslaw, 44.1500, -123.7667
+Middleton, 45.3439, -122.8633
+Midland, 42.1308, -121.8192
+Midway(Washington), 45.4114, -122.9592
+Midway(Yamhill), 45.0861, -123.6606
+Midway(Umatilla), 45.7758, -118.6517
+Midway(Jackson), 42.3897, -122.8872
+Mikkalo, 45.4711, -120.2336
+Miles Crossing, 46.1525, -123.8383
+Military Crossing, 42.9506, -121.6692
+Mill City, 44.7542, -122.4769
+Miller(Linn), 44.3603, -123.1647
+Miller(Multnomah), 45.6192, -122.8089
+Miller(Sherman), 45.6397, -120.8914
+Miller Place, 42.8253, -119.2044
+Millersburg, 44.6811, -123.0603
+Millican, 43.8792, -120.9189
+Millington, 43.3325, -124.1964
+Millwood, 43.3853, -123.5450
+Milo, 42.9308, -123.0486
+Milton-Freewater, 45.9328, -118.3867
+Milwaukie, 45.4464, -122.6381
+Milwaukie Heights, 45.4303, -122.6333
+Minam, 45.6219, -117.7222
+Mineral, 44.5356, -117.1522
+Minerva, 44.0708, -123.9592
+Minnow, 43.8997, -122.7397
+Minski Place, 44.9800, -123.8575
+Minthorn, 45.6706, -118.6028
+Minto, 44.9222, -123.0547
+Mission, 45.6706, -118.6825
+Mist, 45.9964, -123.2553
+Mistletoe, 42.1358, -122.6300
+Mitchell(Linn), 44.3056, -122.6889
+Mitchell(Polk), 44.7814, -123.2847
+Mitchell(Wheeler), 44.5667, -120.1522
+Mitchell Corner, 44.9397, -122.9894
+Modeville, 44.7911, -123.1319
+Modoc Point, 42.4450, -121.8672
+Mohawk, 44.0500, -123.0000
+Mohawk Junction, 44.0411, -122.9856
+Mohawk Post, 44.1442, -122.9144
+Mohler, 45.7075, -123.8617
+Molalla, 45.1475, -122.5758
+Monett, 43.7714, -123.0775
+Monitor, 45.1017, -122.7469
+Monkland, 45.4858, -120.6256
+Monmouth, 44.8486, -123.2328
+Monroe, 44.3142, -123.2956
+Montavilla, 45.5192, -122.5778
+Montgomery Ranch, 44.0667, -121.3000
+Monument, 44.8194, -119.4200
+Moody(Lincoln), 44.5986, -123.9467
+Moody(Wasco), 45.6264, -120.9111
+Moores Crossing, 44.4369, -119.3128
+Morgan, 45.5528, -119.9194
+Morgan Landing, 44.8333, -123.9689
+Morgan Landing, 45.6772, -122.7767
+Morningside Hospital, 45.5161, -122.5581
+Moro, 45.4842, -120.7300
+Mosier, 45.6836, -121.3961
+Motanic, 45.3842, -118.3361
+Mount Angel, 45.0681, -122.7989
+Mount Hood(Clackamas), 45.3667, -122.0833
+Mount Hood(Hood River), 45.5381, -121.5672
+Mount Tabor Hospital, 45.5053, -122.5875
+Mount Vernon, 44.4178, -119.1125
+Mount View, 42.1122, -122.3831
+Mountain Air Park, 45.3592, -121.9894
+Mountain View Hospital, 44.6381, -121.1186
+Mountaindale, 45.6250, -123.0378
+Mowich, 43.3717, -121.8278
+Mowrey Landing, 44.8142, -123.9706
+Moyina, 42.2333, -121.5486
+Mulino, 45.2217, -122.5808
+Mulloy, 45.3339, -122.7892
+Multnomah, 45.4697, -122.7061
+Multnomah Falls, 45.5772, -122.1156
+Mundorf, 45.2667, -122.6833
+Munkers, 44.7000, -122.8500
+Munley, 45.8111, -119.4733
+Munra, 45.6711, -118.7297
+Munson, 44.4325, -123.1636
+Murphy, 42.3478, -123.3322
+Murphys Camp, 43.6833, -123.8000
+Myrick, 45.8044, -118.7133
+Myrtle Creek, 43.0203, -123.2919
+Myrtle Point, 43.0650, -124.1378

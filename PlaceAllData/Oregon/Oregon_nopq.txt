@@ -1,0 +1,253 @@
+Naef, 45.4028, -122.6283
+Namorf, 43.7786, -117.7314
+Napton, 43.6756, -117.0586
+Narrows(Linn), 44.4392, -122.7850
+Narrows(Harney), 43.5833, -119.0500
+Nashville, 44.6536, -123.6072
+Nasoma, 45.3717, -122.7864
+Natal, 45.9761, -123.1942
+Natron, 44.0186, -122.9219
+Navy Heights, 46.1900, -123.7781
+Neahkahnie, 45.7167, -123.9000
+Neahkahnie Beach, 45.7294, -123.9394
+Neawanna Station, 46.0106, -123.9050
+Necanicum Junction, 45.9028, -123.7583
+Nedonna, 45.5667, -123.9167
+Nedonna Beach, 45.6442, -123.9389
+Needy, 45.1728, -122.7014
+Nehalem, 45.7203, -123.8928
+Nehalem Junction, 45.6997, -123.8750
+Nekoma, 44.0464, -123.7553
+Nelscott, 44.9436, -124.0203
+Nelson, 44.5397, -117.4178
+Nelson Place, 44.4919, -119.7494
+Neotsu, 45.0014, -123.9800
+Nesika Beach, 42.5064, -124.4122
+Neskowin, 45.1069, -123.9831
+Nesmith, 45.4603, -122.7589
+Netarts, 45.4350, -123.9447
+New Bridge, 44.8006, -117.1889
+New Era, 45.3008, -122.6578
+New Idaho, 42.1833, -120.3667
+New Idanha, 44.6978, -122.0728
+New Pine Creek, 41.9942, -120.2961
+New Princeton, 43.2831, -118.5817
+Newberg, 45.3003, -122.9719
+Newhope, 42.3578, -123.3669
+Newport, 44.6369, -124.0522
+Newport Heights, 44.6444, -124.0233
+Newton, 45.5053, -122.9564
+Newton Creek, 43.1833, -123.3667
+Niagara, 44.7581, -122.3350
+Nimrod, 44.1139, -122.4225
+Ninety-one, 45.1728, -122.7217
+Nixon, 44.3833, -123.0833
+Nolin, 45.6833, -119.0994
+Nonpareil, 43.4078, -123.1669
+Noon, 44.5456, -123.3969
+North Albany, 44.6531, -123.1006
+North Bayside, 43.5000, -124.1667
+North Beach, 43.8936, -124.1089
+North Bend, 43.4067, -124.2231
+North Fork, 45.5236, -118.2844
+North Fork Crossing Forest Camp, 45.2097, -122.1528
+North Howell, 45.0314, -122.8722
+North Junction(Davidson), 44.9747, -121.0717
+North Plains, 45.5972, -122.9922
+North Portland, 45.6106, -122.7022
+North Powder, 45.0286, -117.9189
+North Santiam, 44.7678, -122.8775
+North Side, 45.0000, -122.7833
+North Siuslaw, 44.1000, -123.9833
+North Sweet Home, 44.4667, -122.7000
+North Umpqua, 43.2833, -123.0167
+Nortons, 44.6639, -123.7008
+Norway, 43.1011, -124.1556
+Norwood, 45.3594, -122.7528
+Noti, 44.0592, -123.4475
+Nye, 45.4606, -118.9789
+Nyssa, 43.8769, -116.9939
+O'Brien, 42.0675, -123.7019
+O'Neil, 44.3308, -121.0867
+O'Neil Corners, 45.2708, -122.6606
+Oak Grove(Clackamas), 45.4169, -122.6389
+Oak Grove(Hood River), 45.6628, -121.5875
+Oak Grove(Polk), 44.9728, -123.1711
+Oak Park, 44.9644, -122.9825
+Oak Springs, 45.2208, -121.0811
+Oakbrook, 45.3228, -120.9761
+Oakdale, 44.9167, -123.3167
+Oakland, 43.4222, -123.2972
+Oaklawn, 45.1194, -122.7283
+Oakridge, 43.7467, -122.4606
+Oaks, 43.1875, -123.3608
+Oakville, 44.5125, -123.1853
+Oceanlake, 44.9756, -124.0114
+Oceanside, 45.4611, -123.9667
+Ochoco, 44.3667, -120.7667
+Odell, 45.6272, -121.5419
+Odell Lake, 43.5492, -121.9636
+Oklahoma Hill, 46.1433, -123.4047
+Olalla, 43.0672, -123.5533
+Old Colton, 45.1722, -122.4136
+Old Johnson Mill, 42.7958, -122.8725
+Old Kelly Mill, 44.4944, -120.3108
+Old Town, 43.4167, -123.3000
+Olene, 42.1719, -121.6297
+Olex, 45.4972, -120.1678
+Olney, 46.1003, -123.7564
+Olson, 44.7786, -123.6028
+Ona, 44.5042, -124.0211
+Oneonta, 45.5878, -122.0839
+Ontario, 44.0267, -116.9619
+Ontario Heights, 44.0706, -117.0225
+Opal City, 44.4447, -121.2125
+Opal Springs, 44.4908, -121.2961
+Ophir, 42.5633, -124.3817
+Orchard View, 45.2406, -123.2700
+Ordnance, 45.8042, -119.4156
+Oregon Caves, 42.1667, -123.6500
+Oregon City, 45.3575, -122.6056
+Oregon Trunk Junction, 45.6450, -120.9844
+Orenco, 45.5278, -122.9108
+Oretech, 42.2167, -121.7500
+Oretown, 45.1539, -123.9542
+Orient, 45.4675, -122.3514
+Orleans, 44.5703, -123.1894
+Orrs Corner, 44.9103, -123.2339
+Ortley, 45.6561, -121.2869
+Orville, 44.8539, -123.1464
+Oswego, 45.4208, -122.6694
+Otis, 45.0244, -123.9453
+Otis Junction, 45.0194, -123.9472
+Otter Rock, 44.7472, -124.0603
+Outlook, 45.3864, -122.5208
+Overland, 43.2456, -124.2228
+Overstreet, 43.7750, -117.0528
+Owyhee, 43.7950, -117.0542
+Owyhee Corners, 43.8833, -117.0000
+Oxbow, 45.0333, -116.8500
+Oxman, 44.6319, -117.5208
+Oysterville, 44.5781, -124.0008
+Pacific City, 45.2025, -123.9617
+Pacific Grange Hall, 46.0978, -123.9150
+Page, 44.6150, -123.1075
+Page Place, 43.4450, -117.5564
+Paisley, 42.6939, -120.5450
+Palestine, 44.6847, -123.1589
+Palmer Junction, 45.7078, -117.8417
+Paradise, 45.9383, -117.2208
+Paradise Park, 45.3161, -122.3836
+Park Place, 45.3761, -122.5814
+Parkdale, 45.5200, -121.5956
+Parker, 44.7725, -123.2036
+Parker Place, 42.3175, -121.5431
+Parkers Mill, 45.0878, -119.5739
+Parkersburg, 43.1431, -124.3411
+Parkrose, 45.5597, -122.5592
+Parliament, 45.5728, -116.5992
+Paterson Junction, 45.8961, -119.5572
+Patton, 45.4472, -123.1411
+Paulina, 44.1339, -119.9617
+Paxton, 44.7111, -121.0964
+Peck, 42.8958, -123.5372
+Pedee, 44.7536, -123.4128
+Peel, 43.2589, -123.0319
+Pelican City, 42.2533, -121.7961
+Pendair, 45.6731, -118.8369
+Pendair Heights, 45.6875, -118.8428
+Pendleton, 45.6722, -118.7875
+Pendleton Junction, 45.6667, -118.8000
+Peninsula Junction, 45.5931, -122.7103
+Penn, 44.0297, -123.5286
+Peoria, 44.4489, -123.2061
+Perry, 45.3486, -118.1656
+Perrydale, 45.0428, -123.2544
+Persist, 42.7667, -122.6061
+Petersburg, 45.6111, -121.0769
+Philomath, 44.5403, -123.3664
+Phoenix, 42.2756, -122.8169
+Physicians and Surgeons Hospital, 45.5306, -122.6903
+Piedmont, 45.5653, -122.6669
+Pike, 45.3764, -123.2603
+Pikes Crossing, 42.6981, -120.9319
+Pilot Rock, 45.4833, -118.8289
+Pinckney, 44.9483, -123.0489
+Pine, 44.8614, -117.0881
+Pine City, 45.5814, -119.4158
+Pine Grove(Hood River), 45.7000, -121.5167
+Pine Grove(Kalamath), 42.1819, -121.6700
+Pine Grove(Wasco), 45.1089, -121.3625
+Pine Ridge, 42.5942, -121.8606
+Pinehurst, 42.1178, -122.3650
+Pioneer(Multnomah), 45.5167, -122.6833
+Pioneer(Lincoln), 44.6481, -123.8689
+Pioneer Hospital, 45.3558, -119.5464
+Pioneer Memorial Hospital, 44.3122, -120.8364
+Pirtle, 44.5994, -123.1364
+Pistol River, 42.2772, -124.3936
+Pittsburg, 45.9008, -123.1511
+Placer, 42.6322, -123.3142
+Plainview(Deschutes), 44.2336, -121.4625
+Plainview(Linn), 44.4833, -123.0119
+Pleasant Center, 45.3147, -117.1222
+Pleasant Hill, 43.9661, -122.9306
+Pleasant Home, 45.4642, -122.3353
+Pleasant Valley(Multnomah), 45.4667, -122.4500
+Pleasant Valley(Tillmook), 45.3656, -123.8028
+Pleasant Valley(Baker), 44.6744, -117.6294
+Pleasant Valley(Josephine), 42.5572, -123.3847
+Pleasantdale, 45.1844, -123.0583
+Plum Trees, 42.8142, -124.3556
+Plush, 42.4117, -119.9028
+Pocahontas, 44.8144, -117.9711
+Poe Place, 42.2611, -118.6019
+Poe Valley, 42.2333, -121.5167
+Poindexter Place, 42.7092, -119.4725
+Point Terrace, 44.0114, -123.9100
+Poison Creek, 43.7183, -119.0286
+Polk Station, 44.9167, -123.3167
+Pollard, 42.6789, -123.4547
+Pondosa, 45.0081, -117.6417
+Pony Village, 43.4000, -124.2333
+Pope Corner, 45.8736, -123.5594
+Port Orford, 42.7458, -124.4961
+Porterville, 44.7958, -118.3942
+Portland, 45.5236, -122.6750
+Portland Heights, 45.5058, -122.7019
+Portland Intl Airport, 45.5667, -122.5667
+Portland Sanatorium, 45.5167, -122.5994
+Portland Zoo Railway, 45.5000, -122.7000
+Post, 44.1667, -120.4833
+Potter, 44.4242, -123.1639
+Powell Butte(Crook), 44.2500, -121.0167
+Powell Butte(Multnomah), 45.4833, -122.5167
+Powell Valley, 45.4867, -122.3922
+Powellhurst, 45.5042, -122.5364
+Power City, 45.9119, -119.3028
+Powers, 42.8836, -124.0719
+Powwatka, 45.8833, -117.4778
+Prahl, 45.2875, -122.7778
+Prairie City, 44.4633, -118.7089
+Pratum, 44.9592, -122.8775
+Prescott, 46.0492, -122.8861
+Princeton, 43.2500, -118.5833
+Prineville, 44.3000, -120.8500
+Prineville Junction, 44.3125, -121.1631
+Pringle, 44.9203, -123.0267
+Progress, 45.4572, -122.7808
+Promise, 45.8417, -117.5431
+Prospect, 42.7511, -122.4878
+Prosper, 43.1475, -124.3725
+Providence Hospital, 45.5281, -122.6128
+Provolt, 42.2875, -123.2292
+Prunedale, 45.9497, -118.4325
+Pryor, 43.7336, -122.3969
+Pulp, 45.3319, -122.6522
+Quartz, 44.7197, -117.7742
+Quartz Mountain, 42.3225, -120.8144
+Quatama, 45.5233, -122.8881
+Quinaby, 45.0353, -122.9989
+Quincy, 46.1439, -123.1589
+Quines Creek, 42.7792, -123.2706
+Quinton, 45.7044, -120.5272

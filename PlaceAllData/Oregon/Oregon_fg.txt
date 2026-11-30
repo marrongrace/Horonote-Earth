@@ -1,0 +1,205 @@
+Fair Oaks, 45.4200, -122.6494
+Fairbanks, 45.6242, -121.0008
+Fairdale, 45.3600, -123.3342
+Fairfield, 45.1347, -123.0050
+Fairoaks, 43.4175, -123.2122
+Fairview(Linn), 44.5167, -122.8833
+Fairview(Morrow), 45.3856, -119.8422
+Fairview(Multnomah), 45.5386, -122.4328
+Fairview(Coos), 43.2169, -124.0725
+Fairview(Tillamook), 45.4578, -123.7878
+Fairview(Sherman), 45.4972, -120.5631
+Falcon Heights, 42.1500, -121.7833
+Fall Creek, 43.9597, -122.8192
+Falls City, 44.8664, -123.4347
+Fallsview, 45.2303, -122.5169
+Fanno, 45.4589, -122.7856
+Faraday, 45.2692, -122.3144
+Fargo, 45.2483, -122.8147
+Farley, 45.6956, -121.8303
+Farmington, 45.4492, -122.9467
+Faubion, 45.3433, -121.9339
+Fawn, 44.7694, -122.5947
+Fayetteville, 44.4611, -123.1628
+Federal, 45.4833, -122.6833
+Fellers, 45.2119, -122.8492
+Fern Corner, 44.8536, -123.3567
+Fern Hill(Clatsop), 46.1647, -123.7358
+Fern Hill(Columbia), 45.4000, -122.6500
+Fern Ridge, 45.3842, -122.6000
+Ferndale, 45.9814, -118.3964
+Ferns, 44.9167, -123.3167
+Fernvale, 42.7786, -123.3703
+Fernwood, 45.1247, -122.4700
+Fields(Lane), 43.6814, -122.3028
+Fields(Harney), 42.2644, -118.6742
+Finn, 44.0572, -123.2000
+Finn Rock, 44.1292, -122.3817
+Finns Corner, 45.0436, -123.2061
+Fir, 45.5661, -122.5847
+Fir Grove, 44.1192, -123.1369
+Fir Villa, 44.9283, -123.2731
+Firlock, 45.4706, -122.7544
+Firo, 44.0664, -123.8792
+Firwood, 45.3775, -122.2236
+Fischers Mill, 45.3389, -122.4344
+Fish Lake Resort, 42.4667, -122.8000
+Fisher, 44.2919, -123.8389
+Fishers Corner, 45.2906, -122.5633
+Fishers Mill, 45.3833, -122.6000
+Five Corners, 42.1864, -120.4331
+Flagg, 44.0253, -123.4983
+Flavel, 46.1667, -123.9167
+Flora, 45.9003, -117.3089
+Florence, 43.9828, -124.0986
+Flynn, 44.5411, -123.3856
+Foley Springs, 44.1542, -122.0975
+Folkenberg, 45.6292, -122.8650
+Foots Creek, 42.3833, -123.0667
+Fords Mill, 44.5642, -122.7208
+Forest Crossing, 44.3489, -121.0797
+Forest Grove, 45.5200, -123.1094
+Forest Grove Community Hospital, 45.5181, -123.0903
+Forest Grove Junction, 45.5336, -122.8992
+Forest Park, 45.5333, -122.7167
+Forfar, 44.6333, -124.0500
+Fort Hill, 45.0608, -123.5542
+Fort Klamath, 42.7047, -121.9947
+Fort Klamath Junction, 42.6950, -121.9717
+Fort Rock, 43.3567, -121.0528
+Fort Stevens, 46.2022, -123.9611
+Fort Vannoy, 42.4500, -123.4000
+Fort Warner, 42.3983, -120.1364
+Fortune Branch, 42.7750, -123.3164
+Foss, 45.6964, -123.7964
+Fossil, 44.9983, -120.2150
+Foster, 44.4106, -122.6711
+Four Cabin Corner, 44.9647, -123.7664
+Four Corners(Marion), 44.9281, -122.9825
+Four Corners(Jackson), 42.3892, -122.8578
+Fourbit Ford, 42.5006, -122.4042
+Fourmile, 43.0083, -124.4139
+Fox, 44.6489, -119.1431
+Fox Mill, 44.6389, -119.1439
+Fox Valley, 44.7597, -122.5506
+Franklin, 44.1611, -123.3033
+Franz, 43.7397, -124.0789
+Frazier, 43.6606, -122.2503
+Freels, 45.4331, -117.3194
+Freewater, 45.9333, -118.3833
+Frenchglen, 42.8269, -118.9144
+Friend, 45.3469, -121.2661
+Frissel Crossing Forest Camp, 43.9569, -122.0839
+Frost Mill, 44.0308, -118.6367
+Fruitdale, 42.3667, -123.3167
+Fruitland, 44.9411, -122.9294
+Fruitvale, 44.6544, -123.9792
+Fry, 44.5883, -123.0372
+Fry Place, 42.4917, -124.0986
+Fuego, 42.8075, -121.8297
+Fulton(Umatilla), 45.7306, -118.7481
+Fulton(Multnomah), 45.4814, -122.6739
+Galena, 44.7106, -118.8153
+Gales Creek, 45.5867, -123.2136
+Gales Landing, 43.7989, -121.7553
+Galesville, 42.7783, -123.2947
+Galice, 42.5697, -123.5961
+Galloway, 45.5581, -119.4447
+Gap, 43.7358, -123.0547
+Garden Home, 45.4661, -122.7522
+Gardiner, 43.7303, -124.1092
+Garfield, 45.2772, -122.2775
+Garibaldi, 45.5600, -123.9097
+Garrett Place, 42.2956, -120.5369
+Gasco, 45.5800, -122.7603
+Gaston, 45.4364, -123.1383
+Gates, 44.7564, -122.4156
+Gateway, 44.7756, -121.0817
+Gaylord, 42.9556, -124.1056
+Gazley, 43.0167, -123.3000
+Gearhart, 46.0244, -123.9100
+Geer, 44.9297, -122.8922
+Gem, 42.1275, -121.7186
+Geneva, 44.4736, -121.3906
+George, 45.2950, -122.2286
+Gerlinger, 44.9206, -123.2119
+Gervais, 45.1083, -122.8964
+Gibbon, 45.6997, -118.3639
+Gilbert, 45.4769, -122.5306
+Gilbert Station, 45.4808, -122.5353
+Gilchrist, 43.4772, -121.6842
+Gilchrist Junction, 43.3597, -121.8108
+Gillespie Corners, 44.0333, -123.1000
+Gilliams, 44.9167, -123.3167
+Gladstone, 45.3808, -122.5936
+Gladstone Station, 45.3783, -122.5919
+Gladtidings, 45.4833, -122.7333
+Glasgow, 43.4347, -124.2100
+Glen Avon, 45.0842, -122.4875
+Glen Brown Place, 42.7697, -118.6514
+Glen Echo, 45.3867, -122.6042
+Glenada, 43.9606, -124.1028
+Glenbrook, 44.3139, -123.4053
+Glencoe, 45.6003, -122.9908
+Glencullen, 45.4872, -122.7192
+Glendale, 42.7364, -123.4222
+Glendale Junction, 42.7550, -123.3711
+Glendoveer, 45.5333, -122.5167
+Gleneden Beach, 44.8814, -124.0331
+Glengary, 43.1264, -123.3561
+Glenmorrie, 45.4167, -122.7000
+Glenwood(Clatsop), 46.1097, -123.9203
+Glenwood(Lane), 44.0444, -123.0336
+Glenwood(Washington), 45.6494, -123.2697
+Glide, 43.3017, -123.1000
+Globe, 44.0094, -123.6039
+Goble, 46.0161, -122.8742
+Goff, 45.7167, -120.6778
+Gold Beach, 42.4075, -124.4206
+Gold Creek, 45.0494, -123.5331
+Gold Hill, 42.4333, -123.0500
+Golden, 42.6825, -123.3303
+Goldson, 44.1633, -123.3414
+Golf Junction, 45.4583, -122.6514
+Gooch, 44.7572, -122.5272
+Good Samaritan Hospital(Multnomah), 45.5306, -122.6972
+Good Samaritan Hospital(Benton), 44.6028, -123.2528
+Gooseberry, 45.2925, -119.8908
+Gooseberry Mountain, 44.6658, -120.6286
+Gopher, 45.1000, -123.4000
+Goshen, 43.9956, -123.0103
+Government Camp, 45.3042, -121.7536
+Grabenhorst Corner, 44.8831, -123.0353
+Graham, 45.5333, -122.5975
+Grand Ronde, 45.0603, -123.6081
+Grand Ronde Agency, 45.0800, -123.6106
+Grande Ronde Hospital, 45.3303, -118.1050
+Grandview, 44.4667, -121.6833
+Granite, 44.8094, -118.4167
+Granite Hill, 42.5167, -123.3167
+Grant Place, 42.7039, -118.5094
+Grants Pass, 42.4392, -123.3272
+Grass Valley, 45.3603, -120.7844
+Gravelford, 43.1053, -124.0769
+Green, 43.1606, -123.3667
+Green Acres, 43.2578, -124.2036
+Green Hills, 45.5056, -122.7278
+Green Peak, 43.3331, -123.6289
+Green Springs Mountain, 42.1167, -122.3833
+Greenacres, 43.6833, -123.8000
+Greenberry, 44.4550, -123.2744
+Greenburg, 45.4389, -122.7731
+Greenhorn, 44.7081, -118.4903
+Greenleaf, 44.1139, -123.6658
+Greenville(Linn), 44.3869, -122.7783
+Greenville(Washington), 45.5931, -123.1131
+Gregory, 42.0467, -122.6386
+Gresham, 45.4983, -122.4303
+Greton, 45.4381, -122.7797
+Griggs, 44.6064, -122.8703
+Grizzly, 44.4981, -120.9186
+Gulliford Crossing, 45.0933, -119.0944
+Gulling, 45.6203, -117.8853
+Gunter, 43.7983, -123.5089
+Gurdane, 45.2692, -119.1033
+Gwendolen, 45.3481, -120.1403

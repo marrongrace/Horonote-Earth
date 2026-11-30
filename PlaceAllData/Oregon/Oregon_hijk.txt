@@ -1,0 +1,215 @@
+Hager, 42.1914, -121.6992
+Haig, 45.4994, -122.6428
+Haines, 44.9117, -117.9378
+Haley, 45.4431, -122.3828
+Halfway, 44.8808, -117.1136
+Halls Ferry, 44.9000, -123.0333
+Halsey, 44.3842, -123.1086
+Hamilton, 44.7406, -119.3081
+Hamlet, 45.8464, -123.6994
+Hammond, 46.2003, -123.9503
+Hampton(Lane), 43.8203, -122.6000
+Hampton(Deschutes), 43.6728, -120.2328
+Hamricks Corner, 45.2667, -122.6833
+Happy Acres Memorial Hospital, 45.1733, -123.2139
+Happy Hollow, 45.1425, -123.8025
+Happy Valley, 45.4469, -122.5292
+Harbor, 42.0533, -124.2664
+Harborton, 45.6156, -122.8031
+Hardman, 45.1700, -119.6808
+Hardy, 44.9928, -121.0569
+Harlan, 44.5400, -123.6919
+Harmony(Sherman), 45.4475, -120.6119
+Harmony(Clackamas), 45.4361, -122.5772
+Harmony Point, 45.4472, -122.5769
+Harney, 43.6433, -118.8217
+Harper, 43.8633, -117.6089
+Harper Junction, 43.8556, -117.6044
+Harriman, 42.2167, -121.7500
+Harris, 44.5783, -123.4589
+Harrisburg, 44.2742, -123.1694
+Hathaway Mead, 45.4569, -123.8175
+Hauser, 43.4931, -124.2175
+Havana, 45.7250, -118.6558
+Hawthorne, 43.4564, -123.0797
+Hay Creek Ranch, 44.6183, -120.9383
+Hayesville, 44.9861, -122.9817
+Hayward, 45.6444, -123.2156
+Hazel Green, 45.0106, -122.9253
+Hazeldale, 45.4667, -122.8919
+Hazelia, 45.3886, -122.6911
+Hazelwood, 45.5333, -122.5167
+Heather, 43.6603, -122.2261
+Hebo, 45.2306, -123.8622
+Heceta Beach, 44.0336, -124.1300
+Heceta Junction, 44.0178, -124.1000
+Helix, 45.8497, -118.6558
+Helvetia, 45.5958, -122.9161
+Hemlock(Lane), 43.7586, -122.5119
+Hemlock(Multnomah), 45.5500, -122.4925
+Hemlock(Tillamook), 45.3158, -123.8356
+Hendricks, 44.0697, -122.9675
+Henley, 42.1522, -121.6978
+Heppner, 45.3533, -119.5567
+Heppner Junction, 45.7928, -120.0264
+Herbst Place, 45.1908, -123.8483
+Hereford(Baker), 44.4986, -118.0361
+Hereford(Clackamas), 45.3822, -122.5944
+Hermiston, 45.8406, -119.2883
+Hermiston Junction, 45.9181, -119.3044
+Herrmah, 45.3803, -122.7975
+Hidaway Springs, 45.1311, -118.7367
+High Rock, 45.1600, -121.8922
+Highland, 45.2483, -122.4081
+Highway, 45.1500, -122.8500
+Hildebrand, 42.2978, -121.4783
+Hilgard, 45.3522, -118.2269
+Hillsboro, 45.5231, -122.9886
+Hillsdale, 45.4817, -122.6936
+Hillside, 45.5922, -123.1914
+Hillsview, 45.4556, -122.4128
+Hines, 43.5642, -119.0800
+Hinkle, 45.7967, -119.3111
+Hito, 45.2114, -122.7700
+Hobsonville, 45.5492, -123.9008
+Holbrook, 45.6600, -122.8622
+Holdman, 45.8722, -118.9314
+Holiday Beach, 44.5678, -124.0669
+Holladay Park, 45.5500, -122.6333
+Holladay Park Hospital, 45.5319, -122.6625
+Holland, 42.1278, -123.5378
+Holley, 44.3544, -122.7822
+Hollywood(Marion), 44.9667, -123.0000
+Hollywood(Multnomah), 45.5356, -122.6211
+Homestead, 45.0239, -116.8497
+Homly, 45.6856, -118.5133
+Hood River, 45.7056, -121.5203
+Hoodview, 45.3247, -122.8044
+Hope, 43.9456, -117.3644
+Hopewell, 45.0972, -123.0908
+Hopmere, 45.0500, -122.9861
+Hopville, 44.8033, -123.1317
+Horton(Lane), 44.2100, -123.4922
+Horton(Klamath), 42.3500, -121.5156
+Hoskins, 44.6769, -123.4675
+Hosley, 42.0747, -121.6711
+Hot Lake, 45.2447, -117.9567
+Hot Springs, 42.1153, -121.2850
+Howell, 45.0000, -122.8833
+Hubbard, 45.1825, -122.8067
+Huber, 45.4919, -122.8503
+Hugo, 42.5847, -123.4014
+Hunter Creek, 42.4167, -124.4167
+Huntington, 44.3514, -117.2656
+Huntington Junction, 44.3458, -117.6017
+Huron, 45.4919, -118.3311
+Hurricane Grange, 45.3497, -117.2697
+Hutchinson, 44.9717, -117.9767
+Idanha, 44.7028, -122.0775
+Idaville, 45.5100, -123.8644
+Idleyld Park, 43.3239, -123.0228
+Illahe, 42.6289, -124.0564
+Illinois Valley, 42.1667, -123.6500
+Imbler, 45.4597, -117.9611
+Imnaha, 45.5594, -116.8322
+Independence, 44.8514, -123.1856
+Indian Crossing, 45.1114, -117.0142
+Indian Ford, 44.3578, -121.6100
+Indian Village, 43.5833, -119.0500
+Inglis, 46.1267, -123.1639
+Interlachen, 45.5519, -122.4456
+Ione, 45.5014, -119.8236
+Ironside, 44.3244, -117.9436
+Irrigon, 45.8958, -119.4903
+Irving, 44.1136, -123.1639
+Irvington, 45.5406, -122.6508
+Irvinville, 44.5619, -122.9572
+Isadore, 43.5031, -123.3164
+Island, 45.4333, -122.6167
+Island City, 45.3411, -118.0436
+Ivory Pine Mill, 42.4853, -121.0939
+Ivy, 46.1833, -123.8333
+Izee, 44.0672, -119.3850
+Jack Shelter, 44.4483, -121.8708
+Jacksonville, 42.3136, -122.9658
+Jacktown, 45.4497, -122.9186
+Jamieson, 44.1822, -117.4369
+Jasper, 43.9967, -122.9050
+Jean, 45.3983, -122.7386
+Jeffers Garden, 46.1833, -123.8333
+Jefferson, 44.7197, -123.0092
+Jenne, 45.4853, -122.4842
+Jennings Lodge, 45.3914, -122.6114
+Jerome Prairie, 42.4000, -123.4167
+Jewell, 45.9347, -123.5028
+Jewell Junction, 45.8592, -123.5531
+John Day, 44.4161, -118.9519
+Johnson, 43.1397, -124.1783
+Johnson City, 45.4333, -122.6167
+Johnson Crossing, 45.7314, -122.8744
+Johnson Landing, 45.7297, -122.8594
+Jonesboro, 43.7958, -117.9136
+Jordan(Malheur), 42.8833, -117.4833
+Jordan(Morrow), 45.4956, -119.7736
+Jordan(Linn), 44.7272, -122.6986
+Jordan Creek, 45.5486, -123.6006
+Jordan Valley, 42.9742, -117.0533
+Joseph, 45.3544, -117.2286
+Judkins, 44.0428, -123.0486
+Judson Landing, 44.8228, -123.1189
+Jumpoff Joe, 44.6586, -120.8400
+Junction City, 44.2194, -123.2044
+Juniper, 45.9728, -119.0028
+Juniper Butte, 44.5708, -119.7992
+Juno, 45.4897, -123.8442
+Juntura, 43.7447, -118.0786
+K Junction, 44.9078, -123.5922
+Kahneeta Hot Springs, 44.8611, -121.2011
+Kamela, 45.4344, -118.3925
+Kansas City, 45.5961, -123.1458
+Kaskela, 44.9122, -121.0758
+Keasey, 45.8617, -123.3283
+Keating, 44.8742, -117.5894
+Keizer, 44.9903, -123.0250
+Kellogg, 43.5553, -123.5539
+Kelly Butte, 45.5000, -122.5500
+Kelso, 45.4186, -122.3069
+Kendall, 45.4644, -122.5778
+Keno, 42.1267, -121.9289
+Kent, 45.1953, -120.6931
+Kenton, 45.5819, -122.6803
+Kerby, 42.1944, -123.6506
+Kernville, 44.8994, -124.0033
+Kerry, 46.1211, -123.3506
+Kilts, 44.7333, -120.7500
+Kimberly, 44.7594, -119.6433
+Kimmell, 45.6972, -117.7717
+King City, 45.4500, -122.7667
+King Cole, 42.1278, -122.2453
+Kings Corner, 45.8567, -118.7856
+Kings Heights, 45.5294, -122.7067
+Kings Valley, 44.7069, -123.4333
+Kingsley, 45.3414, -121.1994
+Kingston, 44.7839, -122.7731
+Kingwood, 44.9500, -123.0833
+Kinton, 45.4233, -122.8767
+Kinzua, 44.9897, -120.0578
+Kirk, 42.7475, -121.8283
+Kirkpatrick, 45.4800, -122.5464
+Kishwalks, 44.9208, -121.2581
+Kitson Hot Springs, 43.6889, -122.3717
+Kittleson Place, 42.3419, -120.3536
+Kiwanda Beach, 45.3500, -123.1833
+Klamath Agency, 42.6183, -121.9328
+Klamath Falls, 42.2250, -121.7806
+Klamath Junction, 42.1417, -122.6142
+Kloan, 45.5492, -120.9006
+Klondike, 45.5828, -120.6125
+Knappa, 46.1853, -123.5847
+Knappa Junction, 46.1697, -123.5828
+Kneeland Place, 45.6061, -116.5242
+Knight, 45.4464, -122.6467
+Kokel Corner, 45.0453, -122.5311
+Kopplein, 44.7167, -123.4975
+Krewson, 43.6800, -123.3003
+Kroll, 43.7925, -124.1247

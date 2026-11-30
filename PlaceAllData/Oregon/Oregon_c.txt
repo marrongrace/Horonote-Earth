@@ -1,0 +1,190 @@
+Cabell City, 44.8953, -118.3672
+Cairo, 43.9961, -117.0081
+Cairo Junction, 43.9889, -117.0044
+Calapooia(Linn), 44.3275, -122.7394
+Calapooia(Douglas), 43.4333, -123.2833
+Calapooya, 44.4000, -122.6000
+California Bar, 42.1197, -123.4736
+Calimus, 42.6806, -121.8186
+Calkins, 43.2217, -123.4075
+Callahan, 43.2661, -123.6086
+Camas Valley, 43.0344, -123.6728
+Cambrai, 45.1697, -121.0844
+Camp Elkanah, 45.2350, -118.4489
+Camp Sherman, 44.4667, -121.6333
+Camp Twelve, 44.7167, -123.9167
+Campus, 44.5667, -123.2667
+Canaan, 45.9322, -122.9167
+Canary, 43.9281, -124.0342
+Canby, 45.2631, -122.6914
+Canemah, 45.3458, -122.6200
+Cannon Beach, 45.8919, -123.9603
+Cannon Beach Junction, 45.9417, -123.9175
+Canyon City, 44.3897, -118.9492
+Canyonville, 42.9275, -123.2800
+Cape Meares, 45.4900, -123.9575
+Capitol Hill, 45.4656, -122.6964
+Carlton, 45.2944, -123.1753
+Carnahan, 46.1006, -123.9158
+Carnation, 45.5078, -123.1014
+Carnes, 43.1319, -123.3706
+Carpenterville, 42.2203, -124.3383
+Carson, 44.9358, -117.1744
+Cartney, 44.3150, -123.1667
+Carus, 45.2714, -122.5694
+Carver, 45.3947, -122.4961
+Cascade Gorge, 42.7158, -122.5675
+Cascade Locks, 45.6700, -121.8894
+Cascade Summit, 43.5833, -122.0333
+Cascadia, 44.3975, -122.4806
+Castle, 45.8289, -119.8350
+Cave Junction, 42.1631, -123.6469
+Cayuse, 45.6769, -118.5556
+Cecil, 45.6181, -119.9578
+Cedar Hills, 45.5050, -122.7972
+Cedar Mill, 45.5250, -122.8097
+Cedar Point, 43.1797, -124.2122
+Cedardale, 45.1592, -122.4936
+Cedarhurst Park, 45.3311, -122.4250
+Celilo Village, 45.6458, -120.9647
+Central Oregon District Hospital, 44.2883, -121.1678
+Central Point(Clackamas), 45.2956, -122.6292
+Central Point(Jackson), 42.3761, -122.9153
+Champ, 45.5744, -122.6378
+Champoeg, 45.2489, -122.8969
+Chapman, 45.8253, -122.9842
+Chapman Corner, 44.9606, -123.0778
+Chapman Landing, 45.7461, -122.8394
+Charleston, 43.3403, -124.3289
+Charlestown, 45.8889, -119.2964
+Chatfield, 45.6986, -121.3536
+Chehalem, 45.3281, -122.8875
+Chehalem Mountain, 45.4167, -123.0000
+Chelsea, 42.2167, -121.7500
+Chemawa, 45.0017, -122.9914
+Chemult, 43.2167, -121.7817
+Cheney, 43.0236, -124.1283
+Chenoweth, 45.6167, -121.2167
+Cherry Grove, 45.4478, -123.2422
+Cherry Heights, 45.6031, -121.2397
+Cherryville, 45.3672, -122.1539
+Cheshire, 44.1897, -123.2844
+Chilcoat Junction Shelter, 43.4522, -122.6789
+Chiloquin, 42.5778, -121.8650
+China Town, 44.4931, -117.6983
+Chinchalo, 42.8667, -121.8194
+Chitwood, 44.6550, -123.8214
+Christie, 45.6056, -123.0750
+Christmas Valley, 43.2364, -120.6358
+Chrome, 43.2147, -124.2450
+Cipole, 45.3747, -122.8106
+Clackamas, 45.4078, -122.5692
+Clackamas Heights, 45.3714, -122.5781
+Clarke, 45.8381, -119.5997
+Clarkes, 45.2156, -122.4700
+Clarksville, 44.4914, -117.6789
+Clarnie, 45.5467, -122.5358
+Clarno, 44.9136, -120.4722
+Clatskanie, 46.1014, -123.2056
+Clatskanie Heights, 46.0561, -123.2158
+Clatsop Plains, 46.0500, -123.9167
+Clatsop Station, 46.1289, -123.9267
+Clear Creek, 45.8061, -123.2783
+Clear Lake, 45.0356, -123.0197
+Clearwater, 43.2631, -122.4208
+Clem, 45.4214, -120.2022
+Cleo, 43.3314, -124.1986
+Cleveland, 43.2964, -123.4753
+Clifton(Hood River), 45.7072, -121.5564
+Clifton(Clatsop), 46.2111, -123.4611
+Climax, 42.2953, -122.6186
+Cloverdale(Tillamook), 45.2061, -123.8908
+Cloverdale(Deschutes), 44.2914, -121.4517
+Cloverdale(Lane), 43.9250, -122.9661
+Clow Corner, 44.8978, -123.2339
+Coalca, 45.3086, -122.6614
+Coaledo, 43.2325, -124.2319
+Cobb, 45.9553, -118.3964
+Coburg, 44.1372, -123.0653
+Cochran, 45.7047, -123.4072
+Cold Springs, 45.8786, -119.1644
+Cold Springs Junction, 45.9139, -119.1369
+Colestine, 42.0528, -122.6497
+College Crest, 44.0667, -123.0833
+College Hill, 44.0311, -123.0969
+Colton, 45.1722, -122.4367
+Columbia City, 45.8903, -122.8058
+Columbia District Hospital, 45.8639, -122.8194
+Columbia Hall, 45.6000, -121.1833
+Community Memorial Hospital, 45.6539, -118.8019
+Comstock, 43.7394, -123.1853
+Concomly, 45.0967, -122.9756
+Concord, 45.4044, -122.6364
+Condon, 45.2344, -120.1839
+Cone Mill, 45.0125, -119.9528
+Conley, 45.3689, -117.9928
+Conners Place, 42.4619, -124.0050
+Conrad Place, 42.6083, -120.9008
+Conroy, 44.5542, -123.3381
+Cook, 45.4022, -122.7319
+Cooper Mountain, 45.4667, -122.8833
+Coos Bay, 43.3681, -124.2158
+Cooston, 43.3950, -124.1842
+Copeland Place, 43.4319, -117.7444
+Copper, 42.0267, -123.1456
+Copperfield, 44.9750, -116.8619
+Coquille, 43.1772, -124.1864
+Coquille Valley Hospital, 43.1797, -124.1781
+Corbett, 45.5319, -122.2900
+Corbett Station, 45.5414, -122.2900
+Cordes, 43.4406, -124.2356
+Corey Hill, 45.8619, -123.2047
+Cornelius, 45.5200, -123.0586
+Cornelius Pass, 45.5833, -122.8000
+Cornell Place, 45.8497, -119.2883
+Cornucopia, 45.0083, -117.1917
+Cornutt, 42.9253, -123.4317
+Coronado Shores, 44.9333, -124.0167
+Corvallis, 44.5647, -123.2608
+Corvallis Junction, 44.5781, -123.2569
+Cottage Grove, 43.7978, -123.0583
+Cottrell, 45.4578, -122.3044
+Council Crest, 45.4889, -122.7014
+Country Estate, 44.5667, -123.2667
+Courtrock, 44.8167, -119.4167
+Cove, 45.2967, -117.8069
+Cove Orchard, 45.3753, -123.1536
+Cow Creek, 42.8567, -123.5964
+Coyote Corner, 45.7533, -123.4244
+Crabtree, 44.6353, -122.8969
+Crale, 43.8508, -122.6528
+Crane, 43.4153, -118.5772
+Crater Lake, 42.9000, -122.1333
+Crates, 45.6281, -121.2136
+Crawfordsville, 44.3572, -122.8567
+Crescent, 43.4625, -121.6944
+Crescent Lake, 43.5094, -121.9683
+Crescent Lake Junction, 43.5283, -121.9431
+Creston(Malheur), 43.5014, -118.0089
+Creston(Multnomah), 45.4833, -122.6000
+Creswell, 43.9181, -123.0233
+Criterion, 45.0425, -120.9967
+Crockett, 45.9736, -118.3964
+Crooked River, 44.1667, -120.5000
+Crooks, 45.1478, -117.8681
+Cross Hollows, 44.9944, -120.7514
+Crow, 43.9931, -123.3383
+Crowfoot, 44.5083, -122.8889
+Crowley(Marheur), 43.2917, -117.8933
+Crowley(Polk), 44.9786, -123.2069
+Crown Point, 43.3303, -124.3069
+Cruzatte, 43.6253, -122.1800
+Cully, 45.5667, -122.6000
+Culp Creek, 43.7036, -122.8464
+Culver, 44.5258, -121.2119
+Currinsville, 45.3153, -122.3414
+Curtin, 43.7225, -123.2108
+Curtis, 45.2692, -122.7944
+Cushman, 43.9858, -124.0431
+Cutler City, 44.9175, -124.0150
+Cutsforth Corner, 45.4792, -119.6767

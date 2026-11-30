@@ -1,0 +1,140 @@
+Table Rock, 42.4514, -122.9117
+Taft, 44.9339, -124.0211
+Takilma, 42.0517, -123.6183
+Talbot, 44.7611, -123.0950
+Talent, 42.2458, -122.7875
+Tallman, 44.5653, -122.9672
+Tangent, 44.5414, -123.1069
+Tarter, 44.7631, -123.3356
+Taylor Place(Site), 42.5119, -120.6656
+Taylorville, 46.1414, -123.3981
+Teeters Landing(Site), 42.0844, -121.8836
+Telegraph Hill, 43.3731, -124.2156
+Telocaset, 45.1011, -117.8253
+Templeton, 43.5458, -124.0986
+Tenmile, 43.0964, -123.5631
+Tennessee, 44.5833, -122.9167
+Terrebonne, 44.3531, -121.1767
+Texum, 42.1761, -121.7811
+Tharp, 43.6511, -124.0942
+Thatcher, 45.5650, -123.1403
+The Dalles, 45.5947, -121.1775
+The Dalles General Hospital, 45.5875, -121.1633
+Thielson, 44.9211, -123.2000
+Thirtymile, 45.1694, -120.1575
+Thorn Creek Butte, 44.2831, -119.3525
+Thorn Hollow, 45.6839, -118.4589
+Thornberry, 45.6322, -120.7622
+Three Forks, 44.2833, -119.6278
+Three Lynx, 45.1264, -122.0703
+Three Pines, 42.5658, -123.3975
+Three Rocks, 45.0447, -123.9981
+Thurston, 44.0533, -122.9153
+Tide, 44.0667, -123.8389
+Tide Creek, 45.9333, -122.8500
+Tidewater, 44.4114, -123.8992
+Tiernan, 44.0161, -123.9389
+Tierra Del Mar, 45.2522, -123.9633
+Tigard, 45.4314, -122.7703
+Tillamook, 45.4564, -123.8428
+Tiller, 42.9286, -122.9500
+Timber, 45.7200, -123.2933
+Timber Grove, 45.2008, -122.4450
+Timbuktu, 45.5325, -123.3908
+Tioga, 43.2578, -123.8156
+Tobias, 45.4956, -122.8800
+Toketee Falls, 43.2758, -122.4497
+Toledo, 44.6217, -123.9372
+Tollgate, 45.8167, -118.4167
+Tolo, 42.4244, -122.9703
+Tolovana Park, 45.8722, -123.9586
+Tompkins Landing, 45.1089, -123.0092
+Tongue Point Naval Base, 46.1969, -123.7706
+Tongue Point Village, 46.1969, -123.7706
+Tonquin, 45.3503, -122.7928
+Top, 44.8167, -119.4167
+Tophill, 45.7522, -123.1950
+Tracy, 45.3028, -122.2900
+Trail, 42.6486, -122.8094
+Trece, 45.4283, -122.7628
+Treharne, 45.8419, -123.2186
+Trenholm, 45.8956, -122.9642
+Trent, 43.9431, -122.8594
+Tri City, 42.9808, -123.3219
+Triangle Lake, 44.1333, -123.5833
+Trojan, 46.0333, -122.8842
+Trout Creek, 43.9272, -118.9389
+Troutdale, 45.5394, -122.3861
+Troy, 45.9469, -117.4506
+Tryon, 45.4500, -122.7000
+Tualatin, 45.3842, -122.7628
+Tualatin Hospital, 45.5200, -122.9775
+Tualaty Hospital, 45.5200, -122.9775
+Tucke Place, 42.8628, -119.2264
+Tulsa, 44.3906, -123.1647
+Tumalo, 44.1500, -121.3297
+Turner, 44.8433, -122.9517
+Tuskan, 45.2231, -121.0811
+Twelvemile Corner, 45.5192, -122.4331
+Twickenham, 44.7439, -120.1708
+Twin Rocks, 45.5978, -123.9447
+Twomile, 43.0581, -124.4133
+Tyee, 43.4394, -123.5742
+Tygh Valley, 45.2475, -121.1719
+Ukiah, 45.1342, -118.9314
+Umapine, 45.9767, -118.4953
+Umatilla, 45.9175, -119.3414
+Umatilla Indian Reservation, 45.6667, -118.5500
+Umli, 43.4486, -121.9492
+Umpqua, 43.3656, -123.4672
+Union, 45.2086, -117.8642
+Union Creek(Jackson), 42.9072, -122.4444
+Union Creek(Douglas), 42.8697, -123.5744
+Union Gap, 43.4067, -123.3128
+Union Junction, 45.2067, -117.9089
+Union Mills, 45.1997, -122.5575
+Union Point, 44.3486, -122.9844
+Unionvale, 45.1433, -123.0594
+United Junction, 45.6303, -122.8214
+Unity(Baker), 44.4375, -118.1917
+Unity(Lane), 43.9667, -122.8167
+University of Oregon, 44.0667, -123.0833
+University Park, 45.5764, -122.7275
+Upper Crossing, 42.5236, -118.7856
+Upper Farm, 44.7500, -123.7833
+Upper Highland, 45.2358, -122.4289
+Upper Siuslaw, 43.9167, -123.3667
+Upper Soda, 44.4064, -122.2817
+Upper Walla Walla, 45.9333, -118.2833
+Vadis, 45.6017, -123.0336
+Valby, 45.3167, -119.8403
+Vale, 43.9822, -117.2372
+Valle Vista, 45.5992, -122.8900
+Valley Falls, 42.4842, -120.2808
+Valley Junction, 45.0622, -123.5708
+Valley Lane Hospital, 44.0503, -123.1017
+Valsetz, 44.8383, -123.6539
+Van, 43.9900, -118.6872
+Van Horn, 45.6569, -121.5069
+Vandervert Ranch, 44.0667, -121.3000
+Vanport, 45.5833, -122.6833
+Vansycle, 45.9481, -118.7219
+Vaughn, 44.0239, -123.4358
+Veatch, 43.7561, -123.1019
+Venator, 43.3481, -118.3042
+Veneta, 44.0489, -123.3497
+Verboort, 45.5497, -123.0856
+Verdure, 44.5325, -123.1597
+Vermont Hills, 45.4775, -122.7267
+Vernonia, 45.8589, -123.1917
+Veterans Administration Domicilary, 42.4425, -122.8375
+Vida, 44.1461, -122.5686
+Villa Ridge, 45.4431, -122.7411
+Vincent, 45.6869, -117.7764
+Vinemaple, 45.8886, -123.5431
+Vinson, 45.4675, -119.0933
+Viola, 45.2983, -122.4092
+Vista, 44.9000, -123.0333
+Voltage, 43.2614, -118.8061
+Voorhies, 42.2936, -122.8403
+Votaw, 45.3317, -122.8856

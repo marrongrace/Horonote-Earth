@@ -1,0 +1,316 @@
+Rafton, 45.6422, -122.8244
+Rainbow, 44.1669, -122.2356
+Rainier, 46.0892, -122.9347
+Rainrock, 44.0739, -123.8514
+Rajneesh, 44.9167, -120.7167
+Rajneeshpuram, 44.8333, -120.4833
+Raleigh Hills, 45.4836, -122.7539
+Ramapo, 45.4806, -122.5303
+Ramsey Hall, 45.4500, -121.1333
+Rand, 42.5964, -123.5850
+Randolph, 43.1681, -124.3553
+Redbell, 43.3392, -123.3292
+Redess, 43.4708, -118.8958
+Redland, 45.3436, -122.4917
+Redmond, 44.2728, -121.1728
+Reed, 44.1731, -123.8336
+Reeds Mill, 45.0958, -119.6058
+Reedsport, 43.7025, -124.0956
+Reedville, 45.4978, -122.9011
+Remote, 43.0061, -123.8914
+Rennie Landing, 44.1247, -122.4683
+Reservation, 45.6667, -118.5667
+Reston, 43.1303, -123.6189
+Reuben(Columbia), 46.0089, -122.8761
+Reuben(Douglas), 42.7361, -123.4911
+Rex, 45.3164, -122.9075
+Rhinehart, 45.4986, -117.9331
+Rhododendron, 45.3297, -121.9100
+Rice, 45.5056, -121.0431
+Rice Hill, 43.5264, -123.3036
+Richardson, 44.0058, -123.6989
+Richland, 44.7692, -117.1675
+Richmond, 44.7311, -119.9911
+Rickreall, 44.9308, -123.2272
+Riddle, 42.9511, -123.3631
+Rieckens Corner, 42.7494, -119.0689
+Rieth, 45.6611, -118.8703
+Riley, 43.5417, -119.5028
+Riley Huff Place, 42.5436, -118.7056
+Ring, 45.9958, -118.7781
+Ringtail Pine, 43.2592, -122.4864
+Ritner, 44.7281, -123.4431
+Ritter, 44.8925, -119.1425
+River Crest, 45.3833, -122.6000
+River Grove, 45.3914, -122.7322
+River Junction, 45.6325, -122.8239
+River Road, 44.0833, -123.1333
+Riverdale, 45.4508, -122.6600
+Riversdale, 43.2656, -123.4203
+Riverside(Malheur), 43.5417, -118.1581
+Riverside(Linn), 44.6069, -123.1564
+Riverside Psychiatric Hospital, 45.4625, -122.6511
+Riverton, 43.1575, -124.2733
+Riverview(Columbia), 45.8667, -123.1833
+Riverview(Lane), 44.2167, -123.2000
+Riverwood, 45.4442, -122.6625
+Roads End, 45.0064, -124.0058
+Roberts(Crook), 44.0814, -120.6836
+Roberts(Marion), 44.9022, -123.0992
+Roberts(Linn), 44.4944, -122.4794
+Roberts Butte, 45.6414, -117.2097
+Robertson, 45.4344, -122.6386
+Robideau Landing, 43.7694, -121.8322
+Robinette, 44.7528, -117.0294
+Robinson, 45.4494, -122.7850
+Robinsonville, 44.7139, -118.4836
+Robinwood, 45.3928, -122.6458
+Rock Creek(Baker), 44.9142, -118.0347
+Rock Creek(Gilliam), 45.5728, -120.2961
+Rock Hill, 44.4831, -122.9481
+Rock Point, 42.4322, -123.0978
+Rockaway, 45.6136, -123.9419
+Rockford, 45.6792, -121.5533
+Rockville, 43.2919, -117.1031
+Rockwood, 45.5192, -122.4758
+Rocky Ford(Kalamath), 42.8947, -121.4628
+Rocky Ford(Malheur), 43.4358, -117.1083
+Rocky Point, 42.4808, -122.0831
+Rogers(Baker), 44.6211, -117.8356
+Rogers(Coos), 43.4556, -124.2314
+Rogue Elk, 43.8333, -123.2333
+Rogue River, 42.4361, -123.1708
+Rome, 42.8392, -117.6272
+Rondowa, 45.7250, -117.7831
+Rooster Rock, 45.5411, -122.2519
+Rose City Park, 45.5333, -122.6000
+Rose Lodge, 45.0106, -123.8792
+Roseburg, 43.2167, -123.3406
+Rosebush, 45.3014, -120.7181
+Rosedale, 44.8547, -123.0603
+Rosemont, 45.3694, -122.6453
+Rosewood, 45.3981, -122.7319
+Ross, 45.4617, -118.4186
+Rothe, 45.3972, -122.6203
+Round Prairie, 43.0883, -123.3683
+Rowena, 45.6725, -121.2672
+Rowland, 44.2947, -123.0764
+Roy, 45.5947, -123.0811
+Royal, 43.8250, -123.1297
+Ruby, 45.5153, -122.4536
+Ruch, 42.2367, -123.0411
+Ruckel Junction, 45.6286, -118.1319
+Ruckles, 43.0417, -123.3294
+Rufus, 45.6950, -120.7347
+Ruggs, 45.2636, -119.6856
+Rural Dell, 45.1492, -122.6500
+Russellville, 45.5192, -122.5567
+Rutledge, 45.3381, -120.6461
+Rye Valley, 44.3500, -117.2667
+Sacred Heart General Hospital, 44.0464, -123.0797
+Safley, 43.7014, -123.2597
+Sage Hen Crossing, 42.1936, -120.0669
+Saginaw, 43.8328, -123.0442
+Sago, 45.0767, -117.8483
+Sailor, 44.0511, -123.4308
+Salado, 44.5536, -123.7856
+Salem, 44.9431, -123.0339
+Salisbury, 44.6533, -117.8722
+Salmon, 45.3678, -122.0233
+Salmon Harbor, 43.7000, -124.1000
+Salmonberry, 45.7494, -123.6483
+Salt Creek, 44.9958, -123.3517
+Sams Valley, 42.4917, -122.9742
+San Marine, 44.3539, -124.0928
+Sand Hollow, 45.5864, -119.5417
+Sandhill Crossing, 42.5953, -120.8864
+Sandlake, 45.3033, -123.9222
+Sandy, 45.3975, -122.2603
+Santa Clara, 44.1036, -123.1300
+Santiam Junction, 44.4367, -121.9394
+Santiam Terrace, 44.4431, -122.8100
+Sargent Place, 44.4050, -117.6803
+Saunders Lake, 43.4000, -124.2333
+Scappoose, 45.7544, -122.8764
+Schefflin, 45.5706, -123.0461
+Schmore Place, 42.2856, -121.5725
+Scholls, 45.4083, -122.9211
+Scio, 44.7050, -122.8481
+Scofield, 45.7189, -123.2131
+Scotts Mills, 45.0431, -122.6672
+Scottsburg, 43.6542, -123.8156
+Seal Rock, 44.4992, -124.0828
+Searose Beach, 44.2325, -124.1072
+Seaside, 45.9933, -123.9214
+Seekseequa Junction, 44.6753, -121.2903
+Seghers, 45.4606, -123.1342
+Sellwood, 45.4647, -122.6514
+Selma, 42.2792, -123.6147
+Seneca, 44.1347, -118.9706
+Sentinel Hill, 45.4897, -122.6947
+Service Creek, 44.7978, -120.0072
+Seven Oaks, 42.3925, -122.9369
+Sevier, 45.5914, -117.5778
+Sewell, 45.5258, -122.9531
+Shadowood, 45.3789, -122.6933
+Shady, 43.1750, -123.3592
+Shady Cove, 42.6167, -122.8167
+Shady Dell, 45.1433, -122.5378
+Shady Grove, 42.6108, -122.8114
+Shady Pine, 42.3083, -121.8025
+Shaff, 44.8097, -122.8644
+Shale City, 42.2736, -122.5869
+Shanahan Place, 43.0883, -121.3014
+Shangri-La Mill, 42.7850, -122.8672
+Shaniko, 45.0039, -120.7511
+Shaniko Junction, 44.9214, -120.9450
+Shannon, 44.0306, -123.5978
+Sharps Corner, 45.9181, -119.3217
+Shaw, 44.8500, -122.8667
+Sheaville, 43.1272, -117.0497
+Shedd, 44.4617, -123.1092
+Shelburn, 44.7361, -122.8694
+Sherar, 45.2536, -121.0408
+Sheridan, 45.0994, -123.3936
+Sherwood, 45.3567, -122.8389
+Shiloh Basin, 45.8667, -122.8000
+Shipley, 45.0994, -123.4244
+Shorewood, 43.4542, -124.2169
+Shrock, 44.4744, -123.2789
+Shutler, 45.6333, -120.1675
+Shutter Landing, 43.5467, -124.1569
+Siboco, 43.9683, -124.0558
+Sidney, 44.7833, -123.1083
+Siletz, 44.7219, -123.9189
+Siltcoos, 43.8892, -124.0625
+Silver Falls City, 44.8719, -122.6494
+Silver Lake, 43.1281, -121.0450
+Silverton, 45.0053, -122.7819
+Silverton Hills, 44.9833, -122.7167
+Silvies, 44.0331, -118.9342
+Silvies Landing, 44.0150, -118.9433
+Simnasho, 44.9731, -121.3489
+Simon Landing, 45.0567, -123.0536
+Simpson, 44.7800, -123.3014
+Simpson Place, 44.4864, -120.2522
+Sinamox, 45.3678, -120.9008
+Siskiyou, 42.0750, -122.6058
+Sisters, 44.2911, -121.5481
+Sitkum, 43.1483, -123.8600
+Siuslaw, 44.0589, -123.8156
+Six Corners, 45.3678, -122.8458
+Sixes, 42.8203, -124.4819
+Skelley, 43.5989, -123.3594
+Skipanon, 46.1667, -123.9167
+Skull Spring, 43.4986, -117.7903
+Skyland, 45.4167, -122.7000
+Skyline, 45.6500, -122.8500
+Smeltz, 45.9028, -118.6722
+Smith Lake, 45.6000, -122.6833
+Smithfield, 44.9836, -123.2631
+Smiths Ford, 43.2961, -122.9167
+Smock, 45.2500, -121.1667
+Snooseville Corner, 45.7233, -123.0700
+Sodaville, 44.4847, -122.8706
+Sonny, 45.7031, -121.6222
+South Corvallis, 44.5333, -123.3000
+South Grants Pass, 42.4167, -123.3333
+South Junction, 44.8542, -121.0753
+South Lake Oswego, 45.4081, -122.6722
+South Lebanon, 44.5333, -122.9000
+South Medford, 42.3333, -122.9500
+South Oswego, 45.4167, -122.7000
+South Scappoose, 45.7431, -122.8783
+South Side, 44.0333, -123.1000
+South Siuslaw, 43.9333, -124.0500
+South Sweet Home, 44.3667, -122.5333
+South Umpqua, 42.8500, -123.1333
+Southbeach, 44.6128, -124.0475
+Southport, 43.2983, -124.2192
+Sparks, 45.5911, -118.8131
+Sparta, 44.8711, -117.3231
+Speaker, 42.7167, -123.2928
+Speece, 45.3975, -120.1489
+Spicer, 44.5869, -122.9475
+Spitzenberg, 45.8258, -122.9450
+Spofford, 45.9742, -118.3406
+Spongs Landing, 45.0206, -123.0714
+Spoos Mill, 44.5183, -119.9750
+Sprague River, 42.4556, -121.5031
+Spray, 44.8344, -119.7933
+Springbrook, 45.3178, -122.9444
+Springdale, 45.5192, -122.3286
+Springfield, 44.0464, -123.0208
+Springfield Junction, 44.0375, -123.0375
+Springwater, 45.2508, -122.3383
+St Anthony Hospital, 45.6736, -118.7683
+St Benedict, 45.0500, -122.7667
+St Charles Medical Center, 44.0681, -121.2681
+St Helens, 45.8642, -122.8053
+St Johns, 45.5903, -122.7533
+St Johns Junction, 45.5700, -122.7092
+St Joseph, 45.2383, -123.1436
+St Louis, 45.1228, -122.9411
+St Paul, 45.2114, -122.9756
+St Vincent Hospital, 45.5111, -122.7708
+Stafford, 45.3575, -122.7214
+Staleys Junction, 45.6828, -123.1950
+Stanfield, 45.7806, -119.2161
+Stanfield Junction, 45.7628, -119.2025
+Stanley, 45.4581, -122.6031
+Stanton, 45.9222, -118.6908
+Starkey, 45.2217, -118.4247
+Starkey Corner, 45.5731, -123.0031
+Starvation Heights, 42.4856, -123.1669
+Stauffer, 43.4844, -120.1150
+Stayton, 44.8008, -122.7933
+Steamboat(Douglas), 43.3456, -122.7344
+Steamboat(Jackson), 42.0758, -123.2039
+Stearns, 43.7736, -121.4583
+Steeds Crossing, 45.2633, -121.4111
+Steinman, 42.0944, -122.5900
+Stephens, 43.3836, -123.3911
+Stewart Lennox Addition, 42.2167, -121.7500
+Stewarts, 45.0044, -120.0764
+Stewarts Crossing, 44.4661, -119.4706
+Still, 44.5492, -117.1461
+Stimson Mill, 45.4686, -123.1872
+Strassel, 45.7100, -123.2436
+Stratton Place, 43.1769, -121.1589
+Strawberry, 45.5594, -119.6633
+Stukel, 42.1142, -121.7069
+Sturgill, 44.6869, -117.0844
+Sublimity, 44.8297, -122.7933
+Sulphur Springs, 43.7833, -123.9000
+Summer Lake, 42.9731, -120.7764
+Summerville, 45.4886, -118.0019
+Summit(Benton), 44.6381, -123.5775
+Summit(Hood River), 45.6344, -121.5553
+Sumner, 43.2819, -124.1497
+Sumpter, 44.7458, -118.2011
+Sundstrom Place, 44.3475, -119.6081
+Sunny Valley, 42.6392, -123.3744
+Sunnycrest, 45.3019, -123.0167
+Sunnyside(Marion), 44.8450, -123.0256
+Sunnyside(Umatilla), 45.9625, -118.4011
+Sunnyside(Clackamas), 45.4269, -122.5264
+Sunriver, 44.0667, -121.3000
+Sunset(Clackamas), 45.3600, -122.6289
+Sunset(Maker), 44.8953, -117.0428
+Sunset Beach, 46.1667, -123.9167
+Sunset Landing, 44.8847, -123.9364
+Suplee, 44.0694, -119.6756
+Surf Pines, 46.1667, -123.9167
+Surprise Valley, 43.0167, -123.3000
+Susanville, 44.7133, -118.7828
+Sutherlin, 43.3903, -123.3114
+Suver, 44.7431, -123.2061
+Svensen, 46.1708, -123.6581
+Svensen Junction, 46.1656, -123.6586
+Swain, 44.2058, -123.2006
+Swedetown, 46.0414, -123.1067
+Sweet Home, 44.3978, -122.7350
+Swisshome, 44.0581, -123.7981
+Sycamore, 45.4778, -122.5067
+Sylvan, 45.5092, -122.7344
+Sylvester Place, 43.6739, -119.1178

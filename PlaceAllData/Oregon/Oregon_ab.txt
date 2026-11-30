@@ -1,0 +1,267 @@
+Abernethy, 43.6075, -122.0872
+Abrams, 43.6842, -122.9556
+Acorn Park, 44.0833, -123.1333
+Ada, 43.8750, -124.0439
+Adams, 45.7675, -118.5614
+Adams Point, 42.0108, -121.4972
+Adel, 42.1775, -119.8975
+Adrian, 43.7408, -117.0708
+Advance, 45.3175, -122.7114
+Agate Beach, 44.6775, -124.0606
+Agness, 42.5567, -124.0678
+Aims, 45.4508, -122.2067
+Airlie, 44.7506, -123.3303
+Akin, 43.2906, -123.3614
+Alameda, 45.5553, -122.6294
+Albany, 44.6367, -123.1047
+Albee, 45.2128, -118.9081
+Albina, 45.5439, -122.6739
+Alder(Benton), 44.5825, -123.5078
+Alder(Wallowa), 45.3981, -117.2961
+Alder Creek, 45.3781, -122.1006
+Aldervale, 45.7686, -123.8431
+Aldrich Point, 46.1833, -123.8333
+Alfalfa, 44.0775, -121.0158
+Algoma, 42.3472, -121.8144
+Alicel, 45.4044, -117.9789
+Alkali Lake, 42.1833, -120.3667
+Allegany, 43.4261, -124.0311
+Allston, 45.4000, -122.6500
+Alma, 43.8911, -123.4736
+Aloha, 45.4944, -122.8658
+Alpha, 44.1644, -123.6994
+Alpine(Benton), 44.3303, -123.3592
+Alpine(Morrow), 45.6164, -119.5286
+Alpine Junction, 44.3367, -123.2969
+Alsea, 44.3817, -123.5953
+Alston, 46.0994, -123.0458
+Altamont, 42.2069, -121.7361
+Alvadore, 44.1269, -123.2633
+Amelia, 44.3903, -117.6233
+Amity, 45.1158, -123.2061
+Anderson, 45.4597, -122.3861
+Andrews, 42.4642, -118.6122
+Anlauf, 43.7111, -123.2225
+Annex, 44.2500, -116.9667
+Antelope, 44.9108, -120.7217
+Antone, 44.4717, -119.8089
+Apex, 45.8908, -118.6778
+Apiary, 46.0142, -123.0289
+Apple Valley, 45.7500, -122.8667
+Applegate, 42.2572, -123.1672
+Applegate Ford, 42.8036, -122.6147
+Arago, 43.1022, -124.1911
+Arcadia, 43.9244, -116.9844
+Arch Cape, 45.8292, -123.9608
+Ardenwald, 45.4556, -122.6286
+Ardgour, 45.4533, -122.6508
+Arleta, 45.4889, -122.5922
+Arlington, 45.7169, -120.1997
+Arnaud, 45.4781, -122.5469
+Arock, 42.9142, -117.5242
+Ash, 43.5525, -123.8206
+Ashdale, 45.3939, -122.6208
+Ashland, 42.1947, -122.7083
+Ashwood, 44.7339, -120.7533
+Astoria, 46.1881, -123.8300
+Athena, 45.8119, -118.4894
+Auburn, 44.6994, -117.9442
+Augustine Gilbert Place, 42.8733, -119.3644
+Aumsville, 44.8411, -122.8697
+Aurora, 45.2311, -122.7547
+Austa, 44.0025, -123.6497
+Austin, 44.6028, -118.4956
+Austin Junction, 44.5742, -118.5006
+Avery, 44.5400, -123.2700
+Avon, 45.4000, -122.6500
+Awbrey, 44.1269, -123.1928
+Axford, 44.8833, -121.0489
+Azalea, 42.7956, -123.2592
+Bade, 45.9125, -118.4222
+Badger Corner, 44.9503, -122.9822
+Badger Mountain, 44.0667, -123.3833
+Bailey Junction, 44.3325, -123.3369
+Bakeoven, 45.0867, -120.8386
+Baker, 44.7783, -117.8283
+Baker Valley, 44.8333, -117.7667
+Ballston, 45.0669, -123.3197
+Balm Grove, 45.5969, -123.2172
+Bancroft, 42.9397, -124.0058
+Bandon, 43.1192, -124.4072
+Banks, 45.6189, -123.1131
+Barlow, 45.2519, -122.7194
+Barlow Crossing Forest Camp, 45.2169, -121.6131
+Barnesdale, 45.6394, -123.8533
+Barnett, 45.5347, -120.2661
+Barnhardy, 42.4750, -119.7125
+Barnhart, 45.6528, -118.9258
+Barrett, 45.9472, -118.4519
+Bartlett, 45.9847, -117.4572
+Bartlett Landing, 45.5778, -122.4794
+Barton, 45.3892, -122.4058
+Barton Heights, 45.2853, -116.6983
+Barview(Coos), 43.3544, -124.3119
+Barview(Tillamook), 45.5700, -123.9422
+Base Line, 45.5194, -122.4542
+Basque, 42.4108, -117.8675
+Bass, 43.8133, -124.1156
+Bass Haines Place, 42.3642, -118.9761
+Bates, 44.5931, -118.5075
+Batterson, 45.7014, -123.7572
+Battin, 45.4589, -122.5769
+Bay City, 45.5228, -123.8881
+Bay Park, 43.3492, -124.2006
+Bayocean, 45.5278, -123.9511
+Bayshore, 44.4333, -124.0667
+Bayside Garden, 45.7167, -123.9000
+Bayview, 44.4425, -124.0339
+Beal, 43.5753, -121.5122
+Bear Creek, 44.2158, -123.2883
+Beatty, 42.4419, -121.2697
+Beaver, 45.2769, -123.8253
+Beaver Creek, 45.2881, -122.5344
+Beaver Homes, 46.0058, -122.9258
+Beaver Marsh, 43.1342, -121.8019
+Beaver Springs, 46.0461, -122.9469
+Beaverton, 45.4872, -122.8025
+Beburg, 45.4847, -122.7956
+Beck, 44.0333, -123.8667
+Beech Creek, 44.6194, -119.1478
+Beecher, 44.0314, -123.6753
+Belding, 45.7056, -123.5019
+Belfort, 45.7350, -123.6025
+Belknap Springs, 44.1906, -122.0481
+Bell, 45.4572, -122.5889
+Belleview, 42.2000, -122.7000
+Bellevue, 45.1156, -123.3150
+Bellfountain, 44.3639, -123.3542
+Bellfountain Junction, 44.3633, -123.2900
+Bellinger Landing, 44.0703, -122.9075
+Bellrose, 45.4814, -122.5219
+Bellville Sanatorium, 45.5147, -122.6347
+Bend, 44.0583, -121.3142
+Bendemeer, 45.5711, -122.8975
+Berlin, 44.5167, -122.8833
+Bess Kaiser Hospital, 45.5597, -122.6944
+Bethany, 45.5581, -122.8664
+Bethel(Polk), 45.0406, -123.1836
+Bethel(Lane), 44.0653, -123.1314
+Bethel Gospel Park, 45.0542, -122.9508
+Bethel Heights, 45.0447, -123.1494
+Beulah, 43.9067, -118.1517
+Beverly Beach, 44.7206, -124.0564
+Biddle, 46.1331, -123.6594
+Biggs, 45.6681, -120.8372
+Biggs Junction, 45.6700, -120.8317
+Bingham, 42.3167, -122.9667
+Bingham Springs, 45.7422, -118.2308
+Birkenfeld, 45.9908, -123.3364
+Bissell, 45.2942, -122.1781
+Blachly, 44.1950, -123.5339
+Black Butte Ranch, 44.2833, -121.5500
+Black Place, 44.6383, -120.7717
+Black Rock, 44.8711, -123.4950
+Blaine, 45.2775, -123.7033
+Blaisdell, 42.3783, -120.8428
+Blakeley, 45.7417, -118.6031
+Blalock, 45.7000, -120.3667
+Blann Meadow, 44.6108, -119.9033
+Blitzen, 42.6144, -119.0681
+Blodgett, 44.5972, -123.5183
+Blooming, 45.4875, -123.0500
+Bloucher, 45.6314, -121.5978
+Blue Mountain, 45.8686, -118.4017
+Blue River, 44.1547, -122.3400
+Bly, 42.3978, -121.0406
+Boardman, 45.8400, -119.6994
+Boardman Junction, 45.8342, -119.6219
+Bodie, 45.4108, -118.3642
+Bolton, 45.3719, -122.6239
+Bonanza, 42.1989, -121.4050
+Bonifer, 45.6822, -118.3619
+Bonita(Malheur), 44.2525, -117.8328
+Bonita(Washington), 45.4169, -122.7636
+Bonneville, 45.6361, -121.9508
+Bonney Crossing, 45.2575, -121.3908
+Bonnie Lure Park, 45.3500, -122.3500
+Bonny Slope, 45.5458, -122.7819
+Booth, 43.8489, -124.0872
+Boring, 45.4300, -122.3736
+Bourbon, 45.2736, -120.7119
+Bourne, 44.8244, -118.1964
+Bowers Junction, 45.5956, -122.9044
+Boyd, 45.4894, -121.0811
+Boyer, 45.0703, -123.7256
+Bradley Corner, 45.4533, -122.7731
+Bradwood, 46.1969, -123.4378
+Brandt, 42.7714, -123.5483
+Braun, 45.7928, -123.2214
+Braymill, 42.6092, -121.8097
+Breitenbush, 44.7333, -122.1500
+Breitenbush Hot Springs, 44.7831, -121.9778
+Brenham, 43.7606, -124.1108
+Brewster, 44.5803, -122.8672
+Briarwood, 45.4303, -122.6594
+Brickerville, 44.0333, -123.8667
+Bridal Veil, 45.5592, -122.1742
+Bridge, 43.0242, -124.0058
+Bridgeport(Baker), 44.4858, -117.7442
+Bridgeport(Polk), 44.8486, -123.3853
+Bridgeton, 45.4833, -122.6833
+Bridgeview, 42.1261, -123.6047
+Bridlemile, 45.4933, -122.7092
+Briedwell, 45.1150, -123.2375
+Brighton, 45.6725, -123.9217
+Brightwood, 45.3764, -122.0156
+Broadacres, 45.1881, -122.8681
+Broadbent, 43.0092, -124.1453
+Broadmead, 45.0731, -123.2683
+Brockway, 43.1092, -123.4542
+Brogan, 44.2464, -117.5161
+Brookings, 42.0528, -124.2828
+Brooklyn, 45.4906, -122.6361
+Brooks, 45.0483, -122.9572
+Brookwild, 45.4600, -122.6094
+Brothers, 43.8139, -120.6022
+Brownlee, 44.8167, -116.9333
+Browns Mill, 42.2036, -123.3331
+Browns Mountain Crossing, 43.7439, -121.7819
+Brownsboro, 42.4683, -122.7089
+Brownsmead, 46.2178, -123.5394
+Brownsville, 44.3936, -122.9836
+Browntown, 42.0531, -123.2628
+Brunks Corner, 44.9331, -123.1464
+Brush College, 44.9500, -123.0833
+Bryant, 45.4042, -122.7214
+Buchanan(Harney), 43.6425, -118.6275
+Buchanan(Benton), 44.5667, -123.2667
+Buck Creek Crossing, 43.0781, -121.2275
+Buck Fork, 43.0167, -123.3000
+Buckboard, 43.5789, -117.6467
+Buckheaven, 45.3767, -122.9983
+Buckley, 45.3667, -120.7833
+Bucks Corners, 45.7856, -119.3267
+Buell, 45.0164, -123.4172
+Buena Vista, 44.7697, -123.1494
+Bull Mountain, 45.4183, -122.8211
+Bullards, 43.1500, -124.3944
+Bullrun, 45.4000, -122.2667
+Buncom, 42.1742, -122.9969
+Bunker Hill, 43.3561, -124.2036
+Buoy Depot, 46.1833, -123.8333
+Burlingame, 45.4686, -122.6839
+Burlington, 45.6464, -122.8414
+Burns, 43.5864, -119.0531
+Burns Corner, 44.8300, -123.3750
+Burns Junction, 42.7769, -117.8522
+Burnt Woods, 44.6039, -123.6217
+Burpee, 44.6067, -123.9047
+Butte Falls, 42.5433, -122.5644
+Butter Creek Junction, 45.6192, -119.4364
+Butterfield, 46.0436, -123.9103
+Butteville, 45.2625, -122.8392
+Butteville Station, 45.2597, -122.8031
+Buxton, 45.6889, -123.1897
+Bybee Springs, 42.5747, -123.0433
+Byerle, 42.9233, -124.1208
+Byers, 42.9253, -123.5025
