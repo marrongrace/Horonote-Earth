@@ -1,0 +1,145 @@
+Wade, 33.8889, -96.0758
+Wadena, 34.4025, -95.5967
+Wagoner, 35.9594, -95.3692
+Wainwright, 35.6125, -95.5642
+Wakita, 36.8833, -97.9217
+Waldron, 36.9978, -98.1831
+Walls, 35.0369, -94.9089
+Wallville, 34.7681, -97.5036
+Walnut, 35.4500, -98.2333
+Walters, 34.3597, -98.3075
+Wandel, 35.8850, -97.7453
+Wanette, 34.9619, -97.0322
+Wann, 36.9153, -95.8042
+Wapanucka, 34.3739, -96.4242
+Ward, 35.2372, -94.7253
+Ward Springs, 34.8111, -96.0219
+Wardville, 34.6536, -96.0300
+Warner, 35.4942, -95.3053
+Warr Acres, 35.5225, -97.6186
+Warren, 34.7831, -99.2081
+Warwick, 35.6858, -97.0039
+Washington, 35.0589, -97.4842
+Washita(Caddo), 35.1028, -98.3406
+Washita(Murray), 34.5469, -97.1311
+Washunga, 36.7836, -96.8378
+Wasseta, 34.0797, -96.3100
+Watchorn, 36.4200, -96.9964
+Waterloo, 35.7253, -97.4778
+Watkins, 35.9808, -96.0114
+Watonga, 35.8447, -98.4128
+Watova, 36.6172, -95.6556
+Watson, 34.4372, -94.5572
+Watts, 36.1092, -94.5700
+Wauhillau, 35.8569, -94.7731
+Waukomis, 36.2803, -97.8978
+Waurika, 34.1669, -97.9972
+Wayne, 34.9181, -97.3142
+Waynoka, 36.5822, -98.8794
+Wealand, 36.8833, -94.8833
+Weatherford, 35.5261, -98.7072
+Weathers, 34.6594, -95.5833
+Webb, 35.9278, -99.1322
+Webb City, 36.8069, -96.7083
+Webber Falls, 35.5108, -95.1297
+Webbers Falls, 35.5167, -95.1333
+Weeks, 33.8683, -95.8339
+Wekiwa, 36.1531, -96.1728
+Welch, 36.8736, -95.0956
+Weleetka, 35.3356, -96.1361
+Welling, 35.8778, -94.9008
+Wellston, 35.6942, -97.0631
+Welon, 34.6519, -99.3461
+Welty, 35.6244, -96.4050
+Wesley, 34.5878, -95.8975
+West Atoka, 34.2833, -96.2833
+West Canadian, 35.6333, -98.2000
+West Central Pontotoc, 34.7667, -96.8333
+West Central Stephens, 34.5167, -97.9667
+West Choctaw, 34.0167, -95.7833
+West Cleo, 36.4056, -98.4650
+West Coal, 34.5667, -96.4167
+West Fort Smith, 35.3969, -94.4397
+West Fort Towson, 34.0228, -95.2736
+West Haskell, 35.2000, -95.3167
+West Jackson, 34.5667, -99.5500
+West Johnston, 34.3333, -96.5667
+West Love, 33.9500, -97.4167
+West Murray, 34.5333, -97.1167
+West Muskogee, 35.7369, -95.4117
+West Point, 36.1883, -96.8539
+West Siloam Springs, 36.1833, -94.5833
+West Texas, 36.7833, -101.8500
+West Tulsa, 36.1350, -96.0022
+West Woods, 36.8333, -99.1500
+Western State Hospital, 36.5714, -99.5553
+Westport, 36.3000, -96.4667
+Westville, 35.9925, -94.5678
+Wetumka, 35.2375, -96.2414
+Wewoka, 35.1586, -96.4931
+Wheatland, 35.3978, -97.6519
+Wheeless, 36.7192, -102.8939
+Whippoorwill, 36.9122, -96.1297
+White Eagle, 36.6083, -97.0758
+White Oak(Cherokee), 35.7256, -95.0294
+White Oak(Craig), 36.6203, -95.2639
+Whitebead, 34.7608, -97.3003
+Whitefield, 35.2525, -95.2372
+Whitesboro, 34.6925, -94.8850
+Whitmire, 35.9442, -94.6636
+Whittier, 36.1500, -95.9833
+Wilburton, 34.9186, -95.3089
+Wild Horse, 36.4167, -96.4000
+Wildcat Point, 35.7647, -94.9172
+Wildhorse, 35.9128, -96.8036
+Will Rogers, 35.4500, -97.5167
+Willard, 36.9725, -99.7250
+Williams, 35.1647, -94.5483
+Willis, 33.8856, -96.8289
+Willow, 35.0514, -99.5092
+Willow View, 35.0583, -97.2647
+Wilson(Atoka), 34.3458, -96.3544
+Wilson(Carter), 34.1619, -97.4256
+Wilson, 35.5075, -96.0344
+Wilzetta, 35.5503, -96.7353
+Wimer, 37.0000, -95.6167
+Winchester, 36.9572, -98.7969
+Winganon, 36.5539, -95.5608
+Winrock Farms, 34.5156, -96.8394
+Wirt, 34.2308, -97.5314
+Wister, 34.9672, -94.7244
+Witcher, 35.5939, -97.4225
+Witteville, 35.0864, -94.6506
+Wolco, 36.5383, -96.0711
+Wolf, 35.0875, -96.6583
+Woodard Corner, 35.5219, -96.1586
+Woodford, 34.3386, -97.2842
+Woodlawn Park, 35.5114, -97.6497
+Woods, 35.4353, -97.2644
+Woodville, 33.9697, -96.6533
+Woodward, 36.4336, -99.3900
+Woolaroc, 36.6608, -96.1142
+Wright City, 34.0600, -95.0031
+Wyandotte, 36.7933, -94.7250
+Wybark, 35.8114, -95.3314
+Wye, 35.1500, -97.0167
+Wynnewood, 34.6433, -97.1642
+Wynona, 36.5461, -96.3269
+Yahola, 35.7625, -95.6067
+Yale, 36.1142, -96.6989
+Yanush, 34.7097, -95.3136
+Yarnaby, 33.7908, -96.2567
+Yeager, 35.1575, -96.3392
+Yerby, 35.0006, -94.6778
+Yewed, 36.6822, -98.4097
+Yonkers, 36.0528, -95.2606
+Yost, 36.2008, -97.0111
+Yuba, 33.8094, -96.2042
+Yukon, 35.5067, -97.7622
+Zafra, 34.5086, -94.4867
+Zaneis, 34.1725, -97.4989
+Zeb, 35.8217, -95.0544
+Zena, 36.4961, -94.8533
+Zincville, 36.9914, -94.8086
+Zion, 35.7825, -94.6347
+Zoe, 34.7678, -94.6281

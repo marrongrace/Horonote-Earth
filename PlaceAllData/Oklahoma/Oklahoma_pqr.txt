@@ -1,0 +1,205 @@
+Pacific Junction, 35.5333, -97.9500
+Paden, 35.5078, -96.5672
+Page, 34.7106, -94.5494
+Panama, 35.1672, -94.6722
+Panola, 34.9286, -95.2131
+Panoma, 36.8339, -101.2592
+Panther, 35.1347, -94.9983
+Paoli, 34.8267, -97.2589
+Paradise Hill, 35.6261, -95.0672
+Paradise View, 36.1442, -95.3019
+Parallel, 35.8986, -98.8311
+Park Hill, 35.8611, -94.9586
+Park View Hosptial, 35.5303, -97.9803
+Park Wheeler Corner, 35.6244, -96.1572
+Parker, 34.7378, -96.1800
+Parkersburg, 35.4925, -99.0233
+Parkland, 35.8400, -96.8419
+Parvin, 36.0719, -98.1739
+Patterson, 34.9547, -95.4014
+Patton, 36.4767, -95.2556
+Pauls Valley, 34.7400, -97.2219
+Paw Paw, 35.3322, -94.5133
+Pawhuska, 36.6678, -96.3369
+Pawnee, 36.3378, -96.8036
+Payne, 34.9061, -97.5297
+Payson, 35.5503, -96.8550
+Payton Crossing, 34.2917, -95.8914
+Peachtree Crossing, 34.6869, -98.3814
+Pearson, 35.0728, -96.9175
+Pearsonia, 36.8017, -96.4506
+Peckham, 36.8869, -97.1756
+Peggs, 36.0808, -95.0992
+Pemeta, 36.0244, -96.6153
+Peno Corner, 35.3331, -94.4669
+Pensacola, 36.4550, -95.1303
+Peoria, 36.9153, -94.6697
+Perkins, 35.9739, -97.0333
+Pernell, 34.5614, -97.5097
+Perry, 36.2894, -97.2878
+Pershing, 36.5933, -96.2750
+Petersburg, 33.9550, -97.5694
+Petes Corner, 36.2903, -97.1033
+Petros, 34.8694, -94.6086
+Pettit, 35.7647, -94.9653
+Pettit Bay, 35.7525, -94.9431
+Pharoah, 35.4203, -96.1228
+Phillips, 34.5058, -96.2194
+Phroso, 36.2808, -98.8175
+Picher, 36.9869, -94.8306
+Pickens, 34.3964, -95.0117
+Pickett, 34.7819, -96.7744
+Pickwick, 33.8675, -96.5264
+Piedmont, 35.6419, -97.7461
+Pierce, 35.4347, -95.7161
+Pike, 33.9644, -97.3250
+Pin Oaks Acres, 36.1289, -95.2703
+Pine Knot Crossing, 34.2486, -95.1419
+Pine Ridge, 35.0150, -98.4442
+Pine Springs, 34.2667, -95.8667
+Pine Top, 34.6772, -95.7417
+Piney, 35.8844, -94.5417
+Pink, 35.2606, -97.1194
+Pioneer Park, 34.6167, -98.4167
+Piper, 36.1742, -98.2672
+Pirtle, 33.9889, -96.2675
+Pittsburg, 34.7131, -95.8497
+Plainview(Greer), 35.0733, -99.7219
+Plainview(Woods), 36.8411, -99.2408
+Plainview(McCurtain), 34.1133, -95.1214
+Platter, 33.9069, -96.5347
+Player, 36.0961, -96.6028
+Pleasant Grove, 35.2247, -96.7372
+Pleasant Hill, 33.7689, -94.6642
+Pleasant Valley, 35.9894, -97.3003
+Plunkettville, 34.4167, -94.4833
+Plunketville, 34.4142, -94.4883
+Pocasset, 35.1936, -97.9522
+Pocola, 35.2311, -94.4778
+Pollard, 33.8500, -94.6500
+Ponca City, 36.7069, -97.0853
+Pond Creek, 36.6692, -97.8008
+Pontotoc, 34.4886, -96.6256
+Poole, 35.6089, -97.2264
+Pooleville, 34.4194, -97.3994
+Port, 35.2044, -99.3069
+Porter, 35.8708, -95.5222
+Porter Hill, 34.7825, -98.3864
+Porum, 35.3561, -95.2653
+Post Oak, 34.0711, -97.4214
+Potapo, 34.4667, -96.0500
+Poteau, 35.0536, -94.6233
+Potter, 36.9567, -94.8644
+Powell, 33.9550, -96.8622
+Powers, 35.4497, -97.9519
+Prague, 35.4867, -96.6847
+Prairie Hill, 34.5939, -99.5439
+Prattville, 36.1044, -96.1183
+Prentiss, 35.3639, -99.8053
+Preston, 35.7114, -95.9914
+Price, 36.1356, -96.0681
+Pritchard, 34.0842, -96.1469
+Proctor, 35.9661, -94.7772
+Provence, 34.1511, -97.0206
+Prue, 36.2381, -96.3164
+Pruitt City, 34.4200, -97.5100
+Pryor, 36.3167, -95.3167
+Pulaski, 35.8136, -96.4394
+Pumpkin Center(Comanche), 34.6167, -98.4167
+Pumpkin Center(Okmulgee), 35.6819, -95.7842
+Pumpkin Center(Muskogee), 35.7128, -95.1269
+Purcell, 35.0136, -97.3608
+Purdy, 34.7158, -97.5872
+Putnam, 35.8556, -98.9681
+Pyramid Corners, 36.8333, -95.0667
+Qualls, 35.7203, -95.0328
+Quapaw, 36.9544, -94.7878
+Quay, 36.1594, -96.7106
+Quinlan, 36.4544, -99.0450
+Quinton, 35.1228, -95.3708
+Raiford, 35.2678, -95.7867
+Ralph, 35.5089, -99.0117
+Ralston, 36.5039, -96.7319
+Rambo, 36.2689, -96.8892
+Ramona, 36.5303, -95.9233
+Ranch Acres, 36.1333, -95.9500
+Ranchwood Manor, 35.4500, -97.5167
+Randlett, 34.1772, -98.4633
+Range, 36.5439, -101.0828
+Rankin, 35.6244, -99.9242
+Ratliff City, 34.4489, -97.5092
+Rattan, 34.2003, -95.4128
+Ravia, 34.2417, -96.7511
+Rayford, 34.4344, -97.0944
+Reagan, 34.3489, -96.7214
+Reams, 35.0656, -95.6997
+Reck, 34.1667, -97.4167
+Red Bird, 35.8856, -95.5886
+Red Fork, 36.1058, -96.0247
+Red Hill, 35.3472, -94.9403
+Red Horse, 35.4667, -97.4000
+Red Oak, 34.9508, -95.0800
+Red Rock(Redrock P O), 36.4592, -97.1786
+Redden, 34.5064, -95.8444
+Redland(Sequoyah), 35.3047, -94.6242
+Redland(McCurtain), 33.9100, -94.6736
+Reed, 34.9006, -99.6953
+Reeder Ford, 35.5789, -94.5194
+Reeding, 35.7908, -97.7697
+Reeves, 35.7500, -95.3667
+Regnier, 36.9939, -102.8567
+Reichert, 34.8692, -94.7539
+Remington, 36.6444, -96.7208
+Remus, 35.3333, -96.9833
+Remy, 35.4564, -94.5339
+Renfrow, 36.9256, -97.6556
+Rentiesville, 35.5214, -95.4947
+Retrop, 35.1597, -99.3594
+Rexroat, 34.2164, -97.4044
+Reydon, 35.6536, -99.9186
+Reynolds, 34.6653, -95.9308
+Reynolds Army Community Hospital, 34.6486, -98.4158
+Rhea, 35.8417, -99.2344
+Richards, 34.7667, -98.3833
+Richards Spur, 34.7667, -98.2833
+Richardsville, 35.4783, -95.6806
+Richland, 35.5800, -97.8044
+Richmond, 36.1908, -99.0519
+Richville, 34.9378, -95.6742
+Ridley, 34.7036, -98.3778
+Ringling, 34.1783, -97.5922
+Ringold, 34.2150, -95.1250
+Ringwood, 36.3794, -98.2450
+Ripley, 36.0178, -96.9053
+Ritts Junction, 35.7411, -96.5119
+Roberta, 33.9264, -96.3022
+Robinson Corner, 34.0853, -96.6011
+Rock Creek, 34.8400, -96.1269
+Rock Island, 35.1822, -94.4736
+Rock Island Junction, 35.5333, -97.9500
+Rocky, 35.1569, -99.0600
+Rocky Ford, 34.8453, -98.0717
+Rocky Mountain, 35.8053, -94.7672
+Rocky Point, 36.0283, -95.3278
+Roff, 34.6275, -96.8406
+Rogers, 36.9169, -95.1975
+Roland, 35.4211, -94.5144
+Roll, 35.7792, -99.7111
+Romulus, 35.1164, -96.9231
+Ron, 34.7922, -99.8594
+Roosevelt, 34.8486, -99.0214
+Rose, 36.2194, -95.0294
+Rosedale, 34.9183, -97.1836
+Rosehill, 35.5086, -99.7169
+Rosston, 36.8133, -99.9336
+Rossville, 35.5939, -96.9986
+Row, 36.2786, -94.6903
+Roxana, 36.1014, -97.6569
+Rubottom, 33.9403, -97.4567
+Rufe, 34.1236, -95.1439
+Rush Springs, 34.7825, -97.9567
+Russell, 34.7681, -99.6669
+Russellville, 35.1517, -95.4350
+Russett, 34.1900, -96.8047
+Ruthdale, 36.8150, -95.7372
+Ryan, 34.0200, -97.9572

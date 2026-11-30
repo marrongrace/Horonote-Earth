@@ -1,0 +1,215 @@
+Cabaniss, 34.9417, -96.0244
+Cache, 34.6294, -98.6283
+Cache Wye, 34.7094, -98.6281
+Caddo, 34.1267, -96.2631
+Cade, 34.0986, -95.9897
+Cairo, 34.5906, -96.1317
+Caldwell Hill, 34.1872, -97.0161
+Calera, 33.9344, -96.4283
+Calhoun, 35.1036, -94.7458
+Callahan, 36.2958, -97.5686
+Calumet, 35.6011, -98.1183
+Calvin, 34.9678, -96.2483
+Camargo, 36.0172, -99.2889
+Cambria, 34.8500, -95.5667
+Cambridge, 35.0728, -99.2050
+Cameron, 35.1339, -94.5344
+Cameron College, 34.6167, -98.4167
+Camp Houston, 36.7667, -99.1167
+Canadian, 35.1772, -95.6550
+Canadian City, 35.5333, -97.9500
+Canadian Fork, 35.2431, -95.5275
+Canadian Shores, 35.1747, -95.7400
+Caney, 34.2322, -96.2139
+Caney Ridge, 35.7642, -94.8806
+Canton, 36.0536, -98.5881
+Canute, 35.4219, -99.2792
+Capitol Hill, 35.4333, -97.5333
+Capron, 36.8967, -98.5772
+Carbon, 34.9261, -95.6389
+Carbondale, 36.0953, -96.0200
+Cardin, 36.9725, -94.8486
+Carl, 34.9581, -99.9400
+Carleton, 36.0144, -98.5150
+Carmen, 36.5789, -98.4619
+Carnegie, 35.1036, -98.6033
+Carney, 35.8083, -97.0125
+Carpenter, 35.5303, -99.3714
+Carrier, 36.4769, -98.0219
+Carson, 35.1658, -96.0883
+Carter(Cherokee), 35.8667, -94.9667
+Carter(Beckham), 35.2189, -99.5053
+Carter Nine, 36.7447, -96.6611
+Carter Park, 35.4333, -97.4333
+Carters Corner, 35.2894, -95.6628
+Carters Landing, 35.7972, -94.9036
+Cartersville, 35.2314, -94.8447
+Cartoco, 36.0872, -96.7139
+Cartwright, 33.8528, -96.5617
+Carwile, 36.4633, -98.3008
+Casey, 36.2825, -96.6739
+Cashion, 35.7981, -97.6783
+Castaneda, 36.8811, -102.5208
+Castle, 35.4744, -96.3819
+Caston, 34.9572, -94.8328
+Catale, 36.5608, -95.3717
+Catesby, 36.4931, -99.9625
+Cato, 36.1458, -98.0322
+Catoosa, 36.1889, -95.7456
+Cavanal, 34.9803, -94.6981
+Cayuga, 36.6342, -94.6797
+Cedar, 35.0183, -94.9892
+Cedar Crest, 36.1133, -95.2289
+Cedar Village, 34.4422, -97.1339
+Cedardale, 36.3189, -98.9961
+Cedars, 35.2742, -94.4425
+Cement, 34.9319, -98.1400
+Center, 34.7992, -96.8153
+Center Point, 34.9464, -95.3133
+Centerview, 35.4336, -96.6650
+Centerville(Kiowa), 34.7253, -99.1056
+Centerville(Pittsburg), 34.8667, -95.5175
+Centrahoma, 34.6097, -96.3453
+Central State Hospital, 35.2283, -97.4272
+Central Washita, 35.2833, -98.9500
+Centralia, 36.7967, -95.3531
+Ceres, 36.4772, -97.2822
+Cerrogordo, 33.8500, -94.6500
+Cestos, 36.1442, -99.0933
+Chambers, 34.8697, -95.8244
+Chance, 36.0603, -94.6550
+Chandler, 35.7017, -96.8806
+Chase, 35.7500, -95.3667
+Chattanooga, 34.4228, -98.6561
+Chatto Crossing, 34.6856, -98.3872
+Checotah, 35.4700, -95.5228
+Cheek, 34.0783, -97.2822
+Chelsea, 36.5356, -95.4322
+Cherokee, 36.7544, -98.3564
+Cherry Tree, 35.7414, -94.6431
+Chester, 36.2164, -98.9206
+Chewey, 36.1036, -94.7672
+Cheyenne, 35.6139, -99.6711
+Cheyenne Valley, 36.3692, -98.6575
+Chickasha, 35.0525, -97.9361
+Chigley, 34.5933, -97.0781
+Childers, 36.7717, -95.5394
+Childrens Hospital, 35.5111, -97.6328
+Chilesville, 35.5519, -96.4764
+Chilli, 34.9419, -95.4364
+Chilocco, 36.9889, -97.0694
+Chism, 34.9128, -96.9367
+Chitwood, 34.9500, -97.9333
+Chloeta, 36.4231, -94.9706
+Chockie, 34.5819, -95.9981
+Choctaw, 35.4975, -97.2686
+Choska, 36.0500, -95.7000
+Chouteau, 36.1858, -95.3428
+Christie, 35.9581, -94.6900
+Cimarron, 35.5167, -97.4833
+Cimmaron City, 36.0000, -97.6167
+Cisco, 33.9000, -94.8167
+Citra, 34.7964, -96.3761
+City View, 34.8414, -99.3517
+Civit, 34.7892, -97.1253
+Claremore, 36.3125, -95.6158
+Clarita, 34.4828, -96.4331
+Clarks Heights, 35.3764, -97.0006
+Clarksville, 35.8256, -95.5139
+Claud, 34.4667, -98.0000
+Clayton, 34.5894, -95.3525
+Clear Lake, 36.6889, -100.2717
+Clearview, 35.3969, -96.1861
+Clebit, 34.3903, -95.0200
+Clemscot, 34.3472, -97.4564
+Cleo Springs, 36.4053, -98.4403
+Cleora, 36.5789, -94.9708
+Cleveland, 36.3100, -96.4639
+Clifton, 35.5158, -96.9117
+Clinton, 35.5156, -98.9669
+Clothier, 35.3197, -97.4144
+Cloud Chief, 35.2525, -98.8428
+Cloudy, 34.3019, -95.2808
+Clyde, 36.8464, -97.8208
+Coal Creek, 35.1889, -94.6606
+Coalgate, 34.5381, -96.2183
+Coalton, 35.4975, -95.9389
+Cobalt Junction, 34.1625, -97.5117
+Cobb, 34.0847, -96.4075
+Cocklebur Flat, 36.8300, -95.1975
+Cody(Custer), 35.8053, -98.6903
+Cody(Pawnee), 36.3189, -96.7100
+Cogar, 35.3339, -98.1303
+Coil, 34.6581, -96.5294
+Colbert, 33.8531, -96.5022
+Colcord, 36.2642, -94.6928
+Cold Springs, 34.7958, -99.0047
+Cole, 35.1022, -97.5725
+Coleman, 34.2714, -96.4189
+College, 36.1167, -97.0667
+Collinsville, 36.3644, -95.8386
+Colony, 35.3486, -98.6764
+Comanche, 34.3689, -97.9636
+Comanche County Memorial Hospital, 34.6103, -98.4344
+Commerce, 36.9333, -94.8728
+Compton, 34.8044, -95.0211
+Concho, 35.6156, -97.9942
+Connerville, 34.4475, -96.6358
+Conrad, 36.6153, -102.3731
+Conser, 34.8403, -94.6847
+Coodys Bluff, 36.6983, -95.5639
+Cook, 34.2711, -96.1969
+Cookietown, 34.2750, -98.4531
+Cookson, 35.7108, -94.9197
+Cooper, 36.8111, -96.7517
+Cooperton, 34.8675, -98.8664
+Copan, 36.8975, -95.9258
+Copeland, 36.6558, -94.8281
+Copic Slab, 35.6097, -94.5589
+Cora, 36.7978, -98.9167
+Corbett, 34.9733, -97.2292
+Cordell, 35.2906, -98.9881
+Corinne, 34.1858, -95.2911
+Corn, 35.3781, -98.7817
+Cornatzar, 36.6389, -95.1075
+Cornish, 34.1589, -97.5967
+Corral Crossing, 34.6656, -98.3792
+Corum, 34.3622, -98.1039
+Cottingham, 35.9622, -96.9519
+Cotton Valley, 36.9708, -95.8586
+Cottonwood(Coal), 34.5558, -96.2036
+Cottonwood(Sequoyah), 35.3683, -94.5489
+Council Hill, 35.5556, -95.6511
+Counts, 34.6733, -95.5786
+Countyline, 34.4486, -97.5625
+Courtney, 33.9403, -97.5081
+Covington, 36.3075, -97.5861
+Cowden, 35.2478, -98.7117
+Cowden Junction, 35.2908, -98.7111
+Coweta, 35.9517, -95.6506
+Cowlington, 35.3000, -94.7833
+Cox City, 34.7253, -97.7314
+Coxs Corner, 34.6375, -98.2119
+Coyle, 35.9567, -97.2342
+Craig, 34.8403, -95.6272
+Cravens, 34.9500, -95.0833
+Crawford, 35.8269, -99.7992
+Creata, 34.5192, -99.5467
+Crekola, 35.7056, -95.4872
+Creosote, 34.0167, -95.5167
+Crescent, 35.9525, -97.5944
+Crescent Springs, 35.8964, -97.6022
+Criner, 34.9714, -97.5642
+Cromwell, 35.3400, -96.4569
+Cropper, 36.4411, -97.6897
+Cross Roads, 35.0064, -96.2475
+Crossroads, 33.9825, -94.7908
+Crowder, 35.1239, -95.6697
+Crusher, 34.3506, -97.0292
+Crystal, 34.2267, -95.9300
+Cumberland, 34.0644, -96.5994
+Curry Hospital, 35.9947, -96.1142
+Curtis, 36.4392, -99.1422
+Cushing, 35.9850, -96.7667
+Custer City, 35.6650, -98.8828
+Cyril, 34.8964, -98.2003

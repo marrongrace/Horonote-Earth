@@ -1,0 +1,303 @@
+Gaar Corner, 34.7967, -96.8617
+Gaddy, 35.3331, -97.0006
+Gage, 36.3156, -99.7572
+Gano, 36.0147, -96.7547
+Gans, 35.3889, -94.6919
+Gansel, 36.2800, -97.3719
+Gap, 34.7167, -95.9000
+Garber, 36.4369, -97.5853
+Garden City, 36.1106, -96.0028
+Garden Grove, 35.4194, -96.7708
+Garland, 35.3189, -95.0514
+Garnett, 36.1869, -95.8264
+Garvin, 33.9539, -94.9422
+Gas City, 34.4497, -98.0867
+Gate, 36.8533, -100.0550
+Gay, 33.9536, -95.6231
+Geary, 35.6311, -98.3169
+Gene Autry, 34.2836, -97.0378
+Georgetown, 35.8000, -95.2500
+Gerlach, 36.4358, -99.4522
+Geronimo, 34.4811, -98.3828
+Gerty, 34.8367, -96.2894
+Gibbon, 36.9428, -97.9819
+Gibson, 35.8708, -95.3517
+Gideon, 36.0094, -95.0331
+Gilbert, 36.7897, -97.9472
+Gilland, 36.5331, -96.1539
+Gilmore, 35.0528, -94.5228
+Glencoe, 36.2286, -96.9253
+Glendale, 34.9231, -94.7092
+Glenn, 34.3167, -97.1333
+Glenoak, 36.7281, -95.8086
+Glenpool, 35.9553, -96.0086
+Glover, 34.0703, -94.8978
+Golden, 34.0344, -94.8961
+Goldsby, 35.1500, -97.4833
+Goltry, 36.5325, -98.1514
+Good, 34.0167, -95.5167
+Goodlake, 33.7069, -94.6422
+Goodland, 33.9817, -95.5550
+Goodnight, 35.9514, -97.1403
+Goodwater, 33.9100, -94.5731
+Goodwell, 36.5953, -101.6361
+Goodwin, 36.1967, -99.9347
+Gore, 35.5292, -95.1169
+Gore Landing, 35.5231, -95.0956
+Goss, 34.5508, -95.6911
+Gotebo, 35.0703, -98.8719
+Gould, 34.6708, -99.7708
+Gowen, 34.8814, -95.4767
+Grace, 34.7167, -95.9000
+Gracemont, 35.1883, -98.2603
+Grady, 34.0203, -97.6653
+Grady Memorial Hospital, 35.0486, -97.9625
+Graham, 34.3406, -97.4342
+Grainola, 36.9372, -96.6503
+Grainville, 36.8400, -97.2281
+Grand Lake Towne, 36.5042, -95.0222
+Grandfield, 34.2283, -98.6842
+Grandview Heights, 35.7142, -95.3661
+Granite, 34.9622, -99.3803
+Grant, 33.9431, -95.5133
+Gray(Beaver), 36.5583, -100.8233
+Gray(Tulsa), 36.1303, -96.0803
+Gray Horse, 36.5497, -96.6475
+Grayson, 35.5031, -95.8725
+Greasy, 35.6672, -94.7006
+Great Plains Hospital, 34.5914, -98.4917
+Green(Mayes), 36.3858, -95.2892
+Green(Adair), 35.9769, -94.6264
+Green Country Estates, 35.8703, -94.9881
+Green Pastures, 35.5222, -97.3356
+Greenfield, 35.7286, -98.3775
+Greenville, 34.0072, -97.1256
+Greenwood, 34.1922, -95.5875
+Greig, 36.7833, -95.6333
+Grenade Crossing, 34.6697, -98.3806
+Griffin Memorial Hospital Annex, 35.0161, -97.2142
+Griggs, 36.6028, -102.1219
+Grimes, 35.4661, -99.7606
+Grove, 36.5936, -94.7689
+Gulf Junction(Canadian), 35.5333, -97.9500
+Gulf Junction(Garvin), 34.7289, -97.2031
+Gulftown, 35.4564, -95.9108
+Guthrie, 35.8789, -97.4250
+Guymon, 36.6828, -101.4811
+Gypsy, 35.7117, -96.4592
+Haileyville, 34.8544, -95.5819
+Half Bank Crossing, 34.3531, -96.0053
+Hall Addition, 36.1333, -96.0500
+Hall Park, 35.2369, -97.4061
+Hallett, 36.2339, -96.5672
+Hamden, 34.1422, -95.5664
+Hamilton, 35.1500, -96.5000
+Hammon, 35.6328, -99.3814
+Hammon Junction, 35.6561, -99.3750
+Hanna, 35.2050, -95.8900
+Hanson, 35.4344, -94.6986
+Happyland, 34.7967, -96.5492
+Harden City, 34.6072, -96.5994
+Hardesty, 36.6164, -101.1903
+Hardy, 36.9708, -96.7981
+Harjo, 35.2133, -96.8275
+Harmon, 36.1447, -99.5600
+Harmony Star, 36.3075, -95.4708
+Harrah, 35.4894, -97.1633
+Harris, 33.7503, -94.7289
+Harrisburg, 34.4347, -97.7894
+Harrison, 35.4200, -94.8672
+Hart, 34.7142, -96.9169
+Hartshorne, 34.8450, -95.5572
+Haskell, 35.8203, -95.6739
+Haskew, 36.7667, -99.1167
+Hastings, 34.2267, -98.1097
+Hatchetville, 34.9419, -98.4436
+Haw Creek, 34.7725, -94.5092
+Hawley, 36.7531, -98.0189
+Haworth, 33.8464, -94.6525
+Haydenville, 35.5953, -96.2633
+Hayward, 36.2778, -97.5122
+Haywood, 34.8872, -95.9481
+Hazel Dell, 35.4489, -97.0000
+Headrick, 34.6275, -99.1378
+Healdton, 34.2331, -97.4875
+Heavener, 34.8892, -94.6006
+Hectorville, 35.8419, -95.9250
+Helena, 36.5461, -98.2697
+Heman, 36.5350, -98.9436
+Hendrix, 33.7736, -96.4056
+Hennepin, 34.5089, -97.3467
+Hennessey, 36.1092, -97.8983
+Henryetta, 35.4397, -95.9817
+Herd, 36.8644, -96.2006
+Herring, 35.6100, -99.5175
+Hess, 34.4647, -99.2719
+Hester, 34.8011, -99.4331
+Hewitt, 34.1689, -97.4044
+Hext, 35.2475, -99.7525
+Heyburn, 35.9122, -96.2836
+Hiawatha, 34.8925, -94.4669
+Hibsaw, 35.7036, -97.1406
+Hickory, 34.5567, -96.8600
+Hickory Hill, 36.9458, -96.1100
+Hicks Addition, 35.4833, -97.3667
+Higgins, 34.8114, -95.4333
+High Hill, 34.1350, -95.2967
+Hightower, 34.6306, -99.2533
+Highway 9 Landing, 35.2400, -95.4922
+Hill, 35.0944, -94.4692
+Hill Chapel, 33.9861, -94.7481
+Hill Top, 34.9000, -96.1000
+Hillcrest Hospital(Oklahoma), 35.4069, -97.5483
+Hillcrest Hospital(Tulsa), 36.1461, -95.9689
+Hillsdale, 36.5631, -97.9911
+Hinton, 35.4714, -98.3553
+Hird, 34.8106, -96.6517
+Hisle, 36.4767, -95.4761
+Hitchcock, 35.9689, -98.3481
+Hitchita, 35.5197, -95.7511
+Hitchland, 36.4989, -101.3175
+Hobart, 35.0294, -99.0928
+Hochatown, 34.1939, -94.6756
+Hocker, 35.2900, -99.4736
+Hockerville, 36.9939, -94.7808
+Hodgen, 34.8425, -94.6328
+Hoffman, 35.4892, -95.8425
+Hogshooter, 36.6986, -95.8542
+Holdenville, 35.0803, -96.3989
+Holley Creek, 34.0167, -94.7333
+Hollis, 34.6883, -99.9117
+Hollister, 34.3422, -98.8706
+Hollow, 36.8875, -95.2697
+Holly Creek, 33.9781, -94.8164
+Hollywood, 35.2333, -97.4167
+Homer, 34.7814, -96.6167
+Homestead, 36.1497, -98.3936
+Hominy, 36.4142, -96.3950
+Honobia, 34.5389, -94.9372
+Hontubby, 34.8503, -94.5658
+Hooker, 36.8600, -101.2131
+Hooper, 34.1592, -98.1736
+Hoover, 34.5211, -97.2469
+Hope, 34.5689, -97.8364
+Hopeton, 36.6881, -98.6656
+Hopewell, 34.2333, -96.3728
+Hopkins, 36.7994, -102.0817
+Horntown, 35.0869, -96.2475
+Hotulke, 35.2667, -96.9333
+Hough, 36.8708, -101.5767
+Hovey, 36.8628, -101.6786
+Howard, 36.4953, -95.4586
+Howe, 34.9511, -94.6369
+Hoxbar, 34.0708, -97.0389
+Hoyt, 35.2717, -95.3019
+Hucmac, 36.0575, -98.7958
+Hughart, 35.2025, -95.2961
+Hughes, 34.9492, -94.9717
+Hugo, 34.0106, -95.5094
+Hulah, 36.9286, -96.0350
+Hulbert, 35.9325, -95.1411
+Hulen, 34.5039, -98.2211
+Humphreys, 34.5558, -99.2369
+Hunnewell, 36.9986, -97.4075
+Hunter, 36.5636, -97.6608
+Hurley Hospital, 34.5411, -96.2172
+Huskey, 33.9458, -95.2781
+Hy 10 Landing, 35.6153, -95.1767
+Hyde Park, 35.7894, -95.3039
+Hydro, 35.5494, -98.5778
+Iconium, 35.8692, -97.1875
+Idabel, 33.8956, -94.8261
+Imo, 36.3539, -97.9775
+Independence(Custer), 35.7250, -98.9333
+Independence(Le Flore), 34.8839, -94.6817
+Indiahoma, 34.6197, -98.7511
+Indiahoma Wye, 34.6956, -98.7050
+Indian City, 35.0372, -98.2256
+Indian Meadows, 35.8731, -94.9656
+Indian Springs, 35.8964, -97.5717
+Indian Village, 36.4106, -96.3847
+Indianapolis, 35.5514, -98.8622
+Indianola, 35.1628, -95.7744
+Ingalls, 36.1017, -96.8811
+Ingersoll, 36.7964, -98.3944
+Inola, 36.1511, -95.5092
+Iona, 34.6169, -97.0294
+Iron Post, 35.7264, -96.4053
+Iron Stob Corner, 33.8956, -94.9472
+Ironbridge, 35.2381, -94.9550
+Irving, 34.0422, -98.0528
+Isabella, 36.2356, -98.3397
+Ituna, 36.4831, -97.9692
+IXL, 35.5225, -96.3881
+Jacks, 36.0444, -97.9092
+Jackson, 34.0000, -96.0333
+Jacktown, 35.5069, -97.0003
+Jamestown, 36.5333, -95.7000
+Jamesville, 35.7550, -95.6403
+Jasper, 34.0275, -95.7472
+Jay, 36.4211, -94.7967
+Jaydee, 34.7528, -96.4389
+Jefferson, 36.7206, -97.7903
+Jenks, 36.0228, -95.9681
+Jennings, 36.1811, -96.5694
+Jesse, 34.5819, -96.5294
+Jester, 35.0092, -99.6947
+Jet, 36.6661, -98.1808
+Jimtown, 33.8619, -97.3692
+Jobes, 36.4389, -96.7206
+Joburn, 34.4667, -96.2167
+Johnson, 35.4056, -96.8414
+Johnsonville, 34.8956, -97.0533
+Jollyville, 34.4606, -97.1300
+Jonah, 36.4444, -97.9486
+Jones, 35.5658, -97.2867
+Joy, 34.5936, -97.1419
+Jumbo, 34.4453, -95.7353
+Kadashan, 36.0500, -95.7000
+Kansas, 36.2050, -94.7975
+Karen Park, 35.4667, -97.4000
+Karns, 35.6239, -98.2244
+Katie, 34.5794, -97.3519
+Kaw City, 36.7603, -96.8331
+Keefton, 35.5897, -95.3392
+Keenan, 36.2758, -99.5692
+Keetonville, 36.3064, -95.7081
+Kellond, 34.2636, -95.6400
+Kellyville(Ottawa), 36.7586, -94.6981
+Kellyville(Creek), 35.9436, -96.2133
+Kelso, 36.7056, -95.1097
+Kemp, 33.7694, -96.3539
+Kendrick, 35.7847, -96.7778
+Kenefic(Kenefick Sta), 34.1481, -96.3619
+Kengle, 36.1364, -96.0511
+Kennady, 35.0144, -94.7608
+Kent, 34.1131, -95.6228
+Kenton, 36.9031, -102.9628
+Kenwood, 36.3144, -94.9856
+Keokuk Falls, 35.4050, -96.6361
+Keota, 35.2556, -94.9214
+Ketchum, 36.5244, -95.0236
+Keyes, 36.8097, -102.2550
+Keys, 35.7981, -94.9675
+Keystone Lake, 36.0833, -96.4167
+Kiamichi, 34.6353, -95.1786
+Kiefer, 35.9447, -96.0650
+Kiersey, 34.0056, -96.4653
+Kiheki, 36.6731, -96.2156
+Kildare, 36.8097, -97.0489
+Kingfisher, 35.8614, -97.9314
+Kingston, 33.9986, -96.7194
+Kinta, 35.1192, -95.2375
+Kiowa, 34.7206, -95.8989
+Kiowa Indian Hospital, 34.6267, -98.3806
+Knowles, 36.8733, -100.1931
+Komalty, 35.0475, -98.9900
+Konawa, 34.9594, -96.7525
+Kosoma, 34.3483, -95.6128
+Krebs, 34.9278, -95.7156
+Kremlin, 36.5472, -97.8311
+Kulli, 33.9000, -94.8167
+Kullituklo, 33.8519, -94.7219
+Kusa, 35.4492, -95.9239

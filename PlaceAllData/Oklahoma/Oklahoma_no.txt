@@ -1,0 +1,149 @@
+Nani-chito, 34.4222, -94.6467
+Nanos, 36.7964, -96.2692
+Narcissa, 36.8011, -94.9267
+Nardin, 36.8056, -97.4456
+Nash, 36.6661, -98.0500
+Nashoba, 34.4819, -95.2150
+Nashville, 36.6667, -98.0500
+Natura, 35.7400, -95.9353
+Navina, 35.7989, -97.5600
+Neal, 35.3331, -96.7894
+Nebo, 34.3614, -96.9525
+Needmore, 35.1311, -97.2119
+Neff, 35.0500, -94.6167
+Negro Bend, 34.3258, -95.9353
+Neill, 34.8217, -97.5122
+Nelagony, 36.6264, -96.2419
+Nellie, 34.5794, -98.1242
+Nelson, 34.1272, -95.6850
+Neodesha, 36.0461, -95.4342
+New Alluwe, 36.6167, -95.4833
+New Cordell, 35.3000, -98.9833
+New Liberty, 35.3636, -99.7172
+New Lima, 35.1717, -96.5922
+New Mannford, 36.1228, -96.3572
+New Oberlin, 33.8947, -95.8511
+New Prue, 36.2531, -96.2706
+New Tulsa, 36.9178, -94.7114
+New Tulsa, 36.0667, -95.6667
+New Woodville, 33.9667, -96.6500
+Newalla, 35.4050, -97.1625
+Newby, 35.7114, -96.3517
+Newcastle, 35.2472, -97.5994
+Newkirk, 36.8822, -97.0531
+Newport, 34.2528, -97.2744
+Nichols Hills, 35.5508, -97.5486
+Nicoma Park, 35.4911, -97.3228
+Nicut, 35.5839, -94.5592
+Nida, 34.1431, -96.4986
+Niles, 35.4344, -98.2544
+Ninnekah, 34.9500, -97.9256
+Noble, 35.1392, -97.3944
+Nobletown, 35.2031, -96.5294
+Noel, 36.7811, -98.7189
+Nolia, 34.4764, -95.1514
+Non, 34.7778, -96.2406
+Norfolk, 35.9833, -96.7667
+Norge, 34.9883, -97.9967
+Norman, 35.2225, -97.4392
+Norris, 34.9989, -94.9703
+North Alfalfa, 36.8500, -98.3167
+North Atoka, 34.5333, -95.9000
+North Beaver, 36.8833, -100.6667
+North Canadian, 35.6667, -97.9500
+North Central Bryan, 34.0667, -96.2000
+North Central Pittsburg, 35.1167, -95.7667
+North Central Pontotoc, 34.8500, -96.6167
+North Cherokee, 36.0667, -94.9833
+North Cleveland, 35.3000, -97.3833
+North Craig, 36.9167, -95.1500
+North Enid, 36.4356, -97.8686
+North Logan, 36.1000, -97.5000
+North Marshall, 34.0833, -96.8000
+North Mc Curtain, 34.4000, -94.7500
+North McAlester, 34.9558, -95.7606
+North Miami, 36.9172, -94.8794
+North Pole, 34.0917, -94.8892
+North Pushmataha, 34.6000, -95.2667
+North Sobol, 34.1858, -95.2383
+North Village, 35.9856, -96.6517
+Northside, 36.1833, -95.9833
+Northwest, 35.4833, -97.5333
+Notichtown, 35.5767, -95.0914
+Nowata, 36.7006, -95.6378
+Noxie, 36.9714, -95.7322
+Numa, 36.8033, -97.6058
+Nursery, 34.0000, -96.3833
+Nuyaka, 35.6531, -96.1394
+Oak Grove(Wagoner), 36.0750, -95.6722
+Oak Grove(Murray), 34.6147, -96.9667
+Oak Grove(Payne), 35.9833, -96.6167
+Oak Hill, 34.0408, -94.8356
+Oak Lodge, 35.2483, -94.5933
+Oak Ridge, 36.8969, -96.1128
+Oakhurst, 36.0753, -96.0642
+Oakland, 34.1000, -96.7936
+Oakman, 34.8322, -96.6167
+Oakridge, 36.0750, -96.0356
+Oaks, 36.1661, -94.8544
+Oakwood, 35.9317, -98.7047
+Oberlin, 33.8736, -95.8514
+Ochelata, 36.6000, -95.9794
+Octavia, 34.5267, -94.7028
+Odetta, 34.6639, -98.8433
+Ogeechee, 36.7625, -94.8142
+Oglesby, 36.6264, -95.8564
+Oil Center, 34.8686, -96.8239
+Oil City(Carter), 34.2744, -97.4181
+Oil City(Stephens), 34.5231, -98.0728
+Oilton, 36.0844, -96.5833
+Okarche, 35.7258, -97.9761
+Okay, 35.8506, -95.3181
+Okeene, 36.1161, -98.3167
+Okemah, 35.4325, -96.3047
+Okesa, 36.7128, -96.1344
+Okfuskee, 35.5953, -96.2281
+Oklahoma City, 35.4675, -97.5161
+Oklahoma College, 35.0333, -97.9500
+Oklahoma Hills, 34.4819, -97.9281
+Okmulgee, 35.6233, -95.9603
+Okoee, 36.5186, -95.0944
+Oktaha, 35.5764, -95.4747
+Old Allison, 33.8814, -96.3369
+Old Bennington, 34.0475, -96.0250
+Old Bliss, 36.5475, -97.1442
+Old Farris, 34.2439, -95.8750
+Old Retrop, 35.1453, -99.3422
+Oleta, 34.1994, -95.3436
+Olive, 33.9078, -96.4478
+Olive, 36.0283, -96.4797
+Olney, 34.4725, -96.3608
+Olustee, 34.5486, -99.4219
+Omega, 35.8703, -98.1975
+Onapa, 35.4058, -95.5531
+Oneida, 35.9708, -98.0669
+Oneta, 36.0189, -95.7078
+Ontario, 36.9875, -94.7628
+Oologah, 36.4469, -95.7081
+Oowala, 36.4233, -95.6144
+Opah, 36.7511, -96.2931
+Optima, 36.7583, -101.3558
+Ord, 33.9100, -95.4992
+Orienta, 36.3600, -98.4736
+Oriental, 35.5364, -96.2286
+Orion, 36.2167, -98.7783
+Orlando, 36.1489, -97.3778
+Orr, 34.0319, -97.5353
+Osage, 36.2928, -96.4156
+Osage Hills Estates, 36.1333, -96.0500
+Osage Indian Reservation, 36.6667, -96.3333
+Osage Junction, 36.5353, -96.7181
+Oscar, 33.9839, -97.7525
+Oseuma, 36.7297, -94.8906
+Oswalt, 34.0275, -97.3344
+Otoe, 36.3839, -97.1831
+Ottawa, 36.8567, -94.7875
+Overbrook, 34.0672, -97.1408
+Owasso, 36.2694, -95.8544
+Owen, 36.9992, -95.9314
+Ozark, 34.6381, -99.2114

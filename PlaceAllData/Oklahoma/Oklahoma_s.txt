@@ -1,0 +1,194 @@
+Sacred Heart, 35.0011, -96.8092
+Sadie, 35.3878, -94.8539
+Sageeyah, 36.3711, -95.6528
+Salem, 35.3839, -95.9283
+Salina, 36.2928, -95.1531
+Sallisaw, 35.4603, -94.7872
+Salt Fork, 36.6350, -97.5886
+Sams Point, 35.1939, -95.6933
+Sand Bluff, 34.1275, -95.7992
+Sand Creek, 36.8403, -98.0194
+Sand Point, 33.9644, -96.5622
+Sand Springs, 36.1397, -96.1086
+Sanders(Adair), 35.9206, -94.7067
+Sanders(Nowata), 36.8147, -95.4494
+Sandy, 34.8125, -99.9644
+Sans Bois, 35.1306, -95.1558
+Santa Fe, 34.4197, -97.6922
+Sapulpa, 35.9986, -96.1139
+Sardis, 34.6658, -95.4094
+Sasakwa, 34.9486, -96.5250
+Satterwhite, 34.5647, -97.4047
+Savanna, 34.8289, -95.8436
+Sawyer, 34.0136, -95.3714
+Sayre, 35.2911, -99.6397
+Schlegel, 36.0075, -96.6783
+Schoeb Switch, 36.7667, -98.3833
+Schoolton, 35.3917, -96.4583
+Schulter, 35.5144, -95.9564
+Scipio, 35.0547, -95.9564
+Scott, 35.3767, -98.2361
+Scraper, 36.0894, -94.8503
+Scullin, 34.5186, -96.8622
+Scullyville, 35.2500, -94.6167
+Sealy, 34.9564, -96.5031
+Sedan, 34.9717, -98.7606
+Seiling, 36.1481, -98.9239
+Selman, 36.8019, -99.4906
+Seminole, 35.2244, -96.6703
+Sentinel, 35.1578, -99.1750
+Sequoyah, 36.3733, -95.5606
+Seven Oaks, 35.4814, -94.7319
+Sevenmile Corner, 34.1133, -96.1469
+Seward, 35.7981, -97.4881
+Shady Grove(McIntosh), 35.4931, -95.4158
+Shady Grove(Sequoyah), 35.3906, -94.5131
+Shady Point, 35.1300, -94.6583
+Shamrock, 35.9100, -96.5836
+Sharon, 36.2758, -99.3353
+Shartel, 35.5167, -97.5333
+Shattuck, 36.2758, -99.8808
+Shawnee, 35.3272, -96.9250
+Shawnee Indian Sanatorium, 35.2953, -96.9225
+Shay, 33.9328, -96.7747
+Shea, 36.3842, -97.7806
+Sheridan, 34.6167, -98.4167
+Sherwood, 34.3311, -94.7781
+Shidler, 36.7819, -96.6608
+Shiloh, 35.8056, -97.1592
+Shinewell, 33.8811, -94.5131
+Shirk, 36.1219, -96.1272
+Shoals, 33.8978, -95.3975
+Shrewder, 34.7686, -99.7553
+Shults, 33.8956, -94.7392
+Sickles, 35.3628, -98.4475
+Sill, 34.6833, -98.5000
+Silo, 34.0414, -96.4739
+Silver City, 36.0903, -96.4942
+Simon, 34.0667, -97.1500
+Simpson, 34.1528, -96.8892
+Skedee, 36.3794, -96.7047
+Skiatook, 36.3683, -96.0011
+Skullyville(Oak Lodge), 35.2483, -94.5933
+Slapout, 36.6158, -100.1083
+Slaughterville, 35.0872, -97.3347
+Slick, 35.7769, -96.2658
+Slim, 34.0842, -95.1042
+Smacker, 35.0133, -94.6644
+Smelter Prairie, 36.7500, -95.9833
+Smith Village, 35.4508, -97.4569
+Smith-Lee, 33.8869, -96.0244
+Smithville, 34.4667, -94.6500
+Sneed Acres, 34.6364, -98.3897
+Snow, 34.3958, -95.4125
+Snyder, 34.6589, -98.9514
+Sobol, 34.1611, -95.2383
+Soldani, 36.7592, -96.7972
+Sooner, 35.2325, -97.8533
+Soonerville, 35.9275, -96.8372
+Soper, 34.0328, -95.6969
+Sorrels, 35.0292, -94.6467
+South Beaver, 36.6500, -100.4833
+South Bryan, 33.7833, -96.3500
+South Canadian, 35.4333, -97.9667
+South Central Pontotoc, 34.6333, -96.6500
+South Cherokee, 35.8000, -94.9667
+South Cleveland, 35.0667, -97.2167
+South Coffeyville, 36.9944, -95.6200
+South Ellis, 36.0833, -99.7333
+South Hughes, 34.8833, -96.2667
+South Jefferson, 34.0333, -97.8500
+South Kay, 36.6833, -97.1167
+South Latimer, 34.7500, -95.2333
+South Le Flore, 34.5333, -94.6833
+South Marshall, 33.9333, -96.7667
+South Roger Mills, 35.4667, -99.7667
+South Village, 35.9131, -96.6419
+South Wagoner, 35.8500, -95.5000
+South Woods, 36.5667, -98.7000
+Southard, 36.0558, -98.4750
+Southeast, 36.1000, -95.8833
+Southside, 36.1000, -95.9667
+Southwest, 35.4333, -97.5500
+Southwestern Hospital, 34.5947, -98.3933
+Southwestern Medical Center, 34.5928, -98.4628
+Spade Mountain, 35.8775, -94.7461
+Sparks, 35.6081, -96.8208
+Spaulding, 35.0139, -96.4397
+Spavinaw, 36.3911, -95.0464
+Speer, 34.1133, -95.5556
+Spelter City, 35.4583, -95.9631
+Spencer, 35.5228, -97.3769
+Spencerville, 34.1422, -95.3581
+Sperry, 36.2972, -95.9911
+Spiro, 35.2411, -94.6197
+Sportsmen Acres, 36.3000, -95.3167
+Spring Creek, 35.2617, -98.1831
+Spring Hill, 35.0147, -97.2650
+Spring Lake Park, 35.5167, -97.4833
+Springer, 34.3144, -97.1425
+Springhill, 35.8131, -95.5706
+Squaretop, 35.0753, -98.3014
+Sroboda, 34.7103, -98.9556
+St Anthony Hospital, 35.4781, -97.5228
+St Johns Hospital, 36.1342, -95.9653
+St Louis, 35.0742, -96.8528
+St Marys Hospital, 36.3933, -97.8708
+Stafford, 35.5367, -99.1217
+Staley, 33.8267, -96.5297
+Stanley, 34.5400, -95.4694
+Stapp, 34.7550, -94.6236
+Star(Haskell), 35.3111, -94.8647
+Star(Pittsburg), 34.6711, -95.5386
+State Capitol, 35.5167, -97.5000
+State Veterans Hospital, 34.4942, -96.9614
+Stealy, 34.9281, -97.4061
+Stecker, 34.9575, -98.3156
+Steedman, 34.8156, -96.4797
+Steel Junction, 34.0406, -94.7753
+Steen, 36.4167, -97.8667
+Stella, 35.3192, -97.2125
+Sterling, 34.7503, -98.1714
+Stidham, 35.3686, -95.6994
+Stigler, 35.2536, -95.1228
+Stillwater, 36.1156, -97.0581
+Stilwell, 35.8144, -94.6283
+Stock Yards, 35.4500, -97.5500
+Stone Bluff, 35.8858, -95.7367
+Stones Corner, 35.8711, -95.6064
+Stonewall, 34.6525, -96.5258
+Stony Point(Le Flore), 35.2528, -94.6683
+Stony Point(Adair), 35.8478, -94.6944
+Story, 34.8553, -97.4583
+Straight, 36.8767, -101.4483
+Strang, 36.4106, -95.1306
+Stratford, 34.7967, -96.9592
+Strawberry Spring, 35.9897, -94.6494
+Stringtown(Cotton), 34.3500, -98.3000
+Stringtown(Atoka), 34.4667, -96.0531
+Strohm, 36.6431, -96.5553
+Strong City, 35.6703, -99.5992
+Stroud, 35.7486, -96.6578
+Stuart, 34.9014, -96.0986
+Sturgis, 36.8939, -102.0697
+Success, 36.6128, -95.0347
+Sugar Creek, 34.8897, -94.4786
+Sugden, 34.0819, -97.9781
+Sullivan Village, 34.6167, -98.4167
+Sulphur, 34.5078, -96.9681
+Summerfield, 34.8986, -94.8658
+Summit, 35.6658, -95.4225
+Sumner, 36.3189, -97.1211
+Sumpter, 36.8836, -97.2942
+Sunkist, 34.1419, -95.8858
+Sunray, 34.4125, -97.9647
+Sunrise(Okfuskee), 35.5206, -96.1228
+Sunrise(Okmulgee), 35.4561, -95.9175
+Sunset, 35.7544, -98.9683
+Sunset Corner, 35.2383, -94.6719
+Sunsweet, 36.5825, -95.3239
+Swan Lake, 35.2347, -98.5158
+Sweetwater, 35.4222, -99.9111
+Swink, 34.0178, -95.2019
+Sycamore, 36.4050, -94.7131
+Sylvian, 35.3478, -96.5653
