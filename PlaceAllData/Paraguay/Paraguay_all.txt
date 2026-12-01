@@ -1,0 +1,108 @@
+Abaí, -26.0167, -55.9500
+Acahay, -25.9167, -57.1500
+Alberdi, -26.1667, -58.1500
+Antequera, -24.1333, -57.1167
+Areguá, -25.3000, -57.4167
+Arroyos y Esteros, -25.0667, -57.1000
+Asunción, -25.2667, -57.6667
+Bella Vista, -22.1333, -56.5167
+Belén, -23.5000, -57.1000
+Benjamín Aceval, -24.9667, -57.5667
+Buena Vista, -26.1333, -56.0500
+Caacupé, -25.3833, -57.1500
+Caaguazú, -25.4333, -56.0333
+Caapucú, -26.2167, -57.2000
+Caazapá, -26.1500, -56.4000
+Capitán Bado, -23.2667, -55.5333
+Capitán Meza, -26.9167, -55.2500
+Caraguatay, -25.2333, -56.8667
+Carapeguá, -25.8000, -57.2333
+Carayaó, -25.1667, -56.4333
+Carreria, -21.9833, -58.5833
+Concepción, -23.4167, -57.2833
+Coronel Bogado, -27.1833, -56.3000
+Coronel Oviedo, -25.4167, -56.4500
+Curuguaty, -24.5167, -55.7000
+Doctor Cecilio Báez, -25.0500, -56.3167
+Doctor Pedro P. Peña, -22.4333, -62.3667
+Domíngo M. Irala, -25.9000, -54.7167
+Encarnación, -27.3333, -55.9000
+Fernando de la Mora, -25.3167, -57.6000
+Fortín Ayacucho, -19.9667, -59.7833
+Fortín Coroneles Sanchez, -19.3333, -59.9667
+Fortín Florida, -20.7500, -59.2833
+Fortín Garrapatal, -21.4500, -61.5000
+Fortín Teniente Montanía, -22.0667, -59.9500
+Fuerte Olimpo, -21.0333, -57.9000
+General Aquino, -24.4333, -56.7000
+General Elizardo Aquino, -26.8833, -56.2833
+General Eugenio A Garay(Boquerón), -20.5167, -62.1333
+General Eugenio A Garay(Guaira), -25.9167, -56.1833
+Hernandarias, -25.3667, -54.7500
+Hohenau, -27.0833, -55.7500
+Horqueta, -23.4000, -56.8833
+Humaitá, -27.0500, -58.5500
+Itacurubí del Rosario, -24.4833, -56.6833
+Itaquyry, -24.9333, -55.2167
+Iturbe, -26.0167, -56.5000
+Itá, -25.4833, -57.3500
+Jesús, -27.0500, -55.7833
+Juan de Mena, -24.9167, -56.7333
+La Esmeralda, -22.2167, -62.6333
+Lima, -23.9000, -56.3333
+Loreto, -23.2667, -57.1833
+Mariscal Estigarribia, -22.0333, -60.6333
+Mayor Pablo Lagerenza, -19.9667, -60.7500
+Nueva Germania, -23.9000, -56.7500
+Paraguarí, -25.6333, -57.1500
+Paso de Patria, -27.2167, -58.5833
+Pedro Juan Caballero, -22.5667, -55.6167
+Pilar, -26.8667, -58.3833
+Piribebuy, -25.4833, -57.0500
+Pozo Colorado, -23.4667, -58.8500
+Puerto Adela, -24.5500, -54.3667
+Puerto Bahía Negra, -20.2500, -58.2000
+Puerto Casado, -22.3333, -57.9167
+Puerto Fonciere, -22.4833, -57.8000
+Puerto Guaraní, -21.3000, -57.9167
+Puerto Leda, -20.6833, -58.0333
+Puerto Mihanovich, -20.8667, -57.9833
+Puerto Pinasco, -22.7167, -57.8333
+Puerto Presidente Stroessner, -25.5000, -54.6000
+Puerto Sastre, -22.1000, -57.9833
+Puerto Ybapobó, -23.7000, -57.2000
+Quiindy, -25.9667, -57.2667
+Quyquyó, -26.2333, -57.0167
+Quyyndy, -25.9667, -57.2667
+Rosario, -24.4500, -57.0500
+Salto del Guaira, -24.0500, -54.2833
+San Carlos, -22.2667, -57.3000
+San Estanislao, -24.6500, -56.4333
+San Ignacio, -26.8667, -57.0500
+San Joaquín, -24.9500, -56.1167
+San José, -25.5500, -56.7500
+San Juan Bautista, -26.6333, -57.1667
+San Juan Nepomuceno, -26.1000, -55.9667
+San Lázaro, -22.1667, -57.9167
+San Pedro de Ycuamandiyú, -24.1000, -57.0833
+San Pedro del Paraná, -26.7667, -56.2500
+Santa Rosa(Misiones), -26.8667, -56.8167
+Santa Rosa(Boquerón), -21.7667, -61.7167
+Santiago, -27.1500, -56.7833
+Siracuas, -21.0500, -61.7667
+Tacuatí, -23.4500, -56.5833
+Tavaí, -26.1167, -55.5333
+Unión, -24.8000, -56.5500
+Villa Florida, -26.3833, -57.1500
+Villa Hayes, -25.1000, -57.5667
+Villa Oliva, -26.0167, -57.8833
+Villarrica, -25.7500, -56.4333
+Villeta, -25.4833, -57.5833
+Ybycuí, -26.0167, -57.0500
+Yegros, -26.4000, -56.4167
+Ygatimí, -24.0833, -55.5000
+Yhú, -24.9833, -55.9833
+Ypacaraí, -25.3833, -57.2667
+Ypé Jhú, -23.9000, -55.3333
+Yuty, -26.5333, -56.3000
+Ñacunday, -26.0167, -54.7667
