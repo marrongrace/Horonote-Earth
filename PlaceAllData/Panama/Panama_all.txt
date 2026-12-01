@@ -1,0 +1,120 @@
+Aguadulce, 8.2500, -80.5500
+Ailigandí, 9.2333, -78.0167
+Alanje, 8.4000, -82.5500
+Allbrook Field, 8.9667, -79.5667
+Almirante, 9.3000, -82.4000
+Ancón, 8.9667, -79.5500
+Antón, 8.4000, -80.2667
+Aspinwall > Colón, 9.3667, -79.9000
+Atalaya, 8.0500, -80.9333
+Bajo Boquete, 8.7833, -82.4333
+Balboa, 8.9500, -79.5667
+Balboa Heights, 8.9500, -79.5500
+Bastimentos, 9.3500, -82.2000
+Bejuco, 8.6000, -79.8833
+Boca del Monte, 8.3500, -82.1167
+Bocas del Toro, 9.3333, -82.2500
+Boquerón, 8.5000, -82.5667
+Cabecera de Dupí, 8.3667, -81.9000
+Calobre, 8.3167, -80.8500
+Capira, 8.7500, -79.8833
+Cañazas, 8.3167, -81.2167
+Chame, 8.5833, -79.8833
+Chepo, 9.1667, -79.1000
+Chichica, 8.3667, -81.6667
+Chimán, 8.7000, -78.6167
+Chiriquí, 8.4000, -82.3167
+Chiriquí Grande, 8.9500, -82.1167
+Chitré, 7.9667, -80.4333
+Cocosolo, 9.3833, -79.8833
+Colón, 9.3667, -79.9000
+Concepción, 8.5167, -82.6167
+Corozal, 8.9833, -79.5667
+Cristóbal, 9.3500, -79.9167
+Cusapín, 9.1833, -81.9000
+Darien, 9.1333, -79.7667
+David, 8.4333, -82.4333
+Divalá, 8.4167, -82.7167
+Dolega, 8.5667, -82.4167
+El Real, 8.1333, -77.7167
+El Valle, 8.6000, -80.1333
+Escobal, 9.1500, -79.9667
+Fort Amador, 8.9500, -79.5500
+Fort Clayton, 9.0000, -79.5833
+Fort Davis, 9.2833, -79.9167
+Fort Randolph, 9.3833, -79.8833
+Fort Sherman, 9.3667, -79.9500
+France Field, 9.3500, -79.8833
+Gamboa, 9.1167, -79.7000
+Garachiné, 8.0667, -78.3667
+Gatún, 9.2667, -79.9333
+Guabito, 9.5000, -82.6167
+Gualaca, 8.5333, -82.3000
+Guararé, 7.8167, -80.2833
+Hato del Volcán, 8.7667, -82.6333
+Horconcitos, 8.3167, -82.1667
+Jaqué, 7.5167, -78.1667
+La Arena, 7.9667, -80.4667
+La Chorrera, 8.8833, -79.7833
+La Concepción, 8.5167, -82.6167
+La Mesa, 8.1500, -81.1833
+La Palma(Darien), 8.4167, -78.1500
+La Palma(Los Santos), 7.7000, -80.2000
+La Pintada, 8.6000, -80.4500
+Las Lajas, 8.2500, -81.8667
+Las Palmas, 8.1333, -81.4500
+Las Tablas, 7.7667, -80.2833
+Los Santos, 7.9333, -80.4167
+Luzon, 9.4167, -82.5333
+Lídice, 8.7500, -79.9000
+Mandinga, 9.4500, -79.0667
+Margarita, 9.3333, -79.7500
+Miguel de la Borda, 9.1500, -80.3167
+Mindi, 9.3000, -79.9167
+Monagrillo, 7.9833, -80.4333
+Montijo, 7.9833, -81.0500
+Mount Hope, 9.3333, -79.9000
+Mulatupo, 8.9500, -77.7500
+Natá, 8.3333, -80.5167
+Nombre de Dios, 9.5833, -79.4667
+Nuevo Chagres, 9.2333, -80.0833
+Ocú, 7.9500, -80.7833
+Olá, 8.4167, -80.6500
+Pacora, 9.0833, -79.2833
+Palmas Bellas, 9.2333, -80.0833
+Palo Seco Leper Colony, 8.9000, -79.5667
+Panamá, 8.9667, -79.5333
+Paraíso, 9.0333, -79.6333
+Pedasí, 7.5333, -80.0333
+Pedregal, 8.3667, -82.4333
+Pedro Miguel, 9.0167, -79.6000
+Penonomé, 8.5167, -80.3667
+Pesé, 7.9000, -80.6167
+Peña Blanca, 8.4500, -81.6667
+Piedra Roja, 8.6333, -81.8000
+Playón Grande, 9.3500, -78.3333
+Plaza Caisan, 8.7667, -82.7500
+Pocrí, 8.2667, -80.5500
+Portobelo, 9.5500, -79.6500
+Potrerillos Arriba, 8.6833, -82.5000
+Puerto Armuelles, 8.2833, -82.8667
+Puerto Pilón, 9.3667, -79.8000
+Rainbow City, 9.3500, -79.8833
+Red Tank, 9.0167, -79.6000
+Remedios, 8.2333, -81.8500
+Río de Jesús, 7.9833, -81.1667
+Río Grande, 8.6167, -81.2833
+Río Hato, 8.3833, -80.1667
+San Andrés, 8.6000, -82.7333
+San Carlos, 8.4833, -79.9500
+San Francisco, 8.2500, -80.9667
+San Miguel, 8.4500, -78.9333
+Santa Catalina, 8.7833, -81.3333
+Santa Fe, 8.5167, -81.0833
+Santa María, 8.1167, -80.6667
+Taboga, 8.8000, -79.5500
+Tolé, 8.2333, -81.6833
+Tonosí, 7.4000, -80.4500
+Tranquilla, 8.5000, -80.2333
+Ustupo Yantupo, 9.4500, -78.5667
+Yaviza, 8.1833, -77.6833
