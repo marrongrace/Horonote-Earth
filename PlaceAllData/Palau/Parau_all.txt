@@ -1,0 +1,19 @@
+Aiyon(Ollei), 7.7167, 134.6167
+Angaur Island, 6.9000, 134.1500
+Babeldaob(Babelthuap Island), 7.5000, 134.6000
+Goikul, 7.3667, 134.6000
+Helen Island, 2.9667, 131.8167
+Keklau, 7.5833, 134.6500
+Kloulklubed, 7.0333, 134.2500
+Koror, 7.3333, 134.4833
+Malakal, 7.3167, 134.4667
+Melekeok(Melekeiok), 7.4833, 134.6333
+Merir Island, 4.3167, 132.3167
+Meyungs, 7.3333, 134.4500
+Mukeru, 7.4167, 134.5000
+Ngaramasch, 6.9000, 134.1333
+Ngardmau, 7.6167, 134.5833
+Pulo Anna, 4.6667, 131.9667
+Saipan, 6.9000, 134.1333
+Sonsorol Islands, 5.3333, 132.2167
+Tobi Island, 3.0000, 131.1667
