@@ -1,0 +1,624 @@
+Haafsville, 40.5789, -75.6614
+Haags Mill, 41.2892, -75.3311
+Haas, 40.7006, -76.4947
+Hackelbernie, 40.8667, -75.7333
+Hackett, 40.2478, -80.0219
+Hacklebernie, 40.8575, -75.7717
+Hackney, 40.0317, -80.2181
+Haddenville, 39.9294, -79.7714
+Haddock, 40.8814, -76.0061
+Hadley, 41.4139, -80.2333
+Haffey, 40.4833, -79.8333
+Hagero, 40.1814, -78.8142
+Hagersville, 40.4069, -75.2506
+Hahnstown, 40.1711, -76.1239
+Hahntown, 40.3183, -79.7186
+Haines, 40.9000, -77.3667
+Haines Acres, 39.9833, -76.7667
+Hale, 40.7886, -78.3447
+Haleeka, 41.3167, -77.0833
+Half Falls, 40.4886, -76.9519
+Half Way House, 40.2850, -75.6411
+Halfmoon, 40.7667, -78.0333
+Halford Hills, 40.1333, -75.3500
+Halfville, 40.1883, -76.3256
+Halfway, 40.3333, -76.4333
+Halifax, 40.4681, -76.9322
+Hall, 40.4333, -79.7833
+Hallam(Hellam P O), 40.0047, -76.6044
+Hallman, 40.1122, -75.5922
+Hallowell, 40.1975, -75.1319
+Halls, 41.2000, -76.7833
+Hallstead, 41.9611, -75.7436
+Hallston, 41.0203, -79.9853
+Hallton, 41.4019, -78.9325
+Hallwood, 41.2242, -76.1236
+Halsey, 41.6728, -78.6814
+Hamburg, 40.5556, -75.9822
+Hamburg Tuberculosis Sanatorium, 40.5639, -75.9697
+Hametown, 39.7983, -76.6794
+Hamill, 40.8167, -78.9833
+Hamilton(Northumberland), 40.8572, -76.7708
+Hamilton(Jefferson), 40.9242, -79.0811
+Hamilton Park, 40.0333, -76.3333
+Hamilton Square, 40.9244, -75.2950
+Hamiltonban, 39.8000, -77.4000
+Hamlin(Lebanon), 40.4481, -76.3761
+Hamlin(Wayne), 41.4036, -75.3989
+Hamlin Station, 41.7108, -78.3947
+Hammersley Fork, 41.4325, -77.9208
+Hammett, 42.0667, -79.9689
+Hammond, 41.8828, -77.1950
+Hammondville, 40.1206, -79.5339
+Hamorton, 39.8683, -75.6558
+Hamot Hospital, 42.1336, -80.0875
+Hampden(Berks), 40.3500, -75.9167
+Hampden(Cumberland), 40.2500, -76.9667
+Hampshire Heights, 40.3000, -79.5667
+Hampton(Adams), 39.9294, -77.0586
+Hampton(Allegheny), 40.5833, -79.9500
+Hampton Station, 41.3869, -79.5633
+Hancock, 40.5047, -75.6828
+Haneyville, 41.3256, -77.4753
+Hanlin, 40.3833, -80.4000
+Hann Hill, 41.2106, -80.4472
+Hannah, 40.7672, -78.0978
+Hannahstown, 40.7700, -79.7906
+Hannastown, 40.3536, -79.4969
+Hannasville, 41.4778, -79.9481
+Hanneman Hospital, 41.4003, -75.6469
+Hannoverdale, 40.3211, -76.7042
+Hanover(York), 39.8006, -76.9833
+Hanover(Northampton), 40.6617, -75.4128
+Hanover(Luzerne), 41.1856, -75.9825
+Hanover Acres, 40.6128, -75.4472
+Hanover Green, 41.2181, -75.9517
+Hanover Heights, 40.2500, -75.6500
+Hanover Junction, 39.8422, -76.7758
+Hanoverdale, 41.1500, -79.6833
+Hanoverville, 40.6828, -75.3753
+Hansotte Plan, 40.7667, -79.5333
+Happy Valley, 41.3275, -75.8350
+Harbor, 41.0353, -80.4094
+Harbor Woods, 40.0500, -75.5500
+Harborcreek, 42.1664, -79.9531
+Harding, 41.3625, -75.8106
+Hardy, 40.6089, -79.9681
+Hardy Hill, 39.9642, -79.6019
+Harford, 41.7822, -75.7019
+Harford Heights, 40.3333, -79.7167
+Harkness, 41.8553, -76.7072
+Harlan, 41.1322, -79.2136
+Harlansburg, 41.0242, -80.1889
+Harleigh, 40.9806, -75.9717
+Harlem, 40.4581, -75.5878
+Harleysville, 40.2794, -75.3875
+Harmar, 40.5500, -79.8333
+Harmar Heights, 40.5564, -79.8192
+Harmarville, 40.5311, -79.8486
+Harmonsburg, 41.6608, -80.3181
+Harmontown, 41.9219, -77.8544
+Harmonville, 40.0953, -75.2864
+Harmony(Butler), 40.8014, -80.1275
+Harmony(Clearfield), 40.7811, -78.7289
+Harmony(Jefferson), 40.9683, -78.9706
+Harmony Grove, 40.0103, -76.9081
+Harmony Hill, 40.0000, -75.7000
+Harmony Junction, 40.7961, -80.1033
+Harmonyville, 40.1892, -75.7233
+Harnedsville, 39.7975, -79.3281
+Harper Tavern, 40.4039, -76.5781
+Harper Village, 40.6167, -80.2667
+Harpers, 40.7792, -75.5569
+Harriman, 40.1333, -74.8500
+Harris, 40.8000, -77.7500
+Harris Acres, 40.7783, -77.8158
+Harrisburg, 40.2736, -76.8847
+Harrison, 40.6167, -79.7333
+Harrison City, 40.3542, -79.6486
+Harrison Valley, 41.9419, -77.6497
+Harrisonville, 39.9875, -78.0597
+Harristown, 40.0067, -76.0842
+Harrisville, 41.1367, -80.0094
+Harrity, 40.8400, -75.6681
+Harrow, 40.4911, -75.1747
+Harshaville, 40.5417, -80.4108
+Hartfield, 41.5758, -77.1653
+Hartleton, 40.9006, -77.1564
+Hartley(Union), 40.8833, -77.2167
+Hartley(Bedford), 40.0214, -78.4528
+Hartranft, 40.1333, -75.3500
+Hartsfield, 41.5500, -77.1000
+Hartstown, 41.5525, -80.3794
+Hartsville, 40.2283, -75.0953
+Harvey Junction, 41.2667, -75.9000
+Harveys Lake, 41.3833, -76.0250
+Harveys Run, 41.1725, -78.7878
+Harveyville, 41.2139, -76.2464
+Harwick, 40.5567, -79.8053
+Harwood(Harwood Mines P O), 40.9439, -76.0197
+Harwood Park, 39.9667, -75.3000
+Haslets Corner, 41.4958, -79.8247
+Hasson Heights, 41.4167, -79.7000
+Hastings(Cambria), 40.6650, -78.7125
+Hastings(Forest), 41.6069, -79.1000
+Hatboro, 40.1742, -75.1072
+Hatchtown, 41.7789, -79.6506
+Hatfield(Fayette), 39.8778, -79.7394
+Hatfield(Montgomery), 40.2797, -75.2997
+Hatton, 40.1383, -77.1581
+Haucks, 40.8311, -76.0369
+Hauto, 40.8442, -75.8914
+Haverford, 40.0131, -75.2947
+Haverford Community Hospital, 39.9750, -75.3339
+Haverford General Hospital, 39.9750, -75.3339
+Haverford Park Apartments, 40.0167, -75.2833
+Haverford State Hospital, 39.9947, -75.3389
+Havertown, 39.9808, -75.3089
+Hawk Run, 40.9239, -78.2064
+Hawkey, 40.1219, -79.5928
+Hawkeye, 40.1333, -79.5833
+Hawksville, 39.9103, -76.1647
+Hawley, 41.4758, -75.1825
+Hawstone, 40.5950, -77.4989
+Hawthorn, 41.0167, -79.2833
+Hawthorne, 41.0200, -79.2747
+Haycock, 40.5000, -75.3000
+Haycock Run, 40.4167, -75.3833
+Haydentown, 39.7889, -79.7708
+Hayesville, 39.8203, -75.9650
+Hayfield, 41.7167, -80.2167
+Haymaker, 41.9981, -78.4117
+Haynie, 41.2500, -79.4667
+Hays(Allegheny), 40.3894, -79.9342
+Hays(Fayette), 39.8764, -79.7842
+Hays Corner, 41.3528, -75.9928
+Hays Grove, 40.0936, -77.3714
+Hays Mill, 39.8508, -78.9733
+Haysville(Allegheny), 40.5264, -80.1592
+Haysville(Butler), 40.9986, -79.7547
+Hayti, 39.9828, -75.8417
+Hazard, 40.7950, -75.6392
+Hazel Hurst, 41.7058, -78.5828
+Hazel Kirk, 40.1747, -79.9597
+Hazelton Mills, 41.8986, -78.7192
+Hazelwood, 40.4133, -79.9394
+Hazen(Beaver), 40.8167, -80.2453
+Hazen(Jefferson), 41.2067, -78.9706
+Hazle, 40.9667, -76.0000
+Hazle Village, 40.9667, -76.0000
+Hazlebrook, 40.9767, -75.8864
+Hazleton, 40.9583, -75.9750
+Hazleton Junction, 40.8642, -76.0139
+Hazleton State Hospital, 40.9481, -75.9625
+Hazzard, 40.1833, -79.9000
+Headlee Heights, 39.8150, -79.9725
+Heart Lake, 41.8522, -75.7944
+Hearts Content, 41.6817, -79.2475
+Heath(Jefferson), 41.3333, -79.0167
+Heath(Mercer), 41.0978, -80.0733
+Heath Station, 41.4000, -78.9333
+Heatherwold, 39.9000, -75.3667
+Heathville, 41.0897, -79.1808
+Heaton, 40.1567, -75.1067
+Hebe, 40.6614, -76.7350
+Heberling, 40.1922, -77.4900
+Hebron(Lebanon), 40.3389, -76.3997
+Hebron(Potter), 41.8419, -78.0669
+Hebron Center, 41.8786, -78.0183
+Heckescherville, 40.7189, -76.2792
+Heckton, 40.3522, -76.9161
+Hecktown, 40.6931, -75.3353
+Hecla, 40.7022, -76.0022
+Hector, 41.8625, -77.6189
+Heebnerville, 40.2067, -75.3178
+Hegarty Crossroads, 40.7825, -78.4681
+Hegins, 40.6514, -76.4981
+Heidelberg, 40.3922, -80.0911
+Heidlersburg, 39.9492, -77.1464
+Heilman, 40.7600, -79.4731
+Heilmandale, 40.3692, -76.4778
+Heilwood, 40.6208, -78.9153
+Heise Run, 41.7694, -77.3539
+Heistersburg, 39.9628, -79.9317
+Helen, 39.9711, -79.7811
+Helen Furnace, 41.2922, -79.3119
+Helen Mills, 41.2769, -78.7047
+Helfenstein, 40.7492, -76.4536
+Helfrick Spring Apartments, 40.6500, -75.5000
+Helixville, 40.0742, -78.7047
+Hellam, 40.0047, -76.6044
+Hellen Mills, 40.7500, -76.0667
+Hellertown, 40.5794, -75.3411
+Hellings Corner, 40.1539, -74.8969
+Helvetia, 41.0478, -78.7742
+Hemlock(Columbia), 41.0167, -76.5167
+Hemlock(Warren), 41.8492, -79.0578
+Hemlock Farms, 41.3267, -75.0369
+Hemlock Grove(Pike), 41.3108, -75.3042
+Hemlock Grove(Sullivan), 41.3500, -76.5833
+Hempfield, 40.0547, -76.4392
+Henderson(Clarion), 41.1744, -79.2769
+Henderson(Clearfield), 40.8606, -78.3833
+Henderson(Mercer), 41.3333, -80.1000
+Henderson Park, 40.0931, -75.3628
+Henderson Station, 41.2956, -79.9936
+Hendersonville(Washington), 40.2992, -80.1525
+Hendersonville(Mercer), 41.3014, -80.0356
+Hendersonville(Butler), 40.6903, -80.0744
+Hendleton, 40.3167, -75.9500
+Hendricks, 40.3050, -75.4633
+Henlein, 41.3803, -80.3578
+Henningsville, 40.4667, -75.6714
+Henrietta, 40.2647, -78.2975
+Henry Clay, 39.7667, -79.4500
+Henrys Bend, 41.4628, -79.6008
+Henrys Mills, 41.6372, -79.0436
+Henryville, 41.0936, -75.2417
+Hensel, 39.8217, -76.2011
+Hensingerville, 40.4958, -75.5906
+Hepburn, 41.3333, -77.0500
+Hepburn Heights, 41.3114, -77.0742
+Hepburnia, 40.9464, -78.6156
+Hepburnville, 41.3047, -77.0672
+Hephzibah, 39.9506, -75.8083
+Hepler, 40.6917, -76.5778
+Herbert, 39.9436, -79.8308
+Hercules, 40.7500, -75.2667
+Hereford, 40.4492, -75.5525
+Heritage Hills, 40.2833, -79.8333
+Herman, 40.8300, -79.8114
+Herminie, 40.2633, -79.7178
+Herminie Number Two, 40.2786, -79.6928
+Hermit Spring, 41.6781, -79.1842
+Hermitage, 41.2333, -80.4489
+Herndon, 40.7094, -76.8428
+Hero, 39.7242, -80.3483
+Herrick Center, 41.7419, -75.4897
+Herrick Corner, 41.7406, -75.4811
+Herrickville, 41.8064, -76.2567
+Herrville, 39.9464, -76.2572
+Hershey, 40.2858, -76.6506
+Hershey Heights, 39.8000, -76.9833
+Hershey Medical Center, 40.2639, -76.6767
+Hershey Mill, 40.0128, -75.5564
+Heshbon, 40.4719, -79.0947
+Heshbon Park, 41.2333, -77.0167
+Hessdale, 39.9436, -76.2106
+Hessl, 41.0656, -76.1872
+Hesston, 40.4208, -78.1103
+Hetlerville, 41.0144, -76.2614
+Hettesheimer Corners, 41.4300, -76.0619
+Heverly, 40.7417, -78.5025
+Hewitt, 39.7547, -78.5156
+Hiawatha, 41.9167, -75.4667
+Hibbs, 39.9317, -79.8828
+Hickernell, 41.7936, -80.2978
+Hickman, 40.3831, -80.1558
+Hickory, 40.2989, -80.3089
+Hickory Corner, 40.9325, -80.0025
+Hickory Corners(Northumberland), 40.6558, -76.8644
+Hickory Corners(Mercer), 41.2333, -80.4556
+Hickory Grove, 41.9683, -75.6717
+Hickory Heights, 41.0000, -80.3500
+Hickory Hill(Chester), 39.7483, -75.9211
+Hickory Hill(Bedford), 40.1950, -78.2206
+Hickory Hills, 40.2000, -74.8167
+Hickorytown, 40.1967, -77.1278
+Hickorytown, 40.1133, -75.2847
+Hickox, 41.9761, -77.8564
+Hicks Ferry, 41.0667, -76.2500
+Hicks Hill, 40.5333, -79.4667
+Hicks Run, 41.3631, -78.2383
+Hicksville, 40.5372, -79.4522
+Hickton, 40.3711, -80.3636
+Hidden Valley, 40.0833, -75.3667
+Hiestand, 40.1686, -75.6053
+Higbee, 39.8408, -80.4061
+Higgins Corner, 41.1050, -79.8419
+Higgins Corners, 41.0833, -79.8333
+High Lake, 41.8139, -75.3061
+High Meadows, 39.9167, -75.3667
+High Park, 40.1833, -75.1000
+Highcliff, 40.5267, -80.0506
+Highfield, 40.8500, -79.9000
+Highhouse, 39.8661, -79.8100
+Highland(Westmoreland), 40.3614, -79.5258
+Highland(Luzerne), 41.3333, -75.9000
+Highland(Allegheny), 40.4722, -79.9197
+Highland(Beaver), 40.8167, -80.4167
+Highland(Berks), 40.3111, -76.0939
+Highland(Bradford), 41.7372, -76.5294
+Highland Acres, 40.0333, -76.2833
+Highland Corners, 41.5603, -78.8511
+Highland Farms, 40.2167, -75.0167
+Highland Fling, 40.5922, -78.4475
+Highland Meadows, 40.2833, -79.8333
+Highland Medical Center, 39.8858, -75.9067
+Highland Park(Bucks), 40.3467, -75.3011
+Highland Park(Cambria), 40.2833, -78.8833
+Highland Park(Cumberland), 40.2317, -76.9017
+Highland Park(Delaware), 39.9653, -75.2719
+Highland Park(Erie), 42.0900, -80.1286
+Highland Park(Mifflin), 40.6208, -77.5683
+Highland Park(Northampton), 40.6586, -75.2636
+Highland View, 40.2167, -75.0167
+Highlands, 41.0133, -75.8831
+Highmount, 40.0311, -76.5761
+Highrock, 39.8153, -76.4792
+Highspire, 40.2108, -76.7914
+Highton, 40.3222, -74.9889
+Highville, 39.9467, -76.4169
+Hilborn, 41.4856, -77.4967
+Hildebrand, 39.7439, -76.7531
+Hileman Heights, 40.4922, -78.3939
+Hill Church(Berks), 40.3333, -75.6333
+Hill Church(Washington), 40.2447, -80.1744
+Hill City, 41.3536, -79.6453
+Hill Crest(Fayette), 40.0167, -79.5833
+Hill Crest(Montgomery), 40.0944, -75.1811
+Hill Top Acres, 40.7667, -79.5333
+Hillcrest(Allegheny), 40.3486, -80.0333
+Hillcrest(Mercer), 41.2333, -80.4833
+Hillcrest(York), 39.9378, -76.7042
+Hillcroft, 39.9461, -76.7044
+Hilldale(Allegheny), 40.2492, -79.8778
+Hilldale(Butler), 41.0067, -79.7992
+Hilldale(Luzerne), 41.2892, -75.8367
+Hillegass, 40.3717, -75.5206
+Hiller, 40.0103, -79.9011
+Hilliards, 41.0858, -79.8336
+Hillman, 40.9047, -78.8503
+Hills(Lawrence P O), 40.3061, -80.1208
+Hills Terrace, 40.8161, -76.1500
+Hillsboro, 40.1819, -78.8544
+Hillsdale(Indiana), 40.7517, -78.8853
+Hillsdale(Susquewanna), 41.6842, -75.8025
+Hillsgrove, 41.4439, -76.7075
+Hillside(Westmoreland), 40.3681, -79.2608
+Hillside(Lehigh), 40.6094, -75.5956
+Hillside(Luzerne), 41.2972, -75.9253
+Hillside(Schuylkill), 40.6833, -76.2000
+Hillside Junction, 41.3483, -75.7181
+Hillside Village, 40.3500, -75.2167
+Hillsview, 40.2786, -79.1731
+Hillsview Sanatorium, 40.1600, -80.2367
+Hillsville, 41.0078, -80.4969
+Hilltop, 40.4925, -75.3792
+Hilltop Acres, 40.0331, -76.2683
+Hilltown(Adams), 39.8939, -77.3592
+Hilltown(Bucks), 40.3667, -75.3000
+Hillville, 41.0306, -79.6003
+Hilton, 40.0000, -76.9667
+Hinkletown(Bucks), 40.4044, -75.1236
+Hinkletown(Lancaster), 40.1481, -76.1219
+Hinkson Corner, 39.9000, -75.3667
+Hinterleiter, 40.5139, -75.7328
+Hiyasota, 40.1833, -78.9833
+Hoadleys, 41.5092, -75.2858
+Hoagland, 41.2044, -80.2822
+Hoagland Vista, 41.4856, -76.7269
+Hoban Heights, 41.4719, -75.8953
+Hobart, 39.7428, -76.9047
+Hobbie, 41.0767, -76.0767
+Hoblet, 41.8506, -76.6564
+Hoblitzell, 39.8333, -78.7167
+Hockersville(Cumberland), 40.1089, -77.3519
+Hockersville(Dauphin), 40.2633, -76.6525
+Hoernerstown, 40.2872, -76.7247
+Hoffer, 40.6761, -76.9356
+Hoffman, 40.7500, -75.6167
+Hoffmansville, 40.3278, -75.5578
+Hogestown, 40.2458, -77.0331
+Hogsett, 39.9117, -79.7125
+Hoguetown, 40.4667, -78.6011
+Hohls Crossing, 40.2722, -75.8381
+Hokendauqua, 40.6619, -75.4914
+Hokes, 39.7381, -76.8403
+Holbrook, 39.8553, -80.3097
+Holden, 41.1672, -79.2225
+Holicong, 40.3356, -75.0478
+Holiday Park, 40.4833, -79.7333
+Holland, 40.1728, -74.9931
+Holland Heights, 40.0744, -76.2553
+Hollars Hill, 40.9489, -76.0078
+Hollenback(Bradford), 41.6039, -76.2472
+Hollenback(Luzerne), 41.0667, -76.0833
+Hollentown, 40.6897, -78.4650
+Hollers Hill, 40.9667, -76.0000
+Holley Heights, 39.9667, -76.7833
+Hollidaysburg, 40.4272, -78.3892
+Hollidaysburg State Hospital, 40.4433, -78.4142
+Hollinger, 40.0333, -76.3333
+Hollisters, 41.3186, -75.5006
+Hollisterville, 41.3911, -75.4389
+Hollo, 40.7228, -75.2958
+Hollsopple, 40.2125, -78.9292
+Holly Hill, 40.1625, -74.8392
+Hollywood(Clearfield), 41.2419, -78.5411
+Hollywood(Luzerne), 40.9947, -75.9958
+Hollywood(Montgomery), 40.0897, -75.0939
+Hollywood(York), 39.9500, -76.7000
+Hollywood Heights, 39.9492, -76.6889
+Holme Circle, 40.0561, -75.0286
+Holmes, 39.9042, -75.3089
+Holmesburg, 40.0414, -75.0283
+Holt, 40.6228, -80.3697
+Holters Croosing, 41.0167, -77.6500
+Holtwood, 39.8319, -76.3278
+Holtz, 39.9422, -76.6036
+Holy Redeemer Hospital, 40.1094, -75.0817
+Holy Spirit Hospital, 40.2536, -76.9219
+Homans Corner, 40.2164, -78.2750
+Home, 40.7394, -79.1056
+Home Acres, 39.9500, -76.7000
+Home Park, 40.6822, -75.5164
+Homeacre, 40.8592, -79.9397
+Homecamp, 41.0833, -78.6500
+Homeland, 40.0639, -76.2869
+Homer, 41.7167, -78.0167
+Homer City, 40.5433, -79.1625
+Homer Gap, 40.5639, -78.4044
+Homestead, 40.4058, -79.9122
+Homestead Park, 40.4000, -79.9000
+Homesville, 40.7833, -76.3500
+Hometown, 40.8236, -75.9806
+Homets Ferry, 41.6989, -76.3231
+Homeville(Allegheny), 40.3850, -79.8786
+Homeville(Chester), 39.8608, -75.9869
+Homewood(Allegheny), 40.4514, -79.9081
+Homewood(Beaver), 40.8139, -80.3294
+Homewood(York), 40.1097, -77.0444
+Honeoye, 41.9908, -78.1333
+Honesdale, 41.5767, -75.2592
+Honey Brook, 40.0942, -75.9117
+Honey Creek, 40.6897, -77.5592
+Honey Grove, 40.4022, -77.5525
+Honey Hole, 41.0411, -75.9544
+Honey Pot, 41.2000, -76.0000
+Honeytown, 41.1658, -76.3175
+Hood, 40.3608, -74.9633
+Hoodville, 41.1833, -79.7167
+Hooker, 40.9969, -79.8317
+Hooks, 40.9272, -79.4881
+Hookstown, 40.5992, -80.4731
+Hoosicks Mill, 40.8022, -79.2364
+Hoover(Warren), 41.6658, -79.0236
+Hoover(Fayette), 39.8772, -79.8528
+Hooverhurst, 40.8047, -78.8553
+Hoovers, 41.7000, -79.0333
+Hooversville, 40.1469, -78.9122
+Hooverville, 40.4128, -79.0272
+Hop Bottom, 41.7058, -75.7667
+Hope Mills, 41.1903, -80.2275
+Hope, Mount, 39.9611, -79.7228
+Hopeland, 40.2336, -76.2625
+Hopeville, 40.6456, -75.2861
+Hopewell(Westmoreland), 40.0711, -79.3444
+Hopewell(Chester), 39.7792, -76.0167
+Hopewell(Bedford), 40.1356, -78.2681
+Hopewell Center, 39.7975, -76.5078
+Hoppenville, 40.3783, -75.4606
+Hoppers Mill, 40.7825, -75.8639
+Hoppestown, 41.4361, -76.7744
+Hopwood, 39.8772, -79.7022
+Horatio, 40.9292, -79.0158
+Hormtown, 41.1464, -78.9194
+Horn Siding, 41.8475, -79.4808
+Hornbrook, 41.8217, -76.4797
+Hornby, 42.1161, -79.8631
+Horners Mill, 40.1092, -79.3150
+Hornerstown, 40.3142, -78.9125
+Hornig, 40.0806, -76.2444
+Horning, 40.3375, -79.9917
+Horningford, 40.5100, -77.6881
+Horrell, 40.4531, -78.2894
+Horseshoe Heights, 40.0333, -76.2833
+Horsham, 40.1783, -75.1289
+Horton City, 41.2983, -78.7328
+Hortons Corners, 41.6667, -76.2667
+Hosensack, 40.4536, -75.4972
+Hosensock, 40.8189, -76.0769
+Hospital, 40.1333, -75.3500
+Host, 40.4156, -76.2069
+Hostetter, 40.2661, -79.3986
+Hottelville, 41.3531, -79.1561
+House Landing Strip, 41.5572, -77.1153
+Houserville, 40.8239, -77.8292
+Houseville, 40.7261, -79.8431
+Houston, 40.2464, -80.2117
+Houston City, 41.3372, -75.7333
+Housum, 39.8703, -77.7325
+Houtzdale, 40.8250, -78.3514
+Hovey, 41.1333, -79.6833
+Howard(Cameron), 41.5167, -78.2333
+Howard(Centre), 41.0142, -77.6583
+Howard(Allegheny), 40.4000, -79.9000
+Howard(McKean), 41.8864, -78.6522
+Howard Siding, 41.4764, -78.3236
+Howe, 41.2150, -79.1025
+Howell, 40.2225, -76.9675
+Howell Park, 40.2833, -79.8333
+Howellville, 40.0594, -75.4700
+Howersville, 40.7703, -75.5117
+Howerton, 40.6833, -75.3667
+Howertown, 40.6967, -75.4661
+Hoytdale, 40.8492, -80.3294
+Hoytville, 41.5878, -77.2992
+Hublersburg, 40.9608, -77.6103
+Hubley, 40.6333, -76.6167
+Huckenberry, 40.9658, -78.1256
+Hudson(Luzerne), 41.2747, -75.8364
+Hudson(Clearfield), 40.8842, -78.2431
+Hudsondale, 40.9167, -75.8556
+Huefner, 41.3139, -79.3881
+Huey, 41.0808, -79.5083
+Huff, 40.3833, -79.0667
+Huffs Church, 40.5167, -75.6000
+Huffs Corner, 41.8878, -76.6069
+Hughes Park, 40.0858, -75.3481
+Hughestown, 41.3269, -75.7736
+Hughesville, 41.2411, -76.7242
+Hughs, 41.2406, -76.0653
+Hulltown, 40.0428, -79.6478
+Hulmenville, 40.1431, -74.9114
+Hulmeville, 40.1500, -74.9167
+Hulmeville Park, 40.1667, -74.9167
+Hulton, 40.5167, -79.8333
+Humbert, 39.8561, -79.3156
+Humbolt, 40.9372, -76.0431
+Hummels Store, 40.3000, -75.9833
+Hummels Wharf, 40.8317, -76.8361
+Hummelstown, 40.2653, -76.7086
+Humphreys, 40.3000, -79.5667
+Humphreys Corner, 41.2467, -79.8100
+Humphreyville, 39.9594, -75.8778
+Humpreys, 40.2469, -79.4781
+Hundred Spring, 40.6667, -78.2167
+Hungerford, 39.7564, -76.6781
+Hungry Hollow, 40.6414, -79.5675
+Hunker, 40.2042, -79.6208
+Hunlock, 41.2094, -76.0822
+Hunlock Creek, 41.2058, -76.0664
+Hunlock Gardens, 41.2119, -76.0478
+Hunsecker, 40.0856, -76.2444
+Hunter(Forest), 41.4742, -79.4978
+Hunter(Northumberland), 40.7575, -76.7594
+Hunter Hill, 40.1167, -75.2667
+Hunters Run, 40.0719, -77.1956
+Hunterstown, 39.8822, -77.1606
+Huntersville, 41.3133, -76.7625
+Hunting Park, 40.0167, -75.1500
+Huntingdon, 40.4847, -78.0106
+Huntingdon Furnace, 40.6569, -78.1142
+Huntingdon Heights, 40.3333, -79.7167
+Huntingdon Manor, 40.0833, -76.1833
+Huntingdon Meadows, 40.1500, -75.0500
+Huntingdon Valley, 40.1225, -75.0639
+Huntington Mills, 41.1906, -76.2339
+Huntley(Cameron), 41.3672, -78.1528
+Huntley(Clearfield), 41.2203, -78.3925
+Huntsdale, 40.1022, -77.3078
+Huntsville, 41.3064, -75.9747
+Huron, 39.8736, -79.9194
+Husband, 40.0417, -79.1019
+Huskin, 40.1167, -78.8167
+Huston, 39.8294, -79.3756
+Huston Run, 40.2342, -79.9889
+Hustons Mill, 40.2553, -77.0378
+Hustontown, 40.0489, -78.0272
+Hutchins, 41.6622, -78.6275
+Hutchinson(Fayette), 39.8625, -79.7031
+Hutchinson(Westmoreland), 40.2261, -79.7319
+Hyde, 41.0025, -78.4636
+Hyde Park(Berks), 40.3772, -75.9256
+Hyde Park(Lackawanna), 41.4156, -75.6869
+Hyde Park(Westmoreland), 40.6325, -79.5900
+Hyde Villa, 40.3833, -75.9333
+Hydes, 41.2667, -78.7333
+Hydetown, 41.6525, -79.7272
+Hyndman, 39.8231, -78.7183
+Hynemansville, 40.5933, -75.7125
+Hyner, 41.3317, -77.6444
+Hyner View, 41.3264, -77.6242
+Hyson Hill, 39.7953, -76.5689

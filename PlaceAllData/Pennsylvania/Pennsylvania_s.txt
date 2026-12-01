@@ -1,0 +1,1059 @@
+Sabinsville, 41.8678, -77.5256
+Sabula, 41.1564, -78.6689
+Sackett, 41.5314, -78.9039
+Sackville, 39.8878, -75.3831
+Saco(Lackawanna), 41.4136, -75.4714
+Saco(Bradford), 41.8108, -76.5353
+Sacramento, 40.6344, -76.5892
+Sacred Heart Hospital(Montgomery), 40.1231, -75.3319
+Sacred Heart Hospital(Lehigh), 40.5661, -75.5222
+Sadlers Corner, 41.3972, -79.6247
+Sadsbury Meeting House, 39.9708, -75.9911
+Sadsburyville, 39.9817, -75.8917
+Saegers, 41.1892, -76.8294
+Saegersville, 40.7006, -75.6900
+Saegertown, 41.7189, -80.1478
+Safe Harbor, 39.9300, -76.3797
+Sagamore(Armstrong), 40.7800, -79.2281
+Sagamore(Fayette), 40.0325, -79.3981
+Sagamore Estates, 41.3686, -74.9039
+Saginaw, 40.0650, -76.6731
+Sagon, 40.8042, -76.4953
+Salco, 39.9333, -78.9500
+Salem(Clearfield), 41.0719, -78.7419
+Salem(Franklin), 39.9850, -77.6544
+Salem(Mercer), 41.4344, -80.3319
+Salem(Snyder), 40.8122, -76.9014
+Salem Harbor, 40.1000, -74.9333
+Salemville, 40.1483, -78.4331
+Salford, 40.2958, -75.4547
+Salford Heights, 40.2833, -75.3833
+Salfordville, 40.3000, -75.4333
+Salida, 40.3453, -80.0103
+Salina, 40.5217, -79.4983
+Salisbury, 39.7528, -79.0811
+Salisbury Heights, 40.0339, -76.0114
+Salisbury Junction, 39.8256, -79.0328
+Salix, 40.3000, -78.7656
+Salladasburg, 41.2772, -77.2261
+Sally Ann, 40.4722, -75.7269
+Salona, 41.0842, -77.4633
+Saltillo, 40.2106, -78.0069
+Saltlick, 40.0500, -79.4000
+Saltsburg, 40.4864, -79.4517
+Salunga, 40.1008, -76.4250
+Saluvia, 40.0053, -78.1036
+Sample, 40.5794, -79.9683
+Sample Heights, 40.5000, -79.9833
+Sample Run, 40.6606, -79.0233
+Sampson(Erie), 42.0092, -79.9978
+Sampson(Washington), 40.1739, -79.8831
+Sanatoga, 40.2450, -75.5956
+Sanatoga Park, 40.2500, -75.6500
+Sanbourn, 40.9011, -78.3975
+Sand Beach, 40.3086, -76.6686
+Sand Hill(Westmoreland), 40.1683, -79.5506
+Sand Hill(Lebanon), 40.3594, -76.4319
+Sand Patch, 39.7981, -78.9731
+Sand Springs, 41.0622, -75.9642
+Sandertown, 40.4700, -78.5925
+Sandhill, 40.9447, -75.3075
+Sandrock, 39.7450, -80.4000
+Sandts Eddy, 40.6833, -75.2333
+Sandy, 41.1078, -78.7714
+Sandy Bank, 39.9167, -75.3667
+Sandy Creek, 40.4753, -79.8486
+Sandy Hill, 40.1333, -75.3500
+Sandy Hollow, 41.0081, -79.5508
+Sandy Hook, 39.9950, -77.7781
+Sandy Lake, 41.3486, -80.0825
+Sandy Lick, 40.7125, -79.7294
+Sandy Plains, 39.9978, -80.0294
+Sandy Point, 41.1647, -79.7633
+Sandy Ridge, 40.8147, -78.2358
+Sandy Run(Greene), 39.8000, -79.9167
+Sandy Run(Luzerne), 41.0194, -75.8572
+Sandy Valley, 41.1272, -78.8689
+Sandyville, 41.1431, -75.0358
+Sanford, 41.7694, -79.5361
+Sankertown, 40.4667, -78.5833
+Santiago(Tyre P O), 40.4342, -80.2708
+Sarah Furnace, 41.0081, -79.5978
+Sardis, 40.4917, -79.6919
+Sartwell, 41.8797, -78.3500
+Sarver, 40.7314, -79.7461
+Sarverville, 40.7194, -79.7558
+Sassamansville, 40.3419, -75.5725
+Satterfield, 41.4903, -76.4089
+Satterfield Junction, 41.5167, -76.4000
+Saulsburg, 40.6206, -77.8950
+Savage, 39.7733, -79.2050
+Savan, 40.8217, -78.9975
+Saverys Mill, 39.8831, -75.6436
+Saville, 40.4383, -77.3961
+Sawtown, 41.3692, -79.5750
+Sawyer City, 41.9442, -78.5911
+Saxonburg, 40.7539, -79.8103
+Saxton, 40.2153, -78.2447
+Saybrook, 41.7231, -79.0522
+Saylorsburg, 40.8956, -75.3239
+Saylorsville, 41.0406, -75.6939
+Sayre, 41.9789, -76.5158
+Scab Hill, 40.3225, -79.7169
+Scalp Level, 40.2497, -78.8492
+Scammells Corner, 40.2364, -74.8528
+Scandia, 41.9128, -79.0356
+Scarlan Hill, 40.4039, -78.6322
+Scarlets Mill, 40.2333, -75.8500
+Scattertown, 41.2483, -78.5247
+Scenery Hill, 40.0833, -80.0667
+Scenic Hills, 39.9333, -75.3333
+Schades Corner, 40.2297, -75.6672
+Schaefferstown, 40.2983, -76.2947
+Scheidy, 40.6931, -75.5617
+Schellsburg, 40.0489, -78.6444
+Schenley, 40.6844, -79.6619
+Schenley Heights, 40.4514, -79.9592
+Scherersville, 40.6286, -75.5100
+Schnecksville, 40.6678, -75.6075
+Schoeneck(Lancaster), 40.2414, -76.1744
+Schoeneck(Northampton), 40.7553, -75.3086
+Schoenersville, 40.6633, -75.4250
+Schoentown, 40.7000, -76.1667
+Schofer, 40.5386, -75.7153
+Schoffner Corner, 41.3097, -78.9281
+Schofield Corners, 41.4197, -80.1561
+Schollard, 41.1394, -80.2144
+School Lane, 40.0333, -76.3333
+School Lane Hills, 40.0333, -76.3000
+Schracktown, 41.0272, -77.3322
+Schubert, 40.4975, -76.2211
+Schultzville(Berks), 40.3847, -75.6033
+Schultzville(Lackawanna), 41.4822, -75.7658
+Schuster Heights, 40.6900, -79.7067
+Schuyler, 41.0939, -76.7353
+Schuylkill, 39.9333, -75.1833
+Schuylkill Haven, 40.6306, -76.1714
+Schuylkill Hills, 40.1333, -75.3500
+Schweibinzville, 39.9006, -79.3108
+Schwenksville, 40.2561, -75.4642
+Sciota, 40.9294, -75.3164
+Sconnelltown, 39.9361, -75.6256
+Scotch Hill, 41.3267, -79.2656
+Scotch Hollow, 40.8697, -78.3025
+Scotia(Allegheny), 40.3000, -79.9000
+Scotia(Centre), 40.7997, -77.9464
+Scotland, 39.9686, -77.5875
+Scotrun, 41.0658, -75.3203
+Scott, 41.5694, -75.6325
+Scott Center, 41.9389, -75.3953
+Scott Haven, 40.2556, -79.7894
+Scott Township, 40.4167, -80.0833
+Scottdale, 40.1003, -79.5872
+Scotts Crossing, 41.9356, -79.5953
+Scottsville(Wyoming), 41.5961, -76.0967
+Scottsville(Beaver), 40.5828, -80.2589
+Scranton, 41.4089, -75.6628
+Scranton State Hospital, 41.4133, -75.6625
+Scrubgrass, 41.2000, -79.7833
+Scullton, 39.9478, -79.3131
+Scyoc, 40.3667, -77.6000
+Seagers, 41.2000, -76.7833
+Seal, 39.9031, -75.5911
+Seamentown, 40.7097, -78.9294
+Seanor, 40.2119, -78.8986
+Searights, 39.9447, -79.8139
+Sebring, 41.5950, -77.1103
+Secane, 39.9139, -75.3025
+Secane Highlands, 39.9333, -75.3000
+Sechrist Mill, 39.8628, -76.5908
+Sedwicks Mill, 41.1647, -79.7850
+Seeger Place, 40.6967, -77.7681
+Seek, 40.8167, -75.9167
+Seelyville, 41.5775, -75.2814
+Seemsville, 40.7222, -75.4586
+Seger, 40.3650, -79.2856
+Seiberlingville, 40.6089, -75.7353
+Seidersville, 40.5878, -75.3850
+Seiple, 40.6428, -75.5194
+Seipstown, 40.5903, -75.6800
+Seisholtzville, 40.4697, -75.6044
+Seitzland, 39.7853, -76.7233
+Seitzville, 39.8300, -76.7622
+Seldersville, 40.5039, -78.8633
+Selea, 40.1558, -77.9919
+Selinsgrove, 40.7989, -76.8625
+Selinsgrove Junction, 40.8017, -76.8394
+Selinsgrove State Colony, 40.8167, -76.8892
+Selinsgrove State School And Hospital, 40.8167, -76.8892
+Selkirk, 41.6872, -79.5806
+Sellersville, 40.3539, -75.3053
+Seltzer, 40.6953, -76.2342
+Seminole, 40.9547, -79.3431
+Seneca, 41.3786, -79.7042
+Seneca Valley, 40.3333, -79.7167
+Sereno, 41.1542, -76.5217
+Sergeant, 41.6339, -78.7522
+Seven Pines, 40.4697, -77.4625
+Seven Points, 40.8233, -76.7125
+Seven Springs, 40.0231, -79.2975
+Seven Stars(Chester), 40.1633, -75.5947
+Seven Stars(Adams), 39.8586, -77.2975
+Seven Stars(Juniata), 40.6133, -77.1053
+Seven Stars(Montgomery), 40.1003, -75.3011
+Seven Stars(Huntingdon), 40.6583, -78.0819
+Seven Valleys, 39.8556, -76.7689
+Seward, 40.4142, -79.0203
+Sewickley, 40.5364, -80.1847
+Sewickley Heights, 40.5667, -80.1500
+Sewickley Hills, 40.5817, -80.1369
+Seybertown, 40.9833, -79.6167
+Seyfert, 40.2883, -75.8839
+Seyoc, 40.2986, -77.6497
+Shade, 40.1167, -78.8333
+Shade Gap, 40.1808, -77.8661
+Shade Valley, 40.2833, -77.7167
+Shadeland, 41.8156, -80.3764
+Shades Glen, 41.1767, -75.6844
+Shadle, 40.7050, -76.9919
+Shado-Wood Village, 40.6092, -79.2017
+Shadow Shuttle, 40.4525, -79.8200
+Shady Grove, 39.7778, -77.6689
+Shady Plain, 40.6119, -79.4383
+Shadyside, 40.4514, -79.9411
+Shadyside Hospital, 40.4547, -79.9400
+Shaffer, 41.1242, -78.7344
+Shaffers Corner, 39.8500, -79.7167
+Shaffers Corners, 41.4236, -75.7903
+Shaffersville, 40.5697, -78.1439
+Shaft(Schuylkill), 40.8167, -76.2000
+Shaft(Somerset), 39.9039, -78.9356
+Shafton, 40.3308, -79.6933
+Shaler, 40.5333, -79.9667
+Shalercrest, 40.5167, -79.9500
+Shamburg(Venango), 41.5600, -79.6286
+Shamburg(Clarion), 41.1556, -79.4653
+Shamokin, 40.7889, -76.5592
+Shamokin Dam, 40.8486, -76.8200
+Shamokin State Hospital, 40.8058, -76.5708
+Shamrock(Fayette), 39.9178, -79.8067
+Shamrock(Northumberland), 40.8608, -76.5850
+Shamrock(Somerset), 39.9372, -79.1147
+Shamrock(Greene), 39.7217, -80.2697
+Shamrock Station, 40.5025, -75.6489
+Shaner, 40.2811, -79.7753
+Shaners Crossroads, 40.6333, -79.6167
+Shanesville, 40.3642, -75.6978
+Shanks Mill, 39.7258, -77.3639
+Shanksville, 40.0178, -78.9075
+Shanktown, 40.7000, -78.9667
+Shankweilers, 40.6503, -75.5986
+Shannon Heights, 40.4892, -79.8306
+Shannondale, 41.0811, -79.2325
+Shanor Heights, 40.9006, -79.9094
+Sharon, 41.2331, -80.4936
+Sharon Center, 41.9403, -78.1458
+Sharon Hill, 39.9064, -75.2719
+Sharon Park, 39.9000, -75.2833
+Sharpe, 39.8164, -78.1186
+Sharps Hill(Sharpe Hill),40.5016, -79.9354
+Sharpsburg(Huntingdon), 40.5203, -77.8347
+Sharpsburg(Allegheny), 40.4944, -79.9267
+Sharpsville, 41.2592, -80.4722
+Sharrertown, 40.0547, -79.9597
+Shartlesville, 40.5128, -76.1047
+Shavertown, 41.3333, -75.9333
+Shaw Mine, 40.3667, -80.2333
+Shaw Mines, 39.7975, -79.0528
+Shawanese, 41.3514, -76.0344
+Shawmont, 40.0528, -75.2364
+Shawmut, 41.2872, -78.7336
+Shawnee, 40.5836, -77.5231
+Shawnee on Delaware, 41.0122, -75.1111
+Shaws, 41.6667, -80.1167
+Shaws Corners, 41.5611, -80.1089
+Shaws Landing, 41.5514, -80.1147
+Shawtown, 40.3347, -79.7053
+Shawville, 41.0692, -78.3583
+Shawwood Park, 40.9639, -80.1278
+Shay, 40.7364, -79.4550
+Shaytown, 41.9061, -78.1728
+Shazen, 40.7014, -78.7581
+Sheakleyville, 41.4428, -80.2081
+Shearersburg, 40.6150, -79.6544
+Sheatown, 41.1933, -76.0150
+Sheeder, 40.1517, -75.6203
+Sheerlund Forest, 40.3167, -75.9500
+Sheffield, 41.7039, -79.0358
+Sheffield Junction, 41.5833, -78.9917
+Shehawken, 41.8894, -75.3933
+Shelander Hollow, 41.7064, -79.0183
+Shellsville, 40.3667, -76.6708
+Shelltown, 40.4564, -78.2067
+Shelly, 40.4808, -75.3725
+Shellytown, 40.4089, -78.2094
+Shelocta, 40.6558, -79.3022
+Shelvey, 41.3697, -78.6503
+Shenandoah, 40.8203, -76.2011
+Shenandoah Heights, 40.8275, -76.2072
+Shenandoah Junction, 40.8167, -76.2000
+Shenango, 41.3797, -80.3992
+Shenkel, 40.2500, -75.6500
+Shenks Ferry, 39.8994, -76.3864
+Shepherdstown, 40.1775, -76.9917
+Sheppton, 40.8975, -76.1181
+Sheraden, 40.4594, -80.0775
+Sherersville, 40.6167, -75.5167
+Sheridan(Lebnon), 40.3553, -76.2231
+Sheridan(Schuylkill), 40.5872, -76.5686
+Sherman, 41.9875, -75.4267
+Shermans Dale, 40.3242, -77.1733
+Shermansville, 41.6258, -80.3742
+Sherrett, 40.9347, -79.5714
+Sherwin, 41.0044, -79.9456
+Sheshequin, 41.8553, -76.4911
+Shetters Grove, 39.9667, -76.7333
+Shettleston, 41.0794, -77.8931
+Shickshinny, 41.1531, -76.1506
+Shields, 40.5500, -80.1667
+Shieldsburg, 40.3925, -79.4381
+Shillington, 40.3078, -75.9658
+Shiloh(Clearfield), 41.0417, -78.2917
+Shiloh(York), 39.9781, -76.7975
+Shimersville, 40.6175, -75.3308
+Shimerville, 40.4950, -75.5267
+Shimpstown, 39.7903, -77.9000
+Shindle, 40.6694, -77.4136
+Shinerville, 41.4875, -76.3822
+Shingiss, 40.2400, -80.2097
+Shinglebury, 41.8925, -77.2969
+Shinglehouse, 41.9636, -78.1911
+Shingletown, 40.7633, -77.8258
+Shintown, 41.3072, -77.8017
+Shipmans Eddy, 41.8297, -79.0872
+Shippensburg, 40.0506, -77.5206
+Shippenville, 41.2503, -79.4597
+Shippingport, 40.6319, -80.4142
+Shire Oaks, 40.2436, -79.9467
+Shiremanstown, 40.2233, -76.9539
+Shirks Corner, 40.2803, -75.4356
+Shirksville, 40.4286, -76.4225
+Shirley, 40.3500, -77.8667
+Shirleysburg, 40.2978, -77.8744
+Shoaf, 39.8408, -79.8086
+Shober, 39.8914, -79.0228
+Shocks Mills, 40.0667, -76.5500
+Shoemaker, 40.3942, -78.6461
+Shoemakers(Monroe), 41.0781, -75.0281
+Shoemakers(Schuylkill), 40.8311, -76.1303
+Shoemakersville, 40.5008, -75.9703
+Shoenberger, 40.6333, -78.1861
+Shoenersville, 40.5833, -75.4667
+Shohola, 41.4750, -74.9156
+Shohola Falls, 41.3908, -74.9664
+Shope Gardens, 40.2000, -76.7167
+Shorbes Hill, 39.8000, -76.9833
+Short Run, 41.5897, -77.7819
+Shortsville, 41.8661, -77.3608
+Shortys Place, 40.0197, -78.1619
+Shraders, 40.6978, -77.5539
+Shreiners(Lancaster), 40.0764, -76.3478
+Shreiners(Snyder), 40.8656, -76.8442
+Shrewsbury, 39.7686, -76.6800
+Shriners Hospital, 40.0636, -75.0433
+Shumans, 40.9533, -76.3025
+Shunk, 41.5461, -76.7431
+Sibleyville, 41.9836, -80.0469
+Sickler Hill, 41.2275, -75.9769
+Sickles Corner, 40.5539, -78.2831
+Siddonsburg, 40.1458, -76.9664
+Sidley, 40.0656, -75.5628
+Sidman(Lovett Station), 40.3306, -78.7450
+Sidney, 40.8772, -78.8094
+Siegfried, 40.6833, -75.3667
+Sigel, 41.2833, -79.1167
+Siglerville, 40.7394, -77.5328
+Sigmund, 40.4733, -75.5592
+Sigsbee, 39.8278, -79.9564
+Siko, 41.6739, -75.2536
+Siles, 40.1556, -74.9711
+Silkworth, 41.2722, -76.0867
+Silvara, 41.6986, -76.1347
+Silver Creek, 40.7328, -76.1336
+Silver Ford Heights, 40.3772, -77.8486
+Silver Lake(York), 40.1333, -76.8667
+Silver Lake(Susquehanna), 41.9667, -75.9333
+Silver Lake(Bucks), 40.2333, -74.9333
+Silver Mills, 39.7564, -78.3642
+Silver Spring(Pike), 41.2994, -74.8492
+Silver Spring(Lancaster), 40.0642, -76.4375
+Silverdale, 40.3475, -75.2714
+Silverton, 40.6586, -76.2708
+Silverville, 40.7044, -79.7231
+Simmonstown, 39.9756, -75.9942
+Simpson, 41.5917, -75.4856
+Simpson Store, 39.9783, -80.3983
+Singersville, 40.3772, -76.9119
+Sinking Spring, 40.3272, -76.0114
+Sinking Valley, 40.5167, -78.4167
+Sinnemahoning, 41.3192, -78.0967
+Sinsheim, 39.8047, -76.8664
+Siousca, 40.0042, -75.8211
+Sipes Mill, 39.9106, -78.1528
+Sipesville, 40.0992, -79.0914
+Sister, 40.8983, -75.1536
+Sistersville, 40.7861, -79.6125
+Sitka, 39.9914, -79.6117
+Siverly, 41.4206, -79.6936
+Six Mile Run, 40.1667, -78.2167
+Six Points, 41.1406, -79.7550
+Sizerville, 41.5886, -78.1969
+Skelp, 40.6197, -78.2683
+Skeltontown, 41.8122, -80.1119
+Skidmore, 41.0000, -80.3500
+Skinners Eddy, 41.6414, -76.1469
+Skippack, 40.2228, -75.3992
+Skyline Heights, 39.9833, -76.7667
+Skyline View, 40.3392, -76.7258
+Skytop, 41.2278, -75.2386
+Slab, 39.7961, -76.3367
+Slabtown(Clearfield), 40.7333, -78.8167
+Slabtown(Columbia), 40.9050, -76.4092
+Slabtown(Franklin), 39.8275, -77.5572
+Slabtown(Armstrong), 40.8775, -79.3944
+Slackwater, 39.9822, -76.3564
+Slate Hill, 39.7392, -76.2897
+Slate Lick, 40.7669, -79.6431
+Slate Ridge, 39.7339, -77.0914
+Slate Run, 41.4728, -77.5019
+Slate Valley, 40.7564, -75.5775
+Slatedale, 40.7444, -75.6569
+Slatefield, 40.7958, -75.4978
+Slateford, 40.9461, -75.1144
+Slateville, 40.6639, -75.8675
+Slatington, 40.7483, -75.6122
+Slickport, 40.6731, -78.7100
+Slickville, 40.4597, -79.5233
+Sligo(Clarion), 41.1092, -79.4903
+Sligo(Allegheny), 40.6433, -79.6919
+Slippery Rock, 41.0639, -80.0567
+Slippery Rock Park, 41.0242, -80.0156
+Slocum, 41.1319, -76.0461
+Slocum Corners, 41.1453, -76.0217
+Slonaker, 40.1772, -75.6328
+Slovan, 40.3592, -80.3900
+Smallwood, 40.0683, -79.9186
+Smeltzer, 40.8069, -79.2592
+Smethport, 41.8111, -78.4450
+Smicksburg, 40.8697, -79.1711
+Smiley(Fayette), 39.8386, -79.8031
+Smiley(Susquehanna), 41.7806, -75.5878
+Smith(Indiana), 40.4483, -79.2361
+Smith(Washington), 40.3667, -80.3833
+Smith Bridge, 39.9167, -80.4333
+Smith Corner, 40.3575, -78.4892
+Smith Corners, 41.1808, -79.8678
+Smith Gap, 40.8344, -75.4347
+Smith Gardens, 40.0667, -76.7167
+Smith Summit, 41.2267, -78.8272
+Smithdale, 40.2278, -79.7917
+Smithfield(Fayette), 39.8031, -79.8081
+Smithfield(Monroe), 41.0333, -75.1333
+Smithfield(Huntingdon), 40.5000, -78.0167
+Smithfield Center, 40.4833, -78.0333
+Smithland, 41.0203, -79.4058
+Smithmill, 40.7667, -78.4167
+Smithport, 40.8358, -78.8767
+Smiths, 39.8833, -76.8667
+Smiths Corner, 40.4242, -75.1056
+Smiths Corners, 41.2992, -79.7722
+Smiths Ferry, 40.6475, -80.5022
+Smiths Station, 39.8150, -76.9256
+Smithton, 40.1539, -79.7414
+Smithtown(Bucks), 40.4333, -75.1500
+Smithtown(Jefferson), 41.1444, -78.8531
+Smithville, 39.9264, -76.2525
+Smock, 39.9981, -79.7833
+Smoke Run, 40.7947, -78.4278
+Smokeless, 40.3833, -79.0667
+Smoketown(Northampton), 40.7103, -75.3475
+Smoketown(Franklin), 39.9489, -77.5758
+Smoketown(Lancaster), 40.0392, -76.1997
+Smoketown(Bucks), 40.3983, -75.3283
+Smullton, 40.9361, -77.4400
+Smyerstown, 40.8833, -78.9333
+Smyrna, 39.9464, -76.0439
+Snake Spring Valley, 40.0333, -78.4167
+Snedekerville, 41.8947, -76.8008
+Snively Corners, 41.2469, -79.6206
+Snow Shoe, 41.0308, -77.9497
+Snowball Gate, 40.1500, -74.8500
+Snowden, 40.2783, -79.9653
+Snowdenville, 40.1908, -75.6011
+Snows Mill, 41.7983, -75.9853
+Snyder Corner, 39.9197, -76.5283
+Snyders, 40.7211, -75.8619
+Snydersburg, 41.3328, -79.3558
+Snydersville, 40.9583, -75.2919
+Snydertown(Centre), 40.9842, -77.5861
+Snydertown(Huntingdon), 40.3839, -78.0614
+Snydertown(Westmoreland), 40.1706, -79.5867
+Snydertown(Northumberland), 40.8692, -76.6722
+Snyderville, 40.8833, -79.2500
+Sober, 40.8500, -77.5667
+Social Island, 39.8847, -77.7117
+Soho, 40.4375, -79.9828
+Soldier, 41.0625, -78.8442
+Solebury, 40.3806, -75.0086
+Solomons Gap, 41.1792, -75.8833
+Somerfield, 39.7539, -79.3917
+Somers Lane, 41.9675, -77.1108
+Somerset, 40.0083, -79.0783
+Somerset State Hospital, 40.0031, -79.0381
+Somerton, 40.1233, -75.0153
+Somerville, 40.9606, -79.6542
+Sonestown, 41.3536, -76.5544
+Sonman, 40.3950, -78.6594
+Sopertown, 41.8756, -76.9047
+Soradoville, 40.6797, -77.4128
+Soudersburg, 40.0150, -76.1553
+Souderton, 40.3117, -75.3256
+Soukesburg, 40.3531, -78.7822
+South Abington, 41.4833, -75.7000
+South Altoona, 40.4889, -78.4094
+South Annville, 40.3000, -76.5167
+South Ardmore, 40.0000, -75.3000
+South Auburn, 41.6650, -76.0806
+South Beaver, 40.7667, -80.4500
+South Bend, 40.6278, -79.3697
+South Bethlehem, 40.9994, -79.3411
+South Bradford, 41.9292, -78.6531
+South Branch, 41.6483, -76.4450
+South Buffalo, 40.7333, -79.6333
+South Burgettstown, 40.3833, -80.4000
+South Canaan, 41.5053, -75.4125
+South Carnegie, 40.4167, -80.0833
+South Centre, 41.0333, -76.3500
+South Clarksville, 39.9833, -80.0500
+South Clearfield, 41.0333, -78.4500
+South Coatesville, 39.9742, -75.8203
+South Connellsville, 39.9967, -79.5861
+South Coventry, 40.1833, -75.6667
+South Creek, 41.9500, -76.7833
+South Duquesne, 40.3667, -79.8500
+South Easton, 40.6797, -75.2125
+South Eaton, 41.4922, -75.9092
+South Fayette, 40.3500, -80.1500
+South Fork, 40.3672, -78.7917
+South Franklin, 40.1167, -80.3000
+South Gibson, 41.7342, -75.6306
+South Greensburg, 40.2783, -79.5450
+South Hanover, 40.2833, -76.7167
+South Heidelberg, 40.3167, -76.1000
+South Heights, 40.5736, -80.2358
+South Hermitage, 40.0597, -75.9811
+South Hill, 41.8358, -76.2639
+South Hills, 40.3919, -80.0378
+South Huntingdon, 40.1833, -79.7167
+South Lakemont, 40.4658, -78.3928
+South Lebanon, 40.3333, -76.3833
+South Londonderry, 40.2333, -76.5500
+South Mahoning, 40.8833, -79.1500
+South Manheim, 40.6000, -76.1500
+South Meadville, 41.6667, -80.1167
+South Media, 39.9089, -75.3836
+South Middleton, 40.1500, -77.1667
+South Montrose, 41.7972, -75.8917
+South Mountain, 39.8464, -77.4881
+South Mountain Restoration Center(South Mountain State Sanatorium), 39.8440, -77.4983
+South New Castle, 40.9778, -80.3453
+South Newton, 40.0833, -77.4000
+South Oil City, 41.4167, -79.7000
+South Park, 40.3000, -80.0000
+South Perkasie, 40.4167, -75.3833
+South Philipsburg, 40.8858, -78.2211
+South Pottstown, 40.2394, -75.6514
+South Pymatuning, 41.3000, -80.4833
+South Renovo, 41.3231, -77.7486
+South Shenango, 41.5333, -80.4500
+South Side, 41.4000, -75.6667
+South Sterling, 41.2642, -75.3483
+South Strabane, 40.1383, -80.1636
+South Tamaqua, 40.7578, -75.9447
+South Temple, 40.3981, -75.9219
+South Terrace, 40.6078, -75.3497
+South Towanda, 41.7508, -76.4436
+South Union(Fayette), 39.8833, -79.7333
+South Union(Tioga), 41.5681, -76.9992
+South Uniontown, 39.8925, -79.7472
+South Versailles, 40.3000, -79.8000
+South Warren, 41.8917, -76.1942
+South Waverly, 41.9975, -76.5375
+South Whitehall, 40.6000, -75.5333
+South Williamsport, 41.2319, -76.9994
+South Woodbury, 40.1667, -78.4167
+Southampton, 40.1742, -75.0442
+Southdale, 41.1514, -76.2692
+Southerwood, 40.1333, -79.4333
+Southmont, 40.3106, -78.9389
+Southside, 39.7811, -76.3950
+Southview, 40.3278, -80.2592
+Southwark, 39.9333, -75.1500
+Southwest, 40.1989, -79.5211
+Southwest Greensburg, 40.2911, -79.5472
+Southwood Hills, 39.9500, -76.7000
+Sowash, 40.3269, -79.4725
+Spaces Corners(Clarion), 41.0667, -79.3214
+Spaces Corners(Armstrong), 40.8397, -79.4658
+Spangler, 40.6428, -78.7731
+Spangsville, 40.3564, -75.7428
+Sparta(Crawford), 41.8000, -79.7000
+Sparta(Washington), 40.0286, -80.3189
+Spartansburg, 41.8239, -79.6839
+Spears Grove, 40.2722, -77.7064
+Spechty Kopf, 40.5228, -76.6703
+Speeceville, 40.3744, -76.9944
+Speedwell, 40.2086, -76.3222
+Speers, 40.1244, -79.8800
+Spencer Hospital, 41.6336, -80.1464
+Spencers Corners, 41.6047, -75.5667
+Spencertown, 41.6183, -76.8992
+Spike Island(Lackawanna), 41.3517, -75.7192
+Spike Island(Centre), 40.8439, -78.2686
+Spilt Rock, 41.0617, -75.6131
+Spindletown, 40.9886, -78.9339
+Spindley City, 40.5378, -78.5728
+Spinnerstown, 40.4389, -75.4375
+Split Rock, 41.0667, -75.6000
+Sporting Hill(Cumberland), 40.2361, -76.9722
+Sporting Hill(Lancaster), 40.1439, -76.4203
+Sportsburg, 40.9214, -79.0089
+Spraggs, 39.7806, -80.2164
+Sprankle Mills, 41.0019, -79.1139
+Spring Bank, 40.9233, -77.4833
+Spring Brook, 41.3022, -75.6103
+Spring Church, 40.6061, -79.4892
+Spring City, 40.1767, -75.5481
+Spring Creek(Lehigh), 40.5342, -75.6025
+Spring Creek(Warren), 41.8758, -79.5256
+Spring Garden(Schuylkill), 40.6333, -76.1667
+Spring Garden(Union), 41.1139, -76.9286
+Spring Garden(Bucks), 40.2333, -74.9333
+Spring Garden(Lancaster), 40.0000, -76.1000
+Spring Garden(Westmoreland), 40.1500, -79.5500
+Spring Garden(York), 39.9500, -76.7167
+Spring Glen, 40.6261, -76.6211
+Spring Grove, 39.8744, -76.8661
+Spring Hill(Bradford), 41.7028, -76.1853
+Spring Hill(Allegheny), 40.4622, -79.9947
+Spring Hill(Cambria), 40.3764, -78.6703
+Spring Hill(Delaware), 39.9333, -75.3000
+Spring House, 40.1853, -75.2281
+Spring Meadow, 40.1561, -78.5825
+Spring Mill, 40.0756, -75.2806
+Spring Mills, 40.8533, -77.5678
+Spring Mount(Montgomery), 40.2756, -75.4569
+Spring Mount(Huntingdon), 40.7142, -78.1419
+Spring Plains, 39.9825, -76.6469
+Spring Run, 40.1419, -77.7739
+Spring Valley(Northampton), 40.5525, -75.3592
+Spring Valley(Bucks), 40.3169, -75.0817
+Spring Valley(Clearfield), 40.9794, -78.3575
+Spring Valley(Berks), 40.4000, -75.9167
+Spring Valley Estates, 39.9333, -77.6667
+Springboro, 41.8006, -80.3692
+Springdale(Allegheny), 40.5408, -79.7842
+Springdale(York), 39.9506, -76.7150
+Springdell, 39.9067, -75.8353
+Springettsbury, 39.9833, -76.6833
+Springfield(Delaware), 39.9306, -75.3206
+Springfield(Bradford), 41.8492, -76.7461
+Springfield(Cumberland), 40.1667, -77.4000
+Springfield Falls, 41.1439, -80.2217
+Springfield Junction, 40.4744, -78.2286
+Springfield Park, 39.9333, -75.3333
+Springhaven, 40.2750, -76.2956
+Springhaven Estates, 39.9000, -75.3667
+Springhill, 39.7314, -79.8031
+Springhope, 40.1031, -78.5997
+Springlawn, 39.7358, -75.8675
+Springmont, 40.3264, -76.0000
+Springs, 39.7336, -79.1494
+Springton, 40.0758, -75.7703
+Springtown(Luzerne), 41.0733, -75.9908
+Springtown(Bucks), 40.5564, -75.2897
+Springtown(Franklin), 40.0806, -77.8200
+Springtown(Northumberland), 41.1128, -76.8519
+Springvale, 39.8947, -76.5836
+Springville(Lancaster), 40.0481, -76.0203
+Springville(Susquehanna), 41.6975, -75.9181
+Springville(Venango), 41.3667, -79.9333
+Springville(Cumberland), 40.1500, -77.1500
+Sproul, 40.2725, -78.4608
+Spruce(Clinton), 41.1478, -78.0025
+Spruce(Indiana), 40.6797, -78.8583
+Spruce Creek, 40.6094, -78.1358
+Spruce Grove, 39.8067, -76.0672
+Spruce Hill, 40.4772, -77.4511
+Spruces, 39.9636, -75.8194
+Sprucetown, 39.7528, -79.9108
+Spry, 39.9183, -76.6853
+Squab Hollow, 41.3514, -78.6675
+Square Corner, 39.8094, -77.1064
+Squirrel Hill(Allegheny), 40.4381, -79.9194
+Squirrel Hill(Clarion), 41.0386, -79.4119
+St Agnes Hospital, 39.9261, -75.1711
+St Albans, 39.9886, -75.3903
+St Augustine, 40.6131, -78.5786
+St Benedict, 40.6275, -78.7297
+St Boniface, 40.6667, -78.6811
+St Charles, 40.9953, -79.3911
+St Christophers Hospital, 39.9906, -75.1400
+St Clair(Schuylkill), 40.7206, -76.1914
+St Clair(Westmoreland), 40.2686, -79.5486
+St Clair(Allegheny), 40.4164, -79.9717
+St Clair Acres, 40.3333, -80.0833
+St Clair Memorial Hospital, 40.3783, -80.0664
+St Clairsville, 40.1567, -78.5103
+St Davids, 40.0408, -75.3789
+St Francis Hospital, 40.4675, -79.9533
+St George, 41.2492, -79.7911
+St Joe, 40.9044, -79.7739
+St Johns, 41.0281, -76.0064
+St Johns General Hospital, 40.4769, -80.0369
+St Joseph, 41.9278, -75.9928
+St Joseph Hospital, 40.0403, -76.3214
+St Joseph Hospital and Health Care Center, 40.0403, -76.3214
+St Josephs Hospital(Lackawanna), 41.4308, -75.6383
+St Josephs Hospital(Philadelphia), 39.9717, -75.1642
+St Josephs Hospital(Luzerne), 40.9644, -75.9750
+St Josephs Hospital(Berks), 40.3383, -75.9131
+St Lawrence(Berks), 40.3269, -75.8722
+St Lawrence(Cambria), 40.6986, -78.6256
+St Leonard, 40.2014, -74.9592
+St Lukes Hospital(Philadelphia), 39.9714, -75.1500
+St Lukes Hospital(Lehigh), 40.6083, -75.3936
+St Martins, 40.0678, -75.1972
+St Marys, 41.4278, -78.5611
+St Marys Hospital(Lackawanna), 41.3944, -75.6564
+St Marys Hospital(Philadelphia), 39.9756, -75.1322
+St Marys Seminary, 40.0417, -75.3411
+St Michael, 40.3369, -78.7711
+St Nicholas, 40.8044, -76.1781
+St Paul, 39.7756, -79.1064
+St Pauls Church, 40.0747, -75.2031
+St Peters, 40.1800, -75.7311
+St Petersburg, 41.1617, -79.6531
+St Thomas, 39.9175, -77.7981
+St Vincent, 40.3167, -79.3833
+St Vincent College, 40.3167, -79.3833
+St Vincent Health Center, 42.1114, -80.0789
+St Vincent Shaft, 40.2839, -79.4000
+St Vincents Hospital, 42.1114, -80.0789
+Stacktown, 40.0889, -76.6406
+Stafore Estates, 40.6619, -75.4047
+Stahlstown, 40.1500, -79.3331
+Stairville, 41.1311, -76.0122
+Stalker, 41.8261, -75.1208
+Stambaugh, 39.9167, -79.6667
+Standard, 40.1594, -79.5364
+Standard Shaft, 40.1647, -79.5333
+Standing Stone, 41.7394, -76.3617
+Stanfordville, 41.9569, -75.8297
+Stanhope, 40.5347, -76.3522
+Stanley, 41.0569, -78.7914
+Stanleys Corner, 41.3950, -79.6375
+Stanton, 41.0883, -79.1122
+Stanton Corner, 41.6256, -75.1153
+Stanton Heights(Westmoreland), 40.2125, -79.6003
+Stanton Heights(Allegheny), 40.4781, -79.9392
+Stanwood, 40.1072, -74.9528
+Stanwood Gardens, 40.1000, -74.9333
+Star Junction, 40.0625, -79.7639
+Star Village, 40.5928, -75.3872
+Starbrick, 41.8403, -79.2056
+Starford, 40.7017, -78.9592
+Starks, 41.3486, -75.7358
+Starkville, 41.6058, -75.8347
+Starlight, 41.9050, -75.3314
+Starners, 40.0269, -77.2208
+Starners Station, 40.0000, -77.2000
+Starr(Warren), 41.7358, -79.5228
+Starr(Forest), 41.5286, -79.3606
+Starrucca, 41.8997, -75.4711
+Starview, 40.0483, -76.6886
+State College, 40.7933, -77.8603
+State Hill(Chester), 40.0061, -75.9381
+State Hill(Berks), 40.3631, -76.0283
+State Institute for Feeble Minded, 41.3717, -79.9233
+State Line(Bedford), 39.7250, -78.7678
+State Line(Franklin), 39.7247, -77.7247
+State Rehabilitation Center, 40.3011, -78.9478
+Stateline, 42.2667, -79.7167
+Steam Valley, 41.4583, -77.1311
+Steamburg, 41.7378, -80.4706
+Steel City, 40.6278, -75.3281
+Steelstown, 40.3544, -76.5764
+Steelton, 40.2353, -76.8417
+Steelville, 39.9047, -75.9939
+Steene, 41.5900, -75.3508
+Steffins Hill, 40.7667, -80.3333
+Steins, 40.6664, -76.3067
+Steinsburg, 40.4661, -75.4214
+Steinsville, 40.6575, -75.8556
+Stemlersville, 40.8472, -75.6083
+Sterling(Wayne), 41.3411, -75.3903
+Sterling(Clearfield), 40.8303, -78.3422
+Sterling Run, 41.4147, -78.1992
+Sterlingworth, 40.5850, -75.5400
+Sterrettania, 42.0044, -80.2033
+Stetlersville, 40.6239, -75.5586
+Stetson Hospital, 39.9772, -75.1414
+Steuben(Lycoming), 41.3942, -77.1589
+Steuben(Crawford), 41.6833, -79.8167
+Steuben(Northampton), 40.6917, -75.3669
+Stevens(Lancaster), 40.2161, -76.1556
+Stevens(Bradford), 41.7667, -76.1667
+Stevens Point, 41.9600, -75.5236
+Stevenson, 41.6231, -76.4350
+Stevenstown, 40.1014, -76.9878
+Stevensville, 41.7606, -76.1767
+Stewardson, 41.5500, -77.7333
+Stewart, 39.8833, -79.4833
+Stewart Run, 41.5489, -79.4972
+Stewarton, 39.9233, -79.4775
+Stewartstown, 39.7536, -76.5917
+Stewartsville, 40.3400, -79.7547
+Stewartville, 41.6008, -80.4275
+Stickney, 41.9619, -78.8056
+Sticks, 39.7469, -76.8044
+Stiefler Corner, 40.2706, -78.5283
+Stier, 40.8833, -75.2000
+Stifflertown, 40.7336, -78.8022
+Stiles, 40.6653, -75.5086
+Stiles Crossing, 40.5914, -78.8722
+Still Creek, 40.8558, -76.0003
+Stilleys Siding, 40.3000, -79.9000
+Stillwater, 41.1489, -76.3661
+Stillwater Lake Estates, 41.1181, -75.4050
+Stiltz, 39.7211, -76.7653
+Stines Corner, 40.6228, -75.7642
+Stobo, 40.6631, -80.2631
+Stockdale, 40.0833, -79.8483
+Stockertown, 40.7539, -75.2625
+Stockport, 41.8944, -75.2775
+Stockton, 40.9667, -76.0000
+Stoddartsville, 41.1297, -75.6286
+Stokesdale, 41.7775, -77.3097
+Stone Church, 40.9000, -75.1167
+Stone Glen, 40.3847, -76.8875
+Stone Hill, 39.9542, -76.3533
+Stone House, 41.1903, -79.3619
+Stone House Corner, 41.8147, -76.1372
+Stone Row, 40.1500, -78.2667
+Stoneboro, 41.3392, -80.1053
+Stonedale, 40.5492, -80.1219
+Stoneham, 41.7992, -79.0997
+Stonehurst, 39.9561, -75.2578
+Stonehurst Hills, 39.9667, -75.3000
+Stonemont, 40.5564, -76.2275
+Stoner, 40.0039, -76.5769
+Stonerstown, 40.2167, -78.2578
+Stonersville, 40.3164, -75.8044
+Stonerville, 39.8600, -79.5117
+Stonetown, 40.3033, -75.8278
+Stonevilla, 40.2944, -79.5178
+Stoneybreak, 39.7500, -78.1833
+Stonington, 40.8519, -76.6714
+Stony Creek, 40.5814, -76.0622
+Stony Creek Mills, 40.3456, -75.8703
+Stony Fork, 41.6731, -77.3625
+Stony Point(Bucks), 40.5167, -75.1833
+Stony Point(Perry), 40.3703, -77.4786
+Stony Point(Crawford), 41.5742, -80.3269
+Stony Point(Greene), 39.9269, -80.0825
+Stony Point(Franklin), 40.1281, -77.8047
+Stony Run, 40.6517, -77.1533
+Stony Run, 40.6186, -75.8183
+Stonybreak, 39.7667, -78.2469
+Stonybrook(York), 39.9869, -76.6444
+Stonybrook(Bucks), 40.1503, -74.8297
+Stonybrook Heights, 39.9833, -76.7667
+Stonycreek, 40.3039, -78.8911
+Stoopville, 40.2656, -74.9494
+Stormstown, 40.7933, -78.0169
+Stormville, 40.9517, -75.2439
+Stottsville, 39.9594, -75.8886
+Stouchsburg, 40.3800, -76.2325
+Stoufferstown, 39.9278, -77.6308
+Stoughstown, 40.1136, -77.4103
+Stouts, 40.6061, -75.2447
+Stover, 40.6772, -78.2019
+Stoverdale, 40.2667, -76.7167
+Stovers Mill, 41.1325, -79.5953
+Stoverstown, 39.8842, -76.8175
+Stowe, 40.2525, -75.6778
+Stowe Township, 40.4667, -80.0833
+Stowell, 41.5742, -76.2019
+Stoystown, 40.1033, -78.9497
+Straban, 39.8667, -77.1667
+Strabane, 40.2508, -80.1981
+Strafford, 40.0508, -75.4047
+Straight Creek, 41.5975, -78.4681
+Strangford, 40.4300, -79.2211
+Strasburg, 39.9831, -76.1844
+Strattanville, 41.2022, -79.3278
+Strausstown, 40.4922, -76.1833
+Straw Pump, 40.3333, -79.7167
+Strawberry Ridge, 41.0742, -76.6519
+Strawbridge, 41.3139, -76.6236
+Strawntown, 40.4717, -75.2722
+Street Road, 40.1581, -75.0156
+Streights, 41.5706, -78.6225
+Stremmels, 39.8167, -77.1833
+Strickersville, 39.7339, -75.7933
+Strickhousers, 39.8386, -76.8089
+Strickler, 40.0111, -76.5514
+Stricklerstown, 40.3250, -76.2261
+Strinestown, 40.0911, -76.7617
+Stringtown(Armstrong), 40.7642, -79.5236
+Stringtown(Bedford), 39.7506, -78.7522
+Stringtown(Greene), 39.9103, -79.9394
+Strobleton, 41.3678, -79.4086
+Strodes Mills, 40.5508, -77.6733
+Stronach, 40.9656, -78.5892
+Strong, 40.7986, -76.4383
+Strongstown, 40.5528, -78.9219
+Stroud, 41.0167, -75.2167
+Stroudsburg, 40.9867, -75.1950
+Struble, 40.7828, -77.8764
+Strum, 39.8000, -79.8167
+Studa, 40.3036, -80.4469
+Stull, 41.4172, -76.0919
+Stump Creek, 41.0125, -78.8375
+Stumptown(Clearfield), 40.8617, -78.2633
+Stumptown(Lancaster), 40.0619, -76.1672
+Sturgeon, 40.3847, -80.2111
+Sturgis, 41.4944, -75.5853
+Suburban Village, 39.9500, -75.6000
+Sudan, 40.1639, -79.9678
+Suedburg, 40.5269, -76.4700
+Sugar Grove, 41.9825, -79.3389
+Sugar Hill(Washington), 40.1522, -80.3103
+Sugar Hill(Jefferson), 41.2431, -78.8781
+Sugar Loaf, 40.9833, -76.0833
+Sugar Notch, 41.1969, -75.9286
+Sugar Run, 41.6422, -76.2419
+Sugarcreek, 41.4214, -79.8814
+Sugartown, 40.0000, -75.5083
+Sulger, 41.1661, -78.9842
+Sullivan(Fayette), 39.8667, -79.7000
+Sullivan(Tioga), 41.8000, -76.9500
+Sulphur Springs(Bedford), 39.9639, -78.6081
+Sulphur Springs(Perry), 40.4000, -77.0333
+Sumerson, 41.3264, -78.3325
+Summer Hill, 41.0922, -76.2547
+Summerdale, 40.3089, -76.9278
+Summerhill(Lancaster), 39.7739, -76.0742
+Summerhill(Cambria), 40.3781, -78.7608
+Summerville(Jefferson), 41.1161, -79.1869
+Summerville(Susquehanna), 41.9667, -75.7500
+Summit(Cambria), 40.4578, -78.5722
+Summit(McKean), 41.9428, -78.5319
+Summit Grove Camp, 39.7333, -76.7000
+Summit Hill, 40.8247, -75.8714
+Summit Lawn, 40.5592, -75.4339
+Summit Mills, 39.8089, -79.0758
+Summit Station, 40.5639, -76.2047
+Sumneytown, 40.3289, -75.4514
+Sun Valley, 40.9819, -75.4664
+Sun Village, 39.8500, -75.3667
+Sunbeam, 39.9333, -77.6667
+Sunbrook, 40.4333, -78.4333
+Sunbury, 40.8625, -76.7947
+Suncliff, 40.5578, -79.0086
+Sundale, 40.4806, -75.1103
+Sunderlinville, 41.8278, -77.6389
+Sunflower, 40.7314, -80.2397
+Sunny Rest Lodge, 40.8222, -75.6500
+Sunny Side(Allegheny), 40.1981, -79.8833
+Sunny Side(Bedford), 40.1419, -78.2858
+Sunnybrook, 40.1133, -75.1978
+Sunnybrook Estates, 39.8833, -75.3000
+Sunnyburn, 39.8056, -76.3711
+Sunnyside(Potter), 41.9514, -78.1864
+Sunnyside(Northumberland), 40.8164, -76.5789
+Sunnyside(Armstrong), 40.8136, -79.4656
+Sunnyside(Lancaster), 40.0261, -76.2786
+Sunnyside(Lawrence), 40.9697, -80.4081
+Sunol, 41.4742, -80.1456
+Sunset, 40.3647, -76.4178
+Sunset Hills, 40.6167, -80.2667
+Sunset Manor, 39.9667, -76.7333
+Sunset Pines, 41.1469, -77.4714
+Sunset Valley(Westmoreland), 40.3053, -79.7394
+Sunset Valley(Lawrence), 41.0675, -80.3094
+Sunshine(Fayette), 39.8164, -79.9167
+Sunshine(Luzerne), 41.1500, -76.1667
+Sunville, 41.5519, -79.8350
+Superior(Westmoreland), 40.3553, -79.3383
+Superior(Fayette), 39.9919, -79.8931
+Suplee, 40.0994, -75.8794
+Surrey Hills, 40.0000, -75.3833
+Surveyor, 41.0739, -78.3253
+Suscon, 41.3022, -75.7228
+Susquehanna, 41.9433, -75.6000
+Susquehanna Bridge, 41.0333, -78.4500
+Susquehanna Depot, 41.9500, -75.6000
+Sutersville, 40.2361, -79.7994
+Sutton, 41.1483, -79.2156
+Sutton Mill, 41.1903, -79.7819
+Swales, 40.6544, -77.2281
+Swamproot, 41.1425, -80.0528
+Swan Acres, 40.5500, -80.0167
+Swanville, 42.0650, -80.1947
+Swart, 39.9333, -80.2500
+Swarthmore, 39.9019, -75.3503
+Swarthmorwood, 39.9000, -75.3333
+Swarts, 39.9556, -80.2531
+Swartzville, 40.2331, -76.0786
+Swatara, 40.2767, -76.6667
+Swatara Crest, 40.2461, -76.7853
+Swatara Station, 40.2833, -76.6500
+Swede Hill, 40.2778, -79.5714
+Swedeland, 40.0878, -75.3314
+Sweden, 41.8019, -77.8711
+Sweden Valley, 41.7564, -77.9506
+Swedesburg, 40.1042, -75.3292
+Swedetown(Westmoreland), 40.1000, -79.5833
+Swedetown(Cambria), 40.6747, -78.6992
+Sweeney Plan, 40.1333, -79.8667
+Sweeneys Crossroads, 40.1769, -79.8058
+Sweet Valley, 41.2822, -76.1450
+Sweetwater, 40.0278, -77.8847
+Swengel, 40.8922, -77.1269
+Swiftwater, 41.0953, -75.3253
+Swineford, 40.7833, -77.0500
+Swissdale, 41.1781, -77.4336
+Swissmont, 41.4767, -78.4878
+Swissvale, 40.4236, -79.8831
+Switzer, 40.6478, -75.7147
+Swoyerville, 41.2917, -75.8750
+Syberton, 40.5083, -78.5831
+Sybertsville, 41.0014, -76.0767
+Sycamore, 39.9267, -80.2450
+Sycamore Mills, 39.9458, -75.4214
+Sygan, 40.3539, -80.1369
+Sygan Hill, 40.3561, -80.1350
+Sykesville, 41.0503, -78.8225
+Sylmar, 39.7231, -76.0281
+Sylvan, 39.7533, -78.0219
+Sylvan Dell(Lycoming), 41.2306, -76.9411
+Sylvan Dell(Berks), 40.3333, -75.8833
+Sylvan Grove, 41.0294, -78.1547
+Sylvan Hills, 40.4167, -78.4000
+Sylvan Lane, 39.7436, -79.1122
+Sylvania, 41.8050, -76.8572
+Sylvester, 41.9636, -77.5592
+Sylvis, 40.7364, -78.7231
+Syner, 40.3492, -76.5881

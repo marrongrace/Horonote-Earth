@@ -1,0 +1,226 @@
+O'Donnell, 41.0961, -78.9383
+O'Hara, 40.5000, -79.9000
+Oak Forest, 39.8419, -80.2392
+Oak Grove(Monroe), 41.0478, -75.1150
+Oak Grove(Montour), 41.0078, -76.7194
+Oak Grove(Adams), 39.7317, -77.1139
+Oak Grove(Clearfield), 40.9550, -78.2089
+Oak Grove(Westmoreland), 40.2594, -79.2017
+Oak Grove(Schuylkill), 40.6000, -76.3833
+Oak Grove(Washington), 40.1933, -80.2708
+Oak Hall, 40.7939, -77.8028
+Oak Hill(Allegheny), 40.4258, -79.8131
+Oak Hill(Lackawanna), 41.3658, -75.7167
+Oak Hill(Lancaster), 39.7819, -76.0900
+Oak Hill(Venango), 41.4128, -79.8400
+Oak Hill(Clearfield), 41.1528, -78.1222
+Oak Lane, 40.0564, -75.1217
+Oak Park(Montgomery), 40.2450, -75.3033
+Oak Park(Northumberland), 40.9139, -76.7606
+Oak Park Trailer Camp, 40.2833, -75.3000
+Oak Ridge(Clearfield), 40.8494, -78.4967
+Oak Ridge(Armstrong), 41.0075, -79.2961
+Oak Shade, 39.8044, -76.1128
+Oak Tree, 40.8106, -79.0503
+Oakbottom, 39.9000, -76.1667
+Oakbourne, 39.9403, -75.5783
+Oakdale(Luzerne), 40.9919, -75.9206
+Oakdale(Allegheny), 40.3981, -80.1858
+Oakdale Manor, 40.2000, -74.8167
+Oakeola, 39.9000, -75.3000
+Oakford, 40.1483, -74.9642
+Oakford Park, 40.3333, -79.6167
+Oakhurst, 40.3581, -78.9447
+Oakland(Allegheny), 40.4419, -79.9628
+Oakland(Cambria), 40.3064, -78.8878
+Oakland(Lawrence), 40.9897, -80.3697
+Oakland(Suquehanna), 41.9500, -75.6053
+Oakland(Mercer), 41.2364, -80.2189
+Oakland Beach, 41.6000, -80.3167
+Oakland Mills, 40.6144, -77.3172
+Oaklane Manor, 40.0833, -75.1333
+Oakleigh, 40.2581, -76.8208
+Oakley, 41.7367, -75.7547
+Oaklyn, 40.8583, -76.7544
+Oakmont(Allegheny), 40.5217, -79.8425
+Oakmont(Cambria), 40.2833, -78.8833
+Oakmont(Delaware), 39.9869, -75.3083
+Oakmont Park, 40.0000, -75.3000
+Oakryn, 39.7767, -76.1417
+Oaks, 40.1317, -75.4600
+Oaktree Hollow, 40.1478, -74.8408
+Oakview, 39.9500, -75.3000
+Oakview Park, 39.9500, -75.3000
+Oakville(Cumberland), 40.1261, -77.4556
+Oakville(Westmoreland), 40.3167, -79.3833
+Oakwood, 41.0000, -80.3667
+Oakwood Park, 41.2500, -75.8833
+Oalmer Park, 40.6833, -75.2333
+Obelisk, 40.2881, -75.5117
+Oberlin, 40.2414, -76.8150
+Oberlin Gardens, 40.2436, -76.8228
+Observatory, 40.4833, -80.0167
+Ochre Mill, 41.1283, -75.7808
+Odell, 40.1128, -80.1086
+Odenthal, 40.3833, -78.6667
+Odenwelder, 40.6833, -75.2333
+Odin, 41.6978, -78.0867
+Ogden, 39.8297, -75.4567
+Ogdensburg, 41.6153, -76.9708
+Ogdonia, 41.4114, -76.7058
+Ogle(Somerset), 40.2167, -78.7167
+Ogle(Butler), 40.7042, -80.1044
+Ogletown, 40.2025, -78.7033
+Ogontz, 40.0667, -75.1167
+Ogontz Campus, 40.1167, -75.1167
+Ohio, 40.5500, -80.1000
+Ohio Valley General Hospital, 40.4728, -80.0908
+Ohiopyle, 39.8717, -79.4925
+Ohioview, 40.6539, -80.3881
+Ohioville, 40.6792, -80.4950
+Ohl, 41.0833, -79.1611
+Oil City(Cambria), 40.4022, -78.6403
+Oil City(Venango), 41.4339, -79.7067
+Oil Creek, 41.4167, -79.7000
+Oklahoma, 40.5814, -79.5742
+Oklahoma, 41.1139, -78.7336
+Okome, 41.4372, -77.4133
+Olanta, 40.9167, -78.5067
+Old Boston, 41.2933, -75.7686
+Old Clarendon, 41.7739, -79.1019
+Old Concord, 40.0086, -80.3369
+Old Crabtree, 40.3500, -79.4386
+Old Enon, 40.8500, -80.4500
+Old Forge(Franklin), 39.7944, -77.4844
+Old Forge(Lackawanna), 41.3711, -75.7353
+Old Fort, 40.8353, -77.6719
+Old Frame, 39.8075, -79.8625
+Old Furnace(Shirley Mine), 40.7953, -80.1703
+Old Junction, 40.0167, -79.0833
+Old Line, 40.1000, -76.3667
+Old Lycoming, 41.2667, -77.0833
+Old Meadow, 40.1000, -79.5833
+Old Mountain House, 40.0189, -78.1892
+Old Orchard, 40.6833, -75.2333
+Old Port, 40.5250, -77.3917
+Old Shade Furnace, 40.1517, -78.8275
+Old Side, 41.0614, -77.9408
+Old Stanton, 40.2272, -79.6061
+Old Zionsville, 40.4864, -75.5206
+Old Zollarsville, 40.0111, -80.0758
+Olde Hickory, 40.0667, -76.3167
+Oleona, 41.5561, -77.7019
+Oleopolis, 41.4556, -79.6175
+Oley, 40.3667, -75.7667
+Oley Furnace, 40.4083, -75.7889
+Oley Line, 40.3439, -75.8047
+Oliphant Furnace, 39.8422, -79.7261
+Oliveburg, 40.9908, -79.0267
+Oliver, 39.9175, -79.7175
+Oliver Manor, 41.4350, -79.6789
+Oliver Mills, 41.2169, -75.8422
+Olivet, 40.5867, -79.4117
+Olmsted, 41.7506, -78.0658
+Olmsville, 41.6567, -77.4025
+Olney, 40.0411, -75.1242
+Olyphant, 41.4683, -75.6033
+Onberg, 40.6669, -79.0553
+Oneida(Schuylkill), 40.9075, -76.1258
+Oneida(Butler), 40.9053, -79.8844
+Oneida(Huntingdon), 40.5500, -77.9667
+Oneida Junction, 40.9667, -76.0000
+Oniontown, 41.3467, -80.3406
+Onnalinda, 40.3094, -78.6794
+Ono, 40.4028, -76.5350
+Onspaugh Corners, 41.6472, -80.2089
+Ontario, 40.1033, -80.0747
+Ontelaunee, 40.4169, -75.9447
+Opp, 41.2000, -76.7833
+Oppenheimer, 40.1236, -78.4714
+Oppermans Corner, 40.0783, -75.6344
+Option, 40.3464, -79.9736
+Orange(Columbia), 41.1000, -76.4167
+Orange(Luzerne), 41.3886, -75.8939
+Orangeville, 41.0781, -76.4147
+Orbisonia, 40.2428, -77.8933
+Orchard Beach, 42.2414, -79.8289
+Orchard Crest, 40.2142, -76.9864
+Orchard Crossing, 40.6667, -78.2167
+Orchard Hill, 40.1469, -79.5286
+Orchard Hills(Delaware), 39.9167, -75.3667
+Orchard Hills(Armstrong), 40.5861, -79.5317
+Orchard Park, 40.0667, -76.3167
+Ore Hill, 40.2936, -78.4011
+Ore Valley, 39.9314, -76.6575
+Orefield, 40.6347, -75.5847
+Oregon(Lancaster), 40.0000, -76.2453
+Oregon(Wayne), 41.6500, -75.2167
+Oregon Hill, 41.5242, -77.3072
+Oreland, 40.1183, -75.1781
+Oreland Gardens, 40.1167, -75.1833
+Oreminea, 40.4047, -78.2556
+Oreville, 40.5186, -75.6903
+Orient, 39.9511, -79.8542
+Oriental, 40.6333, -77.0064
+Oriole, 41.1411, -77.2103
+Ormrod, 40.6711, -75.5553
+Ormsby, 41.8089, -78.5419
+Orners Corner, 40.5583, -78.3908
+Orrstown, 40.0586, -77.6103
+Orrtanna, 39.8450, -77.3611
+Orrville, 40.5500, -79.7833
+Orson, 41.8136, -75.4483
+Orville(Montgomery), 40.2664, -75.2925
+Orville(Allegheny), 40.5497, -79.7842
+Orviston, 41.1064, -77.7525
+Orwell, 41.8839, -76.2775
+Orwig, 39.7608, -76.6283
+Orwigsburg, 40.6547, -76.1011
+Orwin, 40.5839, -76.5331
+Osborn, 41.4619, -80.2892
+Osborne, 40.5317, -80.1692
+Oscar, 40.8403, -79.3714
+Osceola, 41.9819, -77.3428
+Osceola Mills, 40.8500, -78.2708
+Osgood, 41.4447, -80.3678
+Oshanter, 40.9353, -78.4617
+Ostend, 40.8692, -78.7192
+Osterburg, 40.1694, -78.5206
+Osterhout, 41.5097, -75.8989
+Oswayo, 41.9211, -78.0186
+Ott Town, 39.9781, -78.4467
+Ottawa, 41.0817, -76.7039
+Otter Creek, 41.4000, -80.3000
+Otterbein, 40.1203, -77.6014
+Otto(McKean), 41.9500, -78.4833
+Otto(Nirthumberland), 40.7189, -76.7981
+Ottown, 40.0167, -78.3667
+Ottsville, 40.4731, -75.1614
+Outcrop, 39.7658, -79.8253
+Outlet, 41.3392, -76.0606
+Outwood, 40.5442, -76.4764
+Oval, 41.1511, -77.1694
+Overbrook(Philadelphia), 39.9892, -75.2436
+Overbrook(Allegheny), 40.3850, -79.9936
+Overbrook Hills, 39.9833, -75.2667
+Overfield, 41.5167, -75.8333
+Overholt Acres, 40.3333, -79.7167
+Overleigh, 40.0167, -75.2500
+Overlook(lancaster), 40.0667, -76.3167
+Overlook(Nortumberland), 40.8200, -76.5753
+Overlook Heights, 40.8072, -77.8844
+Overlook Hospital, 41.1147, -80.3364
+Overlook Springs, 40.5361, -75.4767
+Overshot, 41.7619, -76.5242
+Overton, 41.5700, -76.5033
+Overview, 40.3189, -76.9233
+Owassee, 41.7133, -77.4569
+Owens Corners, 42.1161, -79.9200
+Owensdale, 40.0764, -79.6039
+Owl Hollow, 41.9822, -76.3389
+Owls Nest, 41.4714, -78.8878
+Owltown, 41.5072, -79.6517
+Oxford, 39.7853, -75.9792
+Oxford Hospital, 40.0528, -75.0900
+Oxford Valley, 40.1811, -74.8667
+Oyster Point, 40.0586, -76.4039

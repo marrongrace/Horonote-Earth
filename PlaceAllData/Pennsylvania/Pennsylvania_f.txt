@@ -1,0 +1,469 @@
+F M Corners, 41.2197, -80.4711
+Factory Hill, 39.9661, -79.6039
+Factoryville(Wyoming), 41.5631, -75.7831
+Factoryville(Northampton), 40.8247, -75.2100
+Fades, 41.3206, -76.1211
+Fagleysville, 40.2764, -75.5653
+Fagundus, 41.6325, -79.4333
+Fair Acres, 40.2333, -76.8500
+Fair Grounds, 39.9333, -80.0500
+Fair Hill, 40.3197, -75.2808
+Fairbank, 39.9433, -79.8497
+Fairbanks, 40.4842, -79.4856
+Fairbrook, 40.7272, -77.9378
+Fairchance, 39.8247, -79.7547
+Fairdale(Greene), 39.8869, -79.9683
+Fairdale(Suquehanna), 41.8103, -75.9617
+Fairfield(Washington), 40.0133, -80.0714
+Fairfield(Adams), 39.7872, -77.3689
+Fairfield(Erie), 42.1686, -80.0019
+Fairfield Heights, 40.4683, -79.1794
+Fairfiled(Greene P O), 39.7847, -76.2247
+Fairhaven Heights, 40.3833, -79.8167
+Fairhope(Fayette), 40.1136, -79.8400
+Fairhope(Somerset), 39.8400, -78.7922
+Fairland, 40.1483, -76.3547
+Fairlawn, 41.2928, -77.0622
+Fairless Hills, 40.1794, -74.8556
+Fairless Junction, 40.1764, -74.8975
+Fairmont, 39.9414, -79.4414
+Fairmount(Lancaster), 39.8144, -76.1286
+Fairmount(Westmoreland), 40.3222, -79.7133
+Fairmount(Luzerne), 41.2833, -76.2667
+Fairmount(Philadelphia), 39.9833, -75.1667
+Fairmount(Wayne), 41.9169, -75.4186
+Fairmount City, 41.0081, -79.3133
+Fairmount Springs, 41.2478, -76.3075
+Fairoaks(Montgomery), 40.1833, -75.1667
+Fairoaks(Allegheny), 40.5794, -80.2169
+Fairplain, 42.0381, -80.3036
+Fairplay, 39.7422, -77.2861
+Fairview(Beaver), 40.6922, -80.4703
+Fairview(Blair), 40.5233, -78.4069
+Fairview(Butler), 41.0144, -79.7431
+Fairview(Mercer), 41.3258, -80.2303
+Fairview(Mifflin), 40.5531, -77.5922
+Fairview(Northumberland), 40.7839, -76.5703
+Fairview(Delaware), 39.8717, -75.3450
+Fairview(Elk), 41.3639, -78.5558
+Fairview(Erie), 42.0314, -80.2556
+Fairview(Clearfield), 41.0344, -78.2322
+Fairview(Huntingdon), 40.2117, -78.0378
+Fairview(Jefferson), 40.9417, -78.9511
+Fairview(Franklin), 39.7997, -77.5553
+Fairview Drive, 39.8000, -76.9833
+Fairview Heights(Berks), 40.4308, -76.0078
+Fairview Heights(Allegheny), 40.5186, -79.8575
+Fairview Heights(Luzerne), 41.1572, -75.8889
+Fairview Heights(McKean), 41.9736, -78.5961
+Fairview Hills, 41.2333, -75.8667
+Fairview Knolls, 40.6833, -75.2333
+Fairview Park(York), 40.1864, -76.8483
+Fairview Park(Chester), 39.9500, -75.6000
+Fairview Park(Lancaster), 40.0297, -76.3608
+Fairview Park(Luzerne), 41.2333, -75.8667
+Fairview State Hospital, 41.5742, -75.4267
+Fairview Village, 40.1578, -75.3875
+Fairville(Union), 40.9667, -76.9000
+Fairville(Chester), 39.8442, -75.6311
+Falconcrest, 39.9500, -75.6000
+Fall Brook, 41.6772, -76.9861
+Fallen Timbers, 39.7333, -79.8667
+Fallentimber, 40.6867, -78.4994
+Falling Spring(Franklin), 39.9044, -77.5997
+Falling Spring(Perry), 40.3519, -77.2117
+Fallowfield, 40.1500, -79.9500
+Falls, 41.4606, -75.8492
+Falls Creek, 41.1450, -78.8047
+Fallsdale, 41.6783, -75.1547
+Fallsington, 40.1872, -74.8192
+Fallston, 40.7256, -80.3158
+Falmouth, 40.1294, -76.7142
+Fannett, 40.2000, -77.7167
+Fannettsburg, 40.0650, -77.8297
+Faraday Park, 39.9000, -75.3333
+Farm School, 40.2994, -75.1594
+Farmbrook, 40.1428, -74.8358
+Farmdale, 40.0686, -76.4686
+Farmers, 39.9175, -76.9114
+Farmers Mills, 40.8656, -77.6078
+Farmers Valley(Bradford), 41.7881, -76.8303
+Farmers Valley(McKean), 41.8608, -78.4489
+Farmersville(Northampton), 40.6664, -75.3058
+Farmersville(Lancaster), 40.1275, -76.1653
+Farmington(Berks), 40.5286, -75.6700
+Farmington(Fayette), 39.8072, -79.5658
+Farmington(Lehigh), 40.5903, -75.4322
+Farmington Hill, 41.9225, -77.2414
+Farquhar Estates, 39.9500, -76.7000
+Farragut, 41.2931, -76.9069
+Farrandsville, 41.1750, -77.5128
+Farrell, 41.2122, -80.4969
+Farview, 40.3167, -75.9500
+Farwell, 41.3328, -77.7147
+Fassett, 41.9861, -76.7736
+Faunce, 40.9122, -78.4358
+Fauncetown, 41.6192, -79.8572
+Fawn Grove, 39.7278, -76.4522
+Faxon, 41.2483, -76.9775
+Fay Terrace, 41.4000, -80.3833
+Fayette(Fayette), 39.8222, -79.9192
+Fayette(Juniata), 40.6500, -77.2667
+Fayette(Lawrence), 41.1039, -80.3100
+Fayette City, 40.1003, -79.8408
+Fayette County Home, 39.9122, -79.7511
+Fayetteville(Allegheny), 40.4389, -80.2139
+Fayetteville(Franklin), 39.9111, -77.5503
+Fayfield, 39.9672, -76.6831
+Fearnot, 40.6439, -76.6367
+Feasterville, 40.1439, -75.0056
+Federal, 40.3786, -80.1481
+Federal Reserve(Philadelphia), 39.9500, -75.1500
+Federal Reserve(Allegheny), 40.4500, -79.9667
+Federal Square, 40.2667, -76.8833
+Fell, 41.6000, -75.4833
+Fells Corners, 41.3031, -75.5333
+Fellsburg, 40.1831, -79.8244
+Fellwick, 40.1167, -75.2333
+Felton, 39.8547, -76.5647
+Feltonville(Delaware), 39.8458, -75.3958
+Feltonville(Philadelphia), 40.0217, -75.1261
+Fenelton, 40.8703, -79.7264
+Fenmore, 39.8375, -76.5269
+Ferguson(Fayette), 39.9592, -79.6231
+Ferguson(Allegheny), 40.5667, -80.0000
+Fergusonville, 40.1164, -74.9006
+Fermanagh, 40.6000, -77.3833
+Fern, 41.2992, -79.5428
+Fern Brook, 41.3300, -75.9417
+Fern Glen, 40.9467, -76.1592
+Fern Hill, 39.9794, -75.5911
+Fern Rock, 40.0439, -75.1397
+Fern Village, 40.1833, -75.1000
+Ferndale(Schuylkill), 40.8819, -76.2444
+Ferndale(Bucks), 40.5336, -75.1792
+Ferndale(Cambria), 40.2889, -78.9150
+Ferndale(Northumberland), 40.7811, -76.5736
+Ferney, 41.2242, -77.5633
+Fernglen, 39.8103, -76.2664
+Fernridge, 41.0717, -75.5664
+Fernville, 41.0039, -76.4642
+Fernway, 40.8000, -80.1333
+Fernwood(Claerfield), 40.7736, -78.3986
+Fernwood(Delaware), 39.9333, -75.2667
+Ferrellton, 40.1475, -79.0408
+Ferrelton, 40.1167, -78.9500
+Ferris, 41.1011, -79.8606
+Ferris Corners, 41.7942, -79.9625
+Fertigs, 41.3506, -79.5833
+Fertility, 40.0269, -76.2433
+Fetterville, 40.1097, -76.0069
+Fetzertown, 40.9889, -77.8278
+Feys Grove, 41.0897, -76.0050
+Fiddlergreen, 41.7461, -79.5419
+Fiddlers Green, 40.3714, -78.6597
+Fiddletown, 40.8669, -75.4433
+Fidelity, 39.9500, -75.1500
+Fiedler, 40.9047, -77.3911
+Fieldmore Springs, 41.6333, -79.6667
+Fieldsons Crossroads, 39.7900, -79.9406
+Fifficktown, 40.3667, -78.8500
+Fiketown, 39.7411, -79.4886
+Filbert, 39.9431, -79.8542
+Filer Corners, 41.3039, -80.1264
+Filetown, 40.7731, -75.3008
+Fillmore, 40.8589, -77.8767
+Finch Hill, 41.5667, -75.5333
+Findlay, 40.4833, -80.3000
+Findley, 41.2167, -80.1833
+Finland, 40.3842, -75.4197
+Finley Mills, 40.9333, -78.9667
+Finleyville(Bedford), 40.1667, -78.2167
+Finleyville(Washington), 40.2522, -80.0031
+Finlyville, 40.1528, -78.1864
+Finney, 40.1569, -80.3178
+Finton, 40.7153, -78.5183
+First Fork, 41.4533, -78.0494
+Fiscal, 39.7275, -76.7939
+Fisher(Washington), 40.1700, -79.9081
+Fisher(Clarion), 41.2664, -79.2428
+Fisher Corners, 39.8725, -75.4453
+Fisher Heights(Butler), 40.9253, -79.9542
+Fisher Heights(Washington), 40.1833, -79.9000
+Fisherdale, 40.8542, -76.4444
+Fishermans Paradise, 40.8806, -77.7931
+Fishers Corner, 39.8500, -75.3667
+Fishers Ferry, 40.7692, -76.8450
+Fishertown(Bedford), 40.1217, -78.5858
+Fishertown(Cambria), 40.3514, -78.7739
+Fisherville(Chester), 40.0150, -75.7536
+Fisherville(Dauphin), 40.5011, -76.8842
+Fishingcreek, 41.1333, -76.3500
+Fisk Mill, 41.8903, -75.8936
+Fiske, 40.6761, -78.5056
+Fitz Henry, 40.1678, -79.7561
+Fitzwatertown, 40.1244, -75.1600
+Five Corners, 41.7033, -79.7472
+Five Forks(Bedford), 39.8608, -78.4089
+Five Forks(Fayette), 39.7211, -79.5472
+Five Forks(Franklin), 39.8014, -77.6089
+Five Locks, 40.5261, -75.9864
+Five Points(Venango), 41.2983, -79.8783
+Five Points(Westmoreland), 40.4031, -79.5231
+Five Points(Clarion), 41.1217, -79.4331
+Five Points(Clearfield), 40.7936, -78.6722
+Five Points(Columbia), 41.2439, -76.3297
+Five Points(Adams), 39.9483, -77.1019
+Five Points(Beaver), 40.6831, -80.4806
+Five Points(Berks), 40.5211, -75.7061
+Five Points(Bucks), 40.1919, -74.8192
+Five Points(Butler), 41.0475, -79.9083
+Five Points(Chester), 39.8325, -75.7078
+Five Points(Erie), 41.9714, -79.7011
+Five Points(Indiana), 40.7281, -79.2186
+Five Points(Luzerne), 40.9836, -76.1522
+Five Points(Elk), 41.2742, -78.5994
+Five Points(Montgomery), 40.1067, -75.1889
+Five Points(Northampton), 40.8883, -75.1539
+Five Points(Northumberland), 41.1231, -76.7725
+Five Points(Mercer), 41.4053, -80.0197
+Five Points(Potter), 41.5086, -77.9692
+Fivepointville, 40.1828, -76.0514
+Flaggs Manor, 39.8578, -75.9097
+Flat Rock(Centre), 40.8250, -78.1067
+Flat Rock(Fayette), 39.7697, -79.4769
+Flatwoods, 40.0283, -79.7261
+Fleetville, 41.5981, -75.7150
+Fleetwing Estates, 40.1500, -74.8500
+Fleetwood, 40.4539, -75.8183
+Fleming, 40.9000, -77.8833
+Fleming Summit, 40.7239, -78.9044
+Flemington, 41.1264, -77.4719
+Flickerville, 39.8564, -78.2386
+Flicksville, 40.8442, -75.2019
+Flinton, 40.7167, -78.5167
+Flintville, 40.3086, -76.3297
+Flora, 40.8922, -78.8719
+Floradale, 39.9586, -77.2486
+Floreffe, 40.2575, -79.9200
+Florence, 40.4322, -80.4339
+Florida Park, 39.9781, -75.4297
+Florin, 40.1167, -76.5167
+Florys Mill, 40.0814, -76.3508
+Flourtown, 40.1033, -75.2128
+Flourtown Gardens, 40.1000, -75.2500
+Flowing Spring, 40.4722, -78.2683
+Flushing, 40.1183, -74.9069
+Fogelsville, 40.5831, -75.6331
+Folcroft, 39.8908, -75.2842
+Foley, 39.8294, -78.8183
+Foley Corner, 41.4767, -76.4200
+Foleys Siding, 40.3667, -80.0000
+Folsom, 39.8897, -75.3256
+Folstown, 41.1608, -76.0103
+Fombell, 40.8094, -80.2019
+Font, 40.0000, -75.7000
+Fontaine, 40.1211, -75.8614
+Fontana, 40.2842, -76.4994
+Foot of Ten, 40.4158, -78.4556
+Footedale, 39.9092, -79.8253
+Forbes Road, 40.3539, -79.5219
+Force, 41.2578, -78.5014
+Ford City, 40.7722, -79.5300
+Ford Cliff, 40.7500, -79.5333
+Fordham, 40.9150, -79.0333
+Fordview, 40.7703, -79.5231
+Fordville, 39.9514, -76.9128
+Fordyce, 39.8475, -80.0811
+Foreman, 40.0778, -78.3917
+Forest Castle, 41.3333, -75.8167
+Forest City, 41.6514, -75.4669
+Forest City Station, 41.6500, -75.4578
+Forest Grove(Bucks), 40.2922, -75.0594
+Forest Grove(Allegheny), 40.4792, -80.1306
+Forest Hill, 40.9744, -77.0497
+Forest Hills(Allegheny), 40.4197, -79.8503
+Forest Hills(Lancaster), 40.0833, -76.1833
+Forest Hills Manor, 40.1500, -75.0500
+Forest Inn, 40.8333, -75.7000
+Forest Knolls, 40.0667, -76.4333
+Forest Lake, 41.8842, -75.9597
+Forest Lake Park, 41.4667, -75.0500
+Forest Park(Bucks), 40.3333, -75.3000
+Forest Park(Luzerne), 41.1922, -75.7853
+Forest Park(Pike), 41.1392, -75.0186
+Forestville(Chester), 39.8169, -75.9111
+Forestville(Schuylkill), 40.6922, -76.3017
+Forestville(Sullivan), 41.4869, -76.6025
+Forestville(Butler), 41.1058, -80.0061
+Forge, 40.6667, -78.2167
+Forks, 41.0833, -76.4167
+Forks Church, 40.6744, -79.5942
+Forkston, 41.5283, -76.1261
+Forksville, 41.4833, -76.6000
+Fort Couch, 40.2461, -76.9047
+Fort Fetter, 40.4283, -78.4092
+Fort Hill, 39.8303, -79.2728
+Fort Hunter, 40.3461, -76.9125
+Fort Littleton, 40.0628, -77.9639
+Fort Loudon, 39.9147, -77.9050
+Fort Miffin, 39.8753, -75.2133
+Fort Pittsburgh, 40.4411, -80.0100
+Fort Robertson, 40.3606, -77.3844
+Fort Washington, 40.1417, -75.2094
+Fortenia, 41.5775, -75.2939
+Fortney, 40.0989, -76.9072
+Fortuna, 40.2589, -75.2650
+Forty Fort, 41.2789, -75.8786
+Forward, 40.1314, -78.8650
+Forwardstown, 40.2186, -79.0300
+Fossilville, 39.8669, -78.6947
+Foster(Indian), 40.5325, -79.4403
+Foster(Venango), 41.3250, -79.8056
+Foster Brook, 41.9750, -78.6175
+Foster Corner, 41.4139, -79.8533
+Fosters Corner, 41.4744, -79.7347
+Fosters Mills, 40.9050, -79.6342
+Fostoria, 40.6183, -78.3208
+Foundryville, 41.0783, -76.2358
+Fountain(Centre), 41.0394, -77.9233
+Fountain(Schuylkill), 40.6553, -76.4469
+Fountain Dale, 39.7403, -77.4336
+Fountain Hill, 40.6014, -75.3956
+Fountain House, 41.7333, -80.1167
+Fountain House Corners, 41.6997, -80.1139
+Fountain Springs, 40.7833, -76.3500
+Fountainville, 40.3411, -75.1508
+Fountian Springs, 40.7711, -76.3250
+Four Corners, 41.5294, -78.9336
+Four Points, 41.2864, -78.6181
+Foustown, 39.9950, -76.7719
+Foustwell, 40.2181, -78.8997
+Fowler Heights, 40.6394, -79.1394
+Fowlersville, 41.0603, -76.3289
+Fox Chapel, 40.5167, -79.8833
+Fox Chase(Lancaster), 40.0667, -76.3167
+Fox Chase(Philadelphia), 40.0811, -75.0806
+Fox Chase Manor, 40.0833, -75.1167
+Fox Hill(Franklin), 39.8122, -77.5547
+Fox Hill(Luzerne), 41.2628, -75.8172
+Fox Hill(Potter), 41.8522, -77.7708
+Fox Ridge, 40.5608, -80.0317
+Foxburg(Clarion), 41.1431, -79.6800
+Foxburg(Jefferson), 40.9622, -78.8792
+Foxcroft, 39.9953, -75.3556
+Foxdale, 40.2167, -79.6000
+Foxtown, 40.2253, -79.5861
+Foxtown Hill, 40.9772, -75.1792
+Foxwood Park, 39.9667, -75.3667
+Frackville, 40.7839, -76.2306
+Frackville Junction, 40.7867, -76.2314
+Frailey, 40.6333, -76.4167
+Francis, 41.9594, -80.2650
+Francis Mine, 40.3833, -80.4000
+Franconia, 40.3078, -75.3581
+Frank, 40.2667, -79.8000
+Frankford, 40.0281, -75.0853
+Frankfort Springs, 40.4789, -80.4428
+Franklin(Chester), 39.7428, -75.8489
+Franklin(Venango), 41.3978, -79.8317
+Franklin(Cambria), 40.3422, -78.8850
+Franklin Center(Delaware), 39.9167, -75.3667
+Franklin Center(Erie), 41.9356, -80.2250
+Franklin Corners, 41.8833, -80.1333
+Franklin Farms, 40.1550, -80.2706
+Franklin Forks, 41.9181, -75.8478
+Franklin Furnace(Franklin), 39.9592, -77.8219
+Franklin Furnace(Montour), 40.9886, -76.6514
+Franklin Hill, 41.9667, -75.7500
+Franklin Institute, 39.9581, -75.1736
+Franklin Junction, 41.2228, -75.9036
+Franklin Park, 40.5833, -80.1000
+Franklin Pike Corners, 41.6133, -80.1486
+Franklindale, 41.7028, -76.5547
+Franklintown, 40.0767, -77.0286
+Franklinville(Huntingdon), 40.6464, -78.0906
+Franklinville(Montgomery), 40.1794, -75.2781
+Frankstown, 40.4439, -78.3550
+Frazer, 40.0322, -75.5564
+Frazier Mill, 40.7531, -79.8547
+Frederick, 40.3000, -75.5333
+Fredericksburg(Lebanon), 40.4436, -76.4286
+Fredericksburg(Armstrong), 41.0181, -79.6881
+Fredericksburg(Crawford), 41.6458, -80.1769
+Fredericksburg(Blair), 40.3167, -78.5189
+Fredericksville, 40.4531, -75.6894
+Fredericktown, 40.0025, -79.9983
+Fredericktown Hill, 40.0014, -80.0011
+Fredonia, 41.3217, -80.2589
+Fredrick, 40.3028, -75.5297
+Freeburg, 40.7631, -76.9397
+Freedom, 40.6875, -80.2542
+Freehold, 41.9500, -79.4333
+Freeland, 41.0167, -75.8975
+Freeman, 41.6906, -78.6525
+Freemansburg, 40.6264, -75.3461
+Freemansburg Heights, 40.6500, -75.3500
+Freemanville, 40.2800, -75.9386
+Freemont, 39.7450, -76.0667
+Freeport(Armstrong), 40.6739, -79.6850
+Freeport(Greene), 39.7667, -80.4167
+Freeport(Erie), 42.2397, -79.8331
+Freeport Junction, 40.6833, -79.6833
+Freeport Mills, 40.4017, -76.4139
+French Settlement, 41.2108, -77.0131
+Frenchs Corners, 40.8989, -79.5017
+Frenchtown(Crawford), 41.6119, -80.0219
+Frenchtown(Lycoming), 41.2142, -76.6461
+Frenchville, 41.1047, -78.2203
+Freys Grove, 40.2156, -76.7239
+Freysville, 39.9281, -76.6064
+Freytown, 41.2972, -75.4456
+Fricks, 40.2833, -75.2667
+Fricks Lock, 40.2222, -75.5958
+Friedens(Lehigh), 40.7344, -75.6164
+Friedens(Somerset), 40.0500, -78.9986
+Friedensburg, 40.6025, -76.2411
+Friedensville, 40.5592, -75.3950
+Friends Hospital, 40.0258, -75.1039
+Friendship Heights, 39.7828, -79.9172
+Friendship Village, 39.9833, -75.8333
+Friendsville, 41.9169, -76.0458
+Friesville, 40.2944, -78.4625
+Frills Corners, 41.3956, -79.3683
+Frinks, 41.8150, -77.9842
+Frisbie, 40.6642, -76.0664
+Frisco, 40.8478, -80.2681
+Fritztown, 40.2953, -76.0689
+Frizzleburg, 41.0764, -80.4550
+Frogtown(Huntingdon), 40.7147, -78.1100
+Frogtown(Armstrong), 40.9511, -79.6572
+Frogtown(Clarion), 41.1108, -79.3164
+Frogtown(Washington), 40.2086, -80.5056
+Frogtown(York), 40.1814, -76.8583
+Froman, 40.2342, -79.9886
+Frostburg, 40.9644, -79.0336
+Frugality, 40.6531, -78.4889
+Fruittown, 40.7775, -77.6653
+Fruitville(Montgomery), 40.2564, -75.5411
+Fruitville(Lancaster), 40.0667, -76.3167
+Frush Valley, 40.3969, -75.9100
+Frutcheys, 41.0000, -75.1833
+Fryburg, 41.3536, -79.4383
+Frye, 40.1839, -79.9356
+Frystown, 40.4497, -76.3344
+Frysville, 40.1697, -76.1022
+Fuhrmans Mill, 39.7581, -76.9242
+Fuller(Fayette), 40.0972, -79.7456
+Fuller(Jefferson), 41.0981, -78.9847
+Fullerton(McKean), 41.9864, -78.5178
+Fullerton(Lehigh), 40.6317, -75.4736
+Fulmor, 40.1656, -75.1050
+Fulmor Heights, 40.1833, -75.1000
+Fulton, 39.7833, -76.1833
+Fulton Run, 40.6642, -79.2028
+Furlong, 40.2961, -75.0825
+Furnace Hill(Fayette), 39.9731, -79.6056
+Furnace Hill(Mercer), 41.1706, -80.4658
+Furnace Run, 40.8528, -79.5500
+Furniss, 39.7939, -76.2222

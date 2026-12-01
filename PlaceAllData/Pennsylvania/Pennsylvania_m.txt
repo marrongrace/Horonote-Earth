@@ -1,0 +1,877 @@
+M D General Hospital, 42.1483, -80.0097
+Mabel, 40.7100, -76.4247
+Mable, 40.7833, -76.3500
+Mable Hill, 39.7747, -79.9386
+Mac, 41.8075, -76.5833
+Macada, 40.6567, -75.3558
+MacArthur, 40.6167, -80.2667
+Macdonaldton, 39.9161, -78.9206
+Macedonia(Juniata), 40.6114, -77.4433
+Macedonia(Bradford), 41.7603, -76.3875
+Mackeyville, 41.0544, -77.4617
+Macungie, 40.5158, -75.5556
+Maddensville, 40.1267, -77.9583
+Madera, 40.8283, -78.4353
+Madge, 41.6667, -78.8167
+Madison, 40.2472, -79.6775
+Madisonburg, 40.9261, -77.5175
+Madisonville, 41.3586, -75.4756
+Madley, 39.8981, -78.6733
+Magee, 41.7017, -79.3564
+Magee Hospital, 40.4367, -79.9603
+Magill Heights, 40.6208, -79.8606
+Magnolia Gardens, 40.1333, -74.8500
+Magnolia Hill, 40.1639, -74.8347
+Mahaffey, 40.8728, -78.7244
+Mahanoy City, 40.8125, -76.1419
+Mahanoy Plane, 40.7944, -76.2422
+Mahantango, 40.6489, -76.9428
+Mahoning(Fayette), 39.9733, -79.6247
+Mahoning(Armstrong), 40.9325, -79.4594
+Mahoningtown, 40.9744, -80.3725
+Maiden Creek, 40.4481, -75.8986
+Main, 40.9833, -76.3833
+Mainesburg, 41.7839, -76.9986
+Mainland, 40.2558, -75.3606
+Mainsville, 40.0150, -77.5150
+Mainville, 40.9758, -76.3747
+Maitland, 40.6306, -77.5031
+Maizeville, 40.7981, -76.2225
+Majeriks Corners, 41.9333, -79.9833
+Makefield Village, 40.2000, -74.8167
+Malden Place, 40.0375, -79.9308
+Malta, 40.6178, -76.9094
+Maltby, 41.2667, -75.9000
+Malvern, 40.0361, -75.5142
+Mammoth, 40.2008, -79.4633
+Mamont, 40.4819, -79.5906
+Manada Gap, 40.3972, -76.7103
+Manadahill, 40.3522, -76.7150
+Manatawny, 40.3836, -75.7331
+Manayunk, 40.0244, -75.2144
+Mance, 39.8317, -78.9369
+Manchester(Allegheny), 40.4550, -80.0200
+Manchester(York), 40.0631, -76.7186
+Manchester Beach, 42.0772, -80.2372
+Mandata, 40.6833, -76.8269
+Manhattan, 41.7469, -77.5383
+Manheim, 40.1633, -76.3953
+Manifold, 40.1950, -80.2189
+Manito, 40.2725, -79.3986
+Manitto Haven, 40.4239, -79.4322
+Mann, 39.7667, -78.4000
+Mannitto Haven, 40.4000, -79.4167
+Manns Choice, 40.0025, -78.5914
+Mannsville, 40.4258, -77.2672
+Manoa, 39.9764, -75.3183
+Manoa Heights, 40.0000, -75.3000
+Manor(Indiana), 40.6325, -78.9839
+Manor(Westmoreland), 40.3339, -79.6703
+Manor Heights, 40.7514, -79.5300
+Manor Hill, 40.6186, -77.9211
+Manor Park Terrace, 40.7667, -79.5333
+Manor Ridge, 40.0381, -76.3664
+Manorville, 40.7872, -79.5200
+Manown, 40.1978, -79.9044
+Mansfield, 41.8072, -77.0778
+Mansville, 40.1775, -79.3256
+Mantz, 40.7322, -75.8300
+Mantzville, 40.7678, -75.8703
+Maple Beach, 40.0861, -74.8692
+Maple Crest, 40.0500, -75.5500
+Maple Glen(Montgomery), 40.1792, -75.1808
+Maple Glen(Washington), 40.0156, -79.9769
+Maple Grove(Wayne), 41.9453, -75.4203
+Maple Grove(Columbia), 41.1775, -76.3850
+Maple Grove(Fayette), 40.0619, -79.3700
+Maple Grove(Berks), 40.4911, -75.6156
+Maple Grove(Chester), 39.7689, -75.9389
+Maple Grove(Clarion), 41.0300, -79.5117
+Maple Grove Park, 40.3000, -75.9833
+Maple Hill(Schuylkill), 40.8139, -76.1778
+Maple Hill(Tioga), 41.6900, -77.1661
+Maple Hill(Lycoming), 41.1747, -76.9522
+Maple Lake, 41.3261, -75.5736
+Maple Manor, 40.9667, -76.0000
+Maple Point, 40.2006, -74.9008
+Maple Ridge, 40.2108, -78.9136
+Maple Shade(Venango), 41.3328, -79.6758
+Maple Shade(Bucks), 40.1000, -74.8956
+Maple Summit, 41.5594, -76.7764
+Mapledale, 41.3842, -79.8611
+Mapleton, 40.3936, -77.9414
+Mapleton Depot, 40.4000, -77.9333
+Mapletown, 39.8044, -79.9439
+Maplewood(Bucks), 40.3500, -75.2167
+Maplewood(Wayne), 41.4317, -75.4369
+Maplewood Heights, 41.3389, -75.9392
+Maplewood Park, 39.9333, -75.3000
+Maplewood Terrace, 40.2828, -79.5311
+Marble, 41.3389, -79.4383
+Marble City, 40.1467, -78.3058
+Marble Hall, 40.0914, -75.2517
+Marburg, 39.7847, -76.8861
+Marchand, 40.8575, -79.0231
+Marcus Hook, 39.8192, -75.4189
+Marcy, 41.5733, -75.9175
+Marengo, 40.7311, -78.0314
+Margaret, 40.7803, -79.3714
+Margaretta Furnace, 39.9653, -76.5369
+Margo Gardens, 40.1203, -74.8692
+Marguerite, 40.2636, -79.4636
+Maria, 40.2178, -78.4072
+Maria Furnace, 39.7750, -77.4053
+Marianna, 40.0247, -80.1003
+Mariasville, 41.2089, -79.6608
+Marienville, 41.4689, -79.1233
+Marietta, 40.0569, -76.5525
+Marion, 39.8572, -77.6956
+Marion Center, 40.7700, -79.0503
+Marion Heights, 40.8042, -76.4653
+Marion Hill, 40.7303, -80.2961
+Mark Acres, 40.3333, -79.7167
+Markelsville, 40.4656, -77.2322
+Markes, 39.8744, -77.8719
+Market Square, 40.0667, -75.2000
+Markham, 39.8908, -75.5061
+Markle, 40.5725, -79.6439
+Marklesburg, 40.3831, -78.1733
+Markleton, 39.8606, -79.2272
+Markleysburg, 39.7331, -79.4531
+Markton, 41.0106, -79.0644
+Markvue Manor, 40.3333, -79.7167
+Marlboro, 39.8956, -75.7044
+Marlborough, 40.3667, -75.4500
+MarLin, 40.6783, -76.2456
+Marple, 39.9775, -75.3789
+Marple Gardens, 39.9667, -75.3667
+Marple Heights, 39.9667, -75.3667
+Marple Summit Estates, 39.9667, -75.3667
+Marple Woods, 39.9667, -75.3667
+Marron, 40.8617, -78.6194
+Mars, 40.6958, -80.0119
+Marsh(Chester), 40.1500, -75.8333
+Marsh(Franklin), 39.7500, -77.5667
+Marsh Creek, 41.7761, -77.3986
+Marsh Hill, 41.4769, -76.9744
+Marsh Run, 40.2000, -76.8139
+Marshall, 40.6500, -80.1000
+Marshall Heights, 40.4642, -79.1933
+Marshall Hollow, 41.2219, -76.2736
+Marshall Terrace, 39.8333, -75.4167
+Marshalls Creek, 41.0431, -75.1278
+Marshallton(Northumberland), 40.7867, -76.5397
+Marshallton(Chester), 39.9497, -75.6806
+Marshbrook, 41.6372, -75.6778
+Marshburg, 41.8544, -78.7547
+Marshlands, 41.7133, -77.5789
+Marshview, 41.6753, -76.3850
+Marshwood, 41.4361, -75.5675
+Marsteller, 40.6506, -78.8083
+Marstown, 40.5397, -76.3783
+Martha Furnace, 40.8347, -78.0075
+Martic, 39.8833, -76.3000
+Martic Forge, 39.9053, -76.3278
+Marticville, 39.9264, -76.3072
+Martin(Fayette), 39.8064, -79.9100
+Martin(York), 39.8881, -76.8408
+Martindale(Cambria), 40.3600, -78.6325
+Martindale(Lancaster), 40.1531, -76.0889
+Martins Corner, 40.0422, -75.8603
+Martins Creek, 40.7833, -75.1867
+Martins Creek Junction, 40.8275, -75.2006
+Martins Crossroads, 40.5592, -77.4986
+Martins Ferry, 39.8000, -79.9167
+Martinsburg, 40.3111, -78.3244
+Martinsburg Junction, 40.3089, -78.3394
+Martinsville, 39.9403, -76.5250
+Martintown, 40.6422, -78.8519
+Martzville, 41.0686, -76.2672
+Marvel Gardens, 39.8833, -75.3500
+Marvindale, 41.7294, -78.5414
+Marwood, 40.7789, -79.7733
+Maryd, 40.7600, -76.0564
+Marysville(Bedford), 40.1911, -78.2606
+Marysville(Centre), 40.7994, -77.9553
+Marysville(Dauphin), 40.3425, -76.9303
+Marywood College, 41.4167, -75.6500
+Mascot(Clearfield), 40.8506, -78.4014
+Mascot(Lancaster), 40.0617, -76.1547
+Mason, 41.4736, -79.8472
+Mason and Dixon, 39.7214, -77.7544
+Mason-Dixon, 39.7214, -77.7544
+Masontown, 39.8467, -79.9000
+Masseyburg, 40.6594, -77.9275
+Masten, 41.5072, -76.8208
+Mastersonville, 40.1967, -76.4875
+Masthope, 41.5358, -75.0286
+Matamoras(Pike), 41.3686, -74.7006
+Matamoras(Dauphin), 40.4400, -76.9336
+Mateer, 40.6419, -79.4733
+Mather, 39.9347, -80.0739
+Mattawana, 40.4961, -77.7297
+Matternville, 40.8306, -77.9661
+Matterstown, 40.5725, -76.8478
+Matthews Run, 41.9044, -79.3447
+Mattie, 39.9194, -78.2983
+Mausdale, 40.9864, -76.6353
+Maxatawny, 40.5425, -75.6892
+Maxwell, 40.0106, -79.9703
+Mayberry, 40.9167, -76.5500
+Mayburg, 41.7000, -79.0333
+Mayes, 40.8256, -78.6197
+Mayfair(Philadelphia), 40.0336, -75.0344
+Mayfair(Northumberland), 40.8503, -76.6306
+Mayfield(Lackawanna), 41.5381, -75.5364
+Mayfield(Westmoreland), 40.1361, -79.5981
+Mayfield East, 39.9667, -76.7333
+Mayport, 41.0336, -79.2517
+Maysville(Armstrong), 40.5631, -79.4508
+Maysville(Northumberland), 40.7833, -76.5500
+Maysville(Mercer), 41.4044, -80.4528
+Maytown(Lancaster), 40.0753, -76.5825
+Maytown(York), 40.0997, -76.8728
+Mayview State Hospital, 40.3272, -80.1092
+Mayville, 41.0872, -80.3125
+Maze, 40.6122, -77.1958
+Mazeppa, 40.9836, -76.9886
+McAdams, 40.3861, -80.2681
+McAdoo, 40.9100, -75.9917
+McAdoo Heights, 40.8917, -75.9953
+McAlevys Fort, 40.6397, -77.8317
+McAlisters Crossroads, 40.5156, -80.2683
+McAlisterville, 40.6361, -77.2750
+McBride, 40.7975, -79.9247
+McCalmont(Butler), 40.8194, -79.9447
+McCalmont(Jefferson), 41.0333, -78.9667
+McCance, 40.2500, -79.2333
+McCandless, 40.5667, -80.0333
+McCarroll Corner, 41.4661, -76.2561
+McCarthey(Clearfield,Curwensville), 40.8283, -78.5100
+McCartney(Clearfield,Houtzdale), 40.8333, -78.4333
+McCartys Corner, 41.2917, -74.8633
+McCaslin, 41.0131, -80.2569
+McCauley(Clearfield), 40.8333, -78.3500
+McCauley(Clarion), 41.3678, -79.4381
+McChesneytown, 40.3167, -79.3833
+McClarran, 40.3250, -79.4683
+McCleary, 40.6089, -80.4006
+McClellan, 40.4667, -76.9333
+McClellan Heights, 39.9500, -76.7000
+McClellandtown, 39.8869, -79.8669
+McClintock, 41.4561, -79.6886
+McClure(Fayette), 40.1039, -79.5542
+McClure(Snyder), 40.7069, -77.3147
+McConnells Mill, 40.9528, -80.1703
+McConnells Mills, 40.2525, -80.2492
+McConnellsburg, 39.9325, -77.9992
+McConnellstown, 40.4525, -78.0819
+McCormick, 40.8358, -79.1092
+McCoys Corners, 41.1269, -80.0967
+McCoysville, 40.4531, -77.5681
+McCracken, 39.8536, -80.4761
+McCrays, 41.4906, -79.0950
+McCrea, 40.2442, -77.4436
+McCrea Furnace, 40.9261, -79.2911
+McCullochs Mills, 40.4236, -77.5864
+McCullough, 40.3644, -79.6389
+McDermott, 39.7489, -76.4183
+McDonald, 40.3708, -80.2350
+McDowell Corners, 41.1667, -80.0833
+McElhattan, 41.1597, -77.3617
+McEwensville, 41.0728, -76.8181
+McFann, 40.7269, -79.9422
+McGarey, 41.0819, -79.1167
+McGees Mills, 40.8817, -78.7628
+McGillstown, 40.3886, -76.5253
+McGovern, 40.2289, -80.2167
+McGrann, 40.7814, -79.5217
+McGregor, 40.8833, -79.2500
+McHaddon, 40.7886, -79.5936
+McHenry, 41.4000, -77.4667
+McIlhaney, 40.9219, -75.3597
+McIntyre(Indian), 40.5697, -79.2958
+McIntyre(Lycoming), 41.5167, -76.9500
+McKeages Crossing, 40.7233, -78.8156
+McKean(Erie), 42.0000, -80.1500
+McKean(McKean), 41.8183, -78.5578
+McKeansburg, 40.6783, -76.0239
+McKee(Blair), 40.3597, -78.4175
+McKee(Perry), 40.4275, -77.2214
+McKees Half Falls, 40.6614, -76.9183
+McKees Rocks, 40.4656, -80.0658
+McKeesport, 40.3478, -79.8644
+McKimm, 40.8347, -80.2581
+McKinley(Beaver), 40.0847, -75.1172
+McKinley(Montgomery), 41.6033, -78.8553
+McKinley Hill, 39.7306, -79.9011
+McKinney, 40.1519, -77.6139
+McKnight, 40.5500, -80.0333
+McKnight Village, 40.5500, -80.0167
+McKnightstown, 39.8706, -77.3258
+McKnightstown Station, 39.8569, -77.3247
+McLallen Corners, 41.8797, -80.0494
+McLane, 41.9361, -80.1267
+McLaughlin Corners, 41.7261, -79.7089
+McMichaels, 40.9950, -75.3986
+McMinns Summit, 41.2028, -78.7756
+McMurray, 40.2778, -80.0842
+McNees, 40.7975, -79.4453
+McNett, 41.5667, -76.8500
+McPherron, 40.7725, -78.6158
+McPhersons Corner, 41.3994, -79.5853
+McQueston Corners, 41.4167, -80.2333
+McSherrystown, 39.8072, -77.0117
+McSparren, 39.7650, -76.2083
+McVeytown, 40.4992, -77.7417
+McVille, 40.7258, -79.6031
+McWilliams, 40.9658, -79.2522
+Mead, 41.7833, -79.0833
+Meade Heights, 40.2067, -76.7544
+Meadetown, 39.8164, -76.5203
+Meadia Heights, 40.0333, -76.2833
+Meadow Gap, 40.1600, -77.9311
+Meadow Lands, 40.2192, -80.2208
+Meadow Wood, 40.6167, -80.2667
+Meadowbrook(Montgomery), 40.1125, -75.0786
+Meadowbrook(Fayette), 39.8728, -79.7158
+Meadowbrook Manor, 40.0500, -75.5500
+Meadowdale, 40.1258, -79.1133
+Meadowood, 40.8500, -79.9333
+Meadowview, 40.8469, -76.5922
+Meadowview Estates, 40.0833, -76.1833
+Meadville, 41.6414, -80.1517
+Meadville Junction, 41.6389, -80.3453
+Mechanic Grove, 39.8486, -76.1589
+Mechanics Grove, 39.9000, -76.1667
+Mechanicsburg(Cumberland), 40.2142, -77.0089
+Mechanicsburg(Beaver), 40.5617, -80.4031
+Mechanicsville(Clarion), 41.1683, -79.3342
+Mechanicsville(Lancaster), 40.1175, -76.3797
+Mechanicsville(Lehigh), 40.6500, -75.5381
+Mechanicsville(Bucks), 40.3439, -75.0750
+Mechanicsville(Montour), 40.9664, -76.5869
+Mechanicsville(Philadelphia), 40.1094, -74.9656
+Mechanicsville(Schuylkill), 40.6894, -76.1861
+Mechesneytown, 40.3147, -79.3589
+Meckesville, 40.9997, -75.5522
+Mecks Corner, 40.3861, -77.1431
+Meckville, 40.4714, -76.3814
+Media, 39.9167, -75.3881
+Medix Run, 41.2900, -78.3975
+Meeker, 41.3136, -76.0661
+Megargee, 39.9833, -75.8333
+Meharg, 40.7861, -79.8989
+Mehoopany, 41.5633, -76.0608
+Meiser, 40.7833, -77.0500
+Meisertown, 41.0806, -75.2689
+Meiserville, 40.6692, -76.9725
+Melcroft, 40.0519, -79.3894
+Mellingertown, 40.1453, -79.5183
+Mellotts Mill, 40.0172, -78.0386
+Melrose(Susquehanna), 41.9297, -75.5042
+Melrose(Berks), 40.3333, -75.8833
+Melrose(Fayette), 39.9919, -79.9564
+Melrose Park, 40.0617, -75.1322
+Memorial Hospital(Washington), 40.2061, -79.9422
+Memorial Hospital(York), 39.9672, -76.6931
+Memorial Hospital(Montgomery), 40.2431, -75.6233
+Memorial Hospital(Erie), 41.9061, -79.8456
+Memorial Hospital(Bedford), 40.0253, -78.4333
+Memorial Hospital(Cambria), 40.3050, -78.9194
+Memorial Osteopathic Hospital, 39.9672, -76.6931
+Mench, 39.9733, -78.3247
+Mendenhall, 39.8539, -75.6417
+Mendon, 40.1794, -79.6839
+Menges Mill, 39.7214, -77.1033
+Menges Mills, 39.8608, -76.8953
+Menno, 40.5783, -77.7703
+Mentcle, 40.6372, -78.8825
+Mercer, 41.2269, -80.2400
+Mercersburg, 39.8278, -77.9036
+Mercersburg Junction, 39.8572, -77.8906
+Mercur, 41.8025, -76.3281
+Mercy Hospital(Lackawanna), 41.4131, -75.6533
+Mercy Hospital(Cambria), 40.3061, -78.9178
+Mercy Hospital(Allegheny), 40.4361, -79.9858
+Mercy Hospital(Blair), 40.5006, -78.4092
+Mercy Hospital(Philadelphia), 39.9389, -75.2147
+Mercy Medical Center, 39.9267, -75.2686
+Meredith(Armstrong), 40.7967, -79.2933
+Meredith(Jefferson), 41.0892, -78.9506
+Meridian, 40.8483, -79.9622
+Merion, 40.0000, -75.2500
+Merion Golf Manor, 40.0167, -75.2833
+Merion Park, 40.0333, -75.3000
+Merion Square, 40.0333, -75.3000
+Merion Station, 40.0333, -75.3000
+Merion View, 40.0833, -75.3667
+Meriwether Farms, 39.9500, -75.6000
+Merlin, 40.1031, -75.5797
+Merrian, 40.7783, -76.4094
+Merrill, 40.6664, -80.3553
+Merrittstown, 39.9728, -79.8778
+Merryall, 41.6986, -76.2308
+Mertz Town, 40.8200, -75.7578
+Mertztown, 40.5058, -75.6658
+Merwin, 40.5333, -79.6500
+Merwinsburg, 40.9661, -75.4678
+Merwood, 40.0000, -75.3000
+Meshoppen, 41.6142, -76.0469
+Messmore, 39.8783, -79.8450
+Metal, 40.0139, -77.8792
+Metamora Station, 40.6375, -75.5317
+Metcalf, 40.6231, -79.6908
+Metropolitan Hospital Springfield Division, 39.9217, -75.3492
+Metzler, 39.9206, -79.2792
+Mexico(Juniata), 40.5375, -77.3536
+Mexico(Montour), 41.0211, -76.7486
+Meyersdale, 39.8136, -79.0250
+Meyersville, 40.6464, -75.5486
+Mickley Gardens, 40.6500, -75.5000
+Mickleys, 40.6472, -75.4958
+Mickleys Gardens, 40.6497, -75.5056
+Middle Churches, 40.1500, -79.5500
+Middle City, 39.9500, -75.1667
+Middle Creek, 40.7611, -77.2583
+Middle Lancaster, 40.8544, -80.1236
+Middle Paxton, 40.3833, -76.9167
+Middle Smithfield, 41.1000, -75.1000
+Middle Spring, 40.0833, -77.5417
+Middle Taylor, 40.3667, -78.9167
+Middleboro, 41.9969, -80.1433
+Middleburg(Luzerne), 41.0700, -75.7739
+Middleburg(Snyder), 40.7919, -77.0458
+Middlebury, 41.8667, -77.2667
+Middlebury Center, 41.8436, -77.2747
+Middleport, 40.7294, -76.0858
+Middlesex, 40.2344, -77.1364
+Middleswarth, 40.7833, -77.0500
+Middleton, 40.8856, -78.7461
+Middletown(Bradford), 41.9272, -76.6992
+Middletown(Dauphin), 40.1997, -76.7314
+Middletown(Huntingdon), 40.2219, -78.2128
+Middletown(Westmoreland), 40.2617, -79.6208
+Middletown(Northampton), 40.6439, -75.3328
+Middletown(McKean), 41.8833, -78.5514
+Middletown Center, 41.8761, -76.0903
+Middletown Heights, 39.9167, -75.3667
+Midland(Washington), 40.2589, -80.2183
+Midland(Berver), 40.6325, -80.4467
+Midmont, 41.6108, -78.6075
+Midvale(Franklin), 39.7225, -77.5431
+Midvale(Luzerne), 41.2669, -75.8636
+Midvalley, 40.8167, -76.3833
+Midway(Adams), 39.8083, -77.0031
+Midway(Bucks), 40.1317, -74.8883
+Midway(Lebanon), 40.3078, -76.4111
+Midway(Washington), 40.3692, -80.2931
+Midway(Westmoreland), 40.2650, -79.5614
+Midway Manor, 40.6317, -75.4267
+Miedel Hill, 40.1119, -79.6064
+Miffin Cross Roads, 40.9708, -76.3156
+Mifflin, 40.5694, -77.4031
+Mifflin Junction, 40.3478, -79.9514
+Mifflinburg, 40.9175, -77.0481
+Mifflintown, 40.5697, -77.3972
+Mifflinville(Creasy Station), 41.0322, -76.3083
+Milan, 41.9075, -76.5236
+Milanville, 41.6714, -75.0656
+Milbell, 40.2189, -79.7097
+Mildred, 41.4781, -76.3786
+Mile Run, 40.8033, -76.7731
+Miles, 40.9500, -77.4000
+Milesburg, 40.9417, -77.7853
+Milesville, 40.1833, -79.9000
+Milford(Pike), 41.3222, -74.8028
+Milford(Somerset), 39.9531, -79.1044
+Milford Manor, 40.2000, -74.8167
+Milford Mills, 40.0650, -75.7286
+Milford Park, 40.4778, -75.5278
+Milford Square, 40.4369, -75.3992
+Milfred Terrace, 39.9908, -80.0028
+Militia Hill, 40.1167, -75.2333
+Mill City, 41.4958, -75.8364
+Mill Creek(Huntingdon), 40.4356, -77.9317
+Mill Creek(Schuylkill), 40.6978, -76.1839
+Mill Creek(Tioga), 41.8814, -77.1264
+Mill Creek Corner, 40.5589, -75.7486
+Mill Creek Falls, 40.1339, -74.8747
+Mill Grove(Columbia), 40.8828, -76.3525
+Mill Grove(Westmoreland), 40.2125, -79.7400
+Mill Hall, 41.1072, -77.4847
+Mill Lane, 40.0500, -75.5497
+Mill Park, 40.2500, -75.6500
+Mill Run(Blair), 40.5081, -78.4358
+Mill Run(Clearfield), 41.2303, -78.5511
+Mill Run(Fayette), 39.9511, -79.4547
+Mill Run Junction, 39.9639, -79.4533
+Mill Village, 41.8764, -79.9717
+Millardsville, 40.3814, -76.2692
+Millbach, 40.3325, -76.2383
+Millbach Springs, 40.3111, -76.2433
+Millbank(Westmoreland), 40.2628, -79.2683
+Millbank(Delaware), 39.9667, -75.3000
+Millbourne, 39.9633, -75.2506
+Millbrook(Centre), 40.8000, -77.8667
+Millbrook(Mercer), 41.2486, -80.0611
+Millburn, 41.1686, -80.2306
+Millcreek Township, 42.1333, -80.1500
+Milledgeville, 41.4703, -80.0625
+Miller Heights, 40.6500, -75.3500
+Miller Manor, 40.7003, -75.4394
+Miller Run, 40.1500, -78.9167
+Miller Shaft, 40.3792, -78.6631
+Millers(Crawford), 41.8000, -80.0500
+Millers(Northampton), 40.8264, -75.2650
+Millers(Schuylkill), 40.7317, -75.8175
+Millers Corner, 40.9233, -76.1525
+Millers Crossroads, 40.8486, -76.6869
+Millers Station, 41.8106, -79.9947
+Millersburg, 40.5394, -76.9611
+Millersdale, 40.2750, -79.6308
+Millerstown(Blair), 40.2789, -78.2986
+Millerstown(Clarion), 41.3061, -79.4528
+Millerstown(Perry), 40.5494, -77.1550
+Millerstown(Allegheny), 40.6500, -79.7992
+Millersville, 39.9978, -76.3544
+Millerton, 41.9833, -76.9389
+Millertown(Columbia), 41.0633, -76.4692
+Millertown(Fayette), 40.0244, -79.3817
+Millheim, 40.8908, -77.4769
+Milligantown, 40.5583, -79.6761
+Millmont, 40.8858, -77.1411
+Millport(Lancaster), 40.1364, -76.2536
+Millport(Potter), 41.9250, -78.1197
+Millrift, 41.4092, -74.7436
+Mills, 41.9461, -77.6867
+Millsboro, 39.9867, -79.9939
+Millstone, 41.3542, -79.0722
+Milltown(Bradford), 41.9928, -76.5089
+Milltown(Chester), 39.9658, -75.5458
+Milltown(Perry), 40.3567, -77.2867
+Milltown(Warren), 41.7069, -79.0481
+Milltown(Allegheny), 40.5094, -79.7950
+Millvale, 40.4800, -79.9786
+Millview, 41.5061, -76.5917
+Millville, 41.1203, -76.5303
+Millway, 40.1611, -76.2361
+Millwood, 40.3525, -79.2786
+Milmont Park, 39.8833, -75.3333
+Milnesville, 40.9903, -75.9831
+Milnor, 39.7547, -77.7453
+Milroy, 40.7139, -77.5908
+Milton(Armstrong), 40.9097, -79.2169
+Milton(Northumberland), 41.0119, -76.8481
+Milton Grove, 40.1622, -76.5319
+Milwaukee, 41.4225, -75.7781
+Mina, 41.7439, -78.0867
+Mineral, 41.3167, -79.9667
+Mineral Point, 40.3794, -78.8356
+Mineral Spring, 39.9031, -78.9994
+Mineral Springs, 40.9981, -78.3639
+Miners Hospital, 40.6458, -78.7744
+Miners Mills, 41.2669, -75.8322
+Miners Village, 40.2669, -76.3989
+Minersville(Schuylkill), 40.6906, -76.2625
+Minersville(Cambria), 40.3422, -78.9258
+Minerville, 41.6169, -76.6317
+Minesite, 40.5833, -75.4667
+Mingo, 40.1686, -75.5236
+Mingoville, 40.9322, -77.6483
+Minisink Hills, 41.0000, -75.1333
+Minister, 41.6189, -79.1486
+Minnequa, 41.6739, -76.8342
+Minnis Corner, 41.4844, -80.3389
+Minooka, 41.3792, -75.6928
+Miola, 41.2494, -79.3478
+Miquon, 40.0600, -75.2658
+Miquon Hills, 40.0833, -75.2833
+Misericordia Hospital, 39.9511, -75.2286
+Misertown, 41.1000, -75.2500
+Mishler Corners, 41.9350, -80.2050
+Mission Hill, 40.0667, -76.3167
+Mitchell Creek, 41.9350, -77.1064
+Mitchell Park, 40.1833, -75.1000
+Mix Run, 41.3394, -78.1928
+Mixtown, 41.8472, -77.5878
+Mocanaqua, 41.1411, -76.1392
+Mocking Bird Hill, 40.3333, -79.7167
+Model Village, 39.8333, -75.4167
+Modena, 39.9667, -75.8000
+Moffitt Sterling, 39.7578, -79.9364
+Moffitty, 39.7500, -79.9333
+Mogees, 40.1333, -75.3500
+Mogees Station, 40.1078, -75.3200
+Mohns Hill, 40.2758, -76.0464
+Mohnton, 40.2858, -75.9847
+Mohrsville, 40.4739, -75.9772
+Molino, 40.6092, -76.0256
+Mollenauer, 40.3533, -80.0253
+Molltown, 40.4772, -75.8808
+Monaca, 40.6872, -80.2717
+Monaghan, 40.1333, -76.9667
+Monarch, 39.9792, -79.6572
+Monessen, 40.1483, -79.8881
+Mongul, 40.0783, -77.5922
+Moninger, 40.2417, -80.2128
+Moniteau, 41.0631, -79.8997
+Monocacy, 40.2583, -75.7817
+Monocacy Station, 40.2667, -75.7667
+Monongahela, 40.2031, -79.9264
+Monongahela Junction, 40.3667, -79.8500
+Monroe(Bucks), 40.5728, -75.1925
+Monroe(Butler), 40.7072, -79.7142
+Monroe(Clarion), 41.1942, -79.5908
+Monroe Furnace, 40.6969, -77.8931
+Monroe Heights, 40.4169, -79.7525
+Monroeton, 41.7125, -76.4750
+Monroeville, 40.4333, -79.7500
+Monroeville Mall, 40.4333, -79.7833
+Mont Alto, 39.8442, -77.5586
+Mont Clare, 40.1389, -75.5028
+Montandon, 40.9653, -76.8511
+Montdale, 41.5339, -75.6100
+Montebello, 40.4281, -77.0739
+Montefiore Hospital, 40.4403, -79.9619
+Montello, 40.3122, -76.0372
+Monterey(Franklin), 39.7381, -77.4717
+Monterey(Lancaster), 40.0703, -76.1714
+Monterey(Berks), 40.5383, -75.7253
+Montgomery, 41.1703, -76.8772
+Montgomery County Geriatric and Rehabilitation Center, 40.1639, -75.5086
+Montgomery Ferry, 40.4989, -76.9731
+Montgomery Hospital, 40.1242, -75.3361
+Montgomery Square, 40.2500, -75.2500
+Montgomeryville, 40.2472, -75.2442
+Montmorenci, 41.4983, -78.7406
+Montour(Allegheny), 40.4500, -79.9667
+Montour(Columbia), 40.9833, -76.5000
+Montour Junction, 40.5000, -80.1667
+Montoursville, 41.2542, -76.9208
+Montrose(Berks), 40.3064, -75.9881
+Montrose(Susquehanna), 41.8339, -75.8775
+Montrose Hill, 40.5036, -79.8558
+Montsera, 40.1089, -77.2842
+Monument, 41.1111, -77.7047
+Monvue, 39.8500, -79.9000
+Moon, 40.5089, -80.2394
+Moon Crest, 40.5000, -80.1667
+Moon Run, 40.4531, -80.1097
+Moonstown, 40.2814, -76.3072
+Moore, 40.7833, -75.4167
+Mooredale, 40.1275, -77.2928
+Moores Corners, 41.0403, -80.1108
+Mooresburg, 40.9828, -76.7050
+Moorestown, 40.7786, -75.3700
+Moorhead, 42.1858, -79.9036
+Moorheadville, 42.1919, -79.9103
+Moors Mill, 40.1153, -77.2817
+Moosehead, 41.1197, -75.7936
+Moosic, 41.3533, -75.7386
+Morado, 40.7881, -80.3331
+Morann, 40.7864, -78.3672
+Moravia, 40.9211, -80.3764
+Moravian, 40.6333, -75.3833
+Mordansville, 41.0669, -76.4989
+Morea(Morea Colliery P O), 40.7894, -76.1717
+Morea Colliery, 40.8000, -76.1667
+Moreland, 41.1892, -76.6525
+Moreland Farms, 40.1833, -75.1000
+Moreland Manor, 40.1833, -75.1000
+Morewood(Westmoreland), 40.1481, -79.5633
+Morewood(Montgomery), 40.1833, -75.1000
+Morford, 39.7969, -80.4783
+Morgan(Allegheny), 40.3542, -80.1400
+Morgan(Fayette), 39.9258, -79.6589
+Morgan Hill, 40.3522, -80.1528
+Morgans Hill, 40.6833, -75.2333
+Morgans Land, 40.8328, -78.5400
+Morgantown, 40.1550, -75.8903
+Morganza, 40.2736, -80.1578
+Morningside, 40.4825, -79.9297
+Morrell, 39.9833, -79.6167
+Morris, 41.5950, -77.2925
+Morris Crossroads, 39.7533, -79.8575
+Morris Run, 41.6772, -77.0183
+Morrisdale, 40.9489, -78.2256
+Morrisville(Bucks), 40.2114, -74.7883
+Morrisville(Greene), 39.8947, -80.1619
+Morrows Corner, 40.9078, -79.5408
+Morstein, 40.0167, -75.5872
+Morton, 39.9097, -75.3239
+Mortonville, 39.9464, -75.7781
+Morwood, 40.3153, -75.3922
+Morysville, 40.3244, -75.6514
+Moscow, 41.3367, -75.5189
+Moselem, 40.5006, -75.8844
+Moselem Springs, 40.4856, -75.8389
+Moses Taylor Hospital, 41.4072, -75.6444
+Mosgrove, 40.8689, -79.4756
+Moshannon(Cambria), 40.4117, -78.6261
+Moshannon(Centre), 41.0322, -78.0053
+Mosherville, 41.9769, -76.9069
+Mosiertown, 41.7725, -80.2064
+Moss Plan, 40.7000, -80.2833
+Mosserville, 40.6942, -75.7631
+Mossville, 41.2719, -76.2794
+Mostoller, 40.0719, -78.9417
+Mottarns Mill, 40.8353, -79.0578
+Moudy Hill, 40.3814, -78.6897
+Moulstown, 39.8519, -76.9331
+Mount Aetna, 40.4192, -76.2956
+Mount Air, 40.9017, -80.4417
+Mount Airy(Lancaster), 40.0661, -76.0178
+Mount Airy(Philadelphia), 40.0639, -75.1869
+Mount Airy(Clarion), 41.0942, -79.5222
+Mount Airy Terrace, 41.3161, -75.9419
+Mount Allen, 40.1792, -76.9742
+Mount Alton, 41.7942, -78.6281
+Mount Ararat, 40.3831, -76.4806
+Mount Bethel, 40.9000, -75.1167
+Mount Braddock, 39.9500, -79.6500
+Mount Carbon, 40.6747, -76.1886
+Mount Carmel(Greene), 39.7717, -80.5117
+Mount Carmel(Northumberland), 40.7969, -76.4122
+Mount Carmel Junction, 40.7833, -76.4356
+Mount Chestnut, 40.8878, -79.9808
+Mount Chestnut Springs, 40.8864, -79.9917
+Mount Cobb, 41.4133, -75.4936
+Mount Dallas, 40.0119, -78.3953
+Mount Eagle, 40.9819, -77.7058
+Mount Etna, 40.5203, -78.1728
+Mount Gretna, 40.2475, -76.4697
+Mount Gretna Heights, 40.2481, -76.4647
+Mount Herman, 40.0489, -80.2339
+Mount Holly Springs, 40.1183, -77.1903
+Mount Hope(Clearfield), 40.9900, -78.4097
+Mount Hope(Crawford), 41.5939, -79.9578
+Mount Hope(Adams), 39.8033, -77.4278
+Mount Hope(Lancaster), 40.2219, -76.4219
+Mount Independence, 39.9167, -79.6667
+Mount Jackson, 40.9622, -80.4356
+Mount Jewett, 41.7256, -78.6386
+Mount Joy(Westmoreland), 40.1500, -79.5500
+Mount Joy(Clearfield), 41.0333, -78.4500
+Mount Joy(Lancaster), 40.1097, -76.5036
+Mount Laffee, 40.7169, -76.2289
+Mount Laurel, 40.9344, -75.9939
+Mount Lebanon, 40.3553, -80.0497
+Mount Misery, 39.8397, -77.0439
+Mount Morris, 39.7331, -80.0681
+Mount Nebo(Allegheny), 40.5528, -80.1053
+Mount Nebo(Lancaster), 39.8836, -76.3253
+Mount Nebo(Westmoreland), 40.1222, -79.6072
+Mount Oliver, 40.4142, -79.9881
+Mount Patrick, 40.5272, -76.9886
+Mount Penn, 40.3281, -75.8911
+Mount Pleasant(Berks), 40.4047, -76.0653
+Mount Pleasant(Bucks), 40.3303, -75.2381
+Mount Pleasant(Adams), 39.7336, -77.0758
+Mount Pleasant(Lebanon), 40.2825, -76.5297
+Mount Pleasant(Mifflin), 40.7264, -77.6092
+Mount Pleasant(Northampton), 40.8064, -75.1556
+Mount Pleasant(Northumberland), 40.8928, -76.7433
+Mount Pleasant(Perry), 40.3189, -77.5453
+Mount Pleasant(Schuylkill), 40.7106, -76.3369
+Mount Pleasant(Tioga), 41.5581, -77.2853
+Mount Pleasant(Westmoreland), 40.1489, -79.5414
+Mount Pleasant(York), 40.1369, -76.9633
+Mount Pleasant(Juniata), 40.5553, -77.3811
+Mount Pleasant(Lancaster), 39.9314, -76.1033
+Mount Pleasant Mills, 40.7231, -77.0161
+Mount Pocono, 41.1219, -75.3650
+Mount Rock(Mifflin), 40.6133, -77.5719
+Mount Rock(Franklin), 40.0217, -77.5650
+Mount Rock(Cumberland), 40.1606, -77.3175
+Mount Royal, 40.0392, -76.8881
+Mount Sterling, 39.8461, -79.9353
+Mount Tabor(Adams), 40.0133, -77.2397
+Mount Tabor(Armstrong), 40.9875, -79.2178
+Mount Top, 40.0586, -76.9894
+Mount Troy, 40.4667, -80.0167
+Mount Union(Franklin), 39.9167, -77.5667
+Mount Union(Huntingdon), 40.3844, -77.8825
+Mount Vernon(Chester), 39.8094, -76.0261
+Mount Vernon(Westmoreland), 40.5567, -79.7531
+Mount Vernon(Allegheny), 40.2917, -79.8111
+Mount Washington, 40.4308, -80.0106
+Mount Wilson, 40.2561, -76.5100
+Mount Wolf, 40.0631, -76.7042
+Mount Zion(Cumberland), 40.1292, -77.1744
+Mount Zion(Monroe), 41.0164, -75.2264
+Mount Zion(York), 40.0022, -76.6833
+Mount Zion(Lebanon), 40.4000, -76.3819
+Mount Zion(Luzerne), 41.3333, -75.8167
+Mountain Green, 40.1167, -77.8122
+Mountain Grove, 40.9814, -76.2111
+Mountain Lake, 41.7622, -76.5836
+Mountain Top(Luzerne), 41.1694, -75.8778
+Mountain Top(Lancaster), 40.1067, -75.9531
+Mountaindale, 40.6933, -78.4250
+Mountainhome, 41.1736, -75.2714
+Mountainville, 40.5747, -75.4525
+Mountville, 40.0392, -76.4311
+Moween, 40.4817, -79.4322
+Mowersville, 40.1119, -77.5822
+Mowry(Clearfield), 41.0600, -78.1408
+Mowry(Schuylkill), 40.7622, -76.4044
+Moxham, 40.2942, -78.9078
+Moyer, 40.0494, -79.5658
+Moyers, 40.5519, -76.2503
+Moyers Grove, 41.0606, -76.0647
+Moylan, 39.9167, -75.3833
+Moylan-Rose Valley Station, 39.9056, -75.3883
+Mozart, 40.2758, -75.0542
+Mud Run, 40.9897, -75.7128
+Muddy Creek, 40.9722, -79.9714
+Muddy Creek Forks, 39.8081, -76.4756
+Muff, 40.8844, -79.3383
+Muhlenberg(Berks), 40.3831, -75.9392
+Muhlenberg(Luzerne), 41.2000, -76.0667
+Muhlenberg Medical Center, 40.6439, -75.4081
+Muhlenberg Park, 40.3833, -75.9333
+Muhlenburg, 41.2289, -76.1594
+Muir, 40.5922, -76.5189
+Mullertown, 39.8000, -76.9833
+Mumbauersville, 40.4183, -75.4600
+Mummasburg, 39.8856, -77.2897
+Muncy, 41.2056, -76.7858
+Muncy Creek, 41.2000, -76.7500
+Muncy Valley, 41.3425, -76.5856
+Muncy Valley Hospital, 41.2097, -76.7750
+Munderf, 41.2844, -78.9497
+Mundys Corner, 40.4447, -78.8414
+Munhall, 40.3922, -79.9003
+Munhall Terrace, 40.3667, -79.9000
+Munntown, 40.2322, -80.0897
+Munson, 40.9547, -78.1733
+Munster, 40.4683, -78.6544
+Murdock, 39.9581, -79.0992
+Murdocksville, 40.4833, -80.3000
+Murphy Siding, 40.0167, -79.5833
+Murray(Lebanon), 40.4997, -76.5281
+Murray(Sullivan), 41.4719, -76.3442
+Murrell, 40.1686, -76.1675
+Murrinsville, 41.1433, -79.8842
+Murry Hill, 40.2756, -80.1575
+Murrysville, 40.4283, -79.6978
+Muse, 40.2928, -80.2006
+Muse Junction, 40.3131, -80.1956
+Musellmans Crossing, 41.0911, -77.9192
+Musselman Grove, 40.2903, -78.5053
+Musser, 40.7261, -77.9847
+Mustard, 40.2350, -79.8189
+Mutual, 40.2367, -79.4978
+Muzette, 41.4728, -79.2339
+Myersbrook, 40.0722, -79.2911
+Myersburg, 41.7969, -76.3794
+Myerstown(Cumberland), 40.0436, -77.1897
+Myerstown(Lebanon), 40.3744, -76.3031
+Mylo Park, 40.4833, -78.7167
+Myobeach, 41.6019, -76.0819
+Myoma, 40.7333, -80.0333
+Myonia, 40.7300, -80.0258
+Myrtle, 41.9817, -78.2419
+Mystic, 41.8000, -80.0500
+Mystic Park, 41.6739, -79.7647

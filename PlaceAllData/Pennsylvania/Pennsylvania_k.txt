@@ -1,0 +1,281 @@
+K O Junction, 41.4742, -80.3647
+Kahletown, 41.2725, -79.1575
+Kaiserville, 41.6117, -75.9825
+Kammerer, 40.1836, -80.0481
+Kane, 41.6628, -78.8114
+Kane Memorial Hospital(Allegheny), 40.3766, -80.0871
+Kanesholm, 41.6747, -78.7272
+Kaneville, 41.5042, -79.7028
+Kantner, 40.1017, -78.9372
+Kanty, 42.1211, -80.0022
+Kantz, 40.7769, -76.9011
+Kantz Corners, 41.5181, -80.0594
+Kaolin, 39.7986, -75.7275
+Kapp, 40.9067, -76.8328
+Kapp Heights, 40.8997, -76.8083
+Karen, 40.0333, -79.9167
+Karns, 40.6306, -79.7039
+Karns City, 40.9939, -79.7256
+Karthaus, 41.1208, -78.1142
+Kaseville, 40.9981, -76.5944
+Kashner, 41.3808, -80.3047
+Kasiesville, 39.7486, -77.8914
+Kaska, 40.7400, -76.1075
+Kasson, 41.7486, -78.5264
+Kasson Brook, 41.4717, -76.1481
+Katellen, 40.8247, -75.3678
+Kato, 41.0847, -77.8664
+Kauffman, 39.8339, -77.7064
+Kaufmann, 39.9017, -79.4661
+Kaufmann's, 40.3667, -80.0500
+Kaufmann's-McKnight Road, 40.5500, -80.0167
+Kaul Memorial Hospital, 41.4264, -78.5783
+Kaylor(Armstrong), 40.9811, -79.6681
+Kaylor(Cambria), 40.4961, -78.6631
+Kaywin, 40.6358, -75.4019
+Keal Run, 40.8769, -78.8325
+Kearney, 40.1403, -78.2231
+Kearsarge, 42.0658, -80.0931
+Keating, 41.2589, -77.9044
+Keating Junction, 41.3000, -77.8500
+Keating Summit, 41.6808, -78.1814
+Keborts Corners, 41.5894, -80.1947
+Kecksburg, 40.1847, -79.4608
+Kedron Park, 39.9000, -75.3333
+Keech, 41.9833, -77.8667
+Keefers, 40.8753, -76.7217
+Keelersburg, 41.4550, -75.8967
+Keelersville, 40.4161, -75.2528
+Keenan, 41.1042, -79.8733
+Keeney, 39.7594, -76.6619
+Keeneyville, 41.8606, -77.3050
+Keeny Row, 39.9539, -79.8869
+Keepville, 41.8683, -80.3950
+Keewaydin, 41.1044, -78.1556
+Keffer, 40.2500, -79.2333
+Keffers, 40.6125, -76.4647
+Kegg, 39.9819, -78.7206
+Kehler, 40.6942, -76.5275
+Kehley Run Junction, 40.8167, -76.2000
+Keifertown, 40.1033, -79.5792
+Keisters, 41.0358, -80.0119
+Keisterville, 39.9614, -79.7828
+Kelayres, 40.9008, -76.0039
+Kellers Church, 40.4167, -75.3833
+Kellersburg, 40.9694, -79.4244
+Kellersville, 40.9433, -75.2947
+Kellerville, 40.6597, -77.1608
+Kellettville, 41.5381, -79.2681
+Kellogg, 41.6781, -76.4600
+Kelly(Armstrong), 40.7667, -79.5333
+Kelly(Union), 41.0000, -76.9167
+Kelly Crossroads, 41.0164, -76.9358
+Kelly Point, 40.9919, -76.9358
+Kellyburg, 41.4383, -76.8781
+Kellytown(Tioga), 41.8308, -77.0917
+Kellytown(Clearfield), 40.8897, -78.4603
+Kellyville, 39.9500, -75.3000
+Kelton, 39.8086, -75.8783
+Kemblesville, 39.7489, -75.8244
+Kemmererville, 40.9333, -75.2439
+Kempton, 40.6261, -75.8528
+Kempville, 40.4947, -75.8150
+Kendall, 40.5342, -80.4881
+Kendall Creek, 41.9500, -78.6500
+Kendigtown, 40.3475, -75.1411
+Kendrick, 40.8183, -78.3811
+Kenhorst, 40.3106, -75.9397
+Kenilworth, 40.2314, -75.6344
+Kenmar, 41.2533, -76.9597
+Kenmawr, 40.4822, -80.1144
+Kennard, 41.4650, -80.3367
+Kennedy(Tioga), 41.6800, -77.4286
+Kennedy(Allegheny), 40.4833, -80.1000
+Kennedy Hospital, 40.0358, -75.0925
+Kennedy Mill, 40.9928, -80.1844
+Kennells Mill, 39.7714, -78.7989
+Kennerdell, 41.2664, -79.8408
+Kenneth, 40.0653, -79.8525
+Kennett Square, 39.8467, -75.7119
+Kenny, 40.3667, -79.9000
+Kenny Row, 39.9333, -79.8333
+Kennywood, 40.3878, -79.8650
+Kenrock, 40.2331, -78.1708
+Kensington, 39.9858, -75.1322
+Kent, 40.5500, -79.2833
+Kenwick Village, 40.0925, -76.3119
+Kenwood, 40.6467, -78.9456
+Keown, 40.5858, -80.0453
+Keown Station, 40.5444, -80.0297
+Kepner, 40.6969, -75.9203
+Kepple Hill, 40.6114, -79.5686
+Kepples, 40.7167, -79.7000
+Kepples Corners, 40.9650, -79.7072
+Kernsville, 40.6328, -75.5989
+Kernville, 40.3194, -78.9192
+Kerr(Armstrong), 40.7347, -79.6453
+Kerr(Clearfield), 41.0336, -78.4233
+Kerrmoor, 40.8925, -78.5822
+Kerrs Corners(Erie), 42.2053, -79.7717
+Kerrs Corners(Mercer), 41.1717, -80.0525
+Kerrsville, 40.1856, -77.3206
+Kerrtown, 41.6292, -80.1614
+Kersey, 41.3622, -78.5964
+Kesslerville, 40.7869, -75.2433
+Ketcham, 41.3600, -75.9139
+Ketner, 41.5392, -78.6306
+Keys, 39.8814, -76.5364
+Keyser Valley, 41.4256, -75.6964
+Keystone(Elk), 41.2667, -78.7333
+Keystone(Luzerne), 41.2775, -75.7961
+Keystone(Perry), 40.3261, -77.0553
+Keystone(Somerset), 39.8064, -78.9858
+Keystone(Westmoreland), 40.2675, -79.7081
+Khedive, 39.8839, -80.0364
+Kibbeville, 41.9772, -78.0667
+Kidder, 41.0667, -75.6667
+Kidders Corner, 41.9108, -80.4014
+Kilbuck, 40.5167, -80.1000
+Kilgore, 41.2622, -80.0000
+Killinger, 40.5622, -76.9231
+Kim Plan, 40.3333, -79.7167
+Kimberton, 40.1306, -75.5725
+Kimble Corners, 41.9172, -79.8664
+Kimbles, 41.4683, -75.1219
+Kimmel(Huntingdon), 40.2094, -78.0561
+Kimmel(Indiana), 40.7139, -79.1406
+Kimmel(Somerset), 39.9694, -79.2097
+Kimmell, 40.2500, -78.5000
+Kimmelton, 40.0672, -78.9536
+Kinderhook, 40.0522, -76.4992
+Kindts Corner, 40.4617, -75.9325
+King, 40.2439, -78.4644
+King of Prussia, 40.0892, -75.3964
+Kings Manor, 40.0983, -75.3453
+Kingsdale, 39.7244, -77.1192
+Kingsley(Forest), 41.5333, -79.2667
+Kingsley(Susquehanna), 41.7597, -75.7525
+Kingston(Luzerne), 41.2617, -75.8972
+Kingston(Westmoreland), 40.2919, -79.3414
+Kingsville, 41.1317, -79.2642
+Kingswood Estates, 40.8639, -75.4717
+Kingswood Park, 40.1333, -74.8500
+Kingview, 40.0986, -79.5764
+Kingwood, 39.9014, -79.2689
+Kinkora Heights, 40.3731, -77.0247
+Kinlock, 40.5497, -79.7367
+Kinney, 41.9900, -77.9447
+Kinport, 40.7333, -78.8167
+Kinter Crossing, 40.6064, -78.8631
+Kintersburg, 40.7153, -79.0792
+Kintnersville, 40.5569, -75.1800
+Kinzers(Kinzer Station), 39.9983, -76.0619
+Kinzua Beach, 41.8531, -78.9550
+Kinzua Heights, 41.8686, -78.9356
+Kipps Run, 40.9458, -76.6594
+Kirby, 39.8028, -80.1172
+Kirbyville, 40.4742, -75.8589
+Kirchberg, 40.5897, -75.3153
+Kirkland, 40.0100, -75.6008
+Kirklyn, 39.9692, -75.2911
+Kirks Mills, 39.7553, -76.1064
+Kirkwood, 39.8561, -76.0772
+Kirwan Heights, 40.3686, -80.1019
+Kis-Lyn, 41.0056, -75.9872
+Kishacoquillas, 40.6375, -77.6628
+Kiskimere, 40.6197, -79.5839
+Kiskiminetas, 40.5833, -79.4833
+Kiskiminetas Junction, 40.6772, -79.6667
+Kissel Hill, 40.1392, -76.2978
+Kissimmee, 40.7953, -77.0856
+Kissingers Mill, 41.0283, -79.5647
+Kistler(Perry), 40.3894, -77.4342
+Kistler(Mifflin), 40.3800, -77.8686
+Kitches Corners, 41.4000, -80.3833
+Kittanning, 40.8164, -79.5222
+Kittanning Heights, 40.8333, -79.5500
+Kittatinny, 40.7897, -75.6628
+Klahr, 40.2992, -78.5131
+Klapperthall Junction, 40.3153, -75.9086
+Klecknersville, 40.7756, -75.4233
+Kleinfeltersville, 40.3008, -76.2494
+Kleinville, 40.3931, -75.4694
+Kline(Clarion), 41.2983, -79.5850
+Kline(Schuylkill), 40.9000, -76.0000
+Klines Corner, 40.5239, -75.6867
+Klines Grove, 40.9053, -76.6894
+Klines Mill, 40.1761, -79.0961
+Klinesville(Lancaster), 40.0478, -76.5094
+Klinesville(Lehigh), 40.5769, -75.8533
+Klingerstown, 40.6603, -76.6897
+Klondike, 41.8603, -78.8006
+Klondyke, 40.6022, -77.5806
+Knapp, 41.7500, -77.3000
+Knauers, 40.2467, -75.9978
+Knauertown, 40.1714, -75.7272
+Kneass, 40.7281, -76.8094
+Knechts, 40.8108, -75.3356
+Knepper, 39.8325, -77.5708
+Knightsbridge, 40.4333, -80.0667
+Knightsville, 40.2419, -78.0119
+Knob, 40.6975, -80.1881
+Knobsville, 40.0075, -77.9631
+Knobville, 40.7194, -77.5272
+Knoebels Grove, 40.8783, -76.5061
+Knousetown, 40.6567, -77.0783
+Knowlton, 41.7714, -78.1275
+Knowltonwood, 39.9000, -75.3833
+Knox(Beaver), 40.8667, -80.2667
+Knox(Clarion), 41.2344, -79.5375
+Knox Dale, 41.0861, -79.0267
+Knoxlyn, 39.8308, -77.3172
+Knoxville(Tioga), 41.9572, -77.4392
+Knoxville(Allegheny), 40.4197, -79.9950
+Knoxville(Fayette), 40.0158, -79.8767
+Kohinoor Junction, 40.8167, -76.2000
+Kohlmeyer Corner, 41.1436, -79.8461
+Koonsville, 41.1692, -76.1611
+Koontzville, 39.9378, -78.4692
+Koppel, 40.8342, -80.3225
+Korn Krest, 41.2181, -75.9442
+Kossuth, 41.2847, -79.5742
+Kraft Mill, 39.8203, -76.8772
+Kralltown, 40.0197, -76.9831
+Krassdale, 40.4314, -75.4850
+Kratz, 40.3158, -75.4717
+Kratzerville, 40.8600, -76.8961
+Krause, 40.3847, -77.7256
+Kraussdale, 40.4167, -75.5167
+Krayn, 40.2692, -78.7269
+Kreamer, 40.8031, -76.9642
+Krebs(Clearfield), 40.9850, -78.4072
+Krebs(Schuylkill), 40.8497, -76.2003
+Kregar, 40.1214, -79.3061
+Kreidersville, 40.7192, -75.4950
+Kremis, 41.3472, -80.3117
+Kresgeville, 40.8969, -75.5033
+Kreutz Creek, 40.0039, -76.6186
+Kricks Mill, 40.4131, -76.1697
+Kricktown, 40.3000, -76.0000
+Krings, 40.2744, -78.9044
+Krocksville, 40.5731, -75.5692
+Krumrine, 40.8000, -77.8667
+Krumsville, 40.5786, -75.7975
+Kuhl, 42.0919, -79.9642
+Kuhnsville, 40.5922, -75.5892
+Kuhntown, 39.7728, -80.2714
+Kulp, 40.8981, -76.3508
+Kulpmont, 40.7933, -76.4728
+Kulps, 40.7928, -76.6092
+Kulps Corner, 40.3819, -75.2200
+Kulpsville, 40.2428, -75.3369
+Kulptown, 40.2444, -75.7961
+Kunkle, 41.3783, -75.9828
+Kunkletown, 40.8478, -75.4486
+Kushequa, 41.7483, -78.6219
+Kutztown(Lebanon), 40.3986, -76.3222
+Kutztown(Berks), 40.5172, -75.7778
+Kylers Corners, 41.3208, -78.6392
+Kylertown, 40.9933, -78.1675
+Kyleville, 39.8186, -76.3875
+Kyttle, 41.3111, -76.1883

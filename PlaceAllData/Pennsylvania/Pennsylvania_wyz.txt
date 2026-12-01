@@ -1,0 +1,826 @@
+Wabank, 39.9983, -76.3303
+Wabash, 40.4333, -80.0500
+Waddle, 40.8339, -77.9350
+Wadesville, 40.7164, -76.2125
+Wadsworth(Butler), 40.8631, -79.8161
+Wadsworth(Philadelphia), 40.0667, -75.1667
+Wagner, 40.6814, -77.3886
+Wagners, 41.1194, -75.5261
+Wagnersville, 40.6511, -75.3108
+Wago Junction, 40.0872, -76.6953
+Wagontown, 40.0106, -75.8431
+Wahlville, 40.8053, -80.0547
+Wahneta, 40.4542, -77.1892
+Wahnetah, 40.8667, -75.7333
+Wakefield(Peach Botton P O), 39.7736, -76.1794
+Wakena, 40.4897, -79.4814
+Walbert, 40.6111, -75.5686
+Walcksville, 40.8692, -75.6561
+Waldheim Park, 40.5706, -75.4536
+Walkchalk, 40.8353, -79.5769
+Walker Lake, 41.4189, -74.9189
+Walkers Mill, 40.3958, -80.1306
+Walkertown(McKean), 41.9589, -78.5039
+Walkertown(Washington), 40.0544, -79.9456
+Walkton, 40.8186, -75.5483
+Wall, 40.3936, -79.7864
+Wall Rose, 40.6342, -80.1608
+Wallace, 40.0883, -75.7447
+Wallace City, 40.6769, -80.1900
+Wallace Corners, 41.3525, -79.9881
+Wallace Junction, 42.0133, -80.3197
+Wallaceton, 40.9597, -78.2892
+Wallaceville, 41.5625, -79.8028
+Waller, 41.2325, -76.4236
+Walley Mill, 41.0436, -79.7772
+Wallingford, 39.8908, -75.3633
+Wallingford Hills, 39.9000, -75.3667
+Wallis Run, 41.4178, -76.8594
+Walls Corners, 41.5389, -75.7889
+Wallsville, 41.5756, -75.7119
+Walltown, 40.9647, -78.6431
+Walmo, 41.0364, -80.3561
+Walnut(Beaver), 40.8167, -80.4167
+Walnut(Juniata), 40.5247, -77.4897
+Walnut Bend, 41.4167, -79.7000
+Walnut Bottom, 40.0894, -77.4042
+Walnut Gardens, 40.6500, -75.5000
+Walnut Grove(Cambria), 40.3103, -78.8964
+Walnut Grove(Perry), 40.4572, -77.2600
+Walnut Hill(Fayette), 40.0936, -79.5689
+Walnut Hill(Greene), 39.7406, -79.9094
+Walnut Hill(Montgomery), 40.0969, -75.0783
+Walnutport, 40.7542, -75.5992
+Walnuttown, 40.4494, -75.8431
+Walsall, 40.2656, -78.8928
+Walsh, 41.1650, -78.6336
+Walston, 40.9650, -78.9950
+Walston Junction, 40.9333, -78.9667
+Walter Chapel, 40.5894, -79.8267
+Walters, 40.7033, -75.2525
+Waltersburg, 39.9803, -79.7642
+Walther, 40.3286, -80.0547
+Walton(Clearfield), 41.0717, -78.2997
+Walton(Potter), 41.7897, -77.7644
+Waltonville, 40.2403, -76.6828
+Waltrous, 41.7436, -77.5764
+Waltz, 40.1667, -79.6167
+Waltz Mill, 40.2086, -79.6678
+Waltzvale, 40.7897, -78.4053
+Wampum, 40.8881, -80.3383
+Wanamakers, 40.6608, -75.8461
+Wanamie, 41.1733, -76.0358
+Wandin Junction, 40.6767, -78.9617
+Wanneta, 41.9000, -80.3667
+Wapwallopen, 41.0744, -76.1311
+Ward(Delaware), 39.8803, -75.5119
+Ward(Tioga), 41.6833, -76.9333
+Wardville, 40.5833, -77.1439
+Warfordsburg, 39.7517, -78.1878
+Warminster, 40.2067, -75.1000
+Warminster Heights, 40.1869, -75.0819
+Warminster Village, 40.2014, -75.1036
+Warner, 40.1386, -79.9356
+Warnertown, 41.1622, -75.4561
+Warren, 41.8439, -79.1453
+Warren Center, 41.9378, -76.1811
+Warren State Hospital(Warren,North Warren), 41.8961, -79.1189
+Warren State Hospital(Warren,Conewango Twp), 41.8794, -79.1472
+Warren State Hospital Farm Colony, 41.9053, -79.1611
+Warrendale, 40.6533, -80.0797
+Warrenham, 41.9717, -76.1531
+Warrens Mill, 39.7794, -78.9572
+Warrensville, 41.3264, -76.9458
+Warrington, 40.2492, -75.1344
+Warrior Ridge, 40.5425, -78.0322
+Warrior Run(Luzerne), 41.1914, -75.9508
+Warrior Run(Northumberland), 41.0972, -76.8058
+Warriors Mark, 40.7033, -78.1300
+Warsaw(Jefferson), 41.2150, -78.9536
+Warsaw(Lackawanna), 41.4397, -75.6164
+Warwick, 40.1650, -75.7842
+Washington(Washington), 40.1739, -80.2464
+Washington(Cumberland), 40.2022, -77.4783
+Washington Boro, 39.9925, -76.4675
+Washington County Home, 40.2083, -80.2536
+Washington Crossing, 40.2933, -74.8708
+Washington Heights, 40.2469, -76.8964
+Washington Hill, 40.2525, -75.6306
+Washington Hospital, 40.1839, -80.2467
+Washington Junction, 40.3528, -80.0278
+Washington Square, 40.1486, -75.3078
+Washington, Mount, 39.8144, -79.5803
+Washingtonville, 41.0517, -76.6750
+Wassergass, 40.5858, -75.2917
+Water Street, 40.5714, -78.1383
+Waterfall, 40.1275, -78.0631
+Waterford(Erie), 41.9428, -79.9847
+Waterford(Westmoreland), 40.2544, -79.1678
+Waterloo, 40.2883, -77.6947
+Waterloo Mills, 40.0231, -75.4211
+Waterman, 40.5308, -79.1269
+Waterside, 40.2333, -78.3667
+Waterson, 41.1772, -79.2900
+Waterton, 41.1500, -76.1667
+Waterville, 41.3097, -77.3617
+Watkins, 40.6261, -78.7614
+Watrous, 41.7500, -77.5667
+Watson Crossing, 41.7833, -79.1000
+Watson Farm, 41.4667, -79.1167
+Watson Run, 41.5897, -80.2172
+Watsontown, 41.0844, -76.8642
+Watters, 40.7581, -80.0322
+Wattersonville, 40.9811, -79.5542
+Watts, 40.4667, -76.9833
+Wattsburg, 42.0036, -79.8111
+Waverly, 41.5264, -75.7058
+Waverly Heights, 39.9500, -75.3000
+Waverly Manor, 39.9500, -75.3000
+Wawa, 39.9017, -75.4600
+Wawaset, 39.9500, -75.6000
+Wayland, 41.6286, -80.0694
+Waymart, 41.5803, -75.4086
+Wayne, 40.0439, -75.3881
+Wayne Heights, 39.7436, -77.5542
+Wayne Junction, 40.0225, -75.1597
+Waynecastle, 39.7728, -77.6503
+Waynesboro, 39.7558, -77.5781
+Waynesburg, 39.8964, -80.1794
+Waynesville, 40.4522, -76.8794
+Weather, 40.9417, -75.8286
+Weatherly, 40.9500, -75.8333
+Weaver Mill, 40.2000, -79.2500
+Weaverland, 40.1367, -76.0586
+Weavers Old Stand, 40.2208, -79.5517
+Weaversville, 40.6886, -75.4542
+Weavertown(Berks), 40.3058, -75.7525
+Weavertown(Washington), 40.2594, -80.1747
+Weavertown(Lancaster), 40.0386, -76.1581
+Weavertown(Lebanon), 40.3564, -76.3931
+Weber City, 41.5039, -78.2608
+Weber Hills, 42.0700, -80.0625
+Webster(Schuylkill), 40.7319, -75.9853
+Webster(Westmoreland), 40.1850, -79.8489
+Websters Mill, 39.8600, -78.0353
+Wech Corners, 41.1461, -75.9061
+Weeds Corners, 42.0300, -79.9333
+Weedville, 41.2767, -78.4919
+Wegley, 40.3333, -79.7167
+Wehnwood, 40.5369, -78.4028
+Wehrum, 40.4708, -78.9500
+Weidasville, 40.6383, -75.6458
+Weiders Crossing, 40.7842, -75.6056
+Weidmanville, 40.2050, -76.2153
+Weigelstown, 39.9836, -76.8228
+Weigh Scale, 40.8000, -76.5500
+Weigletown, 40.9783, -80.2678
+Weikert, 40.8583, -77.2956
+Weilersville, 40.5281, -75.6106
+Weimer, 40.6900, -79.0186
+Weinel Crossroads, 40.6144, -79.6233
+Weir Lake, 40.9136, -75.4197
+Weis Library, 42.0483, -80.1700
+Weisel, 40.4272, -75.2567
+Weisenberg, 40.6000, -75.7000
+Weishample, 40.6936, -76.4464
+Weissport, 40.8289, -75.6992
+Weldbank, 41.7603, -79.0800
+Weldon, 40.1100, -75.1450
+Wellersburg, 39.7328, -78.8506
+Welliversville, 41.0978, -76.4761
+Wells, 40.8283, -79.1450
+Wells Creek, 40.0378, -78.9950
+Wells Hollow, 41.8597, -76.2453
+Wells Tannery, 40.0911, -78.1667
+Wellsboro, 41.7486, -77.3008
+Wellsboro Junction, 41.7872, -77.3044
+Wellsville, 40.0514, -76.9369
+Welsh Hill, 41.7167, -75.4833
+Welsh Run, 39.7647, -77.8525
+Welty, 40.1500, -79.5500
+Weltys, 39.7500, -77.5667
+Weltytown, 40.2083, -79.4461
+Wendel, 40.2956, -79.6867
+Wenksville, 39.9900, -77.3108
+Wennersville, 40.6108, -75.5481
+Wentlings Corners, 41.1922, -79.5458
+Werkheiser, 40.7858, -75.2664
+Werleys Corner, 40.6331, -75.7239
+Wernersville, 40.3300, -76.0808
+Wernersville State Hospital, 40.3300, -76.1042
+Wertz, 40.4556, -78.2475
+Wertzville, 40.2836, -77.0442
+Wescosville, 40.5667, -75.5533
+Wesley, 41.2281, -79.9614
+Wesley Chapel, 40.3886, -78.8625
+Wesleyville, 42.1403, -80.0153
+West, 40.6333, -77.9833
+West Abington, 41.5333, -75.7667
+West Acres, 40.9667, -76.9000
+West Alexander, 40.1050, -80.5081
+West Aliquippa, 40.6167, -80.2667
+West Ambler, 40.1500, -75.2000
+West Amity, 40.0394, -80.2222
+West Annville, 40.3333, -76.5167
+West Apollo, 40.5833, -79.5667
+West Athens, 41.9486, -76.5225
+West Auburn, 41.7203, -76.1067
+West Bangor(York), 39.7300, -76.3133
+West Bangor(Northampton), 40.8792, -75.2392
+West Beaver, 40.7500, -77.3167
+West Beech, 41.0589, -77.5783
+West Bellevue, 40.5000, -80.0667
+West Bend, 39.9731, -79.9733
+West Berwick, 41.0667, -76.2500
+West Bethany, 40.1625, -79.5994
+West Bethlehem, 40.0333, -80.0833
+West Bingham, 41.9444, -77.8167
+West Bolivar, 40.3939, -79.1567
+West Bowmans, 40.7967, -75.6742
+West Bradford, 39.9667, -75.7167
+West Branch(Potter), 41.6833, -77.7000
+West Branch(Cambria), 40.6614, -78.7861
+West Brandywine, 40.0500, -75.8167
+West Bridgewater, 40.7000, -80.3167
+West Bristol, 40.1014, -74.8856
+West Brownsville, 40.0242, -79.8908
+West Brunswick, 40.6333, -76.0667
+West Buffalo, 40.9500, -77.0500
+West Burlington, 41.7636, -76.6750
+West Caln, 40.0167, -75.8833
+West Cameron, 40.7553, -76.6397
+West Carroll, 40.6000, -78.7333
+West Catasauqua, 40.6456, -75.4747
+West Chester, 39.9606, -75.6058
+West Chillisquaque, 40.9667, -76.8500
+West Clifford, 41.6847, -75.6186
+West Cocalico, 40.2667, -76.1500
+West Conshohocken, 40.0697, -75.3167
+West Cornwall, 40.2667, -76.4500
+West Creek, 41.4947, -78.2783
+West Cressona, 40.6333, -76.2000
+West Damascus, 41.7000, -75.1717
+West Decatur, 40.9333, -78.2833
+West Deer, 40.6333, -79.8667
+West Derry, 40.3231, -79.3128
+West Donegal, 40.1333, -76.6167
+West Earl, 40.1333, -76.1833
+West Easton, 40.6786, -75.2372
+West Eldred, 41.9567, -78.4039
+West Elizabeth, 40.2708, -79.8994
+West Ellwood Junction, 40.8333, -80.3333
+West End(Dauphin), 40.2667, -76.8833
+West End(Allegheny), 40.4403, -80.0356
+West End(Bedford), 39.9519, -78.7489
+West Enola, 40.2667, -76.9167
+West Etna, 40.5167, -79.9500
+West Export, 40.4219, -79.6361
+West Fairfield, 40.3494, -79.1264
+West Fairview, 40.2750, -76.9158
+West Falls, 41.4606, -75.8567
+West Fayetteville, 39.9167, -77.5744
+West Finley, 39.9931, -80.4633
+West Ford City, 40.7600, -79.5633
+West Franklin(Armstrong), 40.8500, -79.6500
+West Franklin(Bradford), 41.6967, -76.6272
+West Freedom, 41.1072, -79.6244
+West Gate Hills, 39.9731, -75.3269
+West Goshen, 39.9833, -75.6000
+West Goshen Hills, 39.9500, -75.6000
+West Goshen Park, 39.9500, -75.6000
+West Greene, 42.0142, -79.9408
+West Grove, 39.8219, -75.8278
+West Hamburg, 40.5475, -76.0025
+West Hanover, 40.3667, -76.7500
+West Hazleton, 40.9586, -75.9964
+West Hemlock, 41.0333, -76.5833
+West Hempfield, 40.0667, -76.4500
+West Hickory, 41.5686, -79.4083
+West Hill, 40.2031, -77.3136
+West Hills Estates, 41.2464, -77.0544
+West Hills Shopping Center, 40.5000, -80.1667
+West Hoffman, 40.5667, -80.0000
+West Homestead, 40.3939, -79.9122
+West Jeannette, 40.3333, -79.6167
+West Jonestown, 40.4125, -76.4975
+West Keating, 41.2167, -78.0333
+West Kittanning, 40.8103, -79.5297
+West Lampeter, 40.0000, -76.2667
+West Lancaster, 40.0367, -76.3558
+West Lawn(Berks), 40.3297, -75.9947
+West Lawn(Union), 40.9519, -76.9017
+West Lebanon(Lebanon), 40.3439, -76.4469
+West Lebanon(Indiana), 40.6025, -79.3539
+West Leechburg, 40.6339, -79.6208
+West Leisenring, 39.9592, -79.6975
+West Lenox, 41.7208, -75.6994
+West Leroy, 41.6650, -76.7400
+West Liberty(Allegheny,Pittsburgh), 40.4022, -80.0147
+West Liberty(Clearfield), 41.0789, -78.7872
+West Liberty(Butler), 41.0069, -80.0528
+West Library(Allegheny,South Park), 40.2947, -80.0261
+West Mahanoy, 40.8000, -76.2500
+West Mahoning, 40.8833, -79.1500
+West Manayunk, 40.0267, -75.2389
+West Manchester, 39.9500, -76.8667
+West Manheim, 39.7225, -76.9181
+West Marietta, 40.0667, -76.5500
+West Marlborough, 39.9000, -75.8000
+West Mayfield, 40.7800, -80.3386
+West Mead, 41.6333, -80.1333
+West Meyersdale, 39.8144, -79.0350
+West Middlesex, 41.1742, -80.4536
+West Middletown, 40.2428, -80.4275
+West Mifflin, 40.3667, -79.9000
+West Millcreek, 42.0744, -80.1650
+West Milton, 41.0200, -76.8719
+West Monocacy, 40.2500, -75.7333
+West Monterey, 41.0486, -79.6617
+West Moshannon, 40.8269, -78.3642
+West Mountain Sanatorium, 41.4328, -75.7125
+West Myerstown, 40.3833, -76.3000
+West Nanticoke, 41.2217, -76.0156
+West Nantmeal, 40.1167, -75.8167
+West New Castle, 41.0039, -80.3647
+West New Kensington, 40.5636, -79.7744
+West Newton, 40.2097, -79.7672
+West Nicholson, 41.6378, -75.8650
+West Norriton, 40.1333, -75.3667
+West Nottingham, 39.7500, -76.0500
+West Overton, 40.1175, -79.5644
+West Park(Allegheny), 40.4742, -80.0778
+West Park(Philadelphia), 39.9833, -75.2333
+West Park Hospital, 39.9997, -75.2089
+West Pen Argyl, 40.8572, -75.2708
+West Penn, 40.7408, -75.9614
+West Pennsboro, 40.1833, -77.3333
+West Perry, 40.7000, -77.1000
+West Pike, 41.7761, -77.7142
+West Pike Run, 40.0667, -79.9500
+West Pikeland, 40.0833, -75.6167
+West Pittsburg, 40.9328, -80.3636
+West Pittston, 41.3275, -75.7933
+West Pittston Junction, 40.9333, -80.3667
+West Plaza, 42.1333, -80.1500
+West Point(Cambria), 40.3831, -78.8436
+West Point(Montgomery), 40.2067, -75.2997
+West Point Marion, 39.7397, -79.9044
+West Pottsgrove, 40.2833, -75.6667
+West Providence, 40.0167, -78.3500
+West Reading, 40.3336, -75.9478
+West Renovo, 41.3222, -77.7664
+West Ridge(Erie), 42.0667, -80.1500
+West Ridge(Lancaster), 40.0203, -76.3572
+West Rockhill, 40.4167, -75.4500
+West Sadsbury, 39.9667, -75.9500
+West Saint Clair, 40.1833, -78.6333
+West Salem, 41.4000, -80.4333
+West Salisbury, 39.7542, -79.0953
+West Saxonburg, 40.7467, -79.8467
+West Scranton, 41.4167, -75.6833
+West Sheffield, 41.7000, -79.0333
+West Shenango, 41.5167, -80.5000
+West Side(Westmoreland), 40.2167, -79.7667
+West Side(Luzerne), 41.2000, -76.0000
+West Spring Creek, 41.8456, -79.5697
+West Springfield, 41.9458, -80.4744
+West Sunbury, 41.0072, -79.8964
+West Tarentum, 40.5964, -79.7706
+West Taylor, 40.3667, -78.9500
+West Telford, 40.3333, -75.3333
+West Torresdale, 40.0733, -74.9886
+West Union, 40.0025, -80.2708
+West Valley, 40.8361, -79.4233
+West Vandergrift, 40.6006, -79.5839
+West Vernon, 41.5969, -80.2653
+West View, 40.5222, -80.0344
+West Vincent, 40.1333, -75.6500
+West Warren, 41.9358, -76.2517
+West Wayne, 40.0386, -75.4022
+West Waynesburg, 39.9003, -80.2036
+West Wheatfield, 40.4333, -79.1167
+West Whiteland, 40.0167, -75.6167
+West William Penn, 40.8075, -76.2375
+West Willow, 39.9728, -76.2883
+West Wilmerding, 40.3986, -79.8211
+West Winfield, 40.7942, -79.6972
+West Wyoming, 41.3197, -75.8464
+West Wyomissing, 40.3244, -75.9911
+West York, 39.9525, -76.7517
+West Zollarsville, 40.0253, -80.0892
+Westaway, 40.0833, -75.2667
+Westbrook Park, 39.9353, -75.3086
+Westcolang, 41.5128, -75.0056
+Westcolang Park, 41.5144, -75.0389
+Western Pennsylvania Hospital, 40.4619, -79.9464
+Western Psychiatric Hospital, 40.4433, -79.9606
+Westfall, 41.3833, -74.7500
+Westfield, 41.9192, -77.5392
+Westfield Terrace, 40.2333, -76.8500
+Westford, 41.5575, -80.4789
+Westgate Hills, 40.6450, -75.4053
+Westinghouse Village, 39.8689, -75.2964
+Westland, 40.2772, -80.2733
+Westline, 41.7753, -78.7725
+Westminster(Luzerne), 41.2783, -75.7758
+Westminster(Erie), 42.0808, -80.1411
+Westminster Manor, 40.3333, -80.0833
+Westmont(Lebanon), 40.3481, -76.4700
+Westmont(Blair), 40.5019, -78.4169
+Westmont(Cambria), 40.3156, -78.9519
+Westmoreland City, 40.3311, -79.6772
+Westmoreland County Home, 40.2717, -79.5667
+Weston(Bradford), 41.6828, -76.5097
+Weston(Luzerne), 40.9414, -76.1425
+Weston Place, 40.8239, -76.2178
+Westover, 40.7503, -78.6711
+Westover Woods, 40.1333, -75.3500
+Westport, 41.3017, -77.8406
+Westtown, 39.9308, -75.5522
+Westtown Acres, 39.9500, -75.6000
+Westview Heights, 40.9967, -80.3767
+Westville, 41.2139, -78.8369
+Westwood(Chester), 39.9717, -75.8536
+Westwood(Allegheny), 40.4292, -80.0400
+Westwood(Cambria), 40.3167, -78.9333
+Westwood Heights, 40.6031, -75.5414
+Westwood Hills, 40.3333, -79.8667
+Westwood Park, 40.0000, -75.3000
+Wetherill Junction, 40.7567, -76.2036
+Wetherills Corner, 40.1242, -75.4361
+Wetmore, 41.6950, -78.8758
+Wetona, 41.8294, -76.6989
+Wexford, 40.6264, -80.0561
+Weyant, 40.2133, -78.5564
+Wharton, 41.5317, -78.0200
+Wharton Furnace, 39.8250, -79.6364
+Wheat Sheaf, 40.1625, -74.7992
+Wheatfield, 40.4000, -77.0833
+Wheatland(Mercer), 41.2008, -80.4981
+Wheatland(Lancaster), 40.0394, -76.3514
+Wheatland Hills, 40.0333, -76.3000
+Wheeler, 40.0039, -79.6036
+Wheelerville, 41.5744, -76.7853
+Wheelock, 41.9797, -79.6700
+Whetham, 41.2689, -77.5911
+Whig Hill, 41.5608, -79.2964
+Whipkeys-Dam, 39.8667, -79.2333
+Whiskerville, 41.0756, -79.8528
+Whitaker, 40.3983, -79.8900
+White(Fayette), 40.0700, -79.4372
+White(Indiana), 40.4814, -79.4233
+White Bear, 40.2667, -75.8000
+White Deer, 41.0758, -76.8750
+White Hall, 41.1164, -76.6319
+White Haven, 41.0606, -75.7744
+White Hill, 40.2303, -76.9208
+White Horse(Bucks), 40.3744, -75.3125
+White Horse(Lancaster), 40.0347, -75.9942
+White House(Fayette), 39.7528, -79.7947
+White Marsh Village, 39.9333, -75.3333
+White Mill Crossing, 40.5275, -78.8897
+White Mills, 41.5261, -75.2039
+White Oak(Allegheny), 40.3375, -79.8094
+White Oak(Lancaster), 40.2050, -76.3925
+White Pine, 41.4128, -77.2222
+White Rock, 39.8214, -76.0900
+White Rocks, 39.8697, -77.5219
+White Spring, 40.3997, -76.8458
+White Springs, 40.8831, -77.0881
+White Township, 40.7667, -80.3333
+White Valley, 40.4158, -79.5986
+Whitehall(Adams), 39.7908, -77.1097
+Whitehall(Allegheny), 40.3611, -79.9911
+Whitehall(Lehigh), 40.6500, -75.5000
+Whitehall Park, 40.1333, -75.3500
+Whitehorse, 39.9897, -75.4689
+Whiteland Crest, 40.0206, -75.6222
+Whiteland Farms, 40.0333, -75.5167
+Whiteley, 39.8167, -80.1333
+Whitemarsh, 40.1219, -75.2169
+Whitemarsh Downs, 40.1167, -75.1833
+Whitemarsh Estates, 40.0833, -75.2667
+Whitemarsh Greens, 40.0833, -75.2667
+Whitemarsh Hills, 40.0833, -75.2667
+Whitemarsh Valley Farms, 40.0833, -75.2667
+Whites Crossing, 41.5667, -75.5333
+Whites Ferry, 41.5333, -75.9500
+Whites Hill, 40.2397, -79.5672
+Whites Valley, 41.7019, -75.3703
+Whitesburg, 40.7431, -79.3978
+Whiteside, 40.8000, -78.3536
+Whitestown, 40.8767, -80.0422
+Whitewood, 40.1394, -74.8622
+Whitfield, 40.3167, -76.0000
+Whitford, 40.0144, -75.6381
+Whitney, 40.2533, -79.4106
+Whitneyville, 41.7731, -77.2008
+Whitpain, 40.1667, -75.2833
+Whitsett, 40.1042, -79.7508
+Wick, 41.0975, -79.9953
+Wick City, 40.8272, -79.5258
+Wickerham Manor, 40.1703, -79.9178
+Wickerton, 39.7950, -75.8250
+Wickham Village, 40.6167, -80.2667
+Wickhaven, 40.1231, -79.7731
+Wiconisco, 40.5733, -76.6917
+Widener College, 39.8500, -75.3667
+Widnoon, 40.9611, -79.4675
+Wiegletown, 41.0000, -80.3500
+Wiester, 40.4833, -79.6167
+Wiggans, 40.8167, -76.1333
+Wigwam, 41.9978, -78.4628
+Wila, 40.4839, -77.1739
+Wilawana, 41.9875, -76.6175
+Wilber, 40.1239, -78.9075
+Wilbur(Lehigh), 40.5608, -75.4739
+Wilbur(Somerset), 40.1167, -78.9500
+Wilburton, 40.8181, -76.3669
+Wilco Hill, 40.3833, -80.0667
+Wilcox, 41.5756, -78.6886
+Wildcat, 41.0253, -79.4800
+Wilden Acres, 40.6833, -75.2333
+Wildwood(Allegheny), 40.5942, -79.9703
+Wildwood(Union), 40.8697, -77.0508
+Wildwood Springs, 40.5033, -78.6019
+Wiley, 39.7222, -76.5436
+Wiley Heights, 39.9000, -79.9667
+Wilgus, 40.7839, -78.8858
+Wilkes-Barre, 41.2458, -75.8817
+Wilkes-Barre General Hospital, 41.2581, -75.8669
+Wilkins, 40.4167, -79.8333
+Wilkinsburg, 40.4417, -79.8822
+Wilko Hill, 40.1969, -79.8564
+Will O Wood, 40.1594, -74.8303
+Willet, 40.7292, -79.2086
+William Penn Annex, 40.0000, -75.1500
+William Penn Manor, 40.6608, -75.3350
+Williams(Jefferson), 40.9333, -78.9667
+Williams(Somerset), 39.8306, -78.7708
+Williams Corner(Chester), 40.1083, -75.5122
+Williams Corner(Susquehanna), 41.8589, -75.8317
+Williams Grove, 40.1517, -77.0350
+Williams Valley Junction, 40.5969, -76.5631
+Williamsburg(Blair), 40.4619, -78.2000
+Williamsburg(Clarion), 41.1794, -79.3956
+Williamson, 39.8531, -77.7978
+Williamsport, 41.2411, -77.0014
+Williamstown(Washington), 39.9792, -80.0411
+Williamstown(Dauphin), 40.5800, -76.6181
+Williamsville, 41.6294, -78.5753
+Williard, 41.6906, -77.2633
+Willistown, 39.9611, -75.4964
+Willock, 40.3514, -79.9619
+Willopenn, 40.1833, -75.0500
+Willow Grove(Lawrence), 40.9533, -80.3831
+Willow Grove(Montgomery), 40.1439, -75.1161
+Willow Grove Naval Air Station, 40.1500, -75.1167
+Willow Hill, 40.1081, -77.7886
+Willow Lake, 40.6464, -76.1750
+Willow Springs(Columbia), 41.0383, -76.3169
+Willow Springs(Westmoreland), 40.3333, -79.7167
+Willow Street, 39.9792, -76.2767
+Willow Tree, 39.8094, -79.9892
+Willow View Heights, 40.0333, -76.2833
+Willowburn, 40.0369, -75.3667
+Willowdale, 39.8742, -75.7181
+Wills Creek, 39.8347, -78.7172
+Wills Hospital, 39.9631, -75.1656
+Wilmer(Chester), 40.1228, -75.5375
+Wilmer(Elk), 41.3617, -78.3497
+Wilmerding, 40.3908, -79.8103
+Wilmington, 41.1000, -80.3333
+Wilmore, 40.3886, -78.7189
+Wilmore Heights, 40.3778, -78.7161
+Wilmot, 41.5947, -76.3097
+Wilpen, 40.2811, -79.1956
+Wilshire Hills, 39.9767, -76.6364
+Wilson(Allegheny), 40.3100, -79.8917
+Wilson(Northampton), 40.6839, -75.2422
+Wilson Creek, 39.9175, -79.1036
+Wilson Mills, 41.5497, -79.9111
+Wilsons Corner, 40.1456, -75.6069
+Wilsonville, 41.4519, -75.1794
+Wimmers, 41.4042, -75.4814
+Winburne, 40.9661, -78.1453
+Wind Gap, 40.8481, -75.2919
+Wind Ridge, 39.9128, -80.4344
+Windber, 40.2397, -78.8353
+Winder Village, 40.1061, -74.8742
+Windfall, 41.7056, -76.7742
+Windham, 41.9717, -76.2917
+Windham Center, 41.9644, -76.3267
+Windham Summit, 41.9611, -76.3644
+Winding Heights, 40.1922, -76.9725
+Winding Hill, 40.1875, -76.9861
+Winding Hill Heights, 40.2000, -77.0000
+Windom, 40.0078, -76.4003
+Windsor, 39.9161, -76.5847
+Windsor Castle, 40.5392, -75.9336
+Windsor Farms, 40.2833, -76.8833
+Windsor Park, 40.2150, -76.9767
+Windward Heights, 40.9042, -79.9072
+Windy City, 41.6189, -78.8761
+Windy Gap, 39.7961, -80.4539
+Winfield(Butler), 40.7667, -79.7333
+Winfield(Union), 40.9092, -76.8556
+Winfield Junction, 40.7083, -79.7031
+Wingate, 40.9347, -77.8142
+Wingerton, 39.7333, -77.6700
+Winona Homes, 39.8833, -75.3000
+Winslow, 40.9244, -78.8842
+Winstead, 39.7589, -79.9283
+Winterburn, 41.1800, -78.6022
+Winterdale, 41.9569, -75.3503
+Winterset, 40.5022, -78.6886
+Winterstown, 39.8353, -76.6183
+Wintersville, 40.4247, -76.2653
+Wireton, 40.5642, -80.2292
+Wiscasset, 41.1025, -75.3356
+Wishaw, 41.0428, -78.9086
+Wismer, 40.4156, -75.1150
+Wismer PO, 40.4083, -75.1028
+Wissahickon Village, 40.0833, -75.2667
+Wissingers, 41.4819, -76.6942
+Wissingertown, 40.3419, -78.8478
+Wissinoming, 40.0222, -75.0636
+Witinski Villa, 41.1800, -75.9481
+Witmer, 40.0481, -76.2117
+Wittenberg, 39.7822, -78.9225
+Wittmer, 40.5217, -79.9486
+Woddale, 40.0911, -79.5250
+Wolf, 41.2667, -76.7333
+Wolf Creek, 41.2167, -80.0667
+Wolf Run, 41.8714, -78.5461
+Wolfdale, 40.1928, -80.2881
+Wolfs Corners, 41.4158, -79.3875
+Wolfs Crossroads, 40.8303, -76.7394
+Wolfs Store, 40.9600, -77.3850
+Wolfsburg, 40.0464, -78.5300
+Wolftown, 40.4000, -79.8667
+Wolverton, 40.9206, -76.7136
+Womelsdorf, 40.3617, -76.1844
+Wood(Bedford), 40.1683, -78.1367
+Wood(Bucks), 40.1406, -74.8472
+Wood Hill, 41.2128, -79.7467
+Woodbine(Butler), 40.9028, -79.8142
+Woodbine(York), 39.7847, -76.4061
+Woodbourne, 40.1922, -74.8892
+Woodbridgetown, 39.7744, -79.8019
+Woodburn, 41.7572, -75.9058
+Woodbury, 40.2264, -78.3669
+Woodchoppertown, 40.3486, -75.7175
+Woodcock, 41.7547, -80.0858
+Woodcock Grange, 41.7169, -80.1044
+Woodcrest, 39.9789, -75.5744
+Wooddale(Monroe), 41.0814, -75.1781
+Wooddale(Fayette), 40.1500, -79.5500
+Woodglen, 40.0364, -79.7997
+Woodhill, 40.2917, -74.9397
+Woodhouse, 41.7333, -75.9139
+Woodland(Clearfield), 40.9983, -78.3417
+Woodland(Mifflin), 40.6944, -77.6253
+Woodland Heights, 41.4097, -79.7119
+Woodland Park, 41.2333, -77.0167
+Woodland View, 39.9981, -76.7347
+Woodlawn(Beaver), 40.6178, -80.2464
+Woodlawn(Lancaster), 40.0400, -76.3300
+Woodlawn(Lehigh), 40.6133, -75.5231
+Woodlawn(Westmoreland), 40.3333, -79.6167
+Woodlyn, 39.8722, -75.3375
+Woodlyn Manor, 39.8833, -75.3500
+Woodlyn Park, 39.8833, -75.3500
+Woodmere Park, 40.0000, -75.3000
+Woodmont, 40.1575, -75.0728
+Woodrow, 40.2833, -80.3667
+Woodruff, 39.8442, -80.3178
+Woodside(Bucks), 40.2217, -74.8758
+Woodside(Fayette), 39.8333, -79.8486
+Woodside(Luzerne), 41.0117, -75.8969
+Woodside(York), 40.1219, -76.7819
+Woodstock, 39.9386, -77.5839
+Woodstown, 40.1833, -78.9833
+Woodvale, 40.3353, -78.9039
+Woodvale Heights, 40.3167, -78.9000
+Woodview, 40.0000, -75.3833
+Woodville(Allegheny), 40.3819, -80.0908
+Woodville(Chester), 39.8703, -75.7986
+Woodville State Hospital(Allegheny,Woodville), 40.3875, -80.1047
+Woodville State Hospital(Allegheny,Collier Twp), 40.3908, -80.1275
+Woodward, 40.8986, -77.3564
+Woodwards Corner, 39.9747, -75.7247
+Woodycrest, 40.8133, -77.8983
+Woolrich, 41.1947, -77.3767
+Wopsononock, 40.5681, -78.4517
+Worcester, 40.2011, -75.3469
+Worden Place, 41.3633, -76.0292
+Worleytown, 39.7444, -77.7769
+Worman, 40.3153, -75.6947
+Wormleysburg, 40.2628, -76.9142
+Worthington, 40.8375, -79.6322
+Worthville, 41.0244, -79.1383
+Woxall, 40.3106, -75.4492
+Wright, 41.1167, -75.9167
+Wrighter Corner, 41.8389, -75.4728
+Wrights, 41.7447, -78.2439
+Wrights Corners, 41.8822, -78.4933
+Wrights View, 41.3778, -76.5161
+Wrightsdale, 39.7506, -76.1350
+Wrightstown, 40.2667, -74.9836
+Wrightsville(Warren), 41.9144, -79.4256
+Wrightsville(York), 40.0256, -76.5303
+Wurtemburg, 40.8564, -80.2508
+Wyalusing, 41.6681, -76.2622
+Wyano, 40.1972, -79.6975
+Wyattville, 41.4503, -79.8969
+Wycombe, 40.2822, -75.0192
+Wydnor, 40.5817, -75.3881
+Wyebrooke, 40.1000, -75.9167
+Wylandville, 40.1939, -80.1339
+Wylie, 40.2783, -79.8792
+Wyncote, 40.0944, -75.1492
+Wyncote Hills, 40.0833, -75.1500
+Wyncroft, 39.9167, -75.3667
+Wyndham Hills, 39.9397, -76.7339
+Wyndmoor, 40.0811, -75.1897
+Wyndmoor Valley, 40.1167, -75.1833
+Wynglade Park, 40.0000, -75.3000
+Wynn, 39.9000, -79.7333
+Wynnefield, 39.9897, -75.2381
+Wynnewood, 40.0028, -75.2711
+Wyoanna, 41.4306, -75.8339
+Wyola, 40.0081, -75.4189
+Wyoming, 41.3117, -75.8378
+Wyoming Camp Ground, 41.3333, -75.9333
+Wyomissing, 40.3294, -75.9656
+Wyomissing Hills, 40.3375, -75.9800
+Wyside, 41.3147, -78.0808
+Wysox, 41.7744, -76.3997
+Yardley, 40.2456, -74.8464
+Yardley Farms, 40.2000, -74.8167
+Yarnell, 40.9978, -77.8111
+Yatesboro, 40.8000, -79.3344
+Yatesville(Luzerne), 41.3033, -75.7869
+Yatesville(Schuylkill), 40.8250, -76.1717
+Yeadon, 39.9389, -75.2558
+Yeagertown, 40.6431, -77.5808
+Yeakle Mill, 39.7339, -78.0347
+Yellow Creek, 40.1303, -78.3317
+Yellow Hammer, 41.6000, -79.3097
+Yellow House, 40.3231, -75.7550
+Yellow Spring, 40.5172, -78.2069
+Yellowood, 40.1286, -74.8644
+Yerkes, 40.1697, -75.4639
+Yocumtown, 40.1583, -76.8042
+Yoe, 39.9089, -76.6372
+York, 39.9625, -76.7281
+York County Hospital and Home, 39.9892, -76.6500
+York Furnace, 39.8722, -76.3817
+York Gardens, 40.1833, -75.1000
+York Haven, 40.1108, -76.7161
+York Hospital, 39.9467, -76.7183
+York Run, 39.8325, -79.7797
+York Run Junction, 39.8169, -79.8031
+York Springs, 40.0089, -77.1158
+Yorkana, 39.9764, -76.5844
+Yorklyn, 39.9833, -76.7667
+Yorkshire, 39.9567, -76.6583
+Yostville, 41.2967, -75.5550
+Youngdale, 41.1497, -77.3656
+Youngsburg, 39.9500, -75.8197
+Youngstown(Luzerne), 41.0061, -75.9069
+Youngstown(Westmoreland), 40.2797, -79.3658
+Youngstown(Fayette), 39.9308, -79.6581
+Youngsville(Northampton), 40.7811, -75.4772
+Youngsville(Warren), 41.8522, -79.3189
+Youngwood, 40.2403, -79.5769
+Yount, 40.0619, -78.4728
+Yukon, 40.2125, -79.6831
+Zaner, 41.1303, -76.3586
+Zebley Corner, 39.8347, -75.4989
+Zediker, 40.1719, -80.1750
+Zeigler, 39.7556, -76.6081
+Zelienople, 40.7944, -80.1369
+Zem Zem Hospital, 42.1122, -80.1197
+Zenith, 41.0306, -76.1892
+Zenners, 40.7531, -75.9575
+Zeno, 40.7781, -80.0183
+Zerbe, 40.6569, -76.3467
+Zerby, 40.8461, -77.5214
+Zieglerville, 40.2833, -75.4833
+Zimmerman, 40.0483, -79.1092
+Zinns Mill, 40.2925, -76.4289
+Zion(Centre), 40.9142, -77.6850
+Zion(Luzerne), 41.3333, -75.8167
+Zion Grove, 40.9025, -76.2089
+Zion Heights, 41.8464, -76.2483
+Zion Hill, 41.1394, -79.5056
+Zionhill, 40.4842, -75.3942
+Zions View, 40.0528, -76.7686
+Zionsville, 40.4797, -75.5056
+Zollarsville, 40.0333, -80.1000
+Zooks Corner, 40.0794, -76.2522
+Zooks Dam, 40.5833, -77.4000
+Zora, 39.7308, -77.3689
+Zucksville, 40.7186, -75.2447
+Zullinger, 39.7700, -77.6300

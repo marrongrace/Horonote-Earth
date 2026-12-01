@@ -1,0 +1,234 @@
+U S Naval Base, 39.8833, -75.1667
+U S Naval Hospital, 39.9075, -75.1794
+Uhdey, 41.7242, -76.4039
+Uhlers Crossing, 40.7506, -75.2331
+Uhlerstown, 40.5253, -75.0736
+Uledi, 39.8961, -79.7906
+Ulster, 41.8458, -76.5022
+Ulysses, 41.9039, -77.7622
+Unamis, 39.7428, -79.2856
+Undercliff, 40.5119, -79.9469
+Unicorn, 39.8367, -76.1522
+Union, 39.8408, -76.0608
+Union Center, 41.6189, -76.9472
+Union City, 41.8994, -79.8456
+Union Corner, 40.9000, -76.5778
+Union Dale, 41.7167, -75.4925
+Union Deposit, 40.2903, -76.6822
+Union Furnace, 40.6128, -78.1633
+Union Grove, 40.1506, -76.0239
+Union Hill(Carbon), 40.8281, -75.6939
+Union Hill(Susquehanna), 41.7839, -75.6236
+Union Mills, 40.6058, -77.6997
+Union Square, 40.1825, -76.4642
+Union Trust, 40.4500, -79.9833
+Union Valley, 40.9367, -80.3422
+Union Water Works, 40.3658, -76.5244
+Union, Mount, 39.9053, -77.5033
+Uniontown(Fayette), 39.9000, -79.7333
+Uniontown(Indiana), 40.7047, -78.8308
+Uniontown(Northumberland), 40.8042, -76.5731
+Uniontown(Venango), 41.3867, -79.8489
+Uniontown(York), 40.1167, -77.0333
+Uniontown North, 39.9000, -79.7333
+Unionville(Butler), 40.9414, -79.9622
+Unionville(Chester), 39.8953, -75.7347
+Unionville(Montgomery), 40.2983, -75.2833
+Unionville(Carbon), 40.9639, -75.6883
+Unionville(Centre), 40.9072, -77.8758
+Unionville(Beaver), 40.7453, -80.2078
+Unionville(Berks), 40.2453, -75.7119
+United, 40.2183, -79.4881
+United States Veterans Hospital, 40.0000, -75.7950
+Unity, 40.4922, -79.7797
+Unity House, 41.1333, -75.0333
+Unity Junction, 40.4981, -79.7861
+Unityville, 41.2331, -76.5161
+Universal, 40.4731, -79.7969
+University Heights, 40.5961, -75.3900
+University Park, 40.8019, -77.8567
+Uno, 40.1033, -76.9836
+Upland(Delaware), 39.8525, -75.3831
+Upland(Chester), 39.8864, -75.7747
+Upland Park, 40.0000, -75.3000
+Upland Terrace, 40.0167, -75.2500
+Upper Allen, 40.1833, -76.9833
+Upper Augusta, 40.8833, -76.7500
+Upper Bern, 40.5167, -76.1000
+Upper Black Eddy, 40.5653, -75.1000
+Upper Brownville, 40.8192, -76.2194
+Upper Burrell, 40.5500, -79.6667
+Upper Chichester, 39.8333, -75.4333
+Upper Darby, 39.9283, -75.2742
+Upper Dublin, 40.1500, -75.1833
+Upper Dutchtown, 40.4200, -78.6389
+Upper Emilie, 40.1606, -74.8492
+Upper Exeter, 41.4069, -75.8381
+Upper Fairfield, 41.3000, -76.8667
+Upper Frankford, 40.2333, -77.3667
+Upper Frederick, 40.3167, -75.5167
+Upper Glasgow, 40.2692, -75.6644
+Upper Gwynedd, 40.2167, -75.2833
+Upper Hanover, 40.4167, -75.5167
+Upper Hillville, 41.0372, -79.6114
+Upper Lawn, 40.5742, -76.3542
+Upper Leacock, 40.0833, -76.2000
+Upper Lehigh, 41.0322, -75.9072
+Upper Macungie, 40.5667, -75.6167
+Upper Mahanoy, 40.7167, -76.6333
+Upper Mahantango, 40.6667, -76.6167
+Upper Makefield, 40.3000, -74.9000
+Upper Merion, 40.0833, -75.3667
+Upper Middletown, 39.9661, -79.7547
+Upper Mifflin, 40.2000, -77.5000
+Upper Milford, 40.5000, -75.5167
+Upper Mill, 40.1031, -77.1794
+Upper Moreland, 40.1667, -75.1000
+Upper Mount Bethel, 40.9000, -75.1333
+Upper Nazareth, 40.7333, -75.3500
+Upper Octoraro, 39.9736, -75.9214
+Upper Orchard, 40.1500, -74.8500
+Upper Oxford, 39.8500, -75.9500
+Upper Paxton, 40.5667, -76.9167
+Upper Peanut, 39.9789, -79.7792
+Upper Pittston, 41.3381, -75.7867
+Upper Pottsgrove, 40.2833, -75.6333
+Upper Reese, 40.4389, -78.3200
+Upper Sagon, 40.8833, -76.6833
+Upper Saint Clair, 40.3333, -80.0833
+Upper Salford, 40.3000, -75.4500
+Upper Saucon, 40.5333, -75.4167
+Upper Southampton, 40.1833, -75.0333
+Upper Strasburg, 40.0603, -77.7092
+Upper Tulpehocken, 40.5000, -76.1667
+Upper Turkeyfoot, 39.9000, -79.2833
+Upper Two Lick, 40.5906, -79.1389
+Upper Tyrone, 40.0833, -79.5833
+Upper Uwchlan, 40.0833, -75.7167
+Upper Whyel, 40.2314, -79.6814
+Upper Yoder, 40.3000, -78.9500
+Upsonville, 41.9147, -75.8033
+Upton, 39.8053, -77.8069
+Uptown, 40.4500, -79.9833
+Urban, 40.6811, -76.7719
+Urey, 40.8436, -78.8261
+Uriah, 40.0422, -77.1767
+Ursina, 39.8175, -79.3281
+Uswick, 41.4506, -75.2478
+Utahville, 40.7433, -78.4703
+Utica, 41.4356, -79.9575
+Uwchland, 40.0833, -75.6833
+Vail, 40.6667, -78.2167
+Valcourt, 41.1161, -80.1183
+Valemont Heights, 40.5039, -79.8147
+Valencia, 40.6747, -79.9897
+Valier, 40.9158, -79.0450
+Vallamont Hills, 41.2558, -77.0236
+Valley Camp, 40.5853, -79.7667
+Valley Corners, 41.9872, -79.8939
+Valley Falls, 40.1117, -75.0550
+Valley Forge(York), 39.9844, -76.7078
+Valley Forge(Chester), 40.0969, -75.4700
+Valley Forge Estates, 40.0333, -75.3667
+Valley Forge Heart Institute, 40.1586, -75.3678
+Valley Forge Homes, 40.0833, -75.3667
+Valley Forge Manor, 40.1333, -75.5167
+Valley Furnace, 40.7167, -76.1167
+Valley Glenn, 40.3450, -76.6161
+Valley Green, 39.9500, -75.3000
+Valley Junction, 39.8114, -76.8731
+Valley View(Cambria), 40.3333, -78.9333
+Valley View(Centre), 40.8986, -77.8311
+Valley View(Schuylkill), 40.6458, -76.5394
+Valley View(Delaware), 39.9811, -75.3844
+Valley View(Lancaster), 40.1475, -76.3842
+Valley View Acres, 40.0000, -75.3833
+Valley View Farms, 39.9333, -75.3333
+Valley View Heights, 40.7667, -79.5333
+Van, 41.3178, -79.6550
+Van Buren(Washington), 40.0772, -80.2908
+Van Buren(Armstrong), 40.9833, -79.5742
+Van Emman, 40.2778, -80.1442
+Van Meter, 40.1389, -79.7458
+Van Ormer, 40.6733, -78.4928
+Van Reeds Mill, 40.3656, -75.9944
+Van Voorhis, 40.1561, -79.9744
+Van Voorhis Hill, 40.0739, -80.0428
+Van Wert, 40.5831, -77.2975
+Vance, 40.1653, -80.1942
+Vances Mill, 39.9522, -79.7303
+Vanceville, 40.1406, -80.0794
+Vanderbilt, 40.0331, -79.6617
+Vandergrift, 40.6028, -79.5650
+Vandergrift Heights, 40.6167, -79.5667
+Vandling, 41.6331, -75.4708
+Vandyke, 40.5319, -77.2936
+Vankirk, 40.1208, -80.2431
+Vanport, 40.6844, -80.3292
+Varden, 41.4836, -75.3961
+Vaux Town, 40.3500, -75.2167
+Vawter, 41.9261, -76.4067
+Venango(Crawford), 41.7725, -80.1133
+Venango(Venango), 41.3742, -79.8008
+Venetia, 40.2467, -80.0425
+Venice, 40.3211, -80.2189
+Venturetown, 41.8633, -79.1550
+Venus, 41.3667, -79.4783
+Vera Cruz(Lancaster), 40.2556, -76.0886
+Vera Cruz(Lehigh), 40.5056, -75.4969
+Verdilla, 40.7433, -76.9008
+Vermilion Hill, 40.1806, -74.8289
+Vernfield, 40.2972, -75.4092
+Vernon(Crawford), 41.6333, -80.2167
+Vernon(Wyoming), 41.4467, -75.9575
+Vernon Park, 40.0333, -75.1667
+Vernondale, 42.0683, -80.2017
+Verona, 40.5064, -79.8433
+Versailles, 40.3156, -79.8314
+Vesta Heights, 40.0133, -79.9958
+Vesta No 6, 40.0333, -79.9667
+Vesta Number Six, 40.0025, -79.9378
+Vestaburg, 40.0161, -79.9900
+Vetera, 40.5725, -78.7814
+Veterans Administration Hospital, 40.8758, -79.9478
+Veterans Administration Medical Center, 40.8681, -79.9464
+Veterans Hospital(Luzerne), 41.2500, -75.8833
+Veterans Hospital(Allegheny), 40.4500, -79.9667
+Vetrans Administration Hospital, 40.4467, -79.9533
+Viall Hill, 41.6858, -76.3169
+Vicksburg(Blair), 40.3675, -78.4147
+Vicksburg(Union), 40.9386, -76.9883
+Victor, 40.8803, -78.2581
+Victoria, 39.8519, -79.4581
+Victoria Furnace, 40.4164, -76.8761
+Victory, 41.3167, -79.9000
+Victory Heights, 41.3631, -79.7622
+Victory Hills, 40.1914, -79.8928
+Vienna, 40.1000, -80.5167
+Viennese Woods, 40.5000, -79.9833
+Villa Green, 39.9536, -76.6997
+Villa Maria, 41.0736, -80.5075
+Villa Maria Infirmary, 40.3069, -76.0961
+Village, 40.3333, -80.0833
+Village Green, 39.8694, -75.4278
+Villanova, 40.0372, -75.3494
+Vincent, 40.1833, -75.5500
+Vinco, 40.4050, -78.8558
+Vinemont, 40.2819, -76.0814
+Vineyard, 40.4247, -77.7839
+Vintage, 40.0008, -76.0800
+Vintondale, 40.4814, -78.9189
+Violet Hill, 39.9417, -76.7114
+Violet Wood, 40.1381, -74.8500
+Vira, 40.6514, -77.5333
+Virginia Mills, 39.8028, -77.3764
+Virginville, 40.5239, -75.8733
+Vista, 40.2783, -79.7956
+Vogansville, 40.1239, -76.1303
+Vogleyville, 40.8492, -79.8614
+Volant, 41.1136, -80.2592
+Vosburg, 41.5611, -76.0047
+Vowinckel, 41.4114, -79.2289
+Vroman Hill, 41.7414, -76.6619
+Vrooman, 41.7258, -79.6497
+Vulcan, 40.8106, -76.1092

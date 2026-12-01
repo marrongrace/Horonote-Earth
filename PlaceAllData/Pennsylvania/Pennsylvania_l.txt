@@ -1,0 +1,626 @@
+La Anna, 41.2481, -75.3331
+La Belle, 40.0078, -79.9792
+La Bott, 39.9208, -76.8964
+La Gonda, 40.1833, -80.2667
+La Jose, 40.8333, -78.6833
+La Plume, 41.5567, -75.7542
+La Trappe, 40.1303, -74.9794
+Laboratory, 40.1550, -80.2136
+Lacey Park, 40.1861, -75.0889
+Laceyville, 41.6458, -76.1617
+Lack, 40.3667, -77.6833
+Lackawannock, 41.2000, -80.3500
+Lackawaxen, 41.4819, -74.9864
+Laddsburg, 41.5747, -76.4175
+Ladona, 41.7667, -78.0167
+Lafayette, 41.7936, -78.6800
+Lafayette Hill, 40.1000, -75.2667
+Lafayette Park, 40.0833, -75.2667
+Lafayetteville, 40.2017, -78.4539
+Lafferty Hill, 40.3833, -79.9833
+Laflin, 41.2889, -75.8058
+Lahaska, 40.3464, -75.0319
+Laidig, 40.0283, -78.0833
+Laings Garden, 40.1333, -74.8500
+Laird, 40.8333, -79.6333
+Laird Crossing, 40.8703, -79.6331
+Lairdsville, 41.2292, -76.6133
+Lake Ariel, 41.4539, -75.3831
+Lake Carey, 41.5958, -75.9342
+Lake City(Elk), 41.3647, -78.8858
+Lake City(Erie), 42.0142, -80.3456
+Lake Como, 41.8497, -75.3372
+Lake Denise, 40.2361, -79.7000
+Lake Harmony, 41.0606, -75.5914
+Lake Lynn, 39.7333, -79.8667
+Lake Naomi Estates, 41.1150, -75.4594
+Lake Pleasant, 41.9000, -79.8500
+Lake Run, 39.7281, -79.8608
+Lake Sheridan, 41.6333, -75.7833
+Lake Winola, 41.5000, -75.8333
+Lakemont, 40.4728, -78.3886
+Lakemont Terrace, 40.5167, -78.4167
+Lakeside(Bucks), 40.1514, -74.8167
+Lakeside(Susquehanna), 41.8572, -75.6583
+Laketon, 41.3656, -76.0581
+Laketon Heights, 40.4639, -79.8553
+Lakeview, 41.8639, -75.6181
+Lakeview Heights, 40.2667, -76.8167
+Lakeview Hospital, 42.1403, -80.0667
+Lakeville, 41.4381, -75.2769
+Lakewood(Wayne), 41.8519, -75.3817
+Lakewood(Erie), 42.0919, -80.1739
+Lamar, 41.0161, -77.5314
+Lamartine, 41.2225, -79.6342
+Lambert, 39.9133, -79.8722
+Lamberton, 39.9136, -79.8792
+Lambertsville, 40.0742, -78.9133
+Lambs Creek, 41.8442, -77.0989
+Lamokin Village, 39.8500, -75.3667
+Lamonaville, 41.4700, -79.0267
+Lamont, 41.6122, -78.8072
+Lamonts Corners, 41.2569, -80.4514
+Lamott, 40.0678, -75.1408
+Lampeter, 39.9900, -76.2400
+Lanark, 40.5517, -75.4331
+Lancaster, 40.0378, -76.3058
+Lancaster General Hospital, 40.0469, -76.3039
+Lancaster Junction, 40.1314, -76.4025
+Lancaster Osteopathic Hospital, 40.0414, -76.2806
+Lancasterville, 40.1181, -75.2483
+Landenberg, 39.7772, -75.7717
+Lander, 41.9669, -79.2383
+Landingville, 40.6261, -76.1239
+Landis Farms, 40.0667, -76.3167
+Landis Store, 40.4264, -75.6611
+Landis Valley, 40.0936, -76.2808
+Landisburg, 40.3425, -77.3075
+Landisville(Bucks), 40.3492, -75.1136
+Landisville(Lancaster), 40.0953, -76.4103
+Landon Station, 40.0786, -79.8247
+Landreth Manor, 40.1333, -74.8500
+Landrus, 41.6422, -77.2064
+Landstreet, 40.1914, -78.9106
+Lane, 40.6833, -79.6833
+Lanes Mills, 41.2200, -78.7761
+Lanesboro, 41.9569, -75.5853
+Laneville, 40.6794, -79.6908
+Langdon(Erie), 42.0769, -80.0281
+Langdon(Luzerne), 41.3194, -75.7256
+Langdon(Lycoming), 41.5167, -76.9500
+Langdondale, 40.1303, -78.2542
+Langeloth, 40.3650, -80.4142
+Langford Hills, 39.9667, -75.3667
+Langhorne, 40.1744, -74.9231
+Langhorne Gables, 40.1667, -74.9167
+Langhorne Gardens, 40.1803, -74.8875
+Langhorne Manor, 40.1669, -74.9181
+Langhorne Terrace, 40.1717, -74.9497
+Langville, 41.0356, -79.1767
+Lankenau Hospital, 39.9883, -75.2625
+Lansdale, 40.2414, -75.2842
+Lansdowne, 39.9381, -75.2722
+Lansdowne Park Gardens, 39.9167, -75.2667
+Lanse, 40.9750, -78.1297
+Lansford, 40.8317, -75.8828
+Lantz, 40.8369, -76.7700
+Lantz Corners, 41.7083, -78.6936
+Lapark, 40.0167, -76.1333
+Lapidea Hills, 39.9000, -75.3667
+Laporte, 41.4239, -76.4944
+Laquin, 41.6322, -76.6511
+Larabee, 41.9044, -78.3792
+Larchmont, 39.9875, -75.3831
+Larchmont Square, 39.9769, -75.3897
+Lardintown, 40.7050, -79.8128
+Large, 40.3000, -79.9000
+Larimer, 40.3453, -79.7267
+Larke, 40.4275, -78.2061
+Larkin Knoll, 39.8333, -75.4167
+Larkins Corner, 39.8333, -75.4167
+Larksville, 41.2450, -75.9311
+Larrys Creek, 41.2194, -77.2139
+Larryville, 41.2397, -77.2175
+Larue, 39.8203, -76.7606
+Lashley, 39.7594, -78.2811
+Lathrop, 41.6833, -75.8167
+Latimore, 40.0456, -77.1214
+Latrobe, 40.3211, -79.3797
+Latrobe Hospital, 40.3211, -79.3936
+Lattimer, 40.9939, -75.9617
+Lattimer Mines, 41.0000, -75.9500
+Laubach, 41.2606, -76.3792
+Lauffer, 40.1500, -79.5875
+Laughlin Corner, 40.6500, -80.5000
+Laughlintown, 40.2119, -79.1981
+Laurel(Cumberland), 40.0000, -77.2000
+Laurel(Chester), 39.9381, -75.7739
+Laurel(York), 39.8253, -76.5100
+Laurel Bend, 40.1333, -74.8500
+Laurel Falls, 39.8169, -79.1192
+Laurel Gardens(Allegheny), 40.5275, -80.0253
+Laurel Gardens(Luzerne), 40.9667, -76.0000
+Laurel Grove, 40.1525, -77.7108
+Laurel Hill(Washington), 40.3675, -80.2308
+Laurel Hill(Fayette), 39.9711, -79.7153
+Laurel Hill(Lancaster), 40.0731, -76.0844
+Laurel Junction, 40.8406, -76.0581
+Laurel Lake, 41.9569, -75.9186
+Laurel Mountain Village, 40.1689, -79.1397
+Laurel Park, 40.8706, -77.1786
+Laurel Run, 41.2222, -75.8633
+Laurel Summit, 40.1158, -79.1756
+Laureldale, 40.3881, -75.9183
+Laurella, 41.5936, -75.2094
+Laurelton, 40.8831, -77.1989
+Laurelville(Lancaster), 40.1167, -76.0833
+Laurelville(Westmoreland), 40.1431, -79.4847
+Laurys Station, 40.7231, -76.5306
+Lausanne, 40.9667, -75.8167
+Lavansville, 40.0158, -79.1536
+Lavelle, 40.7633, -76.3831
+Laverock, 40.0950, -75.1814
+Lavery, 41.8800, -80.2258
+Lawn, 40.2200, -76.5394
+Lawndale, 40.0503, -75.0919
+Lawndale Community Hospital, 40.0467, -75.0983
+Lawnherst, 40.6833, -75.2333
+Lawnton, 40.2583, -76.8042
+Lawrence, 40.3000, -80.1167
+Lawrence Corners, 41.8611, -77.0086
+Lawrence Flick State Hospital, 40.4469, -78.5600
+Lawrence Junction, 40.9678, -80.3781
+Lawrence Park(Erie), 42.1500, -80.0167
+Lawrence Park(Delaware), 39.9681, -75.3417
+Lawrenceville(Allegheny), 40.4675, -79.9608
+Lawrenceville(Tioga), 41.9975, -77.1264
+Lawrenceville(Lackawanna), 41.3558, -75.7481
+Lawson Heights, 40.2917, -79.3894
+Lawsonham, 40.9961, -79.4850
+Lawsville Center, 41.9389, -75.8428
+Lawton, 41.7858, -76.0711
+Layfield, 40.3178, -75.5697
+Layton, 40.0903, -79.7236
+Le Boeuf, 41.8833, -79.9500
+Le Boeuf Gardens, 41.9297, -79.9822
+Leacock, 40.0856, -76.2086
+Leaders Heights, 39.9064, -76.7192
+Leaf Park, 40.0333, -76.3333
+Leak Run, 40.4439, -79.7967
+Leaman Place, 40.0072, -76.1167
+Leamersville, 40.3683, -78.4272
+Learn Settlement, 40.6878, -78.9486
+Leasureville, 40.7469, -79.7039
+Leather Corner Post, 40.6208, -75.6386
+Leatherwood, 41.0300, -79.3914
+Lebanon, 40.3408, -76.4117
+Lebanon Church, 40.3667, -79.9000
+Lebo, 40.3500, -77.3000
+Lebo Vista, 41.3892, -77.4686
+Leck Kill, 40.7167, -76.6303
+Leckrone, 39.8614, -79.8703
+Lecontes Mills, 41.0831, -78.2836
+Lederach, 40.2617, -75.4064
+Ledgedale, 41.3706, -75.3292
+Ledy, 39.8578, -77.5431
+Lee, 41.1536, -76.0850
+Lee Mine, 41.2000, -76.0000
+Lee Park, 41.2311, -75.9150
+Leechburg(Allegheny), 40.5044, -79.7636
+Leechburg(Armstrong), 40.6269, -79.6058
+Leechs Corners, 41.4314, -80.3344
+Leedon Estates, 39.8833, -75.3333
+Leedon Gardens, 39.8833, -75.3333
+Leeper, 41.3703, -79.3044
+Lees Crossroads, 40.0697, -77.4422
+Lees Mill, 39.7381, -76.0800
+Leesburg, 41.1344, -80.2203
+Leesburg Station, 41.1431, -80.2414
+Leesport, 40.4469, -75.9667
+Leet, 40.5833, -80.2000
+Leetonia, 41.5997, -77.4956
+Leetsdale, 40.5631, -80.2086
+Lehigh, 41.2744, -75.4542
+Lehigh Furnace, 40.7425, -75.6803
+Lehigh Gap, 40.7767, -75.6086
+Lehigh University, 40.6000, -75.3833
+Lehigh Valley, 40.6333, -75.3833
+Lehighton, 40.8336, -75.7142
+Lehman(Luzerne), 41.3169, -76.0228
+Lehman(York), 39.8644, -76.8586
+Leibeyville, 40.7286, -75.8714
+Leibharts Corner, 39.9911, -76.4983
+Leidighs, 40.1444, -77.0914
+Leidy, 41.4053, -77.9222
+Leidytown, 40.3181, -75.2444
+Leinbachs, 40.3925, -75.9947
+Leiperville, 39.8669, -75.3408
+Leiphart Mill, 39.9869, -76.6031
+Leisenring, 39.9983, -79.6431
+Leith, 39.8844, -79.7264
+Leithsville, 40.5536, -75.3364
+Lemasters, 39.8611, -77.8597
+Lemon, 41.6161, -75.9428
+Lemont, 40.8106, -77.8186
+Lemont Furnace, 39.9139, -79.6694
+Lemoyne, 40.2411, -76.8944
+Lenape, 39.9128, -75.6319
+Lenape Heights, 40.7667, -79.5167
+Lenape Park, 40.7667, -79.5333
+Lenhartsville, 40.5728, -75.8883
+Lenker Manor, 40.2667, -76.8167
+Lenkerville, 40.5339, -76.9594
+Lenni, 39.8939, -75.4481
+Lenni Heights, 39.9000, -75.4333
+Lennox Park, 39.8667, -75.3833
+Lenover, 39.9553, -75.9469
+Lenox, 41.7117, -75.6733
+Lenoxville, 41.6622, -75.6375
+Leola, 40.0878, -76.1853
+Leolyn, 41.5867, -76.8869
+Leona, 41.8217, -76.7456
+Leonard, 41.0333, -78.4500
+Leonardsville, 41.0753, -75.6925
+Leopard, 40.0206, -75.4525
+Leopard Lakes, 40.0500, -75.4333
+LeRaysville, 41.8386, -76.1806
+Lerchs, 40.6997, -75.4175
+Lernerville, 40.7381, -79.7625
+Leroy, 41.6758, -76.7075
+Leslie Run, 40.9961, -75.7278
+Lester, 39.8708, -75.2831
+Letort, 39.9761, -76.4067
+Letterkenny, 40.0667, -77.6833
+Letterkenny Army Depot, 39.9333, -77.6667
+Level Corner, 41.2019, -77.1883
+Level Green, 40.3933, -79.7206
+Levittown, 40.1550, -74.8292
+Lewis Corner, 41.9008, -77.9289
+Lewis Corners, 41.8958, -75.6633
+Lewis Crossing, 39.8675, -79.8694
+Lewis Mills, 40.0992, -75.8289
+Lewis Run, 41.8708, -78.6617
+Lewisberry, 40.1350, -76.8600
+Lewisburg, 40.9644, -76.8847
+Lewistown(Mifflin), 40.5992, -77.5717
+Lewistown(Schuylkill), 40.7325, -76.0283
+Lewistown Hospital, 40.6175, -77.5681
+Lewistown Junction, 40.5903, -77.5778
+Lewisville(Chester), 39.7225, -75.8753
+Lewisville(Indiana), 40.5106, -79.3214
+Lewisville(Potter), 41.9000, -77.7667
+Lexington, 40.1883, -76.3000
+Liberty(Allegheny), 40.3253, -79.8564
+Liberty(Fayette), 40.0425, -79.6608
+Liberty(McKean), 41.7092, -78.2164
+Liberty(Tioga), 41.5583, -77.1050
+Liberty Corners, 41.7667, -76.4500
+Liberty Square, 39.8000, -76.2500
+Library, 40.2897, -80.0100
+Library Junction, 40.2875, -80.0544
+Lickdale, 40.4500, -76.5122
+Licking, 41.1333, -79.5500
+Licking Creek, 39.9833, -78.0833
+Lickingville, 41.3778, -79.3686
+Liewellyn Corners, 41.2331, -75.8014
+Light Street, 41.0361, -76.4239
+Lightner, 39.9667, -76.7833
+Ligonier, 40.2431, -79.2378
+Lilly, 40.4258, -78.6203
+Lillyville, 40.8442, -80.2367
+Lima, 39.9172, -75.4408
+Lime Bluff, 41.2294, -76.7608
+Lime Ridge, 41.0278, -76.3397
+Lime Valley, 39.9631, -76.2303
+Limehill, 41.7247, -76.2856
+Limekiln, 40.3500, -75.8000
+Limeport, 40.5089, -75.4475
+Limerick, 40.2308, -75.5225
+Limerick Center, 40.2364, -75.5367
+Limerock, 40.1589, -76.3408
+Limestone, 41.1286, -79.3272
+Limestoneville, 41.0392, -76.7481
+Limeville, 40.0019, -75.9806
+Lincoln(Allegheny), 40.2833, -79.8333
+Lincoln(Lancaster), 40.1964, -76.2014
+Lincoln Acres, 40.3333, -79.7167
+Lincoln Colliery, 40.6000, -76.3833
+Lincoln Falls, 41.5169, -76.6628
+Lincoln Heights, 40.2667, -75.8000
+Lincoln Heights, 40.3072, -79.6172
+Lincoln Hill, 40.1536, -80.2928
+Lincoln Park(Delaware), 39.9000, -75.2833
+Lincoln Park(Allegheny), 40.4667, -79.8333
+Lincoln Park(Berks), 40.3147, -75.9858
+Lincoln Terrace, 40.6917, -75.2567
+Lincoln University, 39.8003, -75.9228
+Lincolnville, 41.7936, -79.8383
+Lincolnway, 39.9667, -76.7833
+Linconia, 40.1256, -74.9828
+Lindaville, 41.7278, -75.8147
+Lindberg Heights, 40.2283, -75.5317
+Lindberg Terrace, 40.1833, -75.5500
+Lindbergh, 41.1106, -75.9442
+Linden(Washington), 40.2281, -80.1411
+Linden(Lycoming), 41.2308, -77.1397
+Linden Grove, 40.3672, -80.0153
+Linden Hall, 40.7969, -77.7611
+Linds Crossing, 40.4419, -78.3219
+Lindsey, 40.9333, -78.9667
+Line Lexington, 40.2892, -75.2614
+Line Mountain, 40.7125, -76.5575
+Linesville, 41.6561, -80.4242
+Linfield, 40.2100, -75.5703
+Linglestown, 40.3339, -76.7894
+Linhart, 40.4225, -79.8147
+Linn, 40.0261, -79.8572
+Linntown, 40.9589, -76.8994
+Linville Circle, 40.0306, -76.2653
+Linwood, 39.8264, -75.4258
+Linwood Terrace, 39.8333, -75.4167
+Lionville, 40.0536, -75.6603
+Lippincott, 39.9389, -80.1192
+Lisbon, 41.1972, -79.7944
+Lisburn, 40.1678, -76.9106
+Listie, 40.0281, -79.0136
+Listonburg, 39.7547, -79.3144
+Litchfield, 41.9675, -76.4306
+Lithia Spring, 40.9208, -76.7636
+Lithia Springs, 40.9000, -76.8000
+Lithia Valley, 41.5667, -75.7833
+Lititz, 40.1572, -76.3072
+Little Beaver, 40.8833, -80.4667
+Little Britain, 39.7789, -76.1169
+Little Chapel, 41.4189, -75.3694
+Little Chicago, 39.8600, -79.9608
+Little Cooley, 41.7406, -79.8942
+Little Corners, 41.6667, -80.1167
+Little Gap, 40.8328, -75.5228
+Little Germany, 40.3839, -77.2653
+Little Hickory, 41.5408, -79.3978
+Little Hope, 42.0989, -79.8192
+Little Italy, 40.2681, -75.0242
+Little Jack Corners, 40.1578, -78.3564
+Little Kansas, 40.4878, -77.8111
+Little Mahanoy, 40.7667, -76.7667
+Little Marsh, 41.8767, -77.4017
+Little Meadows, 41.9906, -76.1311
+Little Roundtop, 40.6522, -77.3575
+Little Summit(Fayette), 39.9897, -79.6714
+Little Summit(Monroe), 41.0992, -75.4131
+Little Summit(Washington), 40.1172, -80.1114
+Little Washington(Chester), 40.0481, -75.7853
+Little Washington(Cumberland), 40.1667, -77.4000
+Littles Corners, 41.7131, -80.2322
+Littlestown, 39.7444, -77.0883
+Littletown, 40.5203, -79.0261
+Live Easy, 39.8631, -79.9372
+Liverpool, 40.5747, -76.9894
+Livonia, 40.9806, -77.2919
+Lizard Creek Junction, 40.7928, -75.6606
+Llandrilla, 40.0167, -75.2500
+Llanerch, 39.9714, -75.2994
+Llanerch Manor, 40.0000, -75.3000
+Llanfair, 40.2856, -78.7233
+Llangelan Hills, 40.0000, -75.3833
+Llewellyn, 40.6728, -76.2794
+Lloydell, 40.3142, -78.6919
+Lloydsville, 40.3106, -79.4011
+Lloydville, 40.6700, -78.4067
+Llyswen, 40.4783, -78.4033
+Loag, 40.1289, -75.8133
+Lobachsville, 40.4094, -75.7353
+Loch Lomond Junction, 40.9161, -78.1975
+Lochiel, 40.9483, -76.9547
+Lochland, 40.6975, -75.7353
+Lochvale, 40.8650, -78.8492
+Lock Haven, 41.1369, -77.4472
+Lock Haven Hospital, 41.1306, -77.4750
+Lock No 4, 40.1333, -79.9000
+Locke Mills, 40.7106, -77.5236
+Lockport(Clinton), 41.1408, -77.4411
+Lockport(Mifflin), 40.5431, -77.6592
+Lockport(Northampton), 40.7367, -75.5742
+Lockport(Westmoreland), 40.3917, -79.1222
+Locksley, 39.9297, -75.5072
+Lockview, 40.1572, -79.9100
+Lockville, 41.4169, -75.8781
+Lockwood, 41.5289, -78.2744
+Locust(Columbia), 40.8833, -76.3833
+Locust(Indiana), 40.8564, -78.9728
+Locust Gap, 40.7717, -76.4417
+Locust Grove(Centre), 40.8192, -77.5814
+Locust Grove(Chester), 39.9500, -75.6000
+Locust Grove(Lancaster), 40.0800, -76.6594
+Locust Grove(Snyder), 40.6744, -76.9475
+Locust Hill, 39.7544, -79.8694
+Locust Lakes Village, 41.1453, -75.5444
+Locust Point, 40.1972, -77.0642
+Locust Ridge, 40.5000, -79.9833
+Locust Run, 40.5547, -77.2731
+Locust Spring, 39.9333, -76.5750
+Locust Summit, 40.7719, -76.4042
+Locust Valley(Schuylkill), 41.8044, -76.0619
+Locust Valley(Lehigh), 40.4956, -75.4078
+Locustdale, 40.7772, -76.3764
+Lodi, 40.5514, -75.0844
+Lofty, 40.8683, -76.0300
+Log Pile, 40.1631, -80.2928
+Logan(Indiana), 40.8167, -78.8678
+Logan(Blair), 40.5000, -78.4000
+Logan(Philadelphia), 40.0283, -75.1519
+Logan Mills, 41.0067, -77.3831
+Logans Ferry, 40.5667, -79.7500
+Logans Ferry Heights, 40.5453, -79.7547
+Logansport, 40.7667, -79.5333
+Loganton, 41.0342, -77.3069
+Loganville, 39.8556, -76.7078
+Logue, 41.5589, -77.9503
+Loleta, 41.3989, -79.0797
+London, 41.1436, -80.1489
+London Britain, 39.7500, -75.7833
+London Grove, 39.8333, -75.8167
+Lone Pine, 40.0742, -80.1725
+Lonely Acres, 40.5508, -78.6931
+Long Acre Park, 39.9333, -75.2667
+Long Branch, 40.1036, -79.8694
+Long Brook, 41.3708, -76.4856
+Long Pond, 41.0533, -75.4633
+Long Run(Cambria), 40.6614, -78.8217
+Long Run(Carbon), 40.8556, -75.7003
+Long Valley, 41.6497, -76.5683
+Longbridge, 40.2692, -79.2958
+Longfellow, 40.5044, -77.6739
+Longlevel, 40.0167, -76.5333
+Longmead Farms, 40.0864, -74.9722
+Longs Crossroad, 40.6678, -78.5767
+Longsdale, 40.4872, -75.6711
+Longsdorf, 40.1019, -77.3400
+Longstown, 39.9833, -76.7667
+Longswamp, 40.4981, -75.6553
+Longview, 40.3478, -80.0150
+Longwood, 39.8675, -75.6708
+Lookabough Corners, 40.6642, -79.6042
+Lookout, 41.7833, -75.1833
+Loomis Park, 41.2039, -75.9703
+Loop(Indiana), 40.8997, -79.1658
+Loop(Blair), 40.4219, -78.3619
+Loop Station, 40.4167, -78.4000
+Lopez, 41.4578, -76.3339
+Lorain, 40.2989, -78.8925
+Lorane, 40.2883, -75.8550
+Lorberry, 40.6017, -76.4453
+Lorberry Junction, 40.5886, -76.4131
+Lords Valley, 41.3675, -75.0628
+Lorenton, 41.5444, -77.2858
+Loretto, 40.5031, -78.6306
+Loretto Road, 40.5089, -78.6553
+Loschs, 40.6444, -77.1458
+Losh Run, 40.4550, -77.0319
+Lost Creek, 40.8064, -76.2472
+Lottsville, 41.9517, -79.4336
+Loucks Mills, 41.8450, -77.7014
+Louden Hill, 41.7717, -75.8986
+Loux Corner, 40.3469, -75.2239
+Louxs Corner, 40.4633, -75.3111
+Lovedale, 40.2775, -79.8681
+Lovejoy, 40.7072, -78.9583
+Lovell, 41.9061, -79.7025
+Lovelton, 41.5392, -76.1886
+Lovely, 40.2094, -78.6053
+Lover, 40.1125, -79.9506
+Lovi, 40.6800, -80.1547
+Lowber(Fayette), 40.0692, -79.8361
+Lowber(Westmoreland), 40.2458, -79.7711
+Lowell, 40.7300, -77.2961
+Lower, 40.8167, -75.5667
+Lower Allen, 40.2167, -76.9333
+Lower Alsace, 40.3333, -75.8833
+Lower Askam, 41.1942, -75.9711
+Lower Augusta, 40.8000, -76.8000
+Lower Brownville, 40.8175, -76.2175
+Lower Burrell, 40.5531, -79.7575
+Lower Chanceford, 39.8167, -76.3833
+Lower Chichester, 39.8333, -75.4167
+Lower Dutchtown, 40.4172, -78.6294
+Lower Frankford, 40.2333, -77.3000
+Lower Frederick, 40.2833, -75.4833
+Lower Gwynedd, 40.1833, -75.2333
+Lower Heidelberg, 40.3500, -76.0500
+Lower Hopewell, 39.7842, -76.0222
+Lower Longswamp, 40.4908, -75.6450
+Lower Macungie, 40.5500, -75.5667
+Lower Mahanoy, 40.6667, -76.8833
+Lower Makefield, 40.2333, -74.8333
+Lower Merion, 40.0333, -75.3000
+Lower Mifflin, 40.2333, -77.4333
+Lower Milford, 40.4667, -75.4667
+Lower Moreland, 40.1333, -75.0500
+Lower Mount Bethel, 40.8000, -75.1667
+Lower Nazareth, 40.7167, -75.3333
+Lower Orchard, 40.1500, -74.8500
+Lower Oxford, 39.8000, -75.9833
+Lower Paxton, 40.3167, -76.8000
+Lower Peanut, 39.9744, -79.7628
+Lower Pottsgrove, 40.2667, -75.6000
+Lower Providence, 40.1333, -75.4333
+Lower Sagon, 40.8833, -76.6833
+Lower Salford, 40.2667, -75.4000
+Lower Saucon, 40.6061, -75.2828
+Lower Southampton, 40.1500, -74.9833
+Lower Swatara, 40.2167, -76.7667
+Lower Tannersville, 41.0317, -75.3003
+Lower Turkeyfoot, 39.8667, -79.3500
+Lower Tyrone, 40.0667, -79.6500
+Lower Whyel, 40.2236, -79.6822
+Lower Windsor, 39.9667, -76.5333
+Lower Yoder, 40.3333, -78.9500
+Lowhill(Washington), 40.0100, -79.9511
+Lowhill(Lehigh), 40.6500, -75.6500
+Lowville, 42.0247, -79.8217
+Loyalhanna, 40.3225, -79.3625
+Loyalhanna Woodlands Number, 40.4511, -79.4414
+Loyalsockville, 41.3208, -76.9097
+Loyalton, 40.5689, -76.7619
+Loyalville, 41.3361, -76.0994
+Loysburg, 40.1608, -78.3753
+Loysburg Gap, 40.1597, -78.3661
+Loysville, 40.3656, -77.3447
+Lucerne Mines, 40.5589, -79.1514
+Luces Corners, 41.6161, -79.8333
+Lucesco, 40.6333, -79.6167
+Lucinda, 41.3083, -79.3700
+Luciusboro, 40.5106, -79.1225
+Lucket, 40.4636, -78.6200
+Lucknow, 40.3275, -76.8861
+Lucky, 39.9036, -76.4458
+Lucon, 40.2350, -75.4161
+Lucullus, 41.3689, -77.5403
+Lucy Crossing, 40.6833, -75.2333
+Lucy Furnace, 40.3933, -77.8861
+Ludlow, 41.7283, -78.9436
+Ludwigs Corner, 40.1156, -75.6939
+Luke Fidler, 40.8000, -76.5500
+Lumber, 41.4500, -78.1833
+Lumber City(Clearfield), 40.9242, -78.5753
+Lumber City(Mifflin), 40.6603, -77.6011
+Lumberville, 40.4067, -75.0383
+Lundys Lane, 41.8925, -80.3392
+Lungerville, 41.2775, -76.5122
+Lurgan, 40.0939, -77.6314
+Lushbaugh, 41.4231, -78.0317
+Luthers Mills, 41.7822, -76.5667
+Luthersburg, 41.0533, -78.7194
+Lutztown, 40.2000, -77.1833
+Lutzville, 40.0081, -78.4358
+Luxor, 40.3342, -79.4783
+Luzerne(Fayette), 39.9992, -79.9631
+Luzerne(Luzerne), 41.2856, -75.9014
+Lycippus, 40.2289, -79.4292
+Lycoming, 41.3000, -77.1000
+Lykens, 40.5667, -76.7008
+Lyleville, 40.7392, -78.5403
+Lymanville, 41.6486, -75.9533
+Lymehurst, 41.2469, -76.9525
+Lynces Junction, 41.6242, -80.3306
+Lynch, 41.6022, -79.0506
+Lynchville, 41.4372, -78.5636
+Lyndell, 40.0594, -75.7450
+Lyndon, 40.0061, -76.2967
+Lyndora, 40.8522, -79.9272
+Lynn(Lehigh), 40.6667, -75.7833
+Lynn(Susquehanna), 41.6644, -75.9381
+Lynnewood Gardens, 40.0833, -75.1167
+Lynnport, 40.6753, -75.8053
+Lynnville, 40.6469, -75.7519
+Lynnwood(Luzerne), 41.2347, -75.9319
+Lynnwood(Fayette), 40.1242, -79.8436
+Lynnwood Park, 40.0000, -75.3000
+Lynoak, 40.3167, -75.9500
+Lynwood, 40.3167, -75.9500
+Lyon Station, 40.4833, -75.7500
+Lyon Valley, 40.6289, -75.6706
+Lyona, 41.6933, -79.9683
+Lyons, 40.4819, -75.7581
+Lyons Run Mine, 40.3667, -79.7333
+Lyonstown, 40.9375, -77.7428

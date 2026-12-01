@@ -1,0 +1,637 @@
+P & W Patch, 40.2833, -80.4667
+P and W Patch, 40.2639, -80.4775
+P&OV Junction, 40.4667, -80.0833
+Packer, 40.9000, -75.8833
+Packerton, 40.8550, -75.7194
+Packerton Junction, 40.8633, -75.7214
+Paddytown, 39.8486, -79.2753
+Pageville, 41.8600, -80.2667
+Paine, 41.3622, -78.5761
+Paint, 40.2436, -78.8492
+Paint Mills, 41.2514, -79.4142
+Painter Run, 41.8600, -77.0581
+Painters Crossroads, 39.8808, -75.5472
+Paintersville(Mifflin), 40.6494, -77.4525
+Paintersville(Westmoreland), 40.2167, -79.6000
+Paintertown, 40.3333, -79.7167
+Paisley, 39.8625, -79.9550
+Palestine, 41.0231, -78.2217
+Paletown, 40.4264, -75.3161
+Pallas, 40.7122, -76.9536
+Palm, 40.4281, -75.5333
+Palmdale, 40.2978, -76.6189
+Palmer(Crawford), 41.7608, -80.4294
+Palmer(Fayette), 39.9117, -79.9200
+Palmer(Montgomery), 40.7000, -75.2667
+Palmer Heights, 40.6872, -75.2628
+Palmerton, 40.8014, -75.6106
+Palmertown, 40.4714, -79.1817
+Palmyra, 40.3089, -76.5936
+Palo Alto(Schuylkill), 40.6872, -76.1725
+Palo Alto(Bedford), 39.7636, -78.7503
+Palomino Farms, 40.2394, -75.1297
+Pancake, 41.0522, -77.9181
+Pancoast, 41.1286, -78.8231
+Panic, 41.0361, -78.9475
+Panorama Village, 40.7842, -77.8103
+Pansy, 41.0417, -79.1517
+Pansy Hill, 40.3489, -76.4656
+Panther(Clinton), 41.1064, -77.8306
+Panther(Pike), 41.2800, -75.2997
+Paoli, 40.0419, -75.4767
+Paper Mill, 41.0297, -76.4411
+Paper Mills, 40.1400, -75.0744
+Paradise(Lancaster), 40.0097, -76.1289
+Paradise(Schuylkill), 40.5689, -76.3814
+Paradise Crossing, 41.1278, -75.3406
+Paradise Falls, 41.1500, -75.2833
+Paradise Furnace, 40.3122, -78.1256
+Paradise Valley, 41.1219, -75.2811
+Pardee(Clearfield), 40.9381, -78.2042
+Pardee(Union), 40.8606, -77.2722
+Pardeesville, 41.0017, -75.9667
+Pardoe, 41.2181, -80.1450
+Pardus, 41.1458, -78.8872
+Paris, 40.4036, -80.5128
+Park, 40.6167, -79.5667
+Park Crest, 40.8167, -76.0475
+Park Forest Village, 40.8067, -77.9172
+Park Gate, 40.8542, -80.3075
+Park Heights, 39.8000, -76.9833
+Park Hills(York), 39.8000, -76.9833
+Park Hills(Centre), 40.7975, -77.8994
+Park Manor, 40.3167, -75.9500
+Park Meadows, 40.3333, -79.7167
+Park Place, 40.8383, -76.0983
+Park View, 40.5017, -79.9314
+Park View Heights, 40.9178, -77.7583
+Park Way Manor, 40.5883, -75.5497
+Park Wynne Estates, 39.9667, -75.3667
+Parkchester, 39.9500, -75.6000
+Parker, 41.0958, -79.6828
+Parker City, 41.0833, -79.6833
+Parker Ford, 40.1994, -75.5842
+Parkers Glen, 41.4361, -74.8864
+Parkersville, 39.8889, -75.6464
+Parkesburg, 39.9586, -75.9197
+Parkhill, 40.3606, -78.8714
+Parkland, 40.1589, -74.9322
+Parkland Heights, 40.1569, -74.9422
+Parks, 40.6500, -79.5333
+Parks Crossroad, 41.8172, -76.0175
+Parkside(Delaware), 39.8642, -75.3789
+Parkside(Monroe), 41.1011, -75.2508
+Parkside Courts, 40.6047, -75.5333
+Parkside Manor, 39.8667, -75.3833
+Parkstown(Cambria), 40.3264, -78.8794
+Parkstown(Lawrence), 41.0164, -80.4067
+Parktown Estates, 40.2000, -74.8167
+Parkvale, 41.7178, -75.8725
+Parkview Gardens, 40.6500, -75.5000
+Parkview Hospital, 40.0186, -75.0989
+Parkville, 39.7811, -76.9636
+Parkway Center, 40.4333, -80.0500
+Parkwood, 40.6189, -79.3014
+Parnassus, 40.5569, -79.7622
+Parrish, 41.4914, -78.9969
+Parrs Mill, 40.9069, -76.4725
+Parryville, 40.8181, -75.6731
+Parsons, 41.2600, -75.8422
+Parsonsville, 40.8467, -78.3325
+Parsonville(Butler), 41.0594, -79.8097
+Parsonville(Clearfield), 40.8333, -78.3500
+Parvin, 41.0592, -77.5158
+Paschall, 39.9333, -75.2333
+Passavant Hospital, 40.0094, -80.0008
+Passer, 40.5172, -75.3322
+Passmore, 40.3667, -75.6333
+Patagonia, 41.2478, -80.5122
+Patchel Run, 41.4167, -79.8333
+Patchinville, 40.7333, -78.8167
+Patchville, 40.7806, -78.7769
+Patience, 39.8733, -78.6108
+Patricksburg, 40.7731, -76.8003
+Patterson, 40.7500, -80.3333
+Patterson Grove, 41.2317, -76.2403
+Patterson Heights, 40.7394, -80.3294
+Patterson Hill, 40.2803, -79.8708
+Patterson Township, 40.7667, -80.3333
+Pattersons Mill, 40.2922, -80.4486
+Pattersonville, 40.8394, -76.2275
+Patton, 40.6231, -78.6525
+Pattonville, 40.7750, -79.5211
+Paulton, 40.5706, -79.5750
+Paupack, 41.3961, -75.1967
+Pavia, 40.2572, -78.5847
+Paxinos, 40.8506, -76.5808
+Paxinosa, 40.7117, -75.2011
+Paxtang, 40.2589, -76.8322
+Paxtang Manor, 40.2667, -76.8167
+Paxton, 40.5961, -76.9375
+Paxtonia, 40.3172, -76.7947
+Paxtonville, 40.7703, -77.0839
+Peacedale, 39.7450, -75.9069
+Peaceful Valley, 41.0528, -79.8300
+Peach Bottom, 39.7508, -76.2261
+Peach Bottom Village, 39.7833, -76.1833
+Peach Glen, 40.0231, -77.2303
+Peale, 40.9978, -78.0817
+Pealertown, 41.1181, -76.3631
+Peanut(Westmorelan), 40.3358, -79.3156
+Peanut(Lawrence), 41.0086, -80.4706
+Pearl, 41.2753, -79.9222
+Pebble Acres, 40.3500, -75.2167
+Pebble Hill, 40.3500, -75.2167
+Pecan, 41.3356, -79.8853
+Pechin, 39.9631, -79.6156
+Pecks Pond, 41.2831, -75.0925
+Peckville, 41.4764, -75.5736
+Pemberton, 40.6219, -78.1686
+Pen Argyl, 40.8686, -75.2553
+Pen Mar, 39.7203, -77.5069
+Penarth, 40.0167, -75.2500
+Penbrook, 40.2753, -76.8483
+Penbryn, 41.5967, -76.8764
+Pencoyd, 40.0333, -75.2500
+Pendle Hill, 39.9092, -75.3692
+Penfield(Clearfield), 41.2083, -78.5758
+Penfield(Delaware), 39.9806, -75.2892
+Penfield Downs, 39.9833, -75.2667
+Penllyn, 40.1700, -75.2456
+Penn, 40.3289, -79.6414
+Penn Allen, 40.7322, -75.3656
+Penn Center, 39.9500, -75.1667
+Penn Five, 40.8269, -78.2689
+Penn Forest, 40.9667, -75.6500
+Penn Glyn, 40.3242, -79.6894
+Penn Hall, 40.8608, -77.5578
+Penn Haven Junction, 40.9450, -75.7472
+Penn Heights, 39.8000, -76.9833
+Penn Hill, 39.7806, -76.1792
+Penn Hill Apartments, 39.8667, -75.3333
+Penn Hill Homes, 39.8667, -75.3333
+Penn Hills, 40.4667, -79.8667
+Penn Pines, 39.9333, -75.3000
+Penn Pitt, 39.7892, -79.9250
+Penn Ridge, 40.4636, -79.8128
+Penn Rose, 40.4833, -79.8333
+Penn Rose Park, 40.0750, -76.3164
+Penn Run, 40.6186, -79.0114
+Penn Square, 40.1428, -75.3147
+Penn Valley(Bucks), 40.1797, -74.7964
+Penn Valley(Montgomery), 40.0000, -75.2667
+Penn Valley Terrace, 40.1667, -74.9167
+Penn View, 40.8464, -77.4528
+Penn Village, 40.2500, -75.6500
+Penn Wood, 40.0289, -78.4325
+Penn Wynne, 39.9861, -75.2758
+Pennbrook, 40.2500, -75.2833
+Penncraft, 39.9600, -79.9133
+Penndel, 40.1519, -74.9169
+Pennersville, 39.7267, -77.4792
+Pennfield, 40.1333, -74.8500
+Pennhurst, 40.1911, -75.5750
+Pennington, 40.6950, -78.1603
+Pennline, 41.7122, -80.5117
+Penns Creek, 40.8597, -77.0556
+Penns Park, 40.2658, -74.9983
+Penns Woods, 40.3333, -79.7167
+Pennsburg, 40.3908, -75.4925
+Pennsbury, 39.8667, -75.6167
+Pennsbury Heights, 40.2000, -74.8167
+Pennsbury Village, 40.4333, -80.0667
+Pennsdale, 41.2431, -76.7969
+Pennside(Erie), 41.8506, -80.4014
+Pennside(Berks), 40.3372, -75.8789
+Pennsville(Northampton), 40.7486, -75.5047
+Pennsville(Fayette), 40.0717, -79.5631
+Pennsylvania Furnace, 40.7058, -78.0039
+Pennsylvania Hospital, 39.9453, -75.1564
+Pennsylvania State Hospital, 40.2842, -76.8758
+Pennsylvania State Lunatic Asylum, 40.2842, -76.8758
+Pennville, 39.7894, -76.9983
+Pennwyn, 40.2942, -75.9772
+Pennypack Woods, 40.0542, -75.0164
+Penobscot, 41.1664, -75.8644
+Penoke, 41.5061, -79.0711
+Penowa, 40.2869, -80.5033
+Penryn, 40.2050, -76.3686
+Pensyls Mill, 40.9031, -76.4894
+Pentland, 39.7908, -76.8542
+Pequea, 39.8881, -76.3675
+Percy, 39.9325, -79.6517
+Perdix, 40.3556, -76.9583
+Perkasie, 40.3719, -75.2931
+Perkiomen Heights, 40.3761, -75.5161
+Perkiomen Junction, 40.1164, -75.4756
+Perkiomen Valley Convalescent Home, 40.2275, -75.4583
+Perkiomen Village, 40.2000, -75.4667
+Perkiomenville, 40.3242, -75.4783
+Perrine Corners, 41.2886, -80.0717
+Perry Square, 42.1333, -80.0833
+Perrymont, 40.5500, -80.0167
+Perryopolis, 40.0869, -79.7508
+Perrys Corners, 41.1978, -80.0789
+Perrysville, 40.5347, -80.0331
+Perryville(Clarion), 41.0981, -79.6669
+Perryville(Lycoming), 41.3211, -77.0997
+Perryville(Westmoreland), 40.5128, -79.5233
+Peru, 40.8547, -77.7669
+Peru Mills, 40.3747, -77.6872
+Perulack, 40.3428, -77.6406
+Peters Corner, 40.3756, -75.0419
+Peters Creek, 40.3000, -79.9000
+Peters Store, 40.7500, -75.6167
+Petersburg(Huntingdon), 40.5725, -78.0472
+Petersburg(Mercer), 41.4392, -80.2550
+Petersburg(York), 39.9008, -76.5783
+Petersville(Butler), 40.8239, -80.0114
+Petersville(Northampton), 40.7525, -75.4778
+Petroleum Center, 41.5161, -79.6825
+Petrolia, 41.0167, -79.7178
+Pettis, 41.6667, -80.1167
+Pew, 41.0333, -79.2500
+Pheasant Hill, 40.0667, -76.3167
+Philadelphia, 39.9522, -75.1642
+Philadelphia Osteopathic Hospital, 40.0033, -75.2133
+Philadelphia State Hospital, 40.1117, -74.9806
+Philhaven Hospital, 40.2681, -76.4628
+Philipsburg(Centre), 40.8964, -78.2208
+Philipsburg(Washington), 40.0617, -79.8814
+Philipston, 40.9742, -79.5906
+Phillips(Tioga), 41.9392, -77.4836
+Phillips(Fayette), 39.9392, -79.7292
+Phillipston, 41.0333, -79.5000
+Phillipsville(Erie), 42.0367, -79.8850
+Phillipsville(Chester), 40.0011, -75.8975
+Philmont, 40.1500, -75.0500
+Philmont Manor, 40.1500, -75.0500
+Philmont Park, 40.1500, -75.0500
+Phoenix Park, 40.6825, -76.2903
+Phoenixville, 40.1303, -75.5153
+Piatt(Sullivan), 41.5508, -76.7169
+Piatt(Lycoming), 41.2167, -77.2167
+Pickering, 40.1092, -75.5281
+Picture Rocks, 41.2797, -76.7133
+Pierce(Allegheny), 40.3000, -79.9000
+Pierce(Armstrong), 41.0333, -79.2500
+Pierceville, 39.7542, -76.7800
+Pigeon, 41.5306, -79.0514
+Pigs Ear, 41.5633, -78.9372
+Pikeland, 40.1003, -75.6119
+Pikes Creek, 41.3064, -76.0964
+Pikes Peak, 40.5983, -79.0111
+Piketown, 40.3786, -76.7561
+Pikeville, 40.3983, -75.7239
+Pilgerts, 40.4744, -75.6539
+Pilgrim Gardens, 39.9564, -75.3247
+Pilgrimham, 41.2336, -79.6031
+Pillow, 40.6408, -76.8028
+Pilltown, 40.1714, -79.0133
+Pindleton, 40.5064, -78.8100
+Pine(Tioga), 41.6103, -77.4067
+Pine(Clinton), 41.1664, -77.3139
+Pine Avenue, 42.1000, -80.0500
+Pine Bank, 39.7569, -80.3097
+Pine City, 41.3050, -79.5078
+Pine Flats(Indian), 40.6592, -78.9203
+Pine Flats(Pike), 41.2406, -75.1022
+Pine Forge, 40.2828, -75.6911
+Pine Furnace, 40.8536, -79.4294
+Pine Glen(Mifflin), 40.5017, -77.6806
+Pine Glen(Centre), 41.0889, -78.0569
+Pine Grove(Cambria), 40.4853, -78.6208
+Pine Grove(Clearfield), 40.9789, -78.4533
+Pine Grove(Susquehanna), 41.6578, -75.8008
+Pine Grove(Schuylkill), 40.5483, -76.3850
+Pine Grove(Lancaster), 39.7944, -76.0472
+Pine Grove(Perry), 40.3822, -77.4444
+Pine Grove Furnace, 40.0333, -77.2989
+Pine Grove Mills, 40.7336, -77.8858
+Pine Hall, 40.7761, -77.8853
+Pine Hill(Somerset), 39.8872, -78.9900
+Pine Hill(Armstrong), 40.8164, -79.5325
+Pine Hill(Schuylkill), 40.6992, -76.2858
+Pine Junction, 40.8389, -76.0675
+Pine Mill, 41.7858, -75.2431
+Pine Ridge, 39.9194, -75.3725
+Pine Run(Bucks), 40.3308, -75.1456
+Pine Run(Lycoming), 41.2378, -77.1778
+Pine Summit, 41.1778, -76.5647
+Pine Swamp, 40.1836, -75.7858
+Pine Valley, 41.9675, -79.5189
+Pine View, 41.1356, -75.9483
+Pine Waters, 40.4206, -75.7075
+Pinecreek, 41.1592, -79.0589
+Pinecrest, 40.1667, -74.9167
+Pinecroft, 40.5686, -78.3503
+Pinedale, 40.6333, -76.0833
+Pinehurst, 40.6039, -80.1847
+Pineton, 40.6011, -78.9019
+Pinetown, 40.1200, -76.9011
+Pinetree, 40.1128, -79.6011
+Pineville(Bucks), 40.2961, -75.0061
+Pineville(Warren), 41.6319, -79.5056
+Pinewood, 40.1567, -74.8211
+Piney, 41.1333, -79.4667
+Piney Fork, 40.2897, -79.9964
+Pink, 41.4786, -75.3353
+Pinkerton, 39.8472, -79.2397
+Pinney Corners, 41.7169, -80.0214
+Pinola, 40.0375, -77.5919
+Piolett, 41.0567, -79.4028
+Pioneer, 41.5311, -79.6653
+Piper, 41.1847, -78.1456
+Pipersville, 40.4253, -75.1397
+Pitcairn, 40.4031, -79.7783
+Pithole City, 41.5208, -79.5872
+Pitman, 40.7150, -76.5211
+Pitt Gas, 39.9800, -80.0281
+Pittock, 40.4869, -80.0847
+Pitts, 41.7442, -77.2703
+Pittsburgh, 40.4406, -79.9961
+Pittsburgh Tuberculosis Sanitarium, 40.4769, -79.9025
+Pittsburgh Valley, 39.9500, -76.3500
+Pittsfield, 41.8356, -79.3817
+Pittston, 41.3258, -75.7897
+Pittston Junction, 41.3417, -75.7861
+Pittsville, 41.2561, -79.7408
+Plain Grove, 41.0542, -80.1431
+Plainfield(York), 40.1697, -76.7647
+Plainfield(Cumberland), 40.2031, -77.2903
+Plainfield(Montgomery), 40.8167, -75.2500
+Plains, 41.2753, -75.8506
+Plainsville, 41.2903, -75.8500
+Plainview, 39.9261, -77.1644
+Plainville, 40.2658, -76.5756
+Plane Bank, 40.4092, -78.6300
+Planebrook, 40.0394, -75.5742
+Plank, 41.5711, -77.2464
+Platea, 41.9503, -80.3283
+Plateau Heights, 41.6667, -80.1167
+Plattsville, 40.6922, -78.7461
+Plaza, 40.8833, -79.8833
+Plaza Heights, 39.8000, -76.9833
+Pleasant, 41.8000, -79.1833
+Pleasant Corners, 40.6833, -75.6908
+Pleasant Gap, 40.8681, -77.7469
+Pleasant Grove(Lancaster), 39.7308, -76.1942
+Pleasant Grove(Union), 40.9325, -77.1328
+Pleasant Grove(Washington), 40.0764, -80.3569
+Pleasant Grove(York), 40.1197, -76.7442
+Pleasant Grove(Westmoreland), 40.1850, -79.2861
+Pleasant Hall, 40.0531, -77.6542
+Pleasant Hill(Indiana), 40.6422, -79.1358
+Pleasant Hill(Erie), 42.0739, -80.0022
+Pleasant Hill(Fayette), 40.0150, -79.5083
+Pleasant Hill(Cambria), 40.3619, -78.9236
+Pleasant Hill(Clearfield), 41.0072, -78.1306
+Pleasant Hill(Delaware), 39.9167, -75.3667
+Pleasant Hill(Lebanon), 40.3361, -76.4419
+Pleasant Hill(York), 39.8000, -76.9833
+Pleasant Hill(Lawrence), 40.8889, -80.1944
+Pleasant Hills(Allegheny), 40.3356, -79.9608
+Pleasant Hills(Dauphin), 40.5661, -76.9189
+Pleasant Mount, 41.7397, -75.4347
+Pleasant Ridge, 39.9281, -78.1078
+Pleasant Run, 40.3483, -75.5419
+Pleasant Union, 39.7636, -78.8703
+Pleasant Unity, 40.2394, -79.4511
+Pleasant Valley(Bucks), 40.5211, -75.2931
+Pleasant Valley(Fayette), 40.0519, -79.5286
+Pleasant Valley(Blair), 40.5025, -78.3903
+Pleasant Valley(Berks), 40.4022, -76.0586
+Pleasant Valley(Schuylkill), 40.5628, -76.3711
+Pleasant Valley(Westmoreland), 40.3789, -79.6739
+Pleasant View(Armstrong), 40.6106, -79.5742
+Pleasant View(Juniata), 40.4567, -77.4919
+Pleasant View(York), 39.9028, -76.5906
+Pleasant View(Centre), 40.9261, -77.7786
+Pleasant View(Dauphin), 40.2633, -76.7319
+Pleasant View Heights, 40.0906, -80.0819
+Pleasant View Summit, 41.2122, -75.6639
+Pleasant Village, 40.5167, -78.4167
+Pleasantview, 40.7667, -80.3333
+Pleasantville(Bedford), 40.1833, -78.6167
+Pleasantville(Allegheny), 40.6219, -79.7369
+Pleasantville(Venango), 41.5922, -79.5797
+Pleasureville(York), 39.9969, -76.7069
+Pleasureville Heights, 39.9833, -76.7667
+Plowville, 40.2142, -75.9094
+Plum(Venango), 41.6333, -79.6667
+Plum(Allegheny), 40.4833, -79.7833
+Plum Corner, 41.5319, -79.8650
+Plum Creek, 40.4833, -79.7333
+Plum Run, 39.7656, -78.1181
+Plumbridge, 40.1500, -74.8500
+Plumbsock, 40.0250, -80.2542
+Plumer, 41.4992, -79.6419
+Plummer, 39.8706, -79.8656
+Plumsock, 39.9725, -75.4631
+Plumsteadville, 40.3872, -75.1469
+Plumville, 40.7931, -79.1808
+Plunketts Creek, 41.4000, -76.7833
+Plymouth, 41.2403, -75.9450
+Plymouth Center, 40.1167, -75.2667
+Plymouth Junction, 41.2447, -75.9269
+Plymouth Meeting, 40.1022, -75.2747
+Plymouth Valley, 40.1333, -75.3500
+Plymptonville, 41.0358, -78.4397
+Pocahontas, 39.7411, -78.9586
+Pocono, 41.0667, -75.3000
+Pocono Lake, 41.1053, -75.4764
+Pocono Lake Preserve, 41.1000, -75.4667
+Pocono Manor, 41.1000, -75.3592
+Pocono Mountain Lake Estates, 41.0814, -75.6967
+Pocono Park, 41.0000, -75.2167
+Pocono Pines, 41.1067, -75.4547
+Pocono Playhouse, 41.1742, -75.2747
+Pocono Summit, 42.0778, -75.3867
+Pocono Summit Estates, 41.1222, -75.3803
+Pocopson, 39.9003, -75.6261
+Pogue, 40.2106, -77.9283
+Point(Northumberland), 40.9333, -76.7833
+Point(Bedford), 40.0775, -78.6006
+Point Breeze(Fayette), 39.7953, -79.6739
+Point Breeze(Allegheny), 40.4544, -79.9219
+Point Breeze(Northumberland), 40.7550, -76.5550
+Point Breeze(Philadelphia), 39.9167, -75.1833
+Point Hill, 41.4017, -79.8214
+Point Lookout, 40.1164, -80.2619
+Point Marion, 39.7389, -79.8989
+Point Phillip, 40.7964, -75.4158
+Point Pleasant, 40.4225, -75.0667
+Point View(Blair), 40.4894, -78.2419
+Point View(Fulton), 39.8103, -78.2642
+Poke Run, 40.4903, -79.5969
+Pokeytown, 40.1167, -78.9500
+Poland, 39.7500, -79.9333
+Poland Mines, 39.7656, -79.9456
+Polen, 39.8672, -80.5042
+Polk, 41.3669, -79.9294
+Polk Center Hospital, 41.3708, -79.9325
+Polk Junction, 41.3667, -79.9333
+Polk Valley, 40.5700, -75.3044
+Polktown, 39.7597, -77.6308
+Polkville, 41.2344, -76.4333
+Polyclinic Hospital, 40.2875, -76.8986
+Pomeroy, 39.9642, -75.8869
+Pomeroy Heights, 39.9703, -75.8861
+Pond Bank, 39.8728, -77.5417
+Pond Creek, 41.0444, -75.8453
+Pond Eddy, 41.4311, -74.8233
+Pond Hill, 41.1261, -76.1033
+Pont, 41.8514, -80.3058
+Pools Corner, 40.3136, -75.1058
+Poorman Side, 41.0636, -77.9233
+Poplar Bridge, 41.0728, -75.1147
+Poplar Grove(Fayette), 40.0350, -79.5800
+Poplar Grove(Lancaster), 40.2319, -76.3158
+Poplars, 39.9886, -76.8056
+Porkey, 41.6119, -79.1658
+Port Allegany, 41.8108, -78.2800
+Port Ann, 40.8242, -77.1483
+Port Barnett, 41.1564, -79.0511
+Port Blanchard, 41.3031, -75.8289
+Port Bowkley, 41.2736, -75.8600
+Port Carbon, 40.6964, -76.1692
+Port Clinton, 40.5822, -76.0247
+Port Griffith, 41.3167, -75.7833
+Port Indian, 40.1333, -75.3500
+Port Jenkins, 41.0825, -75.7714
+Port Kennedy, 40.0833, -75.3667
+Port Matilda, 40.7994, -78.0544
+Port Perry, 40.3908, -79.8497
+Port Providence, 40.1281, -75.4931
+Port Richmond, 39.9767, -75.1006
+Port Royal(Juniata), 40.5333, -77.3858
+Port Royal(Westmoreland), 40.1686, -79.7678
+Port Trevorton, 40.7072, -76.8664
+Port Vue, 40.3358, -79.8700
+Portage, 40.3886, -78.6725
+Portage Creek, 41.8167, -78.2833
+Porter, 40.9339, -79.1689
+Porters Corners, 41.5050, -80.2578
+Porters Mill, 40.1897, -75.6469
+Porters Sideling, 39.8253, -76.8950
+Portersville, 40.9228, -80.1425
+Portland, 40.9231, -75.0969
+Portland Mills, 41.3781, -78.8344
+Possum Hollow, 40.8556, -80.3372
+Potetown, 40.3333, -78.4000
+Potosi, 39.8206, -76.6733
+Potter Brook, 41.9133, -77.6036
+Potters Mills, 40.7958, -77.6256
+Pottersdale, 41.1658, -78.0628
+Potterville, 41.8806, -76.2356
+Potts Grove, 40.9936, -76.7894
+Pottstown, 40.2453, -75.6500
+Pottstown Landing, 40.2364, -75.6653
+Pottsville, 40.6856, -76.1958
+Powder Valley, 40.4661, -75.5247
+Powell, 41.7047, -76.5072
+Powells Valley, 40.4333, -76.9333
+Powelton, 40.8167, -78.2333
+Powys, 41.3478, -77.0928
+Poyntelle, 41.8206, -75.4203
+Prattville, 41.8467, -76.1319
+Preisser Crossing, 40.5517, -78.8150
+Prentisvale, 41.9333, -78.4392
+Presbyterian Hospital, 40.4425, -79.9592
+Prescott, 40.3514, -76.3547
+Prescottville, 41.0861, -78.8606
+President, 41.4578, -79.5583
+Presidential Heights, 40.5500, -80.0167
+Presque Isle, 42.1333, -80.1500
+Presston, 40.4667, -80.0833
+Presto, 40.3736, -80.1181
+Preston(Luzerne), 41.2069, -75.9058
+Preston(McLean), 41.6928, -78.8514
+Preston(Wayne), 41.8500, -75.4167
+Preston Corner, 41.8206, -75.3700
+Preston Hill, 40.7833, -76.2833
+Preston Park, 41.8811, -75.3564
+Pretoria, 40.1833, -78.9833
+Price, 41.1333, -75.2167
+Priceburg, 41.4500, -75.6167
+Pricedale, 40.1314, -79.8444
+Pricetown, 40.4267, -75.8222
+Priceville, 41.8106, -75.1936
+Prichard, 41.2550, -76.1347
+Primos, 39.9203, -75.3069
+Primrose(Schuylkill), 40.6942, -76.2819
+Primrose(Washington), 40.3556, -80.2681
+Princeton, 40.9639, -80.2317
+Pringle, 41.2781, -75.8975
+Pritchard, 41.9864, -77.1578
+Pritchards Corner, 41.2794, -80.4836
+Prittstown, 40.0983, -79.5544
+Proctor, 41.4200, -76.8078
+Progress, 40.2850, -76.8317
+Promised Land, 41.3094, -75.2106
+Prompton, 41.5828, -75.3256
+Prospect(Butler), 40.9044, -80.0467
+Prospect(Cambria), 40.3344, -78.9125
+Prospect Gardens, 40.0333, -76.2833
+Prospect Heights, 40.6500, -75.3500
+Prospect Hill, 41.4667, -75.6000
+Prospect Park(Cameron), 41.5169, -78.2158
+Prospect Park(Delaware), 39.8878, -75.3086
+Prospect Park(Northampton), 40.6653, -75.2753
+Prospective, 40.2117, -75.1861
+Prospectville, 40.2167, -75.1833
+Prosperity, 40.0469, -80.2950
+Protestant Home, 40.0400, -75.0900
+Prouty Place Camp, 41.6575, -77.9128
+Providence(Lackawanna), 41.4339, -75.6617
+Providence(Lancaster), 39.9167, -76.2333
+Providence Downe, 39.9167, -75.3667
+Providence Square, 40.2000, -75.4667
+Providence Village, 39.9000, -75.3667
+Provins Works, 39.8500, -79.9000
+Pughtown, 40.1667, -75.6658
+Pulaski, 41.1133, -80.4325
+Pulasri, 40.7333, -80.3000
+Punxsutawney, 40.9436, -78.9711
+Purcell, 39.7883, -78.3675
+Purchase Line, 40.7364, -78.9292
+Puritan(Cambria), 40.3656, -78.6439
+Puritan(Fayette), 39.8783, -79.8611
+Puseyville, 39.8494, -76.1122
+Putnam, 41.7500, -77.0833
+Putnamville, 41.9289, -79.1953
+Putneyville, 40.9467, -79.3178
+Puttstown, 40.2247, -78.2347
+Puzzletown, 40.3769, -78.4900
+Pyles Mills, 40.8744, -80.1775
+Pymatuning, 41.3333, -80.4167
+Pyrra, 40.7208, -79.4258
+Quakake, 40.8517, -76.0364
+Quaker City, 40.6594, -75.8792
+Quaker Hills, 40.0153, -76.3381
+Quaker Lake, 41.9833, -75.9333
+Quaker Valley, 39.9333, -77.2500
+Quakertown, 40.4417, -75.3419
+Quarry Glen, 41.8058, -76.4639
+Quarryville, 39.8969, -76.1639
+Quecreek, 40.0897, -79.0794
+Queen(Bedford), 40.2592, -78.5078
+Queen(Forest), 41.6256, -79.3636
+Queen City, 40.9150, -76.4361
+Queen Junction, 40.9692, -79.9292
+Queens Grant, 40.2000, -74.8167
+Queens Run, 41.1817, -77.4769
+Queenstown, 41.0064, -79.6322
+Quemahoning, 40.1333, -78.9667
+Quentin, 40.2794, -76.4386
+Quicks Bend, 41.6333, -76.2500
+Quicktown, 41.3664, -75.4539
+Quiet Dell, 39.8014, -80.5122
+Quiggleville, 41.3283, -77.1111
+Quincy, 39.8033, -77.5747
+Quincy Hollow, 40.1536, -74.8625
+Quinlan Corners, 41.3269, -75.5639
+Quinlantown, 41.5958, -76.6317
+Quinns Corner, 41.3164, -74.8464
+Quinsonia, 39.8364, -77.6025
+Quitman, 40.9064, -76.5650

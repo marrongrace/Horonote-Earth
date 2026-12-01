@@ -1,0 +1,366 @@
+Daggett, 41.9486, -76.9264
+Dagus, 41.3617, -78.6161
+Dagus Mines, 41.3539, -78.6058
+Daguscahonda, 41.4194, -78.6558
+Dahoga, 41.5992, -78.7242
+Daisytown(Cambria), 40.3192, -78.9011
+Daisytown(Washington), 40.0544, -79.9322
+Dale(Berks), 40.4161, -75.6161
+Dale(Cambria), 40.3128, -78.9044
+Dale(Clearfield), 41.0114, -78.2931
+Dale Summit, 40.8358, -77.7939
+Daleville(Chester), 39.8642, -75.8853
+Daleville(Lackawanna), 41.3050, -75.5142
+Dalevue, 40.7958, -77.8294
+Daley, 40.0858, -78.7383
+Dallas, 41.3361, -75.9636
+Dallas City, 41.9408, -78.5558
+Dallastown, 39.8994, -76.6406
+Dalmatia, 40.6542, -76.9028
+Dalton, 41.5342, -75.7364
+Damascus, 41.7031, -75.0686
+Danboro, 40.3544, -75.1331
+Danielsville, 40.7944, -75.5275
+Dannersville, 40.7436, -75.4353
+Danville, 40.9633, -76.6131
+Danville State Hospital, 40.9483, -76.5958
+Darby, 39.9183, -75.2594
+Darbytown, 41.6108, -75.0697
+Dark Water, 40.7353, -76.2000
+Darling, 39.9033, -75.4700
+Darlington(Beaver), 40.8094, -80.4228
+Darlington(Delaware), 39.9167, -75.3667
+Darlington(Westmoreland), 40.2575, -79.2886
+Darlington Corners, 39.9197, -75.5769
+Darragh, 40.2664, -79.6789
+Dartmouth Hills, 40.0833, -75.3667
+Dauberville, 40.4636, -75.9822
+Daugherty, 40.7500, -80.2833
+Dauphin, 40.3672, -76.9314
+Daves Gap, 39.9103, -78.1917
+Davidsburg, 39.9836, -76.8947
+Davidson(Fayette), 39.7228, -79.8803
+Davidson(Sullivan), 41.3333, -76.4667
+Davidson Heights, 40.5833, -80.2667
+Davidsville, 40.2269, -78.9367
+Davis, 40.7411, -79.1589
+Davis Grove, 40.1833, -75.1667
+Davistown(Fayette), 40.0414, -79.4036
+Davistown(Davistown), 39.7686, -80.0242
+Davisville, 40.1831, -75.0592
+Dawson, 40.0469, -79.6547
+Dawson Manor, 40.1833, -75.1000
+Dawson Ridge, 40.7000, -80.3167
+Dawson Run, 41.5367, -79.4400
+Day, 41.1867, -79.2650
+Daylesford, 40.0389, -75.4606
+Dayton(Dauphin), 40.5767, -76.6489
+Dayton(Armstrong), 40.8803, -79.2422
+De Lancey, 40.9833, -78.9667
+De Sale, 41.1406, -79.8250
+De Turksville, 40.5767, -76.3306
+De Young, 41.5667, -78.9000
+Deal, 39.8167, -79.0333
+Dean, 40.6219, -78.5008
+Deanville, 40.9500, -79.3986
+Deardorffs Mill, 40.0253, -77.0811
+Dearth, 39.9414, -79.7947
+Deckard, 41.5244, -79.9758
+Deckers Point, 40.7611, -78.9800
+Deckertown, 41.6600, -75.8278
+Dee, 40.9350, -79.4436
+Deegan(Goff Station), 41.1253, -79.8792
+Deemers Crossroads, 41.1186, -78.9281
+Deemston, 40.0333, -80.0333
+Deep Run, 40.4078, -75.1739
+Deep Valley, 39.7547, -80.4697
+Deer Creek, 41.4500, -80.1333
+Deer Lake(Shuylkill), 40.6250, -76.0608
+Deer Lake(Fayette), 39.8500, -79.5894
+Deer Lick, 39.9814, -80.2792
+Deer Park, 40.3508, -74.9922
+Deercroft, 40.0833, -75.2667
+Deffenbaugh, 39.8525, -79.8739
+Defiance, 40.1611, -78.2300
+Degolia, 41.9147, -78.6514
+Deibler, 40.8789, -76.6281
+Delabole, 40.8519, -75.2428
+Delamater Corners, 41.6989, -80.0022
+Delano, 40.8389, -76.0714
+Delaware County Memorial Hospital, 39.9542, -75.2839
+Delaware Grove, 41.3036, -80.2953
+Delaware Run, 41.1367, -76.8514
+Delaware Water Gap, 41.0000, -75.1500
+Delhill Corners, 42.1550, -79.8633
+Dellville, 40.3639, -77.1161
+Delmar, 41.7167, -77.3333
+Delmont, 40.4131, -79.5706
+Delphene, 39.8300, -80.3803
+Delphi, 40.2694, -75.4708
+Delps, 40.8019, -75.4503
+Delroy, 39.9714, -76.5739
+Delta, 39.7269, -76.3269
+Delta Manor, 40.6575, -75.4075
+Demmler, 40.3833, -79.8167
+Dempseytown, 41.5131, -79.7783
+Demunds Corners, 41.3806, -75.9442
+Denbeau Heights, 40.0242, -79.9164
+Denbo, 40.0122, -79.9319
+Denholm, 40.6008, -77.4336
+Denison, 40.2906, -79.4642
+Dennis Mills, 41.0603, -76.3186
+Dennison, 41.1000, -75.8333
+Dennys Corners, 41.6736, -80.2247
+Dennys Mill, 40.7806, -79.7317
+Denton, 40.8269, -79.1825
+Denton Hill, 41.7603, -77.8808
+Dents Run, 41.3581, -78.2675
+Denver, 40.2331, -76.1375
+Deodate, 40.2133, -76.6217
+Deringer, 40.9333, -76.1667
+Derrick City, 41.9706, -78.5717
+Derringer, 40.9497, -76.1444
+Derringer Corners, 40.9258, -80.4650
+Derrs, 41.1883, -76.4617
+Derry(Columbia), 41.0758, -76.6164
+Derry(Westmoreland), 40.3339, -79.3000
+Derry Church, 40.2833, -76.6500
+Derstines, 40.3442, -75.3089
+Derwood Park, 39.8833, -75.3500
+Derwyn, 40.0167, -75.2500
+Deshon Manor, 40.8833, -79.8833
+Deshon Veterans Administration Hospital, 40.8681, -79.9464
+Desire, 41.0253, -78.8906
+Detters Mill, 40.0142, -76.9275
+Devault, 40.0744, -75.5356
+Devon, 40.0492, -75.4294
+Dewart, 41.1092, -76.8769
+Dewey Corner, 41.3281, -76.8225
+Dewey Heights, 40.6836, -75.5131
+Dexter, 41.7197, -77.3831
+Diamond(Clarion), 41.0211, -79.4831
+Diamond(Venango), 41.6072, -79.7986
+Diamondtown, 40.8011, -76.4178
+Diamondville, 40.6650, -78.9675
+Dias, 40.4811, -79.0447
+Dice, 40.8878, -77.0383
+Dick, 40.2581, -79.7356
+Dickerson Run, 40.0456, -79.6667
+Dickey, 39.8681, -77.8958
+Dickeys Mountain, 39.7797, -78.0778
+Dickinson, 40.1133, -77.3353
+Dickson City, 41.4714, -75.6081
+Dicksonburg, 41.7053, -80.3522
+Diebertsville, 40.6847, -75.6467
+Dieffenbach, 41.0744, -76.6850
+Diehl, 39.9289, -78.4881
+Diehltown, 40.7861, -78.5653
+Dieners Hall, 40.6833, -76.2000
+Dietrich, 40.5283, -76.8264
+Dilliner, 39.7517, -79.9253
+Dillinger, 40.5500, -75.5167
+Dillingerville, 40.4778, -75.4853
+Dillontown, 41.8686, -75.2667
+Dillsburg, 40.1108, -77.0353
+Dillsburg Junction, 40.2161, -77.0325
+Dilltown, 40.4664, -79.0028
+Dilworthtown, 39.8992, -75.5675
+Dime, 40.6561, -79.5331
+Dimeling, 41.0333, -78.4500
+Dimmsville, 40.6058, -77.1364
+Dimock, 41.7464, -75.8986
+Dingman, 41.3500, -74.9167
+Dingmans Ferry, 41.2200, -74.8717
+Dinsmore, 40.3806, -80.4306
+Dipple Manor, 40.9836, -76.0219
+Distant, 40.9694, -79.3569
+District, 40.4333, -75.6667
+Divide, 41.2567, -76.4342
+Dividing Ridge, 39.9333, -78.9500
+Divine Providence Hospital(Lycoming), 41.2603, -76.9856
+Divine Providence Hospital(Allegheny), 40.4539, -80.0089
+Dixmont State Hospital, 40.5158, -80.1125
+Dixon, 41.5578, -75.8981
+Dixon Corner, 41.2761, -78.9706
+Dixonville, 40.7164, -79.0072
+Doane, 41.5728, -77.3353
+Dock Hollow, 40.6986, -79.6694
+Dock Junction, 42.1058, -80.1189
+Doctors Hospital, 39.9578, -75.1686
+Doe Run, 39.9161, -75.8181
+Dog Town, 40.7803, -79.5261
+Dogtown(Snyder), 40.8000, -76.8667
+Dogtown(Tioga), 41.5792, -76.9244
+Dogtown(Luzerne), 41.1392, -76.1467
+Dogtown(Columbia), 40.9606, -76.2908
+Dogtown(Fulton), 39.7303, -78.1672
+Dogtown(Lebanon), 40.2667, -76.2853
+Dogwood Acres, 40.1833, -75.0500
+Dogwood Hollow, 40.1425, -74.8403
+Dolf, 39.7831, -76.5458
+Dolington, 40.2650, -74.8958
+Dombach Manor, 40.0667, -76.3167
+Donaghmore, 40.3333, -76.4333
+Donaldson(Schuylkill), 40.6358, -76.4122
+Donaldson(Warren), 41.6589, -79.0133
+Donaldsons Crossroads, 40.2731, -80.1269
+Donation, 40.5667, -77.9381
+Donegal, 40.1125, -79.3828
+Donegal Heights, 40.1000, -76.5169
+Donegal Springs, 40.1000, -76.5667
+Donerville, 40.0372, -76.4086
+Donley, 40.1503, -80.4281
+Donnally Mills, 40.5169, -77.2372
+Donnelly, 40.1442, -79.5992
+Donnellytown, 40.2856, -77.0981
+Donner Crossroads, 41.4278, -80.3806
+Donohoe, 40.3142, -79.4747
+Donora, 40.1733, -79.8578
+Donsfort, 40.1903, -80.5003
+Dooleyville, 40.7903, -76.4306
+Dora(Greene), 39.8000, -79.9167
+Dora(Jefferson), 40.9667, -79.1606
+Doris, 40.3333, -78.9333
+Dorlan, 40.0475, -75.7169
+Dormont, 40.3958, -80.0333
+Dorneyville, 40.5750, -75.5200
+Dornsife, 40.7456, -76.7894
+Dorothy, 40.3028, -79.3936
+Dorrance, 41.1047, -76.0086
+Dorset, 40.7022, -75.8764
+Dorseyville, 40.5769, -79.8889
+Dott, 39.8142, -78.1892
+Dotter, 41.2117, -79.7231
+Dotters Corners, 40.9447, -75.5206
+Doty Roundtop, 40.8178, -78.9481
+Dotyville, 41.6700, -79.6003
+Doubling Gap, 40.1667, -77.4000
+Dougherty, 40.6175, -78.4608
+Doughertys Mills, 41.0378, -80.0300
+Douglass(Allegheny), 40.2439, -79.8125
+Douglass(Berks), 40.3000, -75.6667
+Douglassville, 40.2578, -75.7267
+Doutyville, 40.8000, -76.5500
+Dover, 40.0017, -76.8506
+Dowler Junction, 40.8283, -78.7914
+Dowlin, 40.0386, -75.7069
+Down East, 40.0333, -75.5167
+Downey, 39.9678, -78.8803
+Downieville, 40.6803, -80.0014
+Downing Hills, 40.0000, -75.7000
+Downingtown, 40.0064, -75.7036
+Doyles Mills, 40.4844, -77.5150
+Doylesburg, 40.2133, -77.7003
+Doylestown(Franklin), 40.1975, -77.7217
+Doylestown(Bucks), 40.3100, -75.1303
+Draco, 39.7511, -76.5358
+Drake, 41.1169, -80.1881
+Drakes Creek, 40.9717, -75.7117
+Drakes Mills, 41.8297, -80.0822
+Draketown(Somerset), 39.8528, -79.3675
+Draketown(Clinton), 41.1131, -77.4694
+Draketown(Erie), 41.9111, -80.0758
+Drane, 40.8789, -78.2800
+Draper, 41.6567, -77.3686
+Drauckers, 41.0500, -78.7167
+Dravosburg, 40.3506, -79.8864
+Dreher, 41.3000, -75.3500
+Drehersville, 40.6425, -76.0178
+Dreibelbis, 40.5547, -75.8797
+Drennen, 40.5236, -79.7014
+Dresher, 40.1408, -75.1672
+Drexel Gardens, 39.9500, -75.3000
+Drexel Heights, 40.6833, -75.3667
+Drexel Hill, 39.9469, -75.2925
+Drexel Hills, 40.2258, -76.8819
+Drexel Manor, 39.9500, -75.3000
+Drexel Park, 39.9500, -75.3000
+Drexel Plaza, 39.9333, -75.2667
+Drexelbrook, 39.9500, -75.3000
+Drifting, 41.0242, -78.1086
+Drifton, 41.0000, -75.9058
+Driftwood, 41.3397, -78.1344
+Drinker, 41.3950, -75.4650
+Driscoll, 40.5294, -78.6625
+Drocton, 41.3333, -77.7500
+Dromgold, 40.3461, -77.1919
+Druid Hills, 41.3294, -75.9639
+Drummond, 41.3067, -78.7283
+Drumore, 39.7917, -76.2653
+Drumore Center, 39.8375, -76.2161
+Drums, 41.0181, -75.9953
+Drury Run, 41.3297, -77.7789
+Dry Hill, 40.0608, -79.6139
+Dry Run, 40.1675, -77.7542
+Dry Tavern(Carbon), 40.8069, -75.7214
+Dry Tavern(Greene), 39.9392, -80.0125
+Dry Top, 40.9567, -77.7967
+Dry Valley Crossroads, 40.8917, -76.9147
+Drytown, 39.8608, -76.2928
+Dryville, 40.4642, -75.7500
+Du Bois, 41.1192, -78.7603
+Du Bois Regional Medical Center, 41.1147, -78.7753
+Dublin, 40.3717, -75.2019
+Dublin Mills, 40.1206, -78.0267
+Duboistown, 41.2225, -77.0372
+Duckrun, 40.9092, -80.2706
+Dudley, 40.2053, -78.1817
+Duff City, 40.6014, -80.1292
+Duffield, 39.8836, -77.5761
+Dufur Hospital, 40.1875, -75.1894
+Dugan Hill, 39.8675, -79.8578
+Duhring, 41.4667, -79.1167
+Duke Center, 41.9522, -78.4803
+Dumas, 39.7856, -79.3194
+Dunbar, 39.9778, -79.6147
+Duncan, 41.6519, -77.2581
+Duncannon, 40.3981, -77.0233
+Duncansville, 40.4233, -78.4342
+Duncott, 40.7119, -76.2439
+Dundaff, 41.6539, -75.5519
+Dundore, 40.7286, -76.8561
+Dungarvin, 40.7089, -78.0822
+Dunkard, 39.7411, -79.9750
+Dunkelbergers, 40.7667, -76.7333
+Dunkle, 40.2131, -80.4189
+Dunlap, 40.1886, -74.8694
+Dunlap Creek Junction, 40.0333, -79.9167
+Dunlap Creek Village, 39.9689, -79.8694
+Dunlevy, 40.1100, -79.8517
+Dunlo, 40.2942, -78.7208
+Dunminning, 40.0000, -75.3833
+Dunmore, 41.4197, -75.6328
+Dunn, 40.1667, -80.2667
+Dunning, 41.9333, -76.7989
+Dunningsville, 40.1856, -80.0814
+Dunningtown, 40.4211, -79.5825
+Dunns Eddy, 41.8500, -79.2333
+Dunnstable, 41.1833, -77.4000
+Dunnstown, 41.1458, -77.4217
+Dunring, 41.5100, -78.9978
+Dupont, 41.3250, -75.7458
+Duquesne, 40.3814, -79.8600
+Duquesne Heights, 40.4353, -80.0203
+Duquesne Wharf, 40.3667, -79.8500
+Durbin, 39.9181, -80.4850
+Durell, 41.7253, -76.3681
+Durham, 40.5756, -75.2236
+Durham Furnace, 40.5794, -75.1975
+Durlach, 40.2314, -76.2300
+Durrell, 41.7667, -76.4500
+Durward, 41.8264, -78.1378
+Duryea, 41.3439, -75.7389
+Duryea Junction, 41.3500, -75.7667
+Dushore, 41.5242, -76.4011
+Dutch Corner, 40.0897, -78.4281
+Dutch Hill(Clarion), 41.0650, -79.6381
+Dutch Hill(Fayette), 40.0064, -79.9706
+Dutch Hill(Mercer), 41.2378, -80.3969
+Dutch Settlement, 40.3833, -78.6667
+Dutchtown, 39.8969, -77.9231
+Dutton Mill, 39.9811, -75.5128
+Dyberry, 41.6364, -75.2594
+Dyerstown, 40.3408, -75.1253
+Dykeman Spring, 40.0419, -77.5156
+Dysart, 40.5967, -78.5172
+Dysertown, 40.4442, -78.5939

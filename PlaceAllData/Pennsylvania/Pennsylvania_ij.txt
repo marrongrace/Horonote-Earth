@@ -1,0 +1,237 @@
+Icedale, 40.0669, -75.8286
+Icedale Mobile Homes, 40.1000, -75.9167
+Ickesburg, 40.4558, -77.3519
+Idaho, 40.6536, -79.3472
+Idamar, 40.7289, -79.0031
+Idaville, 40.0147, -77.2031
+Ideal, 40.6331, -79.0683
+Idetown, 41.3469, -76.0256
+Idlewood(Allegheny), 40.4283, -80.0750
+Idlewood(Bucks), 40.1644, -74.9481
+Imler, 40.2067, -78.5231
+Imlertown, 40.0922, -78.4697
+Immaculata, 40.0167, -75.5833
+Imperial, 40.4494, -80.2447
+Independence(Washington), 40.2539, -80.5078
+Independence(Beaver), 40.5722, -80.3094
+Independence(Snyder), 40.6808, -76.8953
+Independence, Mount, 39.9311, -79.6442
+India, 40.3764, -79.1197
+Indian Creek(Bucks), 40.1447, -74.8661
+Indian Creek(Fayette), 39.9689, -79.5117
+Indian Crossing, 41.9736, -78.4050
+Indian Head(Fayette), 40.0247, -79.3953
+Indian Head(Erie), 41.8994, -79.9953
+Indian Hills, 40.8533, -75.6889
+Indian King, 39.9500, -75.6000
+Indian Lake, 40.0467, -78.8525
+Indian Mountain Lake, 41.0031, -75.5086
+Indian Orchard, 41.5472, -75.2139
+Indian Pines, 40.4333, -80.0667
+Indian Point, 41.2856, -74.8347
+Indian Run, 41.1511, -80.2644
+Indian Springs Estates, 40.6042, -79.1817
+Indian Town Gap, 40.3333, -76.8333
+Indian Village, 39.8000, -76.9833
+Indiana, 40.6214, -79.1528
+Indianland, 40.7611, -75.5539
+Indianola, 40.5694, -79.8639
+Indiantown(Lebanon), 40.4097, -76.5806
+Indiantown(Somerset), 40.0064, -79.2181
+Industry(Beaver), 40.6444, -80.4164
+Industry(Frank P O,Allegheny), 40.2644, -79.7925
+Inez, 41.7200, -78.0219
+Ingleby, 40.8472, -77.4278
+Inglenook, 40.4131, -76.9814
+Ingleside, 40.2592, -78.8911
+Inglesmith, 39.7514, -78.3819
+Ingomar, 40.5808, -80.0611
+Ingram, 40.4461, -80.0678
+Inkerman, 41.2989, -75.8131
+Institute of Pennsylvania, 39.9606, -75.2183
+Intercourse, 40.0375, -76.1053
+Inwood, 40.4756, -76.5211
+Iola, 41.1364, -76.5319
+Iona, 40.3333, -76.4333
+Irish Meeting House, 40.3944, -75.2056
+Irishtown(Adams), 39.8381, -77.0494
+Irishtown(Clearfield), 40.9761, -78.6661
+Irishtown(Fayette), 39.9469, -79.6025
+Irishtown(Lancaster), 40.0286, -76.1592
+Irishtown(McKean), 41.8164, -78.6714
+Irishtown(Mercer), 41.2133, -80.1250
+Iron Bridge, 40.1164, -79.5514
+Iron City, 41.5581, -79.0267
+Iron Ridge, 39.8406, -76.9119
+Iron Springs, 39.7756, -77.3969
+Irona, 40.3211, -76.3714
+Ironsides, 40.1339, -75.5414
+Ironstone, 40.3011, -75.6736
+Ironton, 40.6700, -75.5681
+Ironville(Blair), 40.6575, -78.2167
+Ironville(Lancaster), 40.0564, -76.4631
+Irvin, 40.3667, -79.9000
+Irvine, 41.8392, -79.2686
+Irving, 40.5328, -76.4392
+Irvona, 40.7744, -78.5536
+Irwin, 40.3244, -79.7014
+Isabella(Fayette), 39.9439, -79.9364
+Isabella(Chester), 40.1208, -75.8383
+Iselin, 40.5594, -79.3867
+Iselin Heights, 41.1272, -78.7853
+Island Park, 40.8667, -76.7833
+Island Plain, 41.9547, -75.7053
+Ithan, 40.0300, -75.3667
+Itley, 41.8833, -80.1333
+Iva, 39.9631, -76.1358
+Ivarea, 41.9036, -80.2661
+Ivy Mills, 39.9000, -75.4667
+Ivy Rock, 40.0939, -75.3164
+Ivyland, 40.2078, -75.0731
+Ivywood, 40.7108, -79.8519
+J & B Junction, 41.7333, -78.6500
+J M Junction, 40.6042, -79.2958
+Jacks Mountain, 39.7544, -77.4025
+Jackson(Columbia), 41.1950, -76.4550
+Jackson(Erie), 42.0286, -80.0100
+Jackson(Susquehanna), 41.8381, -75.5911
+Jackson Center(Tioga), 41.9397, -76.9822
+Jackson Center(Mercer), 41.2728, -80.1392
+Jackson Corner(Huntingdon), 40.5964, -77.8622
+Jackson Crossing, 41.8433, -79.2169
+Jackson Hall, 39.9333, -77.6667
+Jackson Knolls, 41.0000, -80.3500
+Jackson Knolls Gardens, 40.9544, -80.4281
+Jackson Mills, 39.9719, -78.2714
+Jackson Summit, 41.9433, -77.0169
+Jacksonville(Northampton), 40.7053, -75.4089
+Jacksonville(Centre), 40.9922, -77.6322
+Jacksonville(Indiana), 40.5408, -79.2819
+Jacksonville(Lehigh), 40.6708, -75.8289
+Jacksonville(Bucks), 40.2294, -75.0547
+Jacksonville(Lancaster), 39.9847, -76.0433
+Jacksonwald, 40.3244, -75.8500
+Jacksville, 41.0169, -80.1131
+Jacktown, 40.3300, -79.7278
+Jacktown Acres, 40.3333, -79.7167
+Jacobs Creek, 40.1331, -79.7419
+Jacobs Mills, 39.8325, -76.9283
+Jacobus, 39.8831, -76.7108
+Jaffa Mosque, 40.5069, -78.4100
+Jalappa, 40.5286, -76.0378
+James City, 41.6200, -78.8392
+James Creek, 40.3833, -78.1667
+James Manor, 40.3500, -75.2167
+Jamestown(Cambria), 40.4044, -78.6556
+Jamestown(Carbon), 40.8442, -75.7114
+Jamestown(Mercer), 41.4847, -80.4378
+Jamesville, 40.7350, -75.4200
+Jamison(Bucks), 40.2547, -75.0897
+Jamison(Fayette), 39.9000, -79.7333
+Jamison(Forest), 41.5131, -79.4533
+Jamison City, 41.3064, -76.3611
+Jamisonville(Smithmill P O), 40.9439, -79.9247
+Janesville, 40.7600, -78.4217
+Japan, 40.9925, -75.9106
+Jarrettown, 40.1550, -75.1756
+Jay, 41.3000, -78.5000
+Jeanes Memorial Hospital, 40.0722, -75.0900
+Jeanesville, 40.9667, -76.0000
+Jeannette, 40.3281, -79.6156
+Jeanville, 40.9275, -75.9708
+Jeddo, 40.9956, -75.8967
+Jednota, 40.2044, -76.7589
+Jefferis, 39.9069, -79.8075
+Jefferis Crossing, 39.9000, -79.7333
+Jefferson(Clarion), 41.2031, -79.5553
+Jefferson(Greene), 39.9300, -80.0592
+Jefferson(Schuylkill), 40.5844, -76.1300
+Jefferson(Allegheny), 40.3000, -79.9167
+Jefferson(Washington), 40.2858, -80.4989
+Jefferson(Codorus PO,York), 39.8172, -76.8419
+Jefferson Center, 40.7756, -79.8350
+Jefferson Junction, 41.9578, -75.5578
+Jeffersonville, 40.1289, -75.3725
+Jenkins, 41.3000, -75.8000
+Jenkins Corner, 39.7314, -76.1533
+Jenkintown, 40.0958, -75.1256
+Jenkintown Manor, 40.0833, -75.1167
+Jenks(Forest), 41.4667, -79.1167
+Jenks(Wyoming), 41.4767, -75.9764
+Jenners, 40.1431, -79.0431
+Jenners Crossroads, 40.1514, -79.0497
+Jennerstown, 40.1597, -79.0667
+Jennersville, 39.8231, -75.8700
+Jenningsville, 41.5831, -76.1442
+Jericho(Cameron), 41.3219, -78.0769
+Jericho(Wayne), 41.3192, -75.3908
+Jericho Mills, 40.6131, -77.3375
+Jericho Valley, 40.3667, -74.9333
+Jermyn, 41.5308, -75.5458
+Jerome, 40.2089, -78.9839
+Jersey Mills, 41.3572, -77.4069
+Jersey Shore, 41.2000, -77.2500
+Jerseytown, 41.0886, -76.5786
+Jessup, 41.4686, -75.5625
+Jewell, 40.3114, -80.0656
+Jewtown, 40.6314, -78.9061
+Jim Thorpe, 40.8758, -75.7328
+Jimtown, 40.0275, -79.2281
+Jo Jo, 41.6358, -78.8514
+Joanna, 40.1736, -75.8622
+Joanna Furnace, 40.1894, -75.8886
+Joanna Heights, 40.1853, -75.8550
+Jobs Corners, 41.9317, -76.9361
+Joffre, 40.3792, -80.3606
+John Wanamaker, 39.9500, -75.1500
+Johnsburg, 39.8694, -78.8436
+Johnson County Home, 40.1639, -75.5086
+Johnson Greene, 41.2319, -75.9683
+Johnsonburg(Elk), 41.4906, -78.6753
+Johnsonburg(Indiana), 40.8861, -78.8781
+Johnsons Corner, 39.8492, -75.5383
+Johnsons Mill, 39.7492, -78.1478
+Johnston, 39.7583, -77.7553
+Johnstown(Cambria), 40.3267, -78.9222
+Johnstown(Lebanon), 40.2783, -76.3167
+Johnstown(Union), 40.9400, -77.0531
+Johnsville, 40.1908, -75.0689
+Joliett, 40.6119, -76.4539
+Joller, 40.2039, -78.0669
+Jollytown, 39.7283, -80.3219
+Jonas, 40.9675, -75.5122
+Jones, 41.5667, -78.6667
+Jones Mills, 40.0886, -79.3408
+Jones Terrace, 40.6833, -75.2333
+Jonestown(Schuylkill), 40.6994, -76.2717
+Jonestown(Washington), 40.1294, -79.9739
+Jonestown(Lebanon), 40.4136, -76.4786
+Jonestown(Columbia), 41.1292, -76.3044
+Jonesville, 40.8519, -75.5414
+Jordan, 40.7000, -75.7000
+Jordan Park Apartments, 40.6500, -75.5000
+Jordan Valley, 40.7128, -75.7139
+Josephine, 40.4772, -79.1817
+Josephtown, 40.6700, -80.3314
+Joy(Mount Joy,Clearfield), 41.0528, -78.4361
+Joy(Mount Joy,Westmoreland), 40.1450, -79.5022
+Joyce, 40.9719, -80.3161
+Jubilee, 41.3469, -75.4561
+Jugtown(Schuylkill), 40.5372, -75.0758
+Jugtown(Franklin), 39.8417, -77.6053
+Julian, 40.8642, -77.9397
+Jumonville, 39.8850, -79.6486
+June Meadows, 40.1500, -75.0500
+Juneau, 40.8883, -78.9628
+Junedale, 40.9233, -75.9419
+Juniata(Perry), 40.4833, -77.2000
+Juniata(Philadelphia), 40.0083, -75.1092
+Juniata(Blair), 40.5383, -78.3817
+Juniata(Fayette), 39.9967, -79.6906
+Juniata Crossing, 39.9944, -78.2689
+Juniata Furnace, 40.4553, -77.1686
+Juniata Gap, 40.5489, -78.4294
+Juniata Terrace, 40.5833, -77.5833
+Juniper Circle, 40.6400, -75.4925
+Just A Farm, 40.1500, -75.0500
+Justus, 41.5022, -75.6403

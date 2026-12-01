@@ -1,0 +1,281 @@
+Table Rock, 39.9133, -77.2217
+Tabor, 40.0386, -75.1425
+Tacony, 40.0311, -75.0447
+Tadmor, 40.7297, -75.3581
+Tafton, 41.4044, -75.1833
+Taintor, 41.8061, -78.6664
+Tait, 41.0911, -79.0494
+Takitezy, 41.4133, -79.9197
+Talcose, 39.9869, -75.6661
+Talley Cavey, 40.5900, -79.9478
+Tallmanville, 41.8725, -75.4022
+Tallyho, 41.7669, -78.7186
+Talmage, 40.0000, -76.2136
+Talmer, 41.2361, -76.4806
+Tamanend, 40.8436, -76.0397
+Tamaqua, 40.7972, -75.9697
+Tamarack, 41.4244, -77.8486
+Tambine, 41.5297, -78.6792
+Tamiment, 41.1422, -75.0275
+Tanguy, 39.9503, -75.5108
+Tank, 40.9667, -76.0833
+Tanners Falls, 41.6608, -75.2886
+Tannersville, 41.0400, -75.3061
+Tannertown, 40.9708, -77.0381
+Tannery, 41.0381, -75.7628
+Tanoma, 40.7003, -79.0458
+Tarentum, 40.6014, -79.7600
+Tarrs, 40.1700, -79.5983
+Tarrtown, 40.8522, -79.5192
+Tatamy, 40.7408, -75.2575
+Tatesville, 40.0597, -78.3575
+Taxville, 39.9583, -76.8150
+Taylor, 41.3947, -75.7069
+Taylor Highlands, 40.5064, -78.0172
+Taylor Hospital(Lackawanna), 41.3808, -75.7258
+Taylor Hospital(Delaware), 39.8775, -75.3200
+Tayloria, 39.7950, -76.0697
+Taylorstown, 40.1597, -80.3783
+Taylorstown Station, 40.1500, -80.3714
+Taylorsville(Bucks), 40.2886, -74.8789
+Taylorsville(Indiana), 40.7111, -78.9767
+Taylorville, 40.7414, -76.3908
+Teagarden Homes, 39.9761, -80.0494
+Tearing Run, 40.5278, -79.1539
+Teedyskung Lake, 41.4667, -75.0500
+Teepleville, 41.7525, -79.9383
+Telescope, 41.7814, -77.7394
+Telford, 40.3219, -75.3283
+Tell, 40.2500, -77.7667
+Temple, 40.4086, -75.9219
+Temple University Hospital, 40.0061, -75.1533
+Templeton, 40.9172, -79.4611
+Ten Mile, 40.0206, -80.1567
+Tenmile Bottom, 41.3833, -79.7000
+Tenth Avenue, 40.6333, -75.3833
+Terminal, 39.9667, -75.3000
+Terrace, 40.3908, -79.8897
+Terre Hill, 40.1572, -76.0508
+Terry, 41.6500, -76.3333
+Terrytown, 41.6694, -76.2803
+Texas(Lycoming), 41.5350, -77.2531
+Texas(Wayne), 41.5500, -75.2500
+Texas Corner, 40.1319, -78.4014
+Tharptown, 40.8000, -76.5500
+The Pines, 39.8939, -77.1156
+Thielman Crossroads, 40.6958, -80.0497
+Thomas, 40.2375, -80.0942
+Thomas Crossroads, 40.2403, -79.1975
+Thomas Mill, 40.2258, -78.9875
+Thomas Mills(Cambria), 40.6617, -78.6633
+Thomas Mills(Somerset), 40.1833, -78.9833
+Thomasdale, 40.2206, -79.0122
+Thomasville, 39.9286, -76.8508
+Thompson, 41.8636, -75.5147
+Thompson No 1, 39.9433, -79.8831
+Thompsons Mills, 41.6731, -79.6806
+Thompsontown(Juniata), 40.5644, -77.2375
+Thompsontown(Clearfield), 40.8175, -78.6322
+Thompsontown Station, 40.5519, -77.2367
+Thompsonville, 40.2908, -80.1083
+Thornburg, 40.4344, -80.0825
+Thornbury, 39.9167, -75.5667
+Thorndale(Chester), 39.9928, -75.7456
+Thorndale(Sullivan), 41.4244, -76.4211
+Thorndale Heights, 40.0000, -75.7000
+Thornhurst, 41.1783, -75.5808
+Thornridge, 40.1736, -74.8239
+Thornton, 39.9072, -75.5319
+Thornton Junction, 41.9914, -80.3756
+Thornwood, 40.1131, -79.5856
+Three Springs, 40.1950, -77.9833
+Three Springs Run, 41.5658, -77.2564
+Three Tuns, 40.1783, -75.1933
+Threemile, 41.5331, -78.8842
+Throop, 41.4514, -75.6122
+Thumptown, 41.7028, -77.3914
+Tiadaghton, 41.6472, -77.4458
+Tidal, 40.9578, -79.4964
+Tide, 40.5547, -79.1306
+Tidedale, 40.5500, -79.1667
+Tidioute, 41.6833, -79.4000
+Tiffany, 41.8369, -75.8211
+Tilden(York), 39.9567, -76.6583
+Tilden(Berks), 40.5500, -76.0167
+Tillotson, 41.8339, -79.8181
+Timberly Heights, 40.9122, -79.9258
+Timberwyck, 39.9167, -75.3667
+Timblin, 40.9664, -79.1983
+Timbuck, 41.8031, -78.6981
+Time, 39.9500, -80.3167
+Tingley, 41.9031, -75.7350
+Tinicum, 40.4483, -75.1081
+Tioga, 41.9086, -77.1333
+Tioga Junction, 41.9578, -77.1075
+Tiona, 41.7469, -79.0675
+Tionesta, 41.4953, -79.4561
+Tippecanoe, 40.0128, -79.7947
+Tippery, 41.3775, -79.6375
+Tipton, 40.6358, -78.2961
+Tire Hill, 40.2686, -78.9161
+Tirzah, 41.7500, -75.5611
+Titlows Corner, 40.2278, -75.6550
+Titusville, 41.6269, -79.6739
+Tivoli, 41.2981, -76.6917
+Toboyne, 40.2833, -77.6000
+Toby(Elk), 41.3275, -78.6322
+Toby(Clarion), 41.0817, -79.5478
+Tobyhanna, 41.1772, -75.4172
+Tobyhanna Army Depot, 41.1833, -75.4167
+Todd, 40.2600, -78.0767
+Todmorron, 39.9000, -75.3667
+Toftrees, 40.8000, -77.8667
+Toland, 40.0697, -77.2122
+Tolna, 39.7619, -76.6519
+Tomb, 41.2333, -77.2500
+Tombs Run, 41.2525, -77.3258
+Tomhicken(Sugarloaf P O), 40.9694, -76.0958
+Tompkins, 41.9767, -77.1911
+Tompkinsville, 41.5897, -75.6144
+Tomstown, 39.7928, -77.5619
+Tooley Corners, 41.3397, -75.5806
+Toonerville, 41.5697, -79.6911
+Top, 40.7100, -79.4458
+Topton, 40.5033, -75.7017
+Torbert, 41.2206, -77.3178
+Torpedo, 41.7792, -79.4658
+Torrance, 40.4172, -79.2231
+Torrance State Hospital(Westmoreland,Torrance), 40.4025, -79.2556
+Torrance State Hospital(Westmoreland,Blairsville-Derry Twp), 40.4178, -79.2411
+Torresdale, 40.0547, -75.0047
+Torrey, 41.6328, -75.1925
+Toughkenamon, 39.8314, -75.7578
+Towamencin, 40.2500, -75.3167
+Towamensing, 40.8667, -75.5833
+Towanda, 41.7675, -76.4431
+Tower City, 40.5892, -76.5528
+Tower Hill Number One, 39.9506, -79.8772
+Tower Hill Number Two, 39.9672, -79.8964
+Towerville, 39.9556, -75.8492
+Town Hill, 41.1792, -76.2556
+Town Line, 41.1500, -76.1667
+Towner, 41.8839, -76.3808
+Townville, 41.6778, -79.8800
+Trachsville, 40.8808, -75.5297
+Tracy, 41.8756, -80.4717
+Trade City, 40.8786, -79.0747
+Tradesville, 40.2708, -75.1633
+Trafford, 40.3856, -79.7592
+Trailwood, 41.2500, -75.8833
+Trainer, 39.8275, -75.4147
+Transfer, 41.3289, -80.4331
+Trappe, 40.1989, -75.4767
+Trauger, 40.2328, -79.4628
+Traymore, 40.2303, -75.0661
+Tredyffrin, 40.0667, -75.4333
+Treehaven, 40.3333, -80.0333
+Trees Mills, 40.4308, -79.5458
+Treichlers, 40.7342, -75.5442
+Tremont, 40.6283, -76.3875
+Trent, 39.9847, -79.2439
+Trenton, 40.8381, -76.0908
+Tresckow, 40.9133, -75.9669
+Tresslarville, 41.4547, -75.3994
+Treveskyn(Cuddy P O), 40.3486, -80.1550
+Trevorton, 40.7811, -76.6733
+Trevose, 40.1392, -74.9814
+Trevose Heights, 40.1511, -74.9875
+Trewigtown, 40.2772, -75.2606
+Trexler, 40.6356, -75.8536
+Trexlertown, 40.5481, -75.6061
+Tri Mills, 41.2617, -76.3458
+Trimmer Manor, 39.9667, -76.7333
+Trindle Springs, 40.2064, -77.0236
+Tripoli, 40.5447, -78.7772
+Triumph(Warren), 41.7500, -79.4000
+Triumph(Greene), 39.7775, -80.3442
+Trooper, 40.1497, -75.4022
+Trotter, 40.0086, -79.6219
+Trotwood, 40.3333, -80.0833
+Trout Corners, 41.2333, -80.4711
+Trout Run, 41.3861, -77.0572
+Troutman, 40.9881, -79.7942
+Trouts Crossing, 40.1500, -79.5500
+Troutville, 41.0256, -78.7856
+Trowbridge, 41.9583, -76.9797
+Troxelville, 40.8031, -77.2056
+Troy(Clearfield), 40.9150, -78.2167
+Troy(Bradford), 41.7858, -76.7883
+Troy Center, 41.6425, -79.8261
+Troy Hill(Allegheny), 40.4689, -79.9789
+Troy Hill(Armstrong), 40.8167, -79.5333
+Truce, 39.8900, -76.2381
+Trucksville, 41.3039, -75.9325
+Trucksville Gardens, 41.3122, -75.9206
+Truemans, 41.6186, -79.1339
+Truesdale Terrace, 41.1778, -75.9586
+Truittsburg, 41.0622, -79.2842
+Truman, 41.4769, -78.3689
+Trumbauersville, 40.4106, -75.3786
+Trunkeyville, 41.6131, -79.4022
+Truxall, 40.5486, -79.5408
+Tryonville, 41.7017, -79.7850
+Trythall, 40.1800, -75.7525
+Tuckerton, 40.4047, -75.9372
+Tullytown, 40.1392, -74.8150
+Tulpehocken, 40.4333, -76.2667
+Tuna, 41.9961, -78.6175
+Tunkhannock, 41.5386, -75.9469
+Tunnelhill, 40.4781, -78.5411
+Tunnelton, 40.4603, -79.3889
+Turbett, 40.5167, -77.3667
+Turbotville, 41.1019, -76.7714
+Turkey City, 41.1853, -79.6136
+Turkey Run, 40.8081, -76.2036
+Turkeyfoot(Franklin), 39.8889, -77.7231
+Turkeyfoot(Washington), 40.0519, -80.0250
+Turkeytown, 40.1950, -79.7303
+Turn Villa, 41.0692, -75.0436
+Turner(Crawford), 41.5078, -80.4819
+Turner(Mercer), 41.2406, -80.1867
+Turnersville(Crawford), 41.5100, -80.4769
+Turnersville(Lackawanna), 41.3142, -75.4758
+Turnip Hole, 41.1525, -79.5894
+Turnpike, 39.7667, -76.6833
+Turtle Creek, 40.4058, -79.8253
+Turtlepoint, 41.8717, -78.3400
+Turtleville, 40.9250, -76.8644
+Tuscarora(Juniata), 40.5211, -77.3314
+Tuscarora(Schuylkill), 40.7700, -76.0378
+Tuscarora Summit, 39.9158, -77.9569
+Tusculum, 40.0381, -77.5158
+Tusseyville, 40.7972, -77.6789
+Tweedale, 39.7947, -76.0292
+Twenty Row, 40.5381, -78.7933
+Twickinham Village, 40.1167, -75.1667
+Twilight, 40.1128, -79.8889
+Twin Bridge Farm, 39.9500, -75.6000
+Twin Bridges, 40.1317, -79.9264
+Twin Brooks, 39.9667, -76.7333
+Twin Grove Park, 40.5119, -76.5147
+Twin Hollows, 41.1728, -77.9678
+Twin Lakes, 41.3894, -74.8975
+Twin Oaks(Bucks), 40.1500, -74.8500
+Twin Oaks(Delaware), 39.8389, -75.4225
+Twin Oaks(Venango), 41.3369, -79.6839
+Twin Oaks Farms, 39.8667, -75.3833
+Twin Rocks, 40.4967, -78.8661
+Two Lick, 40.5675, -79.1642
+Two Taverns, 39.7783, -77.1658
+Twomile, 41.8325, -78.2961
+Tyler(Susquehanna), 41.7186, -75.9122
+Tyler(Clearfield), 41.2403, -78.5242
+Tyler Hill, 41.6950, -75.1083
+Tylerdale, 40.1808, -80.2511
+Tylersburg, 41.3847, -79.3225
+Tylersport, 40.3494, -75.3814
+Tylersville, 40.9906, -77.4253
+Tyre, 40.4333, -80.2833
+Tyrone, 40.6706, -78.2389
+Tyrone Forge, 40.6606, -78.2181
+Tyrrell, 41.9253, -76.2842

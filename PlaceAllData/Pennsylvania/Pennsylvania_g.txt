@@ -1,0 +1,476 @@
+Gabby Heights, 40.1531, -80.2606
+Gabelsville, 40.3369, -75.6558
+Gaffney, 41.7564, -78.6061
+Gahagen, 40.0622, -78.8022
+Gaibleton, 40.7247, -79.1017
+Gaines, 41.7519, -77.5578
+Gaines Junction, 41.7472, -77.5739
+Gale, 40.0325, -80.3572
+Galena Hill, 41.3944, -79.8433
+Galeton, 41.7331, -77.6422
+Galilee, 41.7350, -75.1400
+Gallagher, 41.2667, -77.4500
+Gallagherville, 39.9989, -75.7272
+Gallatin(Fayette), 39.8239, -79.9181
+Gallatin(Allegheny), 40.1975, -79.8892
+Gallitzin, 40.4822, -78.5519
+Galloway, 41.4247, -79.8175
+Gallows Harbor, 41.0558, -78.2631
+Gallows Hill, 40.5306, -75.2222
+Gamble, 41.3833, -76.9333
+Gambles, 40.2106, -80.1311
+Ganister, 40.4747, -78.2261
+Gans, 39.7428, -79.8244
+Gap, 39.9872, -76.0208
+Gapsville, 39.9533, -78.2419
+Garards Fort, 39.8158, -80.0267
+Gardeau, 41.6211, -78.2244
+Garden City(Allegheny), 40.4475, -79.7797
+Garden City(Delaware), 39.8764, -75.3708
+Garden Hills, 40.0303, -76.3561
+Garden View(Mifflin), 40.7103, -77.5900
+Garden View(Lycoming), 41.2542, -77.0464
+Gardendale, 39.8422, -75.4467
+Gardenville, 40.3725, -75.1081
+Gardner(Lawrence), 41.0000, -80.3500
+Gardner(Centre), 40.7436, -78.2297
+Gardner Hill, 41.2808, -78.5564
+Gardners, 40.0056, -77.2072
+Garfield, 40.4306, -76.0400
+Gargol, 40.0158, -77.1731
+Garland, 41.8161, -79.4442
+Garman, 40.6667, -78.7833
+Garmantown, 40.6797, -78.8083
+Garrett, 39.8631, -79.0583
+Garrett Hill, 40.0269, -75.3378
+Garrettford, 39.9500, -75.3000
+Garretts Run, 40.7933, -79.5131
+Garrison, 39.7294, -80.4228
+Garvers Ferry, 40.6656, -79.6903
+Garvey Melton, 40.3486, -80.0403
+Gascola, 40.4522, -79.7961
+Gaskill, 40.9500, -78.8500
+Gastonville, 40.2572, -79.9961
+Gastow, 40.7092, -79.3158
+Gastown, 40.6667, -79.3000
+Gatchellville, 39.7689, -76.4672
+Gates, 39.8897, -79.9114
+Gatesburg, 40.7447, -78.0053
+Gateway Center, 40.4500, -79.9833
+Gauff Hill, 40.5914, -75.4156
+Gayly, 40.4442, -80.1469
+Gaysport, 40.4275, -78.3978
+Gazzam, 40.8669, -78.5744
+Gearhartville, 40.8892, -78.2517
+Gebhart, 39.9442, -79.1775
+Geeseytown, 40.4486, -78.3458
+Geiger, 40.0342, -79.0406
+Geigertown, 40.2025, -75.8367
+Geisinger Hospital, 40.9675, -76.6067
+Geistown, 40.2908, -78.8692
+Gelatt, 41.8067, -75.5833
+General Warren Village, 40.0417, -75.5236
+General Wayne, 40.0167, -75.2500
+Genesee, 41.9892, -77.8661
+Geneva, 41.5625, -80.2253
+Geneva Hill, 40.7667, -80.3333
+Georges, 39.8333, -79.7667
+Georges Station, 40.3178, -79.4881
+Georgetown(Armstrong), 40.6383, -79.6036
+Georgetown(Adams), 39.7231, -77.0964
+Georgetown(Northampton), 40.7250, -75.3381
+Georgetown(Beaver), 40.6414, -80.4981
+Georgetown(Luzerne), 41.2272, -75.8692
+Georgetown(Bart P O,Lancaster), 39.9375, -76.0836
+Georgeville, 40.8339, -79.0942
+German, 39.8833, -79.8667
+German Corners, 40.7000, -75.7000
+German Settlement, 41.0647, -78.0050
+Germania, 41.6475, -77.6606
+Germans, 40.7644, -75.7408
+Germansville, 40.7014, -75.7072
+Germantown(Adams), 39.7692, -77.1483
+Germantown(Cambria), 40.3567, -78.6664
+Germantown(Columbia), 40.7869, -76.3636
+Germantown(Franklin), 39.9206, -77.5458
+Germantown(Philadelphia), 40.0433, -75.1806
+Germantown(Pike), 41.4192, -75.0725
+Germantown Hospital, 40.0397, -75.1586
+Germany(Adams), 39.7333, -77.1000
+Germany(Indiana), 40.4203, -79.1169
+Geryville, 40.4153, -75.4756
+Getty Heights, 40.6125, -79.1769
+Gettysburg, 39.8308, -77.2314
+Gettysburg Junction, 40.2000, -77.1833
+Ghennes Heights, 40.1539, -79.9397
+Ghent, 41.8631, -76.4397
+Gibbon Glade, 39.7397, -79.5947
+Gibbs Hill, 41.7425, -78.9128
+Gibraltar, 40.2842, -75.8722
+Gibson(Susquehanna), 41.8033, -75.6444
+Gibson(Washington), 40.1342, -79.9944
+Gibsonia, 40.6300, -79.9697
+Gibsonton, 40.1336, -79.8822
+Gideon, 40.0764, -79.0453
+Gifford, 41.8581, -78.5967
+Gilbert, 40.9158, -75.4397
+Gilberton, 40.7994, -76.2128
+Gilbertsville, 40.3200, -75.6106
+Gilfoyle, 41.4392, -79.1819
+Gilkeson, 40.2208, -80.1061
+Gill Hall, 40.2992, -79.9622
+Gillespie, 40.0833, -79.8289
+Gillett, 41.9511, -76.7947
+Gillingham, 41.1175, -78.3117
+Gillintown, 41.0328, -77.9900
+Gilmore(Washington), 40.3667, -80.2333
+Gilmore(Fayette), 39.8300, -79.8031
+Gilmore(Greene), 39.7500, -80.3333
+Gilmore(McKean), 41.9708, -78.5661
+Gilmore Acres, 40.4667, -79.8333
+Gilpin(Armstrong), 40.6667, -79.6000
+Gilpin(Indiana), 40.7083, -79.1003
+Ginger Hill, 40.1947, -79.9983
+Ginter, 40.7725, -78.3822
+Ginther, 40.8603, -76.0031
+Gipsy, 40.8072, -78.8767
+Girard, 42.0003, -80.3183
+Girard Junction, 42.0131, -80.3717
+Girard Manor, 40.8672, -76.1014
+Girardville, 40.7914, -76.2839
+Girdland, 41.6819, -75.2031
+Girty, 40.6472, -79.4111
+Gitts Run, 39.8000, -76.9833
+Gladden, 40.3392, -80.1789
+Gladden Heights, 40.3619, -80.2461
+Glade(Somerset), 39.9958, -78.8664
+Glade(Warren), 41.8275, -79.1208
+Glade City, 39.8186, -78.9950
+Glade Mills, 40.7244, -79.9244
+Glades(Fayette), 39.7308, -79.5225
+Glades(York), 40.0100, -76.6806
+Gladhill(Greenstone P O), 39.7517, -77.4500
+Gladstone, 39.9333, -75.2667
+Gladwyne, 40.0406, -75.2794
+Glasgow(Montgomery), 40.2636, -75.6611
+Glasgow(Beaver), 40.6456, -80.5061
+Glasgow(Cambria), 40.7075, -78.4461
+Glass City, 40.8714, -78.2153
+Glassmere, 40.5764, -79.7806
+Glassport, 40.3247, -79.8925
+Glassworks, 39.8019, -79.9144
+Glatfelters, 39.8744, -76.7508
+Gleason, 41.6336, -76.9322
+Gleasonton, 41.3542, -77.7033
+Glen Acres, 39.9500, -75.6000
+Glen Ashton Farms, 40.1033, -74.9164
+Glen Campbell, 40.8208, -78.8272
+Glen Carbon, 40.7150, -76.3114
+Glen Eden, 40.7275, -80.1117
+Glen Eyre, 41.4656, -75.0772
+Glen Forney, 39.7714, -77.5022
+Glen Hazel, 41.5381, -78.6125
+Glen Hope, 40.7967, -78.5000
+Glen Iron, 40.8672, -77.2014
+Glen Junction, 40.9561, -76.1800
+Glen Lyon, 41.1750, -76.0750
+Glen Mawr, 41.3136, -76.6536
+Glen Mills, 39.9192, -75.4919
+Glen Moore, 40.0619, -76.3119
+Glen Richey, 40.9489, -78.4781
+Glen Riddle, 39.8939, -75.4342
+Glen Rock, 39.7931, -76.7306
+Glen Roy, 39.7667, -76.0497
+Glen Savage, 39.9097, -78.7828
+Glen Summit, 41.1461, -75.8606
+Glen Union, 41.2536, -77.6103
+Glenburn, 41.5236, -75.7242
+Glencoe, 39.8211, -78.8458
+Glendale(Bucks), 40.3322, -75.0058
+Glendale(Luzerne), 41.3389, -75.7058
+Glendale(Allegheny), 40.3964, -80.0958
+Glendale Gardens, 39.9000, -75.3000
+Glendon(Northampton), 40.6661, -75.2364
+Glendon(Schuylkill), 40.8167, -76.1333
+Glendower, 40.7125, -76.3239
+Glenfield, 40.5167, -80.1333
+Glenhall, 39.9303, -75.7139
+Glenhurst, 40.1500, -75.0667
+Glenlake, 40.1767, -74.8931
+Glenloch, 40.0300, -75.5850
+Glenmar Gardens, 42.0642, -80.0422
+Glenmoore, 40.0889, -75.7722
+Glennville, 39.8783, -75.9528
+Glenolden, 39.9000, -75.2894
+Glenrose, 39.9433, -75.8606
+Glenruadh, 42.0972, -80.1731
+Glenshaw, 40.5328, -79.9678
+Glenside, 40.1022, -75.1525
+Glenside Gardens, 40.1167, -75.1667
+Glenside Heights, 40.1167, -75.1667
+Glenview, 40.5167, -79.9667
+Glenville, 39.7569, -76.8156
+Glenwall Village, 40.6167, -80.2667
+Glenwillard, 40.5597, -80.2244
+Glenwood(Allegheny), 40.4053, -79.9442
+Glenwood(Dauphin), 40.2908, -76.8464
+Glenwood(Erie), 42.0906, -80.0758
+Glenwood(Susquehanna), 41.6517, -75.7203
+Glenworth, 40.6833, -76.2000
+Glessner, 40.1925, -79.0411
+Globe Mills, 40.8061, -76.9919
+Glosser View, 41.2319, -77.1197
+Glyde, 40.1256, -80.1369
+Glyndon, 41.8333, -79.6833
+Gnatstown, 39.8675, -76.9292
+Gobbler Knob, 41.1847, -78.5725
+Godard, 42.0392, -80.0106
+Godfrey, 40.6911, -79.6258
+Goehring, 40.8150, -80.2133
+Goff, 41.1000, -79.9000
+Goheenville, 40.9067, -79.3722
+Gold, 41.8719, -77.8375
+Gold Mine, 40.5261, -76.5375
+Golden Hill, 41.6500, -76.1667
+Golden Rod Farms, 41.0172, -78.4014
+Goldenridge, 40.1458, -74.8539
+Goldenville, 39.8925, -77.2422
+Goldsboro(Etters P O), 40.1525, -76.7506
+Golf Villa, 40.0000, -75.3000
+Golinza, 41.4397, -79.3289
+Good, 39.7500, -77.5667
+Good Hope, 40.2692, -76.9853
+Good Hope Mill, 40.2664, -76.9797
+Good Intent, 40.0369, -80.4456
+Good Spring, 40.6247, -76.4853
+Goodmans Corners, 41.3667, -79.4833
+Goods Corner, 40.3719, -78.8794
+Goodtown, 39.8933, -78.9786
+Goodville(Lancaster), 40.1256, -76.0036
+Goodville(Juniata), 40.5925, -77.2006
+Goodyear, 40.0464, -77.2050
+Goosetown, 39.9706, -75.7797
+Goram, 39.8739, -76.4081
+Gordon, 40.7517, -76.3364
+Gordonville, 40.0200, -76.1339
+Gorman Summit, 40.7942, -78.8869
+Gorton, 40.9942, -78.0408
+Gosford, 40.8497, -79.5103
+Goshen(Lancaster), 39.7878, -76.1658
+Goshen(Clearfield), 41.0836, -78.4072
+Goshenville, 39.9950, -75.5447
+Goss Run Junction, 40.8319, -78.3325
+Gosser Hill, 40.6228, -79.6094
+Gouglersville, 40.2736, -76.0194
+Gouldsboro, 41.2447, -75.4556
+Gouldtown, 41.9950, -79.0883
+Gowen, 40.9475, -76.1792
+Gowen City, 40.7556, -76.5339
+Grace Park, 39.9000, -75.3333
+Gracedale, 41.1711, -75.8672
+Gracedale County Home, 40.7394, -75.3372
+Graceton, 40.5058, -79.1664
+Graceville, 40.0514, -78.2439
+Gracey, 40.0817, -78.0611
+Graduate Hospital, 39.9450, -75.1731
+Gradwohl Terrace, 40.6500, -75.3500
+Gradyville, 39.9431, -75.4697
+Grafton, 40.4733, -79.2092
+Graham, 40.9136, -78.2475
+Graham Crossing, 39.9883, -79.6603
+Grampian, 40.9658, -78.6133
+Grampian Hills, 41.2594, -77.0033
+Grand Central, 40.8442, -75.2644
+Grand Valley, 41.7211, -79.5378
+Grand View, 40.0375, -78.7583
+Grand View Heights, 40.1350, -75.3281
+Grand View Park, 40.2000, -75.4667
+Grandview(Elk), 41.4214, -78.5483
+Grandview(Armstrong), 40.8197, -79.5119
+Grandview(Indiana), 40.6139, -79.1453
+Grandview(Venango), 41.4669, -79.6644
+Grandview(Washington), 40.1681, -79.8697
+Grandview Heights, 40.0564, -76.2889
+Grandview Hospital, 40.3633, -75.3267
+Grandview Park, 41.4333, -78.5667
+Grandview Terrace, 39.9500, -76.7000
+Grange, 40.9333, -78.9667
+Grange Corners, 40.7833, -79.2333
+Grange Hall Center, 40.7833, -79.2333
+Grangeville, 39.8000, -76.9833
+Granite, 39.8167, -77.1833
+Grant, 40.7833, -78.9500
+Grant City, 40.9881, -80.1714
+Grant Station, 41.3167, -78.3833
+Grantham, 40.1564, -76.9967
+Grantville, 40.3778, -76.6467
+Granville(Mifflin), 40.5536, -77.6258
+Granville(Washington), 40.0678, -79.9086
+Granville Center, 41.7178, -76.7072
+Granville Summit, 41.7178, -76.7794
+Grapeville, 40.3253, -79.6058
+Grassflat, 41.0025, -78.1147
+Grassmere Park, 41.2750, -76.3781
+Grassy Island, 41.4711, -75.5825
+Graterford, 40.2256, -75.4550
+Gratton, 40.4667, -79.2000
+Gratz, 40.6117, -76.7189
+Gratztown, 40.2294, -79.7869
+Gravel Lick(Clarion), 41.3167, -79.2419
+Gravel Lick(Potter), 41.5108, -77.8014
+Gravel Pit, 39.8786, -78.6892
+Gravel Place, 41.0183, -75.1958
+Gravers, 40.0772, -75.2022
+Gravity, 41.4719, -75.3803
+Gray(Greene), 39.9333, -80.3833
+Gray(Lycoming), 41.4219, -77.0256
+Gray(Blair), 40.6567, -78.2542
+Gray(Somerset), 40.1358, -79.0931
+Graybill, 39.9236, -76.8011
+Graydon, 39.8542, -76.6553
+Grays, 40.3958, -79.2400
+Grays Landing, 39.8322, -79.9189
+Graysville(Huntingdon), 40.6914, -78.0281
+Graysville(Greene), 39.9319, -80.3850
+Grazier, 40.1833, -78.9833
+Grazierville, 40.6536, -78.2650
+Greason, 40.1928, -77.2906
+Great Belt, 40.8086, -79.8033
+Great Bend, 41.9717, -75.7436
+Greater Point Marion, 39.7500, -79.8994
+Greble, 40.4306, -76.3547
+Greece City, 40.9606, -79.8308
+Greeley, 41.4211, -74.9956
+Green Acres, 39.9833, -76.7667
+Green Briar, 41.3214, -78.9281
+Green Fields, 40.5833, -76.6167
+Green Grove(Centre), 40.8789, -77.5519
+Green Grove(Lackawanna), 41.5244, -75.6083
+Green Hill(Fulton), 39.9939, -78.0856
+Green Hill(Chester), 39.9958, -75.5994
+Green Hill(York), 39.9500, -76.7000
+Green Hills, 39.9000, -75.2833
+Green Lane, 40.3367, -75.4694
+Green Lane Farms, 40.2219, -76.8983
+Green Lawn, 39.8878, -75.8419
+Green Oaks, 41.4308, -79.5969
+Green Park, 40.3833, -77.3167
+Green Point, 40.4808, -76.5519
+Green Ridge(Delaware), 39.8667, -75.3833
+Green Ridge(Lackawanna), 41.4258, -75.6456
+Green Ridge(Luzerne), 40.9589, -76.0083
+Green Ridge(York), 39.9833, -76.7667
+Green Spring, 40.1492, -77.4642
+Green Springs, 39.8489, -77.0036
+Green Tree(Allegheny), 40.4117, -80.0458
+Green Tree(Chester), 40.0378, -75.4950
+Green Valley(Allegheny), 40.3833, -79.8167
+Green Valley(Jefferson), 41.0614, -79.0414
+Green Valley Acres, 39.9667, -75.3000
+Green Village, 39.9931, -77.6086
+Greenawald, 40.6033, -75.8725
+Greenawalds, 40.6272, -75.5172
+Greenback, 40.7811, -76.5225
+Greenbank, 40.1167, -76.0833
+Greenbrier(Delaware), 40.0000, -75.3833
+Greenbrier(Northumberland), 40.7131, -76.6831
+Greenbrier(Centre), 40.8500, -77.5667
+Greenbrook, 40.1469, -74.8350
+Greenburr, 41.0058, -77.3547
+Greenbury, 40.6833, -76.2000
+Greencastle, 39.7903, -77.7281
+Greencrest Park, 41.3458, -80.4053
+Greendale(Armstrong), 40.8053, -79.3872
+Greendale(McKean), 41.6642, -78.7814
+Greene, 39.7833, -76.2333
+Greene County Home, 39.8892, -80.1247
+Greene County Memorial Hospital, 39.9006, -80.1731
+Greene Junction, 40.0167, -79.5833
+Greenes Landing, 41.9308, -76.5253
+Greenfield(Mercer), 41.1989, -80.3631
+Greenfield(Allegheny), 40.4214, -79.9436
+Greenfield(Cambria), 40.5125, -78.5381
+Greenfield Manor, 40.3500, -75.9333
+Greenland, 40.0303, -76.2344
+Greenlawn Park, 40.1333, -74.8500
+Greenmount, 39.7642, -77.2739
+Greenock, 40.3122, -79.8069
+Greenridge Farms, 40.1500, -75.0500
+Greens Landing, 41.9667, -76.5167
+Greensboro, 39.7911, -79.9131
+Greensburg, 40.3014, -79.5392
+Greenstone, 39.9000, -77.0167
+Greentown, 41.3217, -75.3058
+Greenview Park, 40.0000, -75.3000
+Greenville(Clearfield), 41.0106, -78.6044
+Greenville(Mercer), 41.4044, -80.3914
+Greenwald, 40.3603, -79.4544
+Greenwich(Cambria), 40.6856, -78.8189
+Greenwich(Berks), 40.5667, -75.8167
+Greenwood(Frankln), 39.9058, -77.5197
+Greenwood(Blair), 40.5358, -78.3578
+Greenwood(Columbia), 41.1344, -76.4814
+Greenwood(Fayette), 40.0167, -79.5833
+Greenwood(Lackawanna), 41.3722, -75.7019
+Greenwood Heights, 40.0061, -79.6019
+Greenwood Hills, 40.2181, -76.7719
+Greenwood Village, 40.8806, -79.9567
+Gregg, 40.4064, -80.1647
+Gregory, 41.2636, -75.9450
+Greisemersville, 40.3544, -75.7567
+Grenoble, 40.2000, -75.0833
+Gresham, 41.6236, -79.7200
+Greshville, 40.3183, -75.6636
+Gretna, 40.2458, -80.3033
+Grieder, 40.2136, -77.3142
+Grier City, 40.8286, -76.0561
+Griers Corner, 40.3622, -75.1847
+Griesemersville, 40.3333, -75.6333
+Griffin, 39.8400, -79.8917
+Griffiths, 41.6950, -78.7183
+Griffithtown, 40.5017, -78.8461
+Grill, 40.2986, -75.9408
+Grimesville, 41.2483, -77.0675
+Grimms Crossroads, 39.9100, -76.5494
+Grimville, 40.5778, -75.7850
+Grindstone, 40.0161, -79.8308
+Gringo, 40.5639, -80.2717
+Grisemore, 40.6472, -78.8786
+Groffdale, 40.0914, -76.1297
+Grovania, 40.9739, -76.5253
+Grove(Cameron), 41.3667, -78.0500
+Grove(Chester), 40.0047, -75.6350
+Grove Chapel, 40.6333, -79.1500
+Grove City, 41.1578, -80.0889
+Grove Mill, 39.7644, -76.5192
+Grover, 41.6144, -76.8675
+Groveton, 40.5039, -80.1406
+Grugan, 41.2500, -77.6000
+Grundys Corner, 40.1072, -74.9019
+Gruversville, 40.5008, -75.3225
+Gruvertown, 40.8228, -75.1511
+Guenot Settlement, 41.0806, -78.1436
+Guernsey, 39.9472, -77.2328
+Guffey(McKean), 41.7592, -78.6936
+Guffey(Westmoreland), 40.2889, -79.7658
+Guilford, 39.8653, -77.6128
+Guilford Springs, 39.8972, -77.6758
+Guitonville, 41.4758, -79.2586
+Guldens, 39.8583, -77.1392
+Gulich, 40.7667, -78.4000
+Gulph Mills, 40.0697, -75.3403
+Gum Run, 40.9519, -76.1303
+Gum Stump, 40.9803, -77.8497
+Gum Tree, 39.9833, -75.8333
+Gump, 39.8056, -80.1956
+Gurnee, 41.8031, -77.5217
+Gurney Hill, 41.3861, -79.8378
+Guth, 40.6167, -75.5167
+Guthriesville, 40.0331, -75.7639
+Guthsville, 40.6192, -75.5867
+Guyasuta, 40.5000, -79.9333
+Guys Mills, 41.6300, -79.9778
+Gwynedd, 40.2017, -75.2556
+Gwynedd Heights, 40.2050, -75.2625
+Gwynedd Square, 40.2217, -75.3031
+Gwynedd Valley, 40.1842, -75.2567

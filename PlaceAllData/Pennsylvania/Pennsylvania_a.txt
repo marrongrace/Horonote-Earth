@@ -1,0 +1,325 @@
+Aaronsburg, 40.8997, -77.4536
+Abbott, 41.5822, -77.7847
+Abbottstown, 39.8864, -76.9850
+Aberdeen(Lackawanna), 41.3586, -75.4942
+Aberdeen(Lancaster), 40.1767, -76.6236
+Abington, 40.1206, -75.1183
+Abington Memorial Hospital, 40.1192, -75.1217
+Abrahams, 40.1128, -75.3775
+Abrahamsville, 41.7642, -75.1239
+Academia, 40.4964, -77.4761
+Academy Corners, 41.9500, -77.4333
+Acahela, 41.1000, -75.6000
+Accomac, 40.0450, -76.5639
+Acheson, 40.1950, -80.4514
+Acker, 40.4972, -77.0603
+Ackermanville, 40.8392, -75.2197
+Ackworth, 40.0078, -75.6686
+Acme, 40.1267, -79.4289
+Acmetonia, 40.5408, -79.8161
+Acosta, 40.1103, -79.0692
+Adah, 39.8964, -79.9222
+Adams, 40.9411, -79.6425
+Adams Corner, 41.0333, -80.0500
+Adams Crossing, 40.5425, -78.8803
+Adams Hill, 40.3333, -79.7167
+Adamsburg, 40.3117, -79.6564
+Adamsdale, 40.6361, -76.1283
+Adamstown, 40.2411, -76.0567
+Adamsville(York), 39.8828, -76.6214
+Adamsville(Crawford), 41.5111, -80.3700
+Addingham, 39.9500, -75.3000
+Addison, 39.7472, -79.3394
+Adelaide, 40.0433, -79.6242
+Admire, 39.9619, -76.8708
+Adrian, 40.8847, -79.5381
+Adrian Furnace, 41.1319, -78.7839
+Adrian Mines, 40.9847, -78.9606
+Advance, 40.7086, -79.2622
+Africa, 39.8333, -77.9167
+Agnew Hospital, 40.5158, -80.1125
+Ahrensville, 41.4544, -79.6458
+Aiden Lair, 40.1500, -75.2000
+Aiken, 41.8781, -78.5781
+Ailston, 39.7442, -76.3158
+Airville, 39.8322, -76.4067
+Airydale, 40.4844, -77.8678
+Aitch, 40.3742, -78.1594
+Ajax, 41.3544, -79.7908
+Akeley, 41.9647, -79.1311
+Akersville, 39.9783, -78.1981
+Akron, 40.1567, -76.2025
+Aladdin, 40.6917, -79.6569
+Alaska(Jefferson), 41.1775, -79.0961
+Alaska(Northumberland), 40.7836, -76.4378
+Alba, 41.7050, -76.8286
+Albany(Lehigh), 40.6167, -75.8669
+Albany(Fayette), 40.0378, -79.8717
+Albert, 41.1203, -75.9314
+Albert Einstein Medical Center, 40.0356, -75.1431
+Alberts Corners, 41.2333, -75.8667
+Albidale, 40.1500, -75.0500
+Albion(Erie), 41.8906, -80.3667
+Albion(Jefferson), 40.9589, -78.9472
+Albrightsville, 41.0144, -75.6014
+Alburtis, 40.5108, -75.6033
+Alcoa Center, 40.5383, -79.6453
+Aldan, 39.9214, -75.2883
+Alden, 41.1819, -76.0128
+Aldenville, 41.6467, -75.3642
+Alderson, 41.3667, -76.0333
+Aldham, 40.0906, -75.5417
+Aldovin, 41.6172, -75.9386
+Aleppo, 39.8239, -80.4464
+Alexander Springs, 40.6283, -77.6744
+Alexandria, 40.5564, -78.0981
+Alfarata(Huntingdon), 40.5664, -78.1186
+Alfarata(Mifflin), 40.6625, -77.4572
+Alford, 41.8067, -75.7750
+Alica, 40.0081, -79.9286
+Alice, 40.1642, -79.4600
+Alicia, 40.0333, -79.9167
+Alinda, 40.3464, -77.2847
+Aline, 40.6806, -76.9875
+Aliquippa, 40.6367, -80.2403
+Aliquippa Hospital, 40.6081, -80.2906
+All Saints Hospital, 40.0822, -75.2028
+Allandale, 40.2333, -76.9500
+Allegany, 41.8667, -77.9000
+Allegheny, 40.4667, -80.0167
+Allegheny Acres, 40.6153, -79.8703
+Allegheny Furnace, 40.4897, -78.4075
+Allegheny General Hospital, 40.4569, -80.0033
+Allegheny Springs, 41.8267, -79.3042
+Allegheny Valley Hospital, 40.6175, -79.7378
+Alleghenyville, 40.2342, -75.9889
+Allemans, 40.7267, -78.4042
+Allen(Cumberland), 40.1667, -77.0833
+Allen(Northampton), 40.7167, -75.4833
+Allen Crest, 40.6500, -75.5000
+Allen Junction, 40.6319, -75.3911
+Allendale(Cambria), 40.3186, -78.7256
+Allendale(Cumberland), 40.2239, -76.8906
+Allendale Farms, 39.9667, -75.3667
+Allenport(Huntingdon), 40.3736, -77.8703
+Allenport(Washington), 40.0981, -79.8492
+Allens, 41.2419, -76.9797
+Allens Crossroads, 40.1361, -79.8431
+Allens Mills, 41.1994, -78.9078
+Allensville, 40.5358, -77.8172
+Allentown, 40.6167, -75.4833
+Allentown State Hospital, 40.6150, -75.4297
+Allenvale, 40.0800, -79.1422
+Allenwood, 41.1075, -76.8986
+Alliance Furnace, 40.1139, -79.7189
+Allis Hollow, 41.8433, -76.3061
+Allison, 39.9889, -79.8650
+Allison Heights, 39.9861, -79.8789
+Allison Park, 40.5500, -79.9667
+Allport(Clearfield), 40.9669, -78.2017
+Allport(Cambria), 40.6611, -78.7581
+Almaden, 40.7628, -78.4000
+Almedia, 41.0144, -76.3814
+Almont, 40.3642, -75.3347
+Alpha, 40.8519, -75.2853
+Alpine, 40.0786, -76.8731
+Alpsville, 40.3056, -79.7958
+Alsace, 40.3833, -75.8667
+Alsace Manor, 40.3997, -75.8608
+Alta Manor, 40.5317, -78.4047
+Altamont, 40.7861, -76.2253
+Altenwald, 39.8450, -77.6039
+Althom, 41.7533, -79.3031
+Althouse, 39.8881, -79.0311
+Altman, 40.9756, -80.2789
+Alton, 39.9500, -75.6000
+Alton Park, 40.5617, -75.4983
+Altoona, 40.5186, -78.3950
+Altor, 39.9703, -75.6700
+Alum Bank, 40.1806, -78.6139
+Alum Rock, 41.1672, -79.6214
+Aluta, 40.7708, -75.3172
+Alvan, 40.1461, -78.1494
+Alverda, 40.6303, -78.8572
+Alverton, 40.1400, -79.5875
+Amaranth, 39.7975, -78.2783
+Amasa, 41.5333, -75.5333
+Ambau, 39.8514, -76.8933
+Amberson, 40.1703, -77.6775
+Ambler, 40.1544, -75.2219
+Ambler Farms, 39.8833, -75.3000
+Ambler Highlands, 40.1167, -75.2333
+Ambridge, 40.5892, -80.2253
+Ambridge Heights, 40.5917, -80.2119
+Ambrose, 40.7725, -79.1086
+Amend, 39.8728, -79.7894
+Amesville, 40.8308, -78.4006
+Amity(Bucks), 40.5092, -75.2864
+Amity(Washington), 40.0394, -80.2053
+Amity Hall, 40.4000, -77.0333
+Amityville, 40.3000, -75.7367
+Amsbry, 40.5364, -78.5564
+Amsterdam, 41.1339, -80.1339
+Amwell, 40.0833, -80.2000
+Analomink, 41.0511, -75.2208
+Anchor, 40.1372, -76.5817
+Ancient Oaks, 40.5472, -75.5897
+Andalusia, 40.0694, -74.9717
+Anderson(Clearfield), 41.0583, -78.6608
+Anderson(Mifflin), 40.5397, -77.6458
+Anderson Creek, 41.1458, -78.5469
+Andersonburg, 40.3500, -77.4686
+Andersons Corner, 41.7944, -80.0239
+Andersontown, 40.0792, -76.8286
+Andover, 39.9464, -78.0842
+Andreas, 40.7517, -75.7928
+Andrews Bridge, 39.9667, -76.0000
+Andrews Plan, 40.6167, -80.2667
+Andrews Settlement, 41.9000, -77.9044
+Angelica, 40.2614, -75.9539
+Angels, 41.2781, -75.3678
+Anise, 40.3264, -75.5342
+Anita, 41.0014, -78.9633
+Ankeny, 40.1378, -79.1103
+Annaline Village, 39.8333, -75.4167
+Annandale, 41.0911, -79.8931
+Annin, 41.8833, -78.3167
+Annin Creek, 41.9014, -78.2606
+Annisville, 41.0825, -79.7972
+Annville, 40.3294, -76.5156
+Anselma, 40.0814, -75.6422
+Ansonia, 41.7464, -77.4286
+Ansonville, 40.8475, -78.5658
+Antes Fort, 41.1917, -77.2242
+Anthracite, 40.2742, -76.3983
+Antis, 40.6000, -78.3333
+Antrim, 41.6339, -77.2872
+Apolacon, 41.9500, -76.1000
+Apollo, 40.5814, -79.5667
+Appenzell, 40.9928, -75.3556
+Applebachsville, 40.4825, -75.2733
+Appletree Hill, 40.1603, -74.8439
+Applewold, 40.8086, -79.5219
+Apps, 40.7661, -75.5819
+Aqua, 39.9119, -77.6172
+Aquashicola, 40.8111, -75.5906
+Aqueduct, 40.4000, -77.0333
+Aquetong, 40.3514, -75.0036
+Ararat, 41.8294, -75.5250
+Arbor, 39.8667, -76.6167
+Arbuckle, 41.9828, -79.8642
+Arcadia(Indiana), 40.7811, -78.8528
+Arcadia(Lancaster), 39.7833, -76.1833
+Arch Rock, 40.6075, -77.4186
+Arch Spring, 40.6058, -78.2031
+Archbald, 41.4947, -75.5372
+Arcola, 40.1525, -75.4569
+Ardara, 40.3578, -79.7353
+Arden, 40.2050, -80.2592
+Arden Mines, 40.2186, -80.2647
+Ardenheim, 40.4642, -77.9833
+Ardmore, 40.0067, -75.2858
+Ardmore Manor, 40.0167, -75.2833
+Ardmore Park, 39.9939, -75.2978
+Ardsley, 40.1211, -75.1556
+Arendtsville, 39.9231, -77.2989
+Arensburg, 39.9528, -79.9500
+Argentine, 41.0942, -79.8194
+Argus, 40.3664, -75.3833
+Aristes, 40.8183, -76.3386
+Arlingham, 40.1153, -75.2036
+Arlingham Hills, 40.1000, -75.2500
+Arlington(Delaware), 39.9667, -75.3000
+Arlington(Wayne), 41.4119, -75.3261
+Arlington Heights, 40.9900, -75.2167
+Arlington Knolls, 40.6567, -75.4972
+Arlington Park, 40.3833, -79.8167
+Armagh, 40.4536, -79.0322
+Armbrust, 40.2236, -79.5514
+Armenia, 41.7500, -76.8667
+Armstrong, 41.0942, -80.0519
+Arndts, 40.7994, -75.4772
+Arnold, 40.5800, -79.7669
+Arnold City, 40.1164, -79.8253
+Arnot, 41.6625, -77.1233
+Arnots Addition, 40.7181, -76.2003
+Arona, 40.2692, -79.6617
+Aronimink, 39.9506, -75.3189
+Aronimink Estates, 39.9500, -75.3000
+Aronimink Heights, 39.9500, -75.3000
+Aronimink Park, 39.9500, -75.3000
+Aronwald, 40.0147, -75.4144
+Arrowhead Lake, 41.1517, -75.5736
+Arroyo, 41.3908, -78.8806
+Arsenal, 40.4667, -79.9500
+Artemas, 39.7469, -78.4392
+Arthurs, 41.2708, -79.3908
+Arundel Village, 40.1833, -75.1667
+Asaph, 41.7708, -77.4053
+Asbury(Columbia), 41.1264, -76.3367
+Asbury(Erie), 42.0719, -80.1822
+Ashbury, 41.0833, -76.4167
+Ashcom, 40.0036, -78.4194
+Asherton, 40.7881, -76.8242
+Ashfield, 40.7844, -75.7139
+Ashland(Schuylkill), 40.7817, -76.3461
+Ashland(Clearfield), 40.8714, -78.3333
+Ashley, 41.2103, -75.8969
+Ashmead Village, 40.0617, -75.0994
+Ashtola, 40.1969, -78.7800
+Ashtree, 39.7728, -80.3614
+Ashville, 40.5600, -78.5489
+Askam, 41.1986, -75.9547
+Aspers, 39.9794, -77.2231
+Aspinwall, 40.4914, -79.9050
+Aston, 39.8667, -75.4333
+Aston Manor, 39.8500, -75.3667
+Aston Mills, 39.8742, -75.4486
+Astral, 41.3439, -79.7722
+Asylum, 41.7131, -76.3339
+Atco, 41.6211, -75.0861
+Atglen, 39.9492, -75.9739
+Athens, 41.9572, -76.5183
+Athol, 40.3000, -75.7333
+Atkinson Mills, 40.4553, -77.8183
+Atlantic(Clearfield), 40.8447, -78.3953
+Atlantic(Crawford), 41.5047, -80.3392
+Atlantic(Fayette), 39.7781, -79.9158
+Atlantic(Westmoreland), 40.3575, -79.3197
+Atlas, 40.7997, -76.4281
+Atlasburg, 40.3411, -80.3831
+Atwells Crossing, 41.1050, -79.9206
+Atwood, 40.7547, -79.2667
+Auburn, 40.5983, -76.0936
+Auburn Center, 41.6897, -76.0369
+Auburn Four Corners, 41.7200, -75.9806
+Aucheys, 40.5750, -76.1667
+Audenried, 40.9106, -75.9919
+Audubon, 40.1278, -75.4322
+Aughwick, 40.3367, -77.8606
+Augustaville, 40.8072, -76.7417
+Aultman, 40.5639, -79.2611
+Austin, 41.6311, -78.0917
+Austin Heights, 41.3828, -75.7433
+Austinburg, 41.9931, -77.4950
+Austinville, 41.8389, -76.8742
+Autumn Leaves, 41.9289, -75.3347
+Avalon, 40.5008, -80.0678
+Avella, 40.2750, -80.4608
+Avery, 41.6386, -75.9314
+Avis, 41.1847, -77.3142
+Avoca, 41.3397, -75.7367
+Avon, 40.3456, -76.3903
+Avon Heights, 40.3525, -76.3753
+Avondale(Chester), 39.8233, -75.7836
+Avondale(Luzerne), 41.2228, -75.9822
+Avondale Hill, 41.2272, -75.9836
+Avondale Knolls, 39.9000, -75.3667
+Avonia, 42.0456, -80.2700
+Avonmore, 40.5289, -79.4617
+Avoy, 41.4447, -75.3400
+Axemann, 40.8900, -77.7606
+Ayers Crossroads, 41.8614, -76.6672
+Ayers Hill, 41.7286, -77.9658
+Ayr, 39.9000, -78.0167
+Azelta, 41.8394, -77.4853

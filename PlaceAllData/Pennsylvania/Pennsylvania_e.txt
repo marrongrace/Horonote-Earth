@@ -1,0 +1,469 @@
+Eagle, 40.0778, -75.6881
+Eagle Farms, 40.0000, -75.3000
+Eagle Foundry, 40.2000, -78.1333
+Eagle Heights, 40.0000, -75.3000
+Eagle Point, 40.5450, -75.7617
+Eagle Rock, 41.4525, -79.5756
+Eaglehurst, 42.0956, -80.1636
+Eagles Mere, 41.4108, -76.5822
+Eagles Mere Park, 41.4167, -76.5833
+Eagleton Fields, 41.2019, -77.6353
+Eagleville(Centre), 41.0564, -77.5931
+Eagleville(Montgomery), 40.1594, -75.4086
+Eagleville Hospital Rehabilitation Center, 40.1556, -75.4133
+Eagleville Sanitarium, 40.1558, -75.4133
+Eakin Corner, 41.1733, -79.8136
+Earlington, 40.3208, -75.3728
+Earlston, 40.0061, -78.3703
+Earlville, 40.3167, -75.7372
+Earlyville, 41.3614, -78.6222
+Earnestville, 40.8492, -78.2833
+East Allen, 40.7000, -75.4167
+East Allentown, 40.6064, -75.4478
+East Altoona, 40.5472, -78.3650
+East Ararat, 41.7922, -75.4861
+East Athens, 41.9600, -76.5058
+East Bangor, 40.8794, -75.1842
+East Beech, 41.0769, -77.5503
+East Benton, 41.5767, -75.6597
+East Berlin(Adams), 39.9375, -76.9789
+East Berlin(Wayne), 41.5914, -75.0964
+East Berwick, 41.0619, -76.2228
+East Bethlehem, 40.0000, -80.0000
+East Bloomsburg, 40.9906, -76.4353
+East Bradford(McKean), 41.9500, -78.6500
+East Bradford(Chester), 39.9667, -75.6500
+East Brady, 40.9858, -79.6133
+East Branch(Jefferson), 41.0331, -79.0511
+East Branch(Warren), 41.7986, -79.5656
+East Brandywine, 40.0333, -75.7500
+East Brunswick, 40.6833, -76.0000
+East Buffalo(Union), 40.9333, -76.9167
+East Buffalo(Washington), 40.1833, -80.2667
+East Butler, 40.8778, -79.8467
+East Caln, 40.0167, -75.6833
+East Cameron, 40.7833, -76.4333
+East Canton, 41.6614, -76.7953
+East Carnegie, 40.4156, -80.0756
+East Carroll, 40.5833, -78.6833
+East Charleston, 41.8333, -77.0167
+East Chillisquaque, 41.0000, -76.8000
+East Cocalico, 40.2333, -76.1000
+East Conemaugh, 40.3486, -78.8839
+East Connellsville, 40.0167, -79.5833
+East Coventry, 40.2000, -75.6167
+East Deer, 40.5833, -79.7833
+East Donegal, 40.1000, -76.5667
+East Drumore, 39.8667, -76.1667
+East Du Bois, 41.1167, -78.7667
+East Earl, 40.1100, -76.0331
+East End(Clearfield), 41.0333, -78.4500
+East End(Blair), 40.5203, -78.3775
+East End(Centre), 40.9136, -77.7536
+East Fairfield, 41.5500, -80.0833
+East Falls, 40.0144, -75.1919
+East Faxon, 41.2500, -76.9667
+East Fayetteville, 39.9006, -77.5553
+East Ferney, 41.1961, -77.5547
+East Finley, 40.0236, -80.3878
+East Franklin, 40.8500, -79.5667
+East Fredericktown, 39.9833, -79.9167
+East Fredricktown, 40.0028, -79.9936
+East Freedom, 40.3575, -78.4300
+East Germantown, 40.0500, -75.1667
+East Goshen, 40.0000, -75.5500
+East Greenville, 40.4064, -75.5022
+East Hanover, 40.3975, -76.5922
+East Hempfield, 40.0667, -76.3833
+East Herrick, 41.8056, -76.2172
+East Hickory, 41.5839, -79.4019
+East Hill, 41.3456, -77.3169
+East Hills, 40.6583, -75.3436
+East Honesdale, 41.5628, -75.2475
+East Hopewell, 39.8000, -76.5333
+East Huntingdon, 40.1333, -79.6000
+East Jermyn, 41.5256, -75.5453
+East Kane, 41.6547, -78.7919
+East Keating, 41.3167, -77.9667
+East Kittanning, 40.8156, -79.5164
+East Lackawannock, 41.2000, -80.2833
+East Lampeter, 40.0333, -76.2333
+East Lansdowne, 39.9456, -75.2617
+East Lawn, 40.7503, -75.2947
+East Lawrenceville, 41.9822, -77.0764
+East Lemon, 41.5861, -75.8661
+East Lenox, 41.7006, -75.6439
+East Lewisburg, 40.9689, -76.8719
+East Liberty, 40.4606, -79.9231
+East Lynn, 41.6589, -75.9000
+East Mahanoy Junction, 40.8114, -76.0433
+East Mahoning, 40.8167, -79.0500
+East Manchester, 40.0500, -76.7000
+East Marianna, 40.0217, -80.0936
+East Marlborough, 39.8833, -75.7167
+East McKeesport, 40.3831, -79.8067
+East Mead, 41.6333, -80.0667
+East Millsboro, 39.9811, -79.9936
+East Mines, 40.7103, -76.1914
+East Monongahela, 40.2022, -79.9169
+East Moravia, 40.9278, -80.3686
+East Muncy, 41.2000, -76.7833
+East Nantmeal, 40.1333, -75.7167
+East New Castle, 40.9742, -80.3175
+East Newport, 40.4833, -77.1333
+East Norriton, 40.1667, -75.3500
+East Norwegian, 40.7167, -76.1667
+East Nottingham, 39.7500, -75.9667
+East Oakmont, 40.5231, -79.8117
+East Oreland, 40.1167, -75.1833
+East Penn, 40.7667, -75.7333
+East Pennsboro, 40.2833, -76.9333
+East Petersburg, 40.1000, -76.3544
+East Pikeland, 40.1333, -75.5667
+East Pittsburgh, 40.3956, -79.8389
+East Point, 41.5869, -77.0400
+East Prospect, 39.9719, -76.5203
+East Providence, 40.0167, -78.2667
+East Riverside, 39.9317, -79.9275
+East Rochester, 40.7000, -80.2683
+East Rockhill, 40.4500, -75.3500
+East Run, 40.7519, -78.9231
+East Rush, 41.7603, -75.9978
+East Saint Clair, 40.1333, -78.5667
+East Salem, 40.6089, -77.2383
+East Sandy, 41.3311, -79.7689
+East Saxton, 40.2206, -78.2361
+East Shamburg, 41.5692, -79.6106
+East Sharon, 41.9778, -78.1481
+East Sharpsburg, 40.3325, -78.3694
+East Side, 41.0614, -75.7697
+East Smethport, 41.8086, -78.4197
+East Smithfield, 41.8644, -76.6258
+East Springfield, 41.9650, -80.4075
+East Sterling, 41.3267, -75.3372
+East Stroudsburg, 40.9994, -75.1817
+East Swiftwater, 41.1056, -75.3072
+East Taylor, 40.3667, -78.8833
+East Texas, 40.5475, -75.5617
+East Titusville, 41.6219, -79.6425
+East Towanda, 41.7650, -76.4333
+East Troy, 41.7700, -76.7375
+East Union, 40.8833, -76.1333
+East Uniontown, 39.9000, -79.7000
+East Vandergrift, 40.5981, -79.5614
+East View, 39.8936, -80.2300
+East Vincent, 40.1833, -75.5833
+East Washington, 40.1736, -80.2378
+East Waterford, 40.3703, -77.6050
+East Wayne, 41.5722, -79.9081
+East Weissport, 40.8372, -75.6856
+East Wheatfield, 40.4500, -79.0167
+East Whiteland, 40.0500, -75.5500
+East William Penn(Shaft PO), 40.8122, -76.2211
+East Yoe, 39.9161, -76.6297
+East York, 39.9736, -76.6867
+Eastbrook, 41.0414, -80.2783
+Eastern State School And Hospital, 40.1369, -74.9658
+Eastland, 39.7544, -76.1156
+Eastland Hills(Franklin), 39.7486, -77.5622
+Eastland Hills(Lancaster), 40.0353, -76.2547
+Eastlawn Gardens, 40.7500, -75.3000
+Eastmont(Allegheny), 40.4361, -79.8119
+Eastmont(Cambria), 40.3000, -78.9167
+Eastmont(York), 40.0286, -76.8281
+Easton(Northampton), 40.6883, -75.2211
+Easton(Clarion), 41.1272, -79.5411
+Easton Anglers, 41.1786, -75.1617
+Easttown, 40.0333, -75.4333
+Easttown Woods, 40.0500, -75.4333
+Eastvale, 40.7667, -80.3150
+Eastville, 41.0356, -77.2233
+Eastvue, 40.4658, -79.8022
+Eastwick, 39.8903, -75.2428
+Eastwood(Allegheny), 40.4614, -79.8619
+Eastwood(Westmoreland), 40.2917, -79.5186
+Eatonville, 41.5144, -75.9614
+Eau Claire, 41.1361, -79.7983
+Ebenezer(Labenon), 40.3578, -76.4578
+Ebenezer(Dauphin), 40.2350, -76.7761
+Ebensburg, 40.4850, -78.7250
+Ebensburg Junction, 40.4989, -78.6617
+Eberhardt, 40.5667, -80.0000
+Eberleys Mill, 40.2256, -76.9058
+Ebervale, 40.9861, -75.9417
+Echo(Armstrong), 40.8500, -79.3275
+Echo(Cambria), 40.3769, -78.8578
+Echo Lake, 41.0000, -75.1833
+Echo Reach, 40.0650, -74.9472
+Echo Valley(Delaware), 39.9917, -75.4325
+Echo Valley(Schuylkill), 40.6000, -76.3922
+Eckenrode Mill, 40.5983, -78.6528
+Eckert, 40.6167, -75.5167
+Eckley, 40.9933, -75.8628
+Eckville, 40.6328, -75.9531
+Economy, 40.6167, -80.1833
+Eddington, 40.0844, -74.9453
+Eddington Gardens, 40.0992, -74.9556
+Eddystone, 39.8600, -75.3447
+Eddyville, 40.9428, -79.2778
+Ededburg, 40.5664, -75.9608
+Edella, 41.5136, -75.6606
+Edelman, 40.7903, -75.2653
+Eden(Clearfield), 41.1097, -78.3425
+Eden(Lancaster), 40.0703, -76.2700
+Eden Croft, 40.1500, -75.0500
+Eden Heights, 40.0719, -76.2708
+Eden Park, 40.3317, -79.8450
+Edenborn, 39.8842, -79.8819
+Edenburg, 40.5500, -75.9833
+Edendale, 40.8375, -78.2672
+Edenton, 39.8567, -75.9328
+Edenville, 39.9575, -77.8042
+Edge Hill, 40.1033, -75.1636
+Edgeboro, 40.2356, -74.9306
+Edgebrook, 40.3922, -80.0133
+Edgecliff, 40.5997, -79.7239
+Edgegrove, 39.8183, -77.0333
+Edgely, 40.1286, -74.8347
+Edgemere, 41.2564, -74.9839
+Edgemont(Northampton), 40.7781, -75.5514
+Edgemont(Dauphin), 40.2853, -76.8497
+Edgemont(Delaware), 39.9747, -75.4508
+Edgemont Farms, 40.0000, -75.3833
+Edges Mill, 40.0000, -75.7000
+Edgewater, 40.5167, -79.8333
+Edgewater Park, 40.2000, -74.8167
+Edgewater Terrace, 40.2861, -79.3514
+Edgewood(Northumberland), 40.7883, -76.5728
+Edgewood(Allegheny), 40.4319, -79.8817
+Edgewood(Indiana), 40.5808, -79.2222
+Edgewood(Luzerne), 41.0475, -75.9569
+Edgewood(Somerset), 40.0167, -79.0833
+Edgewood Acres, 40.4333, -79.8833
+Edgewood Grove, 40.0167, -79.0833
+Edgewood Park(Delaware), 39.9667, -75.3667
+Edgewood Park(Bucks), 40.2000, -74.8167
+Edgeworth, 40.5511, -80.1931
+Edie, 40.0867, -79.1272
+Edinboro, 41.8742, -80.1319
+Edinburg, 41.0144, -80.4369
+Edison, 40.2803, -75.1297
+Edisonville, 39.9833, -76.1833
+Edmon, 40.5264, -79.4933
+Edna, 40.3167, -79.6500
+Edna Number One, 40.3008, -79.6517
+Edna Number Two, 40.2928, -79.6889
+Edwards Crossing, 40.5344, -78.8433
+Edwardsville, 41.2694, -75.9167
+Effort, 40.9392, -75.4353
+Egypt(Lehigh), 40.6800, -75.5303
+Egypt(Clearfield), 41.0606, -78.3317
+Egypt(Jefferson), 41.2461, -78.9375
+Egypt Corners, 41.3547, -79.7294
+Egypt Mills, 41.1256, -74.9561
+Ehrenfeld, 40.3714, -78.7778
+Eichelbergertown, 40.1431, -78.2964
+Eidenau, 40.7917, -80.0961
+Eighty Four, 40.1817, -80.1333
+Einstein Medical Center Northern Division, 40.0356, -75.1431
+Ekastown, 40.7111, -79.7767
+El-Do Lake, 40.9597, -75.5344
+Elam, 39.8550, -75.5414
+Elbell, 40.9111, -78.9097
+Elberta, 40.5142, -78.3222
+Elbinsville, 39.7547, -78.4758
+Elbon, 41.3039, -78.6864
+Elbridge, 41.9208, -77.2744
+Elbrook, 39.8178, -77.6069
+Elco, 40.0775, -79.8694
+Elder, 40.6833, -78.6833
+Elderberry Pond, 40.1597, -74.8247
+Elders Ridge, 40.4833, -79.4500
+Eldersville, 40.3519, -80.4786
+Elderton, 40.6950, -79.3417
+Eldora(Lancaster), 39.7911, -76.1844
+Eldora(Washington), 40.1708, -79.8939
+Eldorado(Blair), 40.4722, -78.4244
+Eldorado(Butler), 41.0914, -79.7472
+Eldred, 41.9578, -78.3856
+Eldred Center, 41.7453, -79.5564
+Eldredsville, 41.5444, -76.6325
+Elephant, 40.4247, -75.2419
+Eleven Mile, 41.9822, -77.9864
+Elfinwild, 40.5497, -79.9586
+Elgin, 41.9031, -79.7439
+Elgin Park, 40.0000, -75.3833
+Elim, 40.3167, -78.9333
+Elimsport, 41.1278, -77.0208
+Elizabeth, 40.2692, -79.8900
+Elizabethtown, 40.1528, -76.6031
+Elizabethtown State Hospital, 40.1622, -76.6192
+Elizabethville, 40.5489, -76.8122
+Elk City, 41.2442, -79.5019
+Elk Creek, 41.9000, -80.3000
+Elk Grove, 41.3061, -76.4072
+Elk Lake, 41.7517, -75.9506
+Elk Lick, 39.7667, -79.1167
+Elk Park, 39.7619, -79.4525
+Elk Run Junction, 40.9333, -78.9667
+Elkdale(Chester), 41.0167, -75.3333
+Elkdale(Susquehanna), 41.6817, -75.5536
+Elkhorn, 40.2219, -79.9639
+Elkin, 40.8039, -79.1083
+Elkins Park, 40.0769, -75.1272
+Elkland, 41.9861, -77.3111
+Elkview, 39.8083, -75.8956
+Ellen Gowan, 40.8172, -76.1767
+Ellendale Forge, 40.3994, -76.8528
+Ellenton, 41.5394, -76.8044
+Ellerslie, 40.1075, -74.9167
+Elliger Park, 40.1167, -75.2333
+Elliott, 40.4500, -80.0592
+Elliotts Mills, 41.0350, -80.1436
+Elliottsburg, 40.3889, -77.2892
+Elliottson, 40.2000, -77.2728
+Elliottsville, 39.7694, -79.6267
+Ellisburg, 41.9311, -77.8936
+Ellport, 40.8639, -80.2592
+Ellrod, 40.3500, -79.8500
+Ellsworth, 40.1119, -80.0175
+Ellwell, 41.5750, -76.2639
+Ellwood City, 40.8667, -80.2833
+Elm, 40.2039, -76.3492
+Elm Grove, 39.9889, -79.6978
+Elmdale, 41.4117, -75.4608
+Elmer, 41.9194, -77.6236
+Elmhurst, 41.3778, -75.5450
+Elmo, 41.2736, -79.5378
+Elmora, 40.6000, -78.7500
+Elmwood(Philadelphia), 39.9178, -75.2283
+Elmwood(York), 39.9694, -76.6986
+Elmwood Terrace, 40.1678, -74.8767
+Elora, 40.9939, -79.9897
+Elrama, 40.2519, -79.9253
+Elrico, 40.4667, -79.5167
+Elroy, 40.2819, -75.3367
+Elstie, 40.5200, -78.5319
+Elstonville, 40.2078, -76.4200
+Elton, 40.2797, -78.8025
+Elverson, 40.1567, -75.8331
+Elwood Park, 40.1639, -80.2825
+Elwyn, 39.9078, -75.4106
+Elwyn Terrace, 40.1561, -76.3869
+Elysburg, 40.8644, -76.5528
+Emanuelsville, 40.7603, -75.4606
+Emblem, 40.3178, -79.7856
+Embreeville, 39.9300, -75.7347
+Embreeville State Hospital, 39.9461, -75.7267
+Emeigh, 40.6947, -78.7872
+Emerald, 40.7450, -75.6350
+Emerald, 39.9833, -80.0500
+Emerickville, 41.1325, -78.9883
+Emigh Run, 40.7333, -78.8167
+Emigsville, 40.0217, -76.7283
+Emilie, 40.1539, -74.8556
+Emlenton, 41.1772, -79.7081
+Emmaus, 40.5394, -75.4972
+Emmaus Junction, 40.5489, -75.4883
+Emmaville, 39.9103, -78.2497
+Emmons, 41.3072, -76.4389
+Emporium, 41.5122, -78.2353
+Emsworth, 40.5100, -80.0947
+End, 40.1006, -78.1158
+Endeavor, 41.5894, -79.3853
+Enders, 40.4917, -76.8500
+Energy, 40.9294, -80.2650
+Enfield, 40.0961, -75.1969
+Engles Lake, 41.1000, -75.3333
+Engles Mill, 39.7528, -79.0614
+Engleside, 40.0231, -76.3047
+Englesville, 40.3178, -75.6428
+Englewood, 40.7839, -76.2422
+English Center, 41.4372, -77.2800
+Enhaut, 40.2317, -76.8272
+Enid, 40.0833, -78.1667
+Enlow, 40.4542, -80.2333
+Ennisville, 40.6361, -77.8467
+Enoch, 40.0778, -79.0997
+Enola, 40.2900, -76.9342
+Enon, 39.9750, -80.4208
+Enon Valley(Enon Station), 40.8547, -80.4572
+Enterline, 40.4633, -76.8428
+Enterprise(Mercer), 41.1642, -80.0392
+Enterprise(Northumberland), 40.7667, -76.5000
+Enterprise(Warren), 41.6289, -79.5719
+Enterprise(Indiana), 40.8283, -78.9639
+Entlerville, 40.2625, -77.3461
+Entriken, 40.3339, -78.1992
+Ephrata, 40.1797, -76.1792
+Episcopal Hospital, 39.9900, -75.1303
+Equinunk, 41.8558, -75.2242
+Erbs Mill, 39.8628, -76.3381
+Ercildoun, 39.9464, -75.8394
+Erdenheim, 40.0919, -75.2142
+Erdman, 40.6456, -76.6900
+Erhard, 40.8450, -78.5031
+Erie, 42.1292, -80.0853
+Erie County Hospital, 42.1006, -80.0411
+Erie County Infirmary, 42.0233, -80.2717
+Erie Heights, 42.0850, -80.1092
+Erie Junction, 41.2431, -78.7739
+Erlen, 40.0500, -75.1333
+Erly, 40.4089, -77.3392
+Ernest(Indiana), 40.6781, -79.1619
+Ernest(Montgomery), 40.1039, -75.3181
+Erney, 40.1028, -76.8331
+Erwinna, 40.5006, -75.0731
+Eshbach, 40.3850, -75.6203
+Eshcol, 40.4561, -77.3056
+Esplen, 40.4575, -80.0508
+Espy, 41.0061, -76.4103
+Espyville, 41.6064, -80.4944
+Essen, 40.3619, -80.0825
+Essington, 39.8619, -75.2975
+Estella, 41.5106, -76.6228
+Esterly, 40.3333, -75.8833
+Esther, 40.6667, -80.4000
+Estherton, 40.2833, -76.8833
+Etna, 40.5042, -79.9492
+Etna Furnace, 40.5233, -78.1797
+Etters, 40.1500, -76.7500
+Euclid, 40.9933, -79.9292
+Eugenia Hospital, 40.0953, -75.2439
+Eulalia, 41.7500, -78.0000
+Eureka(Cambria), 40.2500, -78.8333
+Eureka(Montgomery), 40.2444, -75.1925
+Eureka(Westmoreland), 40.1467, -79.7367
+Eustontown, 40.3333, -76.4333
+Evangelical Hospital, 40.9769, -76.8867
+Evans, 39.9000, -79.7333
+Evans City, 40.7692, -80.0631
+Evans Falls, 41.4658, -76.0183
+Evans Manor, 39.9197, -79.6825
+Evansburg, 40.1808, -75.4294
+Evanstown, 40.2647, -79.6894
+Evansville(Columbia), 41.0731, -76.2953
+Evansville(Berks), 40.4758, -75.8950
+Evendale, 40.6731, -77.1744
+Everett, 40.0114, -78.3736
+Evergreen(Allegheny), 40.5061, -79.9908
+Evergreen(Bradford), 41.6200, -76.4144
+Evergreen Park, 40.6414, -75.4850
+Everhartville, 40.4833, -77.1333
+Everson, 40.0911, -79.5878
+Ewalt, 40.4667, -80.0167
+Ewen, 41.3100, -75.8108
+Ewings Mill, 40.5753, -78.9925
+Ewingsville, 40.3994, -80.1128
+Excelsior, 40.7731, -76.4967
+Excelsior Corner, 41.6964, -79.4828
+Exchange, 41.1131, -76.6842
+Exeter, 41.3206, -75.8194
+Exmoor, 40.5333, -76.4122
+Experiment, 40.3092, -79.9758
+Export, 40.4181, -79.6258
+Exton, 40.0289, -75.6211
+Eye And Ear Hospital, 40.4428, -79.9594
+Eyer, 40.6892, -78.1764
+Eyers Grove, 41.0886, -76.5175
+Eynon, 41.4956, -75.5747
