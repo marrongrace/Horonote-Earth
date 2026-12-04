@@ -1,0 +1,141 @@
+Ocallí, -6.1500, -78.3000
+Ocongate, -13.6333, -71.4000
+Ocoña, -16.4333, -73.1167
+Ocros, -10.4000, -77.4000
+Ollantaytambo, -13.2667, -72.2667
+Olmos, -5.9833, -79.7667
+Omaguas, -4.1333, -73.2500
+Omas, -12.5167, -76.2833
+Omate, -16.6833, -70.9833
+Oquendo, -11.9667, -77.1333
+Orcotuna, -11.9667, -75.3333
+Orellana, -6.9000, -75.0667
+Otuzco, -7.9000, -78.5833
+Oxapampa, -10.5667, -75.4000
+Oyotún, -6.8500, -79.3167
+Oyón, -10.6500, -76.7833
+Pacaraos, -11.1833, -76.7333
+Pacarán, -12.8667, -76.0500
+Pacasmayo, -7.4000, -79.5667
+Pachacamac, -12.2333, -76.8833
+Pachiza, -7.2667, -76.7667
+Pacllón, -10.3000, -77.1167
+Paico, -14.0333, -73.6500
+Paiján, -7.7333, -79.3167
+Paita, -5.1000, -81.1167
+Palca, -11.3500, -75.5667
+Palcamayo, -11.3000, -75.7667
+Pallasca, -8.2500, -78.0167
+Palomares, -12.0000, -77.0167
+Palpa, -14.5333, -75.1833
+Pampacolca, -15.7167, -72.5500
+Pampas, -12.4000, -74.9000
+Panao, -9.8167, -76.0000
+Paramonga, -10.6667, -77.8333
+Paras, -13.5000, -74.5833
+Paruro, -13.7667, -71.8500
+Pataz, -7.7333, -77.6167
+Pativilca, -10.7000, -77.7833
+Paucarbamba, -12.4167, -74.6000
+Paucarpata, -16.4333, -71.5000
+Paucartambo, -13.3000, -71.6667
+Pausa, -15.2667, -73.3333
+Pebas, -3.3333, -71.8167
+Pedreros, -12.0167, -76.9500
+Picota, -6.9167, -76.3333
+Pimentel, -6.8333, -79.9500
+Pisco, -13.7000, -76.2167
+Pitumarca, -13.9833, -71.4167
+Piura, -5.2000, -80.6333
+Pomabamba, -8.8333, -77.4667
+Pomacanchi, -14.0333, -71.5667
+Pomata, -16.2667, -69.3000
+Pozuzo, -10.0667, -75.5333
+Pro, -11.9500, -77.0833
+Pucallpa, -8.3833, -74.5333
+Pueblo Libre, -12.0833, -77.0667
+Puerto Bermúdez, -10.3333, -74.9000
+Puerto Chicama, -7.7000, -79.4500
+Puerto Maldonado, -12.6000, -69.1833
+Puerto Portillo, -9.7667, -72.7500
+Puerto Supe, -10.8167, -77.7500
+Puerto Victoria, -9.9000, -74.9667
+Puica, -15.0667, -72.7000
+Pullo, -15.2333, -73.8333
+Puno, -15.8333, -70.0333
+Punta de Bombón, -17.1833, -71.8000
+Punta Moreno, -7.6000, -78.9000
+Puquio, -14.7000, -74.1333
+Puruchuca, -12.0667, -76.9500
+Putina, -14.9167, -69.8667
+Querecotillo, -4.8333, -80.6667
+Querobamba, -13.8667, -73.8333
+Quiches, -8.4167, -77.4500
+Quillabamba, -12.8167, -72.7167
+Quimpitirique, -12.2500, -73.8667
+Quincemil, -13.2667, -70.6333
+Quinches, -12.2167, -76.0833
+Quiruvilca, -8.0000, -78.3167
+Quivilla, -9.5333, -76.6833
+Recuay, -9.7167, -77.4667
+Repartición, -12.0000, -77.0667
+Requena, -5.0500, -73.8333
+Reventazón, -6.1667, -80.9667
+Rioja, -6.0833, -77.1500
+Rímac, -12.0500, -77.0500
+Sacanche, -7.0833, -76.7333
+Salamanca(Arequipa), -15.5167, -72.8333
+Salamanca(Lima), -12.0833, -77.0000
+Salas, -6.2667, -79.6167
+Salaverry, -8.2333, -78.9667
+San Agustín, -12.0333, -77.1167
+San Antonio, -6.3667, -76.3500
+San Benito, -7.4333, -78.9333
+San Damián, -12.0333, -76.4000
+San Felipe de Vichayal, -4.8667, -81.0833
+San Isidro, -12.1167, -77.0500
+San José de los Molinos, -13.9500, -75.6833
+San José de Sisa, -6.6167, -76.6500
+San Juan, -15.3500, -75.1667
+San Miguel(Lima), -12.1000, -77.1167
+San Miguel(Ayacucho), -13.0167, -73.9667
+San Miguel de Pallaques, -7.0000, -78.8500
+San Nicolás, -15.2167, -75.2000
+San Pedro de Lloc, -7.4333, -79.5167
+San Ramón, -11.1333, -75.3333
+San Vicente de Cañete, -13.0833, -76.4000
+Sandia, -14.2833, -69.4333
+Santa, -8.9833, -78.6000
+Santa Clarita, -12.0000, -77.0167
+Santa Clotilde, -2.5333, -73.7333
+Santa Cruz, -6.6167, -78.9500
+Santa Isabel de Sihuas, -16.3333, -72.1000
+Santa María, -11.9833, -77.0000
+Santa Rosa, -12.0000, -77.1000
+Santa Rosita, -12.0500, -76.9833
+Santiago, -14.1833, -75.7333
+Santiago de Cao, -7.9667, -79.2500
+Santiago de Chocorvos, -13.8333, -75.2667
+Santiago de Chuco, -8.1500, -78.1833
+Santo Tomás(Amazonas), -6.6000, -77.8000
+Santo Tomás(Cusco), -14.4833, -72.1000
+Sapallanga, -12.1500, -75.1833
+Saposoa, -6.9333, -76.8000
+Saquena, -4.6667, -73.5167
+Satipo, -11.2667, -74.6167
+Sauce, -6.7333, -76.1667
+Sayán, -11.1333, -77.2000
+Saña, -6.9167, -79.5833
+Sechura, -5.5500, -80.8500
+Sicuani, -14.2667, -71.2167
+Sihuas, -8.5667, -77.6167
+Simbal, -7.9667, -78.8167
+Sitabamba, -8.0333, -77.7333
+Soras, -14.1167, -73.6167
+Soraya, -14.1667, -73.3167
+Sullana, -4.8833, -80.6833
+Sumbay, -15.9667, -71.3833
+Surco, -12.1500, -77.0167
+Surquillo, -12.1167, -77.0333
+Suyo, -4.5000, -80.0000
+Sócota, -6.3000, -78.7333
