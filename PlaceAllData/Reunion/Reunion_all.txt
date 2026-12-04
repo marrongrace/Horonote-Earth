@@ -1,0 +1,8 @@
+Le Port(Pointe des Galets,Port), -20.9167, 55.3000
+St-André, -20.9500, 55.6500
+St-Benoît, -21.0333, 55.7167
+St-Denis, -20.8667, 55.4667
+St-Joseph, -21.3667, 55.6000
+St-Louis, -21.2667, 55.4167
+St-Paul, -21.0000, 55.2667
+St-Pierre, -21.3167, 55.4833
