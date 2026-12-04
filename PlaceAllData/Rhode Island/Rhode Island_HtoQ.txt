@@ -1,0 +1,149 @@
+Hamilton, 41.5483, -71.4417
+Hamiltons Corner, 41.6083, -71.5108
+Hamlet, 42.0008, -71.5053
+Hampden Meadows, 41.7333, -71.3167
+Harmony, 41.8878, -71.5972
+Harris, 41.7244, -71.5331
+Harrisville, 41.9656, -71.6750
+Haversham, 41.3472, -71.7372
+Highland Beach, 41.6964, -71.3669
+Hillsdale, 41.5214, -71.6408
+Hillsgrove, 41.7261, -71.4397
+Hog Island, 41.6833, -71.2667
+Homestead, 41.6231, -71.3078
+Hope, 41.7333, -71.5631
+Hope Valley, 41.5075, -71.7167
+Hopkins Hollow, 41.6697, -71.7533
+Hopkinton, 41.4611, -71.7781
+Howard, 41.7833, -71.4667
+Hoxsie, 41.7331, -71.4114
+Hughesdale, 41.8081, -71.4942
+Indian Lake Shores, 41.4747, -71.4614
+Isaacs Corner, 41.1642, -71.5639
+Island Park, 41.6233, -71.2278
+Jackson, 41.7386, -71.5500
+Jamestown, 41.4969, -71.3678
+Jamestown Shores, 41.5297, -71.3897
+Jerusalem, 41.3767, -71.5181
+Johnston, 41.8333, -71.5000
+Kent Corner, 41.7719, -71.3517
+Kent Heights, 41.8167, -71.3667
+Kenyon, 41.4469, -71.6261
+Kettle Corner, 41.7075, -71.3989
+Kiefeer Park, 41.5894, -71.4347
+Kingston, 41.4803, -71.5231
+Kingston Station, 41.4839, -71.5769
+Kitts Corner, 41.6431, -71.6244
+Knightsville, 41.7814, -71.4628
+Lafayette, 41.5706, -71.4778
+Lake Bel Air, 42.0000, -71.5000
+Lake Mishnock, 41.6833, -71.5667
+Lakewood, 41.7478, -71.4008
+Langworthy Corner, 41.3419, -71.7692
+Laurel Hill, 41.9500, -71.7000
+Laurel Park, 41.7186, -71.2636
+Lawtons, 41.5567, -71.3028
+Leonard Corner, 41.8108, -71.3597
+Liberty, 41.5400, -71.5739
+Lime Rock, 41.9286, -71.4508
+Lincoln, 41.9167, -71.4333
+Lincoln Park, 41.7375, -71.4344
+Lippitt, 41.7214, -71.5253
+Lippitt Estate, 41.9561, -71.4206
+Little Compton, 41.5100, -71.1717
+Longmeadow, 41.7000, -71.3742
+Lonsdale, 41.9072, -71.4042
+Luther Corner, 41.8083, -71.3397
+Lying-in Hospital, 41.8364, -71.4339
+Lymansville, 41.8414, -71.4731
+Manton, 41.8364, -71.4689
+Manville, 41.9697, -71.4742
+Maple Root Village, 41.6833, -71.5667
+Mapleville, 41.9481, -71.6492
+Marieville, 41.8683, -71.4344
+Matunuck, 41.3783, -71.5464
+McGowan Corners, 41.3789, -71.7622
+Melville, 41.5869, -71.2839
+Meshanticut, 41.7667, -71.4719
+Middletown, 41.5456, -71.2919
+Millville, 41.5742, -71.6825
+Misquamicut, 41.3222, -71.8103
+Mohegan, 41.9858, -71.6231
+Mohegan Bluffs, 41.1667, -71.5667
+Mooresfield, 41.4906, -71.4883
+Moosehorn Corner, 41.6533, -71.5431
+Moosup Valley, 41.7369, -71.7611
+Moscow, 41.5228, -71.7419
+Mount Saint Joseph College, 41.4333, -71.5000
+Mount Vernon, 41.8500, -71.7667
+Mount View, 41.6356, -71.4111
+Nannaquaket, 41.6333, -71.2000
+Narragansett, 41.4333, -71.4500
+Narragansett Beach, 41.4372, -71.4517
+Narragansett Heights, 41.6333, -71.2000
+Narragansett Pier, 41.4322, -71.4569
+Nasonville, 41.9817, -71.6172
+Natick, 41.7200, -71.4922
+Nausauket, 41.6903, -71.4386
+Naval Training Station, 41.5000, -71.3167
+Nayatt, 41.7269, -71.3364
+New Harbor, 41.1667, -71.5667
+New Shoreham, 41.1717, -71.5583
+Newport, 41.4900, -71.3133
+Nichols Corner, 41.6478, -71.4750
+Nooseneck, 41.6306, -71.6311
+North, 41.8333, -71.4333
+North Foster, 41.8314, -71.7511
+North Kingstown, 41.6000, -71.4500
+North Providence, 41.8500, -71.4667
+North Quidnessett, 41.6386, -71.4194
+North Scituate, 41.8317, -71.5878
+North Smithfield, 41.9833, -71.5500
+North Tiverton, 41.6647, -71.1919
+Norwood, 41.7519, -71.4286
+Oak Valley, 41.9656, -71.6003
+Oakland, 41.9572, -71.6483
+Oakland Beach, 41.6925, -71.3994
+Oaklawn, 41.7519, -71.4778
+Old Harbor, 41.1667, -71.5667
+Old Harbor Landing, 41.1661, -71.5492
+Olney Arnold Estates, 41.7833, -71.4333
+Olneyville, 41.8147, -71.4469
+Our Lady of Fatima Hospital, 41.8550, -71.4600
+Palace Garden, 41.7422, -71.4014
+Pascoag, 41.9556, -71.7028
+Pawtucket, 41.8786, -71.3831
+Pawtuxet, 41.7628, -71.3906
+Peace Dale, 41.4511, -71.4964
+Peck Corner, 41.7578, -71.3408
+Perryville, 41.3997, -71.5617
+Pettaquamscutt Lake Shores, 41.4931, -71.4464
+Phenix, 41.7197, -71.5331
+Phillipsdale, 41.8469, -71.3664
+Pine Hill, 41.5778, -71.6278
+Places Corner, 41.6247, -71.5125
+Pleasant View, 41.8833, -71.3833
+Plum Beach, 41.5233, -71.4161
+Plum Point, 41.5000, -71.4167
+Poccasett Heights, 41.6333, -71.2500
+Point Judith, 41.3653, -71.4872
+Pontiac, 41.7311, -71.4792
+Popasquash Point, 41.6833, -71.2667
+Poplar Point, 41.6333, -71.4500
+Portsmouth, 41.6022, -71.2508
+Portsmouth Park, 41.6183, -71.2414
+Potowomut, 41.6639, -71.4225
+Potter Hill, 41.4136, -71.7994
+Pottersville, 41.5250, -71.1333
+Potterville, 41.7186, -71.6700
+Primrose, 41.9542, -71.5569
+Print Works, 41.7833, -71.4333
+Providence, 41.8239, -71.4133
+Prudence Island, 41.6000, -71.3333
+Prudence Park, 41.6042, -71.3303
+Quaker Hill, 41.6000, -71.2500
+Quidnessett, 41.6272, -71.4539
+Quidnick, 41.6964, -71.5375
+Quinnville, 41.9325, -71.4339
+Quonochontaug, 41.3356, -71.7089
+Quonochontaug Beach, 41.3317, -71.7222

@@ -1,0 +1,176 @@
+Abbott Run, 41.9553, -71.3894
+Abbott Run Valley, 41.9167, -71.4000
+Adamsville, 41.5544, -71.1317
+Albion, 41.9511, -71.4550
+Allendale, 41.8500, -71.4711
+Allenton, 41.5439, -71.4683
+Alton, 41.4375, -71.7178
+Annawomscutt, 41.7403, -71.3444
+Anthony, 41.6950, -71.5497
+Apple Blossom, 41.7833, -71.4333
+Apponaug, 41.7003, -71.4603
+Arcadia, 41.5000, -71.7167
+Arctic, 41.7031, -71.5289
+Arkwright, 41.7286, -71.5489
+Arlington, 41.7833, -71.4333
+Armington Corner, 41.7981, -71.3639
+Arnold Mills, 41.9783, -71.3925
+Arnold's Neck, 41.7000, -71.4333
+Ashaway, 41.4233, -71.7861
+Ashton, 41.9389, -71.4311
+Atlantic Beach, 41.3667, -71.8333
+Auburn, 41.7739, -71.4283
+Austin, 41.5833, -71.5333
+Avondale, 41.3344, -71.8358
+Barberville, 41.5392, -71.6992
+Barrington, 41.7406, -71.3092
+Bartons Corner, 41.6628, -71.4983
+Bay Spring, 41.7481, -71.3472
+Bay View, 41.8167, -71.3667
+Bayridge, 41.6667, -71.4667
+Bayside, 41.7011, -71.3767
+Beach Terrace, 41.7169, -71.2842
+Bellefonte, 41.7833, -71.4333
+Belleville, 41.5539, -71.4692
+Berkeley, 41.9297, -71.4233
+Bethel, 41.4286, -71.7911
+Beverage Hill, 41.8833, -71.3833
+Birch Swamp Corner, 41.7519, -71.2617
+Bishop Heights, 41.8264, -71.5581
+Black Plain, 41.5844, -71.6528
+Bliss Corners, 41.6264, -71.1453
+Block Island, 41.1667, -71.5667
+Bonnet Shores, 41.4825, -71.4219
+Boon Lake, 41.5833, -71.5333
+Bowdish Lake, 41.9167, -71.6667
+Boyden Heights, 41.8167, -71.3667
+Bradford, 41.3989, -71.7475
+Branch Village, 41.9986, -71.5492
+Brenton Village, 41.4744, -71.3392
+Bridgeport, 41.6333, -71.2000
+Bridgeton, 41.9656, -71.7056
+Bridgetown, 41.4872, -71.4456
+Briggs Beach, 41.5000, -71.1667
+Bristol, 41.6750, -71.2711
+Bristol Colony, 41.6000, -71.3333
+Bristol Ferry, 41.6325, -71.2542
+Bristol Highlands, 41.6961, -71.2878
+Bristol Narrows, 41.6833, -71.2667
+Broadway, 41.5000, -71.3167
+Brookfield, 41.7833, -71.4333
+Brown, 41.8167, -71.4333
+Brudickville, 41.4178, -71.7303
+Brush Neck Cove, 41.7000, -71.4333
+Bullocks Point, 41.8167, -71.3667
+Burdickville, 41.4000, -71.7500
+Burrillville, 41.9500, -71.6667
+Buttonwoods, 41.6853, -71.4192
+Canonchet, 41.7400, -71.7489
+Carolina, 41.4569, -71.6639
+Carpenters Beach, 41.4333, -71.5000
+Carpenters Corner, 41.8217, -71.3567
+Cedar Grove, 41.5833, -71.5333
+Cedar Point, 41.4833, -71.3667
+Cedar Tree Point, 41.7000, -71.4333
+Centerdale, 41.8564, -71.4792
+Centerville(Kent), 41.6964, -71.5231
+Centerville(Providence), 41.5222, -71.7469
+Central Falls, 41.8906, -71.3928
+Chapin Hospital, 41.8433, -71.4308
+Charlestown, 41.3831, -71.6422
+Charlestown Beach, 41.3681, -71.6283
+Chepachet, 41.9150, -71.6719
+Chepiwanoxet, 41.6728, -71.4486
+Cherry Valley, 41.8708, -71.6750
+Cherry Valley Beach, 41.9167, -71.6667
+Chopmist, 41.8253, -71.6708
+Clarks Village, 41.4625, -71.3911
+Clarkville, 41.9222, -71.7917
+Clayville, 41.7778, -71.6761
+Clyde, 41.7192, -71.5233
+Coasters Harbor, 41.5000, -71.3167
+Coddington Point, 41.5000, -71.3167
+Coggeshall, 41.6997, -71.2394
+Cold Spring Beach, 41.5667, -71.4439
+Cold Springs Beach, 41.6333, -71.4500
+Coles, 41.7292, -71.3939
+Columbia Heights, 41.4422, -71.6386
+Colvintown, 41.7181, -71.5722
+Common Fence Point, 41.6000, -71.2500
+Commons, 41.5000, -71.1667
+Comstock Gardens, 41.7775, -71.5233
+Conanicut Park, 41.5617, -71.3647
+Conimicut, 41.7242, -71.3833
+Cooks Corner, 41.6044, -71.5219
+Corey's Lane, 41.6000, -71.2500
+Coventry, 41.7000, -71.5667
+Cowesett, 41.6811, -71.4617
+Cranston, 41.7797, -71.4378
+Crescent Park, 41.8167, -71.3667
+Crompton, 41.6847, -71.5142
+Cross Mills, 41.3833, -71.7500
+Cumberland, 41.9500, -71.4167
+Cumberland Hill, 41.9767, -71.4592
+Curtis Corner, 41.4539, -71.5289
+Darlington, 41.8850, -71.3636
+Davisville, 41.6133, -71.4758
+Diamond Hill, 41.9878, -71.4125
+Dryden Heights, 41.7333, -71.4000
+Dunn Corners, 41.3514, -71.7692
+Dunn Landing, 41.1814, -71.6069
+Durfee Hill, 41.9167, -71.6667
+Dyerville, 41.8258, -71.4586
+Eagleville, 41.6578, -71.1528
+East Greenwich, 41.6603, -71.4564
+East Matunuck, 41.4333, -71.5000
+East Natick, 41.7186, -71.4825
+East Providence, 41.8136, -71.3706
+East Providence Center, 41.8344, -71.3483
+East Providence Wharf, 41.8167, -71.3667
+East Side, 41.8333, -71.4000
+East Warren, 41.7333, -71.2667
+Echo Lake, 41.9167, -71.6667
+Eden Park, 41.7833, -71.4333
+Edgewood, 41.7814, -71.3981
+Ellis Flats, 41.4558, -71.6986
+Elmwood, 41.7978, -71.4267
+Enos, 41.7833, -71.4333
+Escoheag, 41.6036, -71.7653
+Esmond, 41.8722, -71.4950
+Exeter, 41.5775, -71.5381
+Fairbanks Corner, 41.7078, -71.7572
+Fairlawn, 41.8761, -71.4133
+Fairmount, 42.0000, -71.5000
+Finast, 41.8167, -71.3667
+Fisherville, 41.5647, -71.5628
+Fiskeville, 41.7342, -71.5486
+Fogland Point, 41.6333, -71.2000
+Folly Landing, 41.6811, -71.4492
+Forestdale, 41.9458, -71.7003
+Fort Adams, 41.5000, -71.3167
+Fort Ninigret, 41.3806, -71.6497
+Foster, 41.8536, -71.7586
+Fountain Spring, 41.8617, -71.5317
+Frenchtown, 41.6272, -71.4931
+Friar, 41.8167, -71.4333
+Fruit Hill, 41.8333, -71.4667
+Frys Corner, 41.6456, -71.4958
+Galilee, 41.3767, -71.5136
+Garden City, 41.7622, -71.4522
+Gaspee Point, 41.7333, -71.4000
+Gazzaville, 41.9397, -71.6472
+Geneva, 41.8333, -71.4667
+Georgiaville, 41.8869, -71.5089
+Glendale, 41.9761, -71.6331
+Globe, 41.9903, -71.5242
+Glocester, 41.8833, -71.6667
+Goat Island, 41.5000, -71.3167
+Gortons Corner, 41.6817, -71.6681
+Gould, 41.4583, -71.5208
+Graniteville, 41.8614, -71.4931
+Grants Mills, 42.0069, -71.4164
+Green Hill, 41.3678, -71.5953
+Greene, 41.6911, -71.7464
+Greenville, 41.8711, -71.5525
+Greenwood, 41.7083, -71.4447
+Greystone, 41.8664, -71.4908

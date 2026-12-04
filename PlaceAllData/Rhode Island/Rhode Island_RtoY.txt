@@ -1,0 +1,118 @@
+Rhode Island Hospital, 41.8119, -71.4103
+Rice City, 41.7117, -71.7533
+Rice Plat, 41.8333, -71.5833
+Richmond, 41.4833, -71.6500
+River Point, 41.7169, -71.5178
+River View, 41.7111, -71.3706
+Riverside, 41.7672, -71.3653
+Rockville, 41.5197, -71.7617
+Rocky Brook, 41.4536, -71.5039
+Rodman Crossing, 41.4389, -71.4872
+Round Top, 41.9997, -71.7008
+Rumford, 41.8453, -71.3525
+Rumstick Point, 41.7333, -71.3167
+Sachuest, 41.4803, -71.2419
+Sakonnet, 41.4625, -71.1950
+Sandy Point(Kent), 41.6667, -71.4667
+Sandy Point(Washington), 41.1667, -71.5667
+Saunderstown, 41.5078, -71.4250
+Saundersville, 41.8156, -71.5747
+Saylesville, 41.8986, -71.4136
+Saylesville Highlands, 41.8908, -71.4214
+Scarborough Hills, 41.3886, -71.4778
+Scituate, 41.8167, -71.6167
+Seaweed Beach, 41.3708, -71.4903
+Shady Harbor, 41.3486, -71.7214
+Shannock, 41.4483, -71.6372
+Shawomet, 41.7169, -71.3761
+Shelter Harbor, 41.3400, -71.7006
+Shippee Corner, 41.6431, -71.5222
+Shores Acres, 41.5825, -71.4367
+Simmons Corner, 41.8150, -71.7344
+Simmonsville, 41.8011, -71.5019
+Slatersville, 42.0003, -71.5803
+Slocum, 41.5306, -71.5167
+Smithfield, 41.9219, -71.5500
+Snug Harbor, 41.3889, -71.5206
+Social, 42.0039, -71.5089
+Sockannosset, 41.7833, -71.4333
+South Ferry, 41.4922, -71.4217
+South Foster, 41.8228, -71.7042
+South Hopkinton, 41.4119, -71.7592
+South Kingstown, 41.4500, -71.5333
+South Portsmouth, 41.5447, -71.2617
+South Warren, 41.7333, -71.2667
+Spencer Corner, 41.6572, -71.5272
+Sprague Park, 41.3833, -71.4667
+Spragueville, 41.8906, -71.5417
+Spring Green, 41.7400, -71.4122
+Spring Grove, 41.9131, -71.6531
+Spring Lake, 41.6797, -71.5775
+Spring Lake Beach, 41.9667, -71.6333
+Squantum, 41.8167, -71.3667
+St Joseph Hospital, 41.8067, -71.4214
+Stillmanville, 41.3914, -71.8233
+Stillwater, 41.9078, -71.5231
+Summit, 41.6833, -71.7333
+Tarbox Corner, 41.6417, -71.5469
+Tarkiln, 41.9550, -71.6067
+The Anchorage, 41.5167, -71.3000
+The Hummocks, 41.6000, -71.2500
+Thornton, 41.7942, -71.4789
+Tiverton, 41.6258, -71.2139
+Tiverton Four Corners, 41.6333, -71.2000
+Tonomy Hill, 41.5000, -71.3167
+Touisset, 41.7156, -71.2350
+Touisset Highlands, 41.7108, -71.2406
+Tripps Corner, 41.5425, -71.6014
+Tuckertown, 41.4303, -71.5431
+Tuckertown Four Corners, 41.4283, -71.5597
+Tug Hollow, 41.5597, -71.6456
+Tunipus, 41.5000, -71.1667
+Union Village, 41.9911, -71.5397
+Usquepaug, 41.5031, -71.6094
+Valley Falls, 41.9067, -71.3911
+Vaughn Hollow, 41.7194, -71.7564
+Wakefield, 41.4372, -71.5019
+Waldron Corners, 41.8739, -71.6033
+Walnut Hill, 42.0000, -71.5000
+Warren, 41.7303, -71.2831
+Warren Point, 41.5000, -71.1667
+Warwick, 41.6919, -71.3792
+Warwick Neck, 41.7167, -71.3833
+Washington, 41.6883, -71.5672
+Washington Park, 41.7833, -71.4333
+Watch Hill, 41.3667, -71.8333
+Watchmocket Square, 41.8167, -71.3667
+Waterford, 42.0122, -71.5386
+Waterman Four Corners, 41.8333, -71.5833
+Weekapaug, 41.3308, -71.7556
+Weekapaug Beach, 41.3303, -71.6958
+Wescott, 41.8864, -71.6903
+West Barrington, 41.7436, -71.3419
+West Gloucester, 41.9167, -71.7928
+West Greenville, 41.8775, -71.5719
+West Greenwich, 41.6167, -71.6167
+West Greenwich Center, 41.6833, -71.7333
+West Kingston, 41.4831, -71.5519
+West Warwick, 41.7061, -71.5236
+Westcott, 41.7147, -71.4961
+Westcott Beach, 41.9167, -71.6667
+Westerly, 41.3775, -71.8278
+Weybosset Hill, 41.8167, -71.4167
+Whipple, 41.9639, -71.6581
+White Rock, 41.4003, -71.8392
+Whitehall, 41.5142, -71.2775
+Wickford, 41.5739, -71.4619
+Wightmans Corner, 41.6200, -71.5364
+Wild Goose Point, 41.6333, -71.4500
+Wildes Corner, 41.7058, -71.4183
+Wood Estates, 41.6833, -71.5667
+Wood River Junction, 41.4361, -71.6950
+Woodlawn, 41.8667, -71.3997
+Woods Corner, 41.6236, -71.5444
+Woodville, 41.8622, -71.4464
+Woodville, 41.4594, -71.7192
+Woonsocket, 42.0028, -71.5153
+Wyoming, 41.5153, -71.7019
+Yorktown Manor, 41.6333, -71.4500
