@@ -1,0 +1,96 @@
+Sabugal, 40.3500, -7.0833
+Sabugo, 38.8167, -9.3000
+Sacavém, 38.7833, -9.1000
+Sacotes, 38.8000, -9.3333
+Sagres, 37.0000, -8.9333
+Salvaterra de Magos, 39.0167, -8.8000
+Samouco, 38.7167, -9.0000
+Santa Comba Dão, 40.4000, -8.1333
+Santa Cruz da Graciosa, 39.0833, -28.0167
+Santa Cruz das Flores, 39.4500, -31.1167
+Santa Iria de Azóia, 38.8500, -9.0833
+Santa Luzia(Beja), 37.7333, -8.4000
+Santa Luzia(Pico,Azores), 38.5500, -28.4000
+Santarém, 39.2333, -8.6833
+Santiago do Cacém, 38.0167, -8.7000
+Santo António da Charneca, 38.6167, -9.0333
+Santo Tirso, 41.3500, -8.4667
+Sarilhos Grandes, 38.6833, -8.9667
+Sarilhos Pequenos, 38.6833, -8.9833
+Segura, 39.8333, -6.9833
+Seia, 40.4167, -7.7000
+Seixal, 38.6333, -9.1000
+Serpa, 37.9333, -7.6000
+Sertã, 39.8000, -8.1000
+Setúbal, 38.5333, -8.9000
+Sezimbra, 38.4333, -9.1000
+Silves, 37.1833, -8.4333
+Sines, 37.9500, -8.8667
+Sinfães, 41.0667, -8.0833
+Sintra, 38.8000, -9.3833
+Sobrado, 41.0333, -8.2667
+Soure, 40.0500, -8.6333
+Sousel, 38.9500, -7.6667
+Sátão, 40.7333, -7.7333
+São Brás de Alportel, 37.1500, -7.8833
+São João da Madeira, 40.9000, -8.5000
+São João das Lampas, 38.8667, -9.4000
+São Julião da Barra, 38.6667, -9.3500
+São Julião do Tojal, 38.8500, -9.1333
+São Mateus, 38.4333, -28.4500
+São Pedro do Estoril, 38.7000, -9.3667
+São Pedro do Sul, 40.7500, -8.0667
+São Vicente, 32.7833, -17.0500
+Tabuaço, 41.1167, -7.5667
+Tarouca, 41.0000, -7.6667
+Tavira, 37.1167, -7.6500
+Terrugem, 38.8500, -9.3333
+Tires, 38.7167, -9.3500
+Tomar, 39.6000, -8.4167
+Torre de Moncorvo, 41.1667, -7.0500
+Torres Novas, 39.4833, -8.5333
+Torres Vedras, 39.1000, -9.2667
+Torrão, 38.3000, -8.2167
+Trafaria, 38.6667, -9.2333
+Trajouce, 38.7333, -9.3333
+Trancoso, 40.7833, -7.3500
+Ulgueira, 38.7833, -9.4667
+Unhos, 38.8333, -9.1167
+Vale de Lobos, 38.8167, -9.2833
+Valença, 42.0333, -8.6333
+Valongo, 41.1833, -8.5000
+Velas, 38.6833, -28.2167
+Venda Nova, 41.6667, -7.9667
+Vendas Novas, 38.6833, -8.4667
+Vialonga, 38.8667, -9.0833
+Viana do Alentejo, 38.3333, -8.0000
+Viana do Castelo, 41.7000, -8.8333
+Vidigueira, 38.2167, -7.8000
+Vieira do Minho, 41.6500, -8.1500
+Vila das Velas(San Jorge), 38.6833, -28.2167
+Vila de Rei, 39.6667, -8.1500
+Vila de Topo(San Jorge), 38.5500, -27.7833
+Vila do Bispo, 37.0833, -8.9167
+Vila do Conde, 41.3500, -8.7500
+Vila do Porto, 36.9333, -25.1500
+Vila Flor, 41.3000, -7.1500
+Vila Franca de Campo(San Miguel), 37.7000, -25.8833
+Vila Franca de Xira, 38.9500, -8.9833
+Vila Nova de Famalicão, 41.4167, -8.5333
+Vila Nova de Foz Côa, 41.0833, -7.2000
+Vila Nova de Gaia, 41.1333, -8.6167
+Vila Novo de Ourém, 39.6500, -8.5833
+Vila Real, 41.3000, -7.7500
+Vila Real de Santo António, 37.2000, -7.4167
+Vila Velha de Ródão, 39.6333, -7.6667
+Vila Verde(Braga), 41.6500, -8.4333
+Vila Verde(Lisboa), 38.8333, -9.3667
+Vila Viçosa, 38.7833, -8.2167
+Vilar Formoso, 40.6167, -6.8333
+Vinhais, 41.8333, -7.0000
+Viseu, 40.6500, -7.9167
+Várzea de Sintra, 38.8167, -9.4000
+Zambujal, 38.8667, -9.1167
+Águeda, 40.5667, -8.4500
+Évora, 38.5667, -7.9000
+Ílhavo, 40.6000, -8.6667

@@ -1,0 +1,141 @@
+A da Beja, 38.7833, -9.2333
+Abrantes, 39.4667, -8.2000
+Abrunheira, 38.7667, -9.3500
+Abóbada, 38.7167, -9.3333
+Agualva-Cacém, 38.7667, -9.3000
+Albarraque, 38.7667, -9.3500
+Albergaria-a-Velha, 40.7000, -8.4833
+Albogas, 38.8500, -9.2500
+Albufeira, 37.0833, -8.2500
+Alcabideche, 38.7333, -9.4000
+Alcains, 39.9167, -7.4500
+Alcobaça, 39.5500, -8.9833
+Alcochete, 38.7500, -8.9667
+Alcoitão, 38.7333, -9.4000
+Alcoutim, 37.4667, -7.4667
+Alcácer do Sal, 38.3667, -8.5000
+Aldeia de Paio Pires, 38.6333, -9.0833
+Aldeia Nova de Santo Bento, 37.9167, -7.4167
+Alguierão-Mem Martins, 38.8000, -9.3333
+Algés, 38.7000, -9.2167
+Alhos Vedros, 38.6500, -9.0333
+Aljezur, 37.3167, -8.8000
+Aljustrel, 37.8667, -8.1667
+Almada, 38.6833, -9.1500
+Almargem do Bispo, 38.8500, -9.2667
+Almeida, 40.7167, -6.9000
+Almeirim, 39.2000, -8.6333
+Almodôvar, 37.5167, -8.0667
+Almoçageme, 38.8000, -9.4667
+Alpiarça, 39.2500, -8.5833
+Alter do Chão, 39.2000, -7.6667
+Alvaiázere, 39.8167, -8.3833
+Alvarinhos, 38.9000, -9.3667
+Alverca, 38.9000, -9.0333
+Alvito, 38.2500, -7.9833
+Amadora, 38.7500, -9.2333
+Amareleja, 38.2000, -7.2333
+Amares, 41.6333, -8.3500
+Amora, 38.6167, -9.1167
+Angra do Heroísmo, 38.6500, -27.2167
+Apelação, 38.8167, -9.1333
+Arco de Baúlhe, 41.4833, -7.9667
+Areeiro, 38.6500, -9.2000
+Areia, 38.7167, -9.1333
+Arneiro dos Marinheiros, 38.8500, -9.4167
+Arrentela, 38.6333, -9.1000
+Arronches, 39.1167, -7.2833
+Atalaia, 38.7000, -8.9167
+Aveiro, 40.6333, -8.6500
+Aviz, 39.0500, -7.8833
+Azambuja, 39.0667, -8.8667
+Azenhas do Mar, 38.8333, -9.4667
+Azoia, 38.7667, -9.4833
+Azores, 37.7333, -25.6667
+Baratã, 38.8000, -9.3167
+Barcarena, 38.7333, -9.2833
+Barcelos, 41.5333, -8.6167
+Barranco do Velho, 37.2333, -7.9333
+Barrancos, 38.1333, -6.9833
+Barreiro, 38.6667, -9.0667
+Batalha, 39.6500, -8.8333
+Beja, 38.0167, -7.8667
+Belas, 38.7833, -9.2667
+Belmonte, 40.3500, -7.3500
+Benavente, 38.9833, -8.8000
+Bombarral, 39.2667, -9.1500
+Borba, 38.8000, -7.4500
+Boticas, 41.6833, -7.6667
+Braga, 41.5500, -8.4333
+Bragança, 41.8167, -6.7500
+Bucelas, 38.9000, -9.1167
+Cabeço de Montachique, 38.9000, -9.1833
+Cacilhas, 38.6833, -9.1500
+Caldas da Rainha, 39.4000, -9.1333
+Calhota, 32.7333, -17.2000
+Caminha, 41.8667, -8.8333
+Campo Maior, 39.0167, -7.0667
+Caneças, 38.8167, -9.2333
+Cantanhede, 40.3500, -8.6000
+Cantribana, 38.8833, -9.4167
+Caparica, 38.6667, -9.2000
+Carcavelos, 38.6833, -9.3333
+Carnaxide, 38.7167, -9.2500
+Cartaxo, 39.1500, -8.7833
+Casaínhos, 38.8833, -9.1667
+Cascais, 38.7000, -9.4167
+Castanheira de Pêra, 40.0000, -8.2167
+Castelo Branco, 39.8167, -7.5000
+Castro Daire, 40.9000, -7.9333
+Castro Marim, 37.2167, -7.4333
+Castro Verde, 37.7000, -8.0833
+Caxias, 38.7000, -9.2667
+Celorico da Beira, 40.6333, -7.3833
+Chamusca, 39.3500, -8.4833
+Charneca, 38.7333, -9.4500
+Chaves, 41.7333, -7.4667
+Cheleiros, 38.8833, -9.3333
+Coimbra, 40.2000, -8.4167
+Colares, 38.8000, -9.4500
+Constânzia, 39.4667, -8.3333
+Corroios, 38.6333, -9.1500
+Coruche, 38.9500, -8.5167
+Costa de Caparica, 38.6333, -9.2333
+Cova da Piedade, 38.6667, -9.1667
+Covilhã, 40.2833, -7.5000
+Covões, 38.8333, -9.3333
+Cuba, 38.1667, -7.8833
+Elvas, 38.8833, -7.1667
+Entroncamento, 39.4667, -8.4667
+Ericeira, 38.9833, -9.4167
+Ermidas, 38.0000, -8.3833
+Espinho, 41.0000, -8.6500
+Esposende, 41.5333, -8.7833
+Estarreja, 40.7500, -8.5667
+Estoril, 38.7000, -9.3833
+Estremoz, 38.8500, -7.5833
+Fafe, 41.4500, -8.1667
+Fanhões, 38.8833, -9.1500
+Faro, 37.0167, -7.9333
+Ferreira do Alentejo, 38.0500, -8.1167
+Figueira da Foz, 40.1500, -8.8667
+Fogueteiro, 38.6167, -9.1167
+Fontanelas, 38.8500, -9.4333
+Forte de Magoito, 38.8667, -9.4500
+Foz Giraldo, 40.0000, -7.7167
+Freixial, 38.9000, -9.1500
+Frielas, 38.8167, -9.1500
+Funchal, 32.6333, -16.9000
+Fundão, 40.1333, -7.5000
+Fátima, 39.6167, -8.6500
+Galamares, 38.8000, -9.4167
+Gondomar, 41.1500, -8.5333
+Gouveia, 38.8333, -9.4333
+Granja, 38.8500, -9.1000
+Grândola, 38.1667, -8.5667
+Guarda, 40.5333, -7.2667
+Guimarães, 41.4500, -8.3000
+Góis, 40.1500, -8.1167
+Horta, 38.5333, -28.6333
+Idanha-a-Nova, 39.9167, -7.2333
+Janas, 38.8167, -9.4333

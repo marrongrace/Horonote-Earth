@@ -1,0 +1,111 @@
+Lagos, 37.1000, -8.6667
+Lamego, 41.1000, -7.8167
+Leiria, 39.7500, -8.8000
+Leião, 38.7333, -9.3000
+Linda-a-Velha, 38.7167, -9.2333
+Linhó, 38.7667, -9.3833
+Lisboa(Lisbon), 38.7167, -9.1333
+Loulé, 37.1333, -8.0333
+Lourel de Baixo, 38.8167, -9.3667
+Loures, 38.8333, -9.1667
+Lourinhã, 39.2333, -9.3167
+Lourosa, 40.3167, -7.9333
+Lousa, 38.8833, -9.2000
+Lousã, 40.1167, -8.2500
+Macedo de Cavaleiros, 41.5333, -6.9667
+Maceira, 38.8667, -9.3167
+Machico, 32.7000, -16.7667
+Madeira, 32.6333, -16.9000
+Mafra, 38.9333, -9.3333
+Magoito, 38.8667, -9.4333
+Maia, 41.2333, -8.6167
+Malveira, 38.7500, -9.4500
+Mangualde, 40.6000, -7.7667
+Manique de Baixo, 38.7333, -9.3667
+Marinha Grande, 39.7500, -8.9333
+Matosinhos, 41.1833, -8.7000
+Mação, 39.5500, -8.0000
+Mealhada, 40.3667, -8.4500
+Meda, 40.9667, -7.2667
+Melgaço, 42.1167, -8.2667
+Mercês, 38.7833, -9.3167
+Mira, 40.4333, -8.7333
+Miranda do Douro, 41.5000, -6.2667
+Mirandela, 41.4833, -7.1833
+Mogadouro, 41.3333, -6.6500
+Moita, 38.6500, -8.9833
+Monchique, 37.3167, -8.5500
+Monforte, 39.0500, -7.4333
+Montalegre, 41.8167, -7.8000
+Montargil, 39.0833, -8.1667
+Monte Estoril, 38.7000, -9.4000
+Montelavar, 38.8500, -9.3333
+Montemor, 38.8167, -9.2000
+Montemor-o-Novo, 38.6500, -8.2167
+Montemor-o-Velho, 40.1667, -8.6833
+Montijo, 38.7000, -8.9667
+Monção, 42.0833, -8.4833
+Mora, 38.9333, -8.1667
+Moscavide, 38.7833, -9.1000
+Moura, 38.1333, -7.4500
+Mucifal, 38.8000, -9.4333
+Murtal, 38.7000, -9.3667
+Murtosa, 40.7333, -8.6333
+Murça, 41.4000, -7.4500
+Mértola, 37.6333, -7.6667
+Nafarros, 38.8167, -9.4167
+Nazaré, 39.6000, -9.0667
+Negrais, 38.8833, -9.2833
+Nisa, 39.5167, -7.6500
+Odemira, 37.6000, -8.6333
+Odivelas, 38.7833, -9.1833
+Odrinhas, 38.8833, -9.3667
+Oeiras, 38.6833, -9.3500
+Olhão, 37.0333, -8.8333
+Olival Basto, 38.7833, -9.1667
+Ourique, 37.6500, -8.2167
+Ovar, 40.8667, -8.6333
+Palhais, 38.6167, -9.0500
+Pancas, 38.8000, -8.9167
+Parede, 38.6833, -9.3500
+Paço de Arcos, 38.7000, -9.2833
+Pedras Salgadas, 41.5333, -7.6000
+Pedrógão Grande, 39.9167, -8.1500
+Penafiel, 41.2000, -8.2833
+Penedono, 40.9833, -7.4000
+Penela, 40.0333, -8.3833
+Peniche, 39.3500, -9.3833
+Pero Pinheiro, 38.8500, -9.3333
+Peso da Régua, 41.1667, -7.7833
+Pinhal Novo, 38.6333, -8.9167
+Pinheiro de Loures, 38.8333, -9.2000
+Pinhel, 40.7667, -7.0667
+Pinteus, 38.8667, -9.1500
+Pombal, 39.9167, -8.6333
+Ponta Delgada, 37.7333, -25.6667
+Ponte da Barca, 41.8000, -8.4167
+Ponte de Sor, 39.2500, -8.0167
+Ponte do Lima, 41.7667, -8.5833
+Pontão, 39.9167, -8.3667
+Portalegre, 39.2833, -7.4333
+Portel, 38.3000, -7.7000
+Portimão, 37.1333, -8.5333
+Porto, 41.1833, -8.6000
+Porto Salvo, 38.7167, -9.3000
+Porto Santo, 33.0500, -16.3167
+Povoação, 37.7500, -25.2500
+Praia da Cruz Quebrada, 38.7000, -9.2333
+Praia da Vitória, 38.7333, -27.0667
+Praia das Maçãs, 38.8333, -9.4667
+Proença-a-Nova, 39.7500, -7.9167
+Póvoa de Santa Iria, 38.8667, -9.0667
+Póvoa de Santo Adrião, 38.8000, -9.1667
+Póvoa de Varzim, 41.3833, -8.7667
+Pôrto de Mós, 39.6000, -8.6500
+Queluz, 38.7500, -9.2500
+Ranholas, 38.7833, -9.3667
+Redondo, 38.6500, -7.5500
+Reguengos de Monsaraz, 38.4167, -7.5333
+Ribeira Grande, 37.8167, -25.5167
+Rio de Mouro, 38.7667, -9.3333
+Rosairinho, 38.6667, -9.0167
