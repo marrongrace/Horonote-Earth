@@ -1,0 +1,174 @@
+Hajnówka, 52.7500, 23.6000
+Hrubieszów, 50.8167, 23.9167
+Ilawa(Deutsch Eylau), 53.6167, 19.5500
+Ilowa(Halbau), 51.5000, 15.2000
+Ilza, 51.1833, 21.2333
+Inowroclaw(Hohensalza), 52.8000, 18.2500
+Insko(Nörenberg), 53.4500, 15.5500
+Izbica(Giesebitz,Slupsk), 54.7000, 17.4333
+Izbica(Zamosc), 50.9000, 23.1500
+Jablonka, 49.4833, 19.6833
+Jablonowo, 53.4000, 19.1500
+Janikowo, 52.7500, 18.1167
+Janowiec Wielkopolski, 52.7667, 17.5167
+Janów Lubelski, 50.7167, 22.4000
+Jarocin, 51.9833, 17.5167
+Jaroslaw, 50.0333, 22.7000
+Jasien(Gassen), 51.7667, 15.0167
+Jasienica, 53.6167, 14.5333
+Jaslo, 49.7500, 21.4833
+Jastarnia, 54.7167, 18.6667
+Jastrowie(Jastrow), 53.4333, 16.8167
+Jawor(Jauer), 51.0500, 16.1833
+Jaworzno, 50.2167, 19.2500
+Jedrzejów, 50.6500, 20.3000
+Jedwabne, 53.2833, 22.3167
+Jelenia Góra(Hirschberg), 50.9167, 15.7667
+Jeziorany(Seeburg), 53.9667, 20.7667
+Jordanów, 49.6667, 19.8333
+Jutrosin, 51.6667, 17.1667
+Józefów, 52.1500, 21.2000
+Kalety(Schützenbruch), 50.5667, 18.9000
+Kalisz(Kalisch), 51.7667, 18.1000
+Kalisz Pomorski(Kallies), 53.3167, 15.9000
+Kaluszyn, 52.2167, 21.8167
+Kalwaria Zebrzydowska, 49.8667, 19.6833
+Kamien Krajenskie, 53.5500, 17.5333
+Kamien Pomorski(Cammin), 53.9667, 14.7667
+Kamienna Góra, 50.7833, 16.0167
+Kamiensk, 51.2000, 19.5000
+Kanczuga, 49.9833, 22.4000
+Karczew, 52.1000, 21.2500
+Karlino(Körlin), 54.0500, 15.8500
+Karsin, 53.9000, 17.9333
+Kartuzy, 54.3333, 18.2000
+Katowice(Kattowitz,Stalinogród), 50.2667, 19.0000
+Katy Wroclawskie(Kanth), 51.0333, 16.7667
+Kazimierz Dolny, 51.3333, 21.9667
+Kazimierza Wielka, 50.2667, 20.5000
+Kcynia, 53.0000, 17.5000
+Kedzierzyn(Heyderbreck), 50.3333, 18.2000
+Kepice(Hammermühle), 54.2500, 16.8667
+Kepno, 51.2833, 17.9833
+Ketrzyn(Rastenburg), 54.1000, 21.3833
+Kety, 49.8833, 19.2167
+Kielce, 50.8667, 20.6167
+Kietrz(Katscher), 50.0833, 18.0167
+Kikorze, 53.6500, 15.0167
+Klecko, 52.6333, 17.4333
+Kleczew, 52.3833, 18.1667
+Klobuck, 50.9167, 18.9500
+Klodawa, 52.2667, 18.9167
+Klodzko(Glatz), 50.4500, 16.6500
+Klomnice, 50.9333, 19.3500
+Kluczbork(Kreuzburg), 50.9833, 18.2167
+Knyszyn, 53.3167, 22.9167
+Kobylanka, 53.3167, 14.8333
+Kobylin, 51.7167, 17.2167
+Kock, 51.6500, 22.4500
+Kolbuszowa, 50.2500, 21.7833
+Kolczewo, 53.9667, 14.6333
+Kolno, 53.4167, 21.9333
+Kolo, 52.2000, 18.6333
+Kolobrzeg(Kolberg), 54.2000, 15.5500
+Koluszki, 51.7333, 19.8167
+Koniecpol, 50.8000, 19.6833
+Konin, 52.2167, 18.2667
+Konskie, 51.2000, 20.4333
+Konstantynów Lódzki, 51.7500, 19.3333
+Kopice, 53.7333, 14.5333
+Koronowo, 53.3167, 17.9500
+Korsze(Korschen), 54.1667, 21.1500
+Koscian, 52.1000, 16.6333
+Koscierzyna, 54.1333, 18.0000
+Kostrzyn(Küstrin), 52.6167, 14.6500
+Koszalin(Köslin), 54.2000, 16.1500
+Koszyce, 50.1833, 20.5833
+Kowal, 52.5333, 19.1500
+Kowalewo Pomorskie, 53.1667, 18.8833
+Kozieglowy, 50.6000, 19.1500
+Kozienice, 51.5833, 21.5500
+Kozle(Cosel), 50.3333, 18.1333
+Kozmin, 51.8333, 17.4667
+Kozuchów(Freistadt), 51.7500, 15.5833
+Krajenka, 53.3167, 17.0000
+Krajnik Dolny, 53.0833, 14.4167
+Kraków(Cracovie), 50.0500, 19.9667
+Krapkowice(Krappitz), 50.4833, 17.9333
+Krasnik, 50.9333, 22.2167
+Krasnik Fabryczny, 50.9667, 22.2000
+Krasnobród, 50.5500, 23.2167
+Krasnosielc, 53.0500, 21.1667
+Krasnystaw, 50.9833, 23.1667
+Krobia, 51.7833, 16.9667
+Krokowa, 54.8000, 18.1833
+Kroscienko, 49.4500, 20.4333
+Krosniewice, 52.2667, 19.1667
+Krosno, 49.7000, 21.7667
+Krosno Odrzanskie(Crossen), 52.0667, 15.0833
+Krotoszyn, 51.7000, 17.4333
+Kruszwica, 52.6833, 18.3167
+Krynica, 49.4167, 20.9333
+Krzepice, 50.9667, 18.7333
+Krzeszowice, 50.1500, 19.6500
+Krzeszyce, 52.6000, 15.0167
+Krzywin, 51.9667, 16.8167
+Krzyz(Kreuz an der OstBahn), 52.9000, 16.0167
+Ksiaz Wielkopolski, 52.0833, 17.2333
+Kunowice, 52.3333, 14.8333
+Kutno, 52.2500, 19.3833
+Kwidzyn, 53.7500, 18.9333
+Kórnik, 52.2833, 17.0667
+Labiszyn, 52.9500, 17.9167
+Lancut, 50.0833, 22.2167
+Lapy, 53.0000, 22.8833
+Lasin, 53.5333, 19.0833
+Lask, 51.6000, 19.1167
+Laskarzew, 51.8000, 21.5833
+Latowicz, 52.0333, 21.8000
+Leba, 54.7833, 17.5500
+Lebork(Lauenburg), 54.5500, 17.7333
+Leczna, 51.3167, 22.8667
+Leczyca, 52.0667, 19.2167
+Ledyczek(Landeck in Westpreussen), 53.5500, 16.9667
+Legionowo, 52.4167, 20.9333
+Legnica(Legnitz), 51.2167, 16.1500
+Leknice, 51.5833, 14.7500
+Lemierzyce, 52.5833, 14.9333
+Lesko, 49.4833, 22.3500
+Lesna(Marklissa), 51.0333, 15.2667
+Leszno, 51.8500, 16.5833
+Lewin Brzeski(Löwen), 50.7667, 17.6167
+Lezajsk, 50.2667, 22.4000
+Lidzbark, 53.2833, 19.8167
+Lidzbark Warminski(Heilsberg), 54.1500, 20.5833
+Limanowa, 49.7167, 20.4333
+Lipiany, 53.0000, 14.9833
+Lipno, 52.8500, 19.1667
+Lipsko, 51.1500, 21.6500
+Lobez, 53.6500, 15.6000
+Lobzenica, 53.2667, 17.2500
+Lomazy, 51.9167, 23.1667
+Lomza, 53.1833, 22.0833
+Lopuszno, 50.9500, 20.2500
+Losice, 52.2333, 22.7167
+Lowicz, 52.1167, 19.9333
+Lubaczów, 50.1667, 23.1167
+Luban, 51.1333, 15.3000
+Lubanowo, 53.1500, 14.6000
+Lubartów, 51.4667, 22.6333
+Lubawa(Lupow), 53.5000, 19.7500
+Lubien Kujawski, 52.4167, 19.1667
+Lubin(Legnica), 51.4000, 16.2167
+Lubin(Szczecin), 53.8333, 14.4167
+Lublin, 51.2500, 22.5833
+Lubliniec, 50.6667, 18.6833
+Lubomierz(Liebenthal), 51.0167, 15.5000
+Lubon, 52.3833, 16.9000
+Lubraniec, 52.5500, 18.8333
+Lubsko(Sommerfeld), 51.7667, 14.9833
+Luków, 51.9333, 22.3833
+Lupawa, 54.4333, 17.4000
+Lwówek, 52.4667, 16.1667
+Lwówek Slaski(Löwenberg), 51.1167, 15.5833
+Lódz(Lodsch), 51.7667, 19.5000

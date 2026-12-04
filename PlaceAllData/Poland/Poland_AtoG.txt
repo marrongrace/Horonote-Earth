@@ -1,0 +1,190 @@
+Adamów, 51.7500, 22.2833
+Aleksandrów Kujawski, 52.8667, 18.7000
+Aleksandrów Lódzki, 51.8167, 19.3167
+Andrychów, 49.8667, 19.3500
+Augustów, 53.8500, 22.9833
+Babimost, 52.1667, 15.8500
+Baborów, 50.1500, 17.9833
+Banie, 53.1333, 14.6333
+Baranów Sandomierski, 50.5000, 21.5500
+Barcin, 52.8667, 17.9500
+Barczewo, 53.8333, 20.7000
+Barlinek, 53.0000, 15.2000
+Barnówko, 52.8000, 14.7500
+Bartoszyce, 54.2667, 20.8167
+Barwice, 53.7500, 16.3667
+Belchatów, 51.3667, 19.3500
+Belzec, 50.4000, 23.4333
+Belzyce, 51.1833, 22.3000
+Biala, 50.3833, 17.6667
+Biala Piska(Gehlenburg), 53.6167, 22.0667
+Biala Podlaska, 52.0333, 23.1000
+Biala Rawska, 51.8167, 20.4833
+Bialobrzegi, 51.6667, 20.9500
+Bialogard(Belgard), 54.0167, 16.0000
+Bialy Bór(Baldenburg), 53.9000, 16.8500
+Bialystok, 53.1500, 23.1500
+Biecz, 49.7333, 21.2333
+Bielawa, 50.6833, 16.6333
+Bielin, 52.7833, 14.4667
+Bielsk, 52.6667, 19.8167
+Bielsk Podlaski, 52.7833, 23.2000
+Bielsko-Biala, 49.8167, 19.0333
+Bierun Stary, 50.1000, 19.1000
+Bierutów, 51.1333, 17.5333
+Bilgoraj, 50.5667, 22.7167
+Biskupiec(Bischofsburg), 53.8667, 20.9667
+Bisztynek(Bischofstein), 54.1000, 20.9167
+Blaszki, 51.6500, 18.4500
+Blazowa, 49.9000, 22.0833
+Bobolice(Bublitz), 53.9500, 16.6000
+Bochnia, 49.9667, 20.4333
+Boczów, 52.3167, 14.9667
+Bodzentyn, 50.9333, 20.9500
+Bogatynia(Reichenau), 50.8833, 15.0000
+Bojadla(Boyadel), 51.9500, 15.8333
+Boleslawiec, 51.2667, 15.5667
+Boleszkowice(Fürstenfelde), 52.7333, 14.6000
+Borzyszkowy, 54.0500, 17.3667
+Braniewo(Braunsberg), 54.4000, 19.8333
+Bransk, 52.7500, 22.8500
+Brodnica, 53.2667, 19.3833
+Brody(Pförten), 51.7500, 14.7500
+Brok, 52.7167, 21.8667
+Brusy, 53.8833, 17.7500
+Brwinów, 52.1500, 20.7167
+Brzeg(Brieg), 50.8667, 17.4500
+Brzesc Kujawski, 52.6167, 18.9167
+Brzesko, 49.9833, 20.6000
+Brzeszcze, 49.9833, 19.1333
+Brzeziny, 51.8000, 19.7667
+Brzozów, 49.7000, 22.0333
+Buk, 52.3667, 16.5167
+Busko Zdrój, 50.4667, 20.7333
+Bychawa, 51.0167, 22.5333
+Byczyna(Pitschen), 51.1167, 18.1833
+Bydgoszcz(Bromberg), 53.1333, 18.0000
+Bystrzyca Klodzka(Habelschwerdt), 50.3000, 16.6333
+Bytom(Beuthen), 50.3667, 18.9000
+Bytów(Bütow), 54.1833, 17.5000
+Cedynia(Zehden), 52.8333, 14.2333
+Chelm, 51.1667, 23.4667
+Chelmno, 53.3667, 18.4333
+Chelmza, 53.2000, 18.6167
+Chmielnik, 50.6167, 20.7667
+Chocianów(Kotzenau), 51.4167, 15.9167
+Chociwel(Freienwalde in Pommern), 53.4667, 15.3167
+Chodecz, 52.4000, 19.0167
+Chodziez, 52.9833, 16.9333
+Chojna(Königsberg), 52.9667, 14.4667
+Chojnice, 53.7000, 17.5667
+Chojnów(Haynau), 51.2833, 15.9333
+Choroszcz, 53.1500, 22.9833
+Chorzele, 53.2667, 20.9167
+Chorzów, 50.3167, 18.9500
+Choszczno, 53.1667, 15.4333
+Chrzanów, 50.1500, 19.4000
+Ciechanowiec, 52.7000, 22.5167
+Ciechanów, 52.8833, 20.6333
+Ciechocinek, 52.8667, 18.8167
+Cieplice Slaskie-Zdrój(Bad Warmbrunn), 50.8667, 15.6833
+Cieszanów, 50.2667, 23.1333
+Cieszyn, 49.7500, 18.6333
+Cmielów, 50.8833, 21.5167
+Cybinka, 52.2000, 14.8000
+Czaplinek(Tempelburg), 53.5667, 16.2333
+Czarna Bialostocka, 53.3167, 23.2667
+Czarna Woda, 53.8500, 18.1000
+Czarne(Hammerstein), 53.7000, 16.9500
+Czarnków, 52.9167, 16.5667
+Czechowice-Dziedzice, 49.9000, 19.0000
+Czempin, 52.1667, 16.7833
+Czerniejewo, 52.4333, 17.5000
+Czersk, 53.8000, 18.0000
+Czerwiensk(Rothenburg an der Oder), 52.0167, 15.4167
+Czestochowa(Tschenstochau), 50.8167, 19.1000
+Czlopa(Schloppe), 53.1000, 16.1333
+Czluchów(Schlochau), 53.6833, 17.3500
+Czudec, 49.9500, 21.8333
+Dabie, 52.1000, 18.8167
+Dabrowa Tarnowska, 50.1833, 21.0000
+Daleszyce, 50.8000, 20.8000
+Darlowo(Rügenwalde), 54.4333, 16.3833
+Debica, 50.0667, 21.4000
+Deblin, 51.5833, 21.8333
+Debno(Neudamm), 52.7500, 14.6667
+Debrzno(Preussisch Friedland), 53.5500, 17.2333
+Dobczyce, 49.9000, 20.1000
+Dobiegniew(Woldenburg), 52.9833, 15.7833
+Dobra(Konin), 51.9000, 18.6167
+Dobra(Daber,Szczecin), 53.5833, 15.3000
+Dobre Miasto(Guttstadt), 53.9833, 20.4167
+Dobrodzien(Guttentag), 50.7333, 18.4500
+Dobrzany(Jakobshagen), 53.3667, 15.4167
+Dobrzyn nad Wisla, 52.6333, 19.3333
+Dolsk, 52.0000, 17.0500
+Drawno(Neuwedell), 53.2167, 15.7500
+Drawsko Pomorskie(Dramburg), 53.5333, 15.8000
+Drezdenko(Driesen), 52.8500, 15.8333
+Drohiczyn, 52.4000, 22.6833
+Drzewica, 51.4500, 20.4667
+Drzewice, 52.6333, 14.6333
+Dukla, 49.5667, 21.6833
+Dynów, 49.8167, 22.2333
+Dzialdowo, 53.2500, 20.1667
+Dzialoszyce, 50.3667, 20.3500
+Dzierzgon(Christburg), 53.9333, 19.3500
+Dzierzoniów(Dievenow,Reichenbach), 50.7333, 16.6500
+Dziwnów, 54.0500, 14.7500
+Elblag(Elbing), 54.1667, 19.4167
+Elk(Lyck), 53.8333, 22.3667
+Frampol, 50.6833, 22.6667
+Frombork(Frauenburg), 54.3667, 19.6833
+Gabin, 52.4167, 19.7333
+Gardno, 53.2500, 14.6333
+Garwolin, 51.9000, 21.6167
+Gdansk(Danzig), 54.3833, 18.6667
+Gdynia, 54.5333, 18.5500
+Gizycko(Lötzen), 54.0500, 21.7833
+Gliwice(Gleiwitz), 50.2833, 18.6667
+Glogów(Legnica), 51.6667, 16.0833
+Glogów(Rzeszow), 50.1667, 21.9667
+Glogówek(Oberglogau), 50.3667, 17.8500
+Glowno, 51.9667, 19.7333
+Glubczyce(Leobschütz), 50.2167, 17.8167
+Glucholazy(Ziegenhals), 50.3333, 17.3667
+Gniew, 53.8500, 18.8167
+Gniewkowo, 52.9000, 18.4167
+Gniezno(Gnesen), 52.5167, 17.6167
+Gogolin, 50.5000, 18.0333
+Golancz, 52.9500, 17.3000
+Golczewo, 53.8167, 14.9833
+Goldap, 54.3167, 22.3167
+Goleniów(Gollnow), 53.6000, 14.8333
+Golina, 52.2667, 18.0833
+Golub-Dobrzyn, 53.1333, 19.0333
+Goniadz, 53.5000, 22.7500
+Gorlice, 49.6667, 21.1667
+Gorzów Slaski(Landberg in Oberschlesien), 51.0333, 18.4000
+Gorzów Wielkopolski(Landsberg an War/Landsberg an der Warthe), 52.7333, 15.2500
+Gostyn, 51.8833, 17.0000
+Gostynin, 52.4333, 19.4833
+Gozdnica(Freiwaldau), 51.4333, 15.1000
+Gozdowice, 52.7500, 14.3000
+Grabowiec, 50.8333, 23.5500
+Grabów nad Prosna, 51.5167, 18.1000
+Grajewo, 53.6500, 22.4500
+Grodków, 50.7167, 17.3667
+Grodzisk(Wielkopolski), 52.2333, 16.3667
+Grodzisk Mazowiecki, 52.1167, 20.6167
+Grudziadz, 53.4833, 18.7500
+Grybów, 49.6333, 20.9333
+Gryfice(Greifenberg), 53.9333, 15.2000
+Gryfino(Greifenhagen), 53.2000, 14.5000
+Grójec, 51.8667, 20.8667
+Gubin, 51.9333, 14.7500
+Góra(Guhrau), 51.6667, 16.5500
+Góra Kalwaria, 51.9833, 21.2000
+Górowo Ilaweckie(Landsberg in Ostpreussen), 54.2833, 20.5000
+Górzno, 53.2167, 19.6333
+Górzyca, 52.4833, 14.6667

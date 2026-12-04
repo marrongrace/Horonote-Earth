@@ -1,0 +1,147 @@
+Rabka, 49.6000, 19.9333
+Raciaz, 52.7833, 20.1000
+Racibórz(Ratibor), 50.1000, 18.2167
+Radom, 51.4167, 21.1667
+Radomicko, 52.1667, 14.9667
+Radomsko, 51.0833, 19.4167
+Radomysl Wielki, 50.2000, 21.2667
+Radymno, 49.9500, 22.8000
+Radziejów, 52.6333, 18.5333
+Radzyn Chelminski, 53.4000, 18.9333
+Radzyn Podlaski, 51.8000, 22.6333
+Rajgród, 53.7333, 22.7000
+Rakoniewice, 52.1667, 16.2667
+Rawa Mazowiecka, 51.7667, 20.2667
+Rawicz, 51.6167, 16.8667
+Recz(Reetz in der Neumark), 53.2667, 15.5500
+Reda, 54.6167, 18.3500
+Rejowiec Fabryczny, 51.1333, 23.2167
+Resko, 53.7833, 15.4167
+Rogozno, 52.7667, 17.0000
+Ropczyce, 50.0500, 21.6167
+Roznów, 49.7667, 20.7000
+Ruciane-Nida(Nidersee), 53.6500, 21.5833
+Ruda Slaska, 50.3000, 18.8500
+Rudnik, 50.4667, 22.2500
+Rumia, 54.5833, 18.4167
+Rybnik, 50.1000, 18.5333
+Rychwal, 52.0833, 18.1500
+Rydzyna, 51.8000, 16.6667
+Ryki, 51.6500, 21.9333
+Rymanów, 49.5667, 21.8833
+Ryn(Rhein), 53.9333, 21.5500
+Rypin, 53.0833, 19.4167
+Rzepin(Reppen), 52.3667, 14.8333
+Rzeszów, 50.0500, 22.0000
+Rów, 52.9667, 14.7500
+Rózan, 52.8833, 21.4167
+Sandomierz, 50.6833, 21.7500
+Sanok, 49.5667, 22.2167
+Sarbinowo, 52.6667, 14.6667
+Sarnowa, 51.6333, 16.9000
+Scinawa(Steinau), 51.4167, 16.4500
+Sedziszów, 50.0667, 21.6833
+Sejny, 54.1167, 23.3333
+Sepopol(Schippenbeil), 54.2500, 21.0000
+Sepólno Krajenskie, 53.4667, 17.5333
+Serock, 52.5167, 21.0500
+Sianów, 54.2500, 16.2667
+Siedlce, 52.1833, 22.2667
+Siemianowice Slaskie, 50.3167, 19.0167
+Siemiatycze, 52.4333, 22.8833
+Sieniawa, 50.1833, 22.6000
+Sieradz, 51.6000, 18.7500
+Sieraków, 52.6500, 16.0667
+Sierpc, 52.8667, 19.6833
+Skalbmierz, 50.3167, 20.4167
+Skarszewy, 54.0833, 18.4500
+Skaryszew, 51.3167, 21.2500
+Skarzysko-Kamienna, 51.1333, 20.8833
+Skawina, 49.9833, 19.8167
+Skierniewice, 51.9667, 20.1333
+Skoki, 52.6833, 17.1667
+Skolwin, 53.5333, 14.5833
+Skwierzyna(Schwerin an der Warthe), 52.6000, 15.5000
+Skórcz, 53.8000, 18.5333
+Slawa, 51.8833, 16.0667
+Slawno, 54.3667, 16.6667
+Slesin, 52.3833, 18.3167
+Slomniki, 50.2500, 20.1000
+Slonsk, 52.5833, 14.8333
+Slubice, 52.3333, 14.5333
+Slupca, 52.3167, 17.8667
+Slupsk(Stolp), 54.4667, 17.0167
+Smigiel, 52.0167, 16.5333
+Sobótka(Zopten am Berge), 50.9167, 16.7500
+Sochaczew, 52.2333, 20.2333
+Sokolów, 50.2333, 22.1167
+Sokolów Podlaski, 52.4167, 22.2500
+Sokólka, 53.4167, 23.5167
+Solec Kujawski, 53.1000, 18.2333
+Sompolno, 52.4000, 18.5167
+Sopot(Zoppot), 54.4667, 18.5667
+Sosnowiec, 50.3000, 19.1333
+Srem, 52.1333, 17.0167
+Sroda Slaska(Neumarkt), 51.1667, 16.6000
+Sroda Wielkopolski, 52.2333, 17.2833
+Stalowa Wola, 50.5833, 22.0333
+Staporków, 51.1500, 20.5667
+Starachowice, 51.0500, 21.0667
+Stare Czarnowo, 53.2667, 14.7500
+Stargard Szczecinski(Stargard in Pomm), 53.3333, 15.0333
+Starogard Gdanski, 53.9833, 18.5500
+Starosiedle, 51.8333, 14.8333
+Stary Sacz, 49.5667, 20.6333
+Staszów, 50.5667, 21.3333
+Stawiski, 53.3833, 22.1500
+Stawiszyn, 51.9167, 18.1167
+Stepnica, 53.6667, 14.6000
+Sterdyn, 52.5833, 22.3000
+Steszew, 52.3000, 16.7000
+Stoczek Lukowski, 51.9667, 21.9667
+Stopnica, 50.4500, 20.9500
+Stryków, 51.9167, 19.6167
+Strzegom(Striegau), 50.9500, 16.3500
+Strzegowo-Osada, 52.9167, 20.3000
+Strzelce Krajenskie(Friedeberg in del Neumark), 52.8833, 15.5333
+Strzelce Opolskie(Gross Strehlitz), 50.5167, 18.3167
+Strzelin(Strehlen), 50.7833, 17.0500
+Strzelno, 52.6333, 18.1833
+Strzyzów, 49.8667, 21.7833
+Sucha Beskidzka, 49.7333, 19.6000
+Suchan(Zachan), 53.2833, 15.3167
+Suchedniów, 51.0500, 20.8500
+Sulechów(Züllicau), 52.1000, 15.6167
+Sulecin(Zielenzig), 52.4333, 15.1333
+Sulejów, 51.3667, 19.8833
+Sulejówek, 52.2333, 21.2833
+Suprasl, 53.2167, 23.3333
+Suraz, 52.9667, 22.9667
+Susz(Rosenberg), 53.7333, 19.3333
+Suwalki, 54.1167, 22.9333
+Swarzedz, 52.4333, 17.0833
+Swidnica(Schweidnitz), 50.8500, 16.4833
+Swidnik, 51.2333, 22.6833
+Swidwin(Schivelbein), 53.7833, 15.7833
+Swiebodzice(Freiburg), 50.8667, 16.3167
+Swiebodzin(Schwiebus), 52.2500, 15.5333
+Swiecie, 53.4167, 18.4667
+Swierzawa(Schönau), 51.0167, 15.9000
+Swierzno, 53.9500, 14.9833
+Swieta, 53.5833, 14.6000
+Swinoujscie(Swinemünde), 53.8833, 14.2333
+Syców(Gross Wartenberg), 51.3167, 17.7167
+Szamocin, 53.0333, 17.1333
+Szamotuly, 52.6167, 16.5833
+Szczawnica, 49.4333, 20.5000
+Szczecin(Stettin), 53.4000, 14.5333
+Szczecinek(Neustettin), 53.7167, 16.7000
+Szczekociny, 50.6333, 19.8333
+Szczuczyn, 53.5667, 22.3000
+Szczytno(Ortelsburg), 53.5667, 21.0000
+Szlichtyngowa(Schlichtingsheim), 51.7167, 16.2500
+Szprotawa(Sprottau), 51.5667, 15.5500
+Sztum(Stuhm), 53.9333, 19.0167
+Szubin, 53.0000, 17.7333
+Szydlowiec, 51.2333, 20.8500
+Szypliszki, 54.2500, 23.0833

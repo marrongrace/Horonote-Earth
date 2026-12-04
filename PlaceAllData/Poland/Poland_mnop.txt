@@ -1,0 +1,172 @@
+Maków Mazowiecki, 52.8667, 21.1000
+Maków Podhalanski, 49.7333, 19.6833
+Malbork(Marienburg), 54.0333, 19.0167
+Malczyce(Maltsch), 51.2333, 16.4833
+Malowice(Mallwitz), 51.5667, 15.4500
+Margonin, 52.9833, 17.0833
+Maszewo(Szczecin), 53.4833, 15.0333
+Maszewo(Zielona Gora), 52.1000, 14.9167
+Miasteczko Krajenskie, 53.1000, 17.0167
+Miastko(Rummelsburg), 54.0167, 17.0000
+Michów, 51.5333, 22.3167
+Miechów, 50.3833, 20.0167
+Miedzybórz(Neumittelwalde), 51.4000, 17.6667
+Miedzychód(Mitteldorf), 52.6000, 15.9167
+Miedzylesie(Mittwalde), 50.1667, 16.6667
+Miedzyrzec Podlaski, 52.0000, 22.7833
+Miedzyrzecz(Meseritz), 52.4667, 15.5833
+Miedzyzdroje, 53.9167, 14.4667
+Miejska Górka, 51.6667, 16.9667
+Mielec, 50.3000, 21.4167
+Mielno(Gross Möllen), 54.2667, 16.0167
+Mieroszów(Friedland), 50.6833, 16.1667
+Mieszkowice(Bärwalde), 52.7667, 14.5000
+Mikolajki(Nikolaiken), 53.8167, 21.6000
+Mikolów, 50.1833, 18.9167
+Mikstat, 51.5333, 17.9833
+Milicz(Militsch), 51.5333, 17.2833
+Miloslaw, 52.2167, 17.4833
+Minsk Mazowiecki, 52.1833, 21.5667
+Miroslawiec(Märkisch Friedland), 53.3500, 16.0833
+Mlawa, 53.1000, 20.3833
+Mogielnica, 51.7000, 20.7167
+Mogilno, 52.6667, 17.9667
+Monki, 53.4000, 22.8167
+Morag(Mohrungen), 53.9333, 19.9333
+Mordy, 52.2167, 22.5167
+Moryn, 52.8167, 14.2167
+Mosina, 52.2667, 16.8500
+Mragowo(Sensburg), 53.8667, 21.3167
+Mrocza, 53.2333, 17.6000
+Mszana Dolna, 49.7000, 20.0833
+Mszczonów, 51.9667, 20.5167
+Murowana Goslina, 52.5833, 17.0167
+Muszyna, 49.3500, 20.9000
+Myslenice, 49.8500, 19.9333
+Myslibórz(Soldin), 52.9167, 14.8667
+Myslowice, 50.2500, 19.1167
+Myszków, 50.6000, 19.3333
+Myszyniec, 53.4000, 21.3500
+Naglowice, 50.6833, 20.1000
+Naklo nad Notecia, 53.1333, 17.5833
+Naleczów, 51.3000, 22.1833
+Namyslów(Namslau), 51.0833, 17.7000
+Narol, 50.3667, 23.3500
+Nasielsk, 52.6000, 20.8000
+Nidzica(Neidenburg), 53.3667, 20.4333
+Niemodlin(Falkenberg), 50.6500, 17.6167
+Niepolomice, 50.0500, 20.2167
+Nieszawa, 52.8333, 18.9167
+Nowa Deba, 50.4333, 21.7667
+Nowa Ruda(Neurode), 50.5833, 16.5167
+Nowa Sól(Neusalz), 51.8000, 15.7333
+Nowe, 53.6667, 18.7167
+Nowe Miasteczko(Neustädtel), 51.7000, 15.7500
+Nowe Miasto Lubawskie, 53.4500, 19.5833
+Nowe Miasto nad Pilica, 51.6333, 20.5833
+Nowe Warpno(Neuwarp), 53.7333, 14.2667
+Nowogard, 53.6667, 15.1333
+Nowogrodziec(Naumburg am Queiss), 51.2000, 15.4167
+Nowogród, 53.2500, 21.8833
+Nowy Dwór Gdanski(Tiegenhof), 54.2167, 19.1000
+Nowy Dwór Mazowiecki, 52.4333, 20.7167
+Nowy Sacz(Neusandetz), 49.6333, 20.7000
+Nowy Staw(Neuteich), 54.1500, 19.0000
+Nowy Targ, 49.4833, 20.0333
+Nowy Tomysl, 52.3333, 16.1167
+Nysa, 50.4833, 17.3333
+Oborniki, 52.6500, 16.8500
+Obryta, 53.2167, 14.9833
+Odolanów, 51.5833, 17.6500
+Odraport, 53.8667, 14.2333
+Odrzywól, 51.5333, 20.5500
+Ognica, 53.1167, 14.4500
+Ogrodzieniec, 50.4500, 19.5167
+Okonek(Ratzebuhr), 53.5500, 16.8333
+Olawa(Ohlau), 50.9500, 17.2833
+Olecko(Treuburg), 54.0500, 22.5000
+Olesnica(Oels), 51.2167, 17.3833
+Olesno(Preussisch Königsdorf), 50.8833, 18.4167
+Olsztyn(Allenstein), 53.8000, 20.4833
+Olsztynek(Hohenstein), 53.6000, 20.2833
+Opalenica, 52.3167, 16.3833
+Opatów, 50.8167, 21.4333
+Opoczno, 51.3833, 20.2833
+Opole(Oppeln), 50.6833, 17.9167
+Opole Lubelskie, 51.1500, 21.9667
+Orneta(Wormditt), 54.1333, 20.1333
+Orzysz(Arys), 53.8167, 21.9333
+Osiek, 50.5167, 21.4667
+Osinów Dolny, 52.8000, 14.1667
+Osno(Drossen), 52.4667, 14.8333
+Ostroleka, 53.1000, 21.5667
+Ostroróg, 52.6500, 16.4500
+Ostrowiec Swietokrzyski, 50.9500, 21.3833
+Ostrzeszów, 51.4167, 17.9500
+Ostróda(Osterobe), 53.7167, 19.9833
+Ostrów Lubelski, 51.5000, 22.8667
+Ostrów Mazowiecka, 52.8167, 21.9000
+Ostrów Wielkopolski, 51.6500, 17.8167
+Oswiecim(Auschwitz), 50.0500, 19.2000
+Otmuchów, 50.4667, 17.1667
+Otwock, 52.1167, 21.2667
+Ozimek(Malapane), 50.6833, 18.2167
+Ozorków, 51.9667, 19.3167
+Pabianice, 51.6667, 19.3667
+Paczków, 50.4500, 17.0000
+Pajeczno, 51.1500, 19.0000
+Pakosc, 52.8167, 18.0833
+Parczew, 51.6500, 22.9000
+Paslek(Preussisch Holland), 54.0833, 19.6500
+Pelczyce(Bernstein), 53.0500, 15.3000
+Pelplin, 53.9333, 18.7000
+Piaseczno, 52.0833, 21.0167
+Piaski, 51.1333, 22.8500
+Pieniezno(Mehlsack), 54.2500, 20.1333
+Piensk(Penzig), 51.2500, 15.0500
+Pila(Schneidemühl), 53.1667, 16.7333
+Pilawa, 51.9667, 21.5167
+Pilzno, 49.9833, 21.2833
+Pinczów, 50.5333, 20.5833
+Pionki, 51.5000, 21.4500
+Piotrków Trybunalski, 51.4167, 19.7000
+Pisz(Johannisburg), 53.6333, 21.8167
+Piwniczna, 49.4500, 20.7000
+Pleszew, 51.9000, 17.8000
+Plock, 52.5500, 19.7167
+Plonsk, 52.6333, 20.3833
+Ploty(Plathe), 53.8167, 15.2667
+Pniewy, 52.5167, 16.2500
+Poddebice, 51.8833, 18.9667
+Polanów, 54.1333, 16.6500
+Polczyn Zdrój(Bad Polzin), 53.7667, 16.1000
+Police, 53.5833, 14.5500
+Poniatowa, 51.1833, 22.0833
+Poniec, 51.7833, 16.8333
+Poznan(Posen), 52.4167, 16.9167
+Prabuty(Riesenburg), 53.7667, 19.1667
+Praga, 52.2667, 21.0333
+Praszka, 51.0667, 18.4333
+Prochowice(Parchwitz), 51.2833, 16.3667
+Prostki(Prostken), 53.7167, 22.4333
+Proszowice, 50.2000, 20.3000
+Prudnik(Neustadt in Oberschlesien), 50.3167, 17.5667
+Pruszków, 52.1833, 20.8000
+Przasnysz, 53.0167, 20.9167
+Przedbórz, 51.1000, 19.8833
+Przemków(Primkenau), 51.5333, 15.8000
+Przemocze, 53.4500, 14.9167
+Przemysl, 49.7833, 22.7833
+Przeworsk, 50.0833, 22.4833
+Przewóz, 51.4833, 14.9833
+Przybiernów, 53.7667, 14.7667
+Przysucha, 51.3667, 20.6333
+Pszczyna(Pless), 49.9833, 18.9500
+Pszów, 50.0500, 18.4000
+Puck, 54.7333, 18.4500
+Pulawy, 51.4167, 21.9500
+Pultusk, 52.7167, 21.0833
+Puszczykowo, 52.2833, 16.8667
+Pyrzyce(Pyrits), 53.1667, 14.9167
+Pyskowice(Peiskretscham), 50.4000, 18.6333
+Pyzdry, 52.1833, 17.6833

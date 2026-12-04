@@ -1,0 +1,145 @@
+Tarnobrzeg, 50.5833, 21.6833
+Tarnogród, 50.3833, 22.7500
+Tarnowskie Góry, 50.4500, 18.8667
+Tarnów(Tarnow), 50.0167, 21.0000
+Tarnów(Gorzow), 52.7833, 14.9667
+Tczew(Dirschau), 54.1000, 18.7833
+Terespol, 52.0833, 23.6000
+Tluszcz, 52.4333, 21.4333
+Tolkmicko, 54.3333, 19.5167
+Tomaszów Lubelski, 50.4667, 23.4167
+Tomaszów Mazowiecki, 51.5333, 20.0167
+Torun(Thorn), 53.0333, 18.5833
+Torzym(Sternberg in der Neumark), 52.3333, 15.0667
+Toszek(Tost), 50.4667, 18.5333
+Treblinka, 52.6500, 22.0500
+Trzcianka(Schönlanke), 53.0500, 16.4667
+Trzciel(Tirschtiegel), 52.3833, 15.8667
+Trzcinsko Zdrój, 52.9667, 14.5833
+Trzebiatów(Treptow an der Rega), 54.0667, 15.2333
+Trzebiel, 51.6167, 14.8333
+Trzebiez(Ziegenort), 53.7000, 14.5167
+Trzebinia, 50.1667, 19.4667
+Trzebnica(Trebnitz), 51.3167, 17.0500
+Trzemeszno, 52.5833, 17.8333
+Trzesacz, 54.0833, 14.9667
+Tuchola, 53.5833, 17.8333
+Tuchów, 49.9000, 21.0500
+Tuczna, 51.9000, 23.4333
+Tuliszków, 52.0833, 18.2833
+Tuplice(Teuplitz), 51.6833, 14.8333
+Turek, 52.0333, 18.5000
+Turobin, 50.8333, 22.7500
+Tuszyn, 51.6167, 19.5667
+Twardogóra(Festenberg), 51.3667, 17.4667
+Tychy, 50.1500, 18.9833
+Tyczyn, 49.9667, 22.0333
+Ujazd(Bischofstal), 50.4000, 18.3667
+Ujscie, 53.0667, 16.7167
+Ulanów, 50.5000, 22.2667
+Ulazów, 50.2833, 23.0000
+Uniejów, 51.9667, 18.8167
+Urad, 52.2500, 14.7500
+Ursus, 52.2000, 20.8833
+Ustka(Stolpmünde), 54.5833, 16.8333
+Ustron, 49.7167, 18.8167
+Ustrzyki Dolne, 49.4333, 22.6167
+Wabrzezno, 53.2833, 18.9500
+Wadowice, 49.8833, 19.5000
+Wagrowiec, 52.8167, 17.1833
+Walbrzych(Waldenburg), 50.7667, 16.2833
+Walcz(Deutsch Krone), 53.2833, 16.4667
+Warka, 51.7833, 21.1667
+Warszawa(Varsovie,Warsaw,Warschau), 52.2500, 21.0000
+Warta, 51.7000, 18.6333
+Wasilków, 53.2000, 23.2000
+Wasosz(Harrnstadt), 51.5667, 16.7000
+Wegliniec(Kohlfurt), 51.2833, 15.2167
+Wegorzewo(Angerburg), 54.2333, 21.7333
+Wegorzyno(Wargerin), 53.5333, 15.5500
+Wegrów, 52.4167, 22.0167
+Wejherowo, 54.6167, 18.2500
+Wiazów(Wansen), 50.8167, 17.1833
+Widuchowa, 53.1667, 14.4167
+Wiecbork, 53.3667, 17.5000
+Wielen, 52.9000, 16.1667
+Wielichowo, 52.1333, 16.3500
+Wieliczka, 49.9833, 20.0667
+Wielun, 51.2333, 18.5667
+Wieruszów, 51.3000, 18.1333
+Wisla, 49.6667, 18.8667
+Wisznice, 51.8000, 23.2000
+Witkowo, 52.4500, 17.7833
+Witnica(Vietz), 52.6667, 14.9167
+Wizajny, 54.3833, 22.8500
+Wladyslawowo, 54.8167, 18.4167
+Wlen(Lähn), 51.0167, 15.6667
+Wloclawek, 52.6500, 19.0333
+Wlodawa, 51.5667, 23.5333
+Wloszczowa, 50.8667, 19.9833
+Wodzislaw Slaski, 50.0000, 18.4667
+Wojcieszów(Kauffung), 50.9667, 15.9333
+Wolbrom, 50.4000, 19.7667
+Wolczyn(Konstadt), 51.0167, 18.0500
+Wolin, 53.8333, 14.5833
+Wolomin, 52.3500, 21.2333
+Wolsztyn, 52.1333, 16.1000
+Wolów(Wohlau), 51.3500, 16.6500
+Wozniki, 50.6000, 19.0500
+Wroclaw(Breslau), 51.1000, 17.0000
+Wronki, 52.7167, 16.3833
+Wrzesnia, 52.3333, 17.5667
+Wschowa, 51.8000, 16.3167
+Wyrzysk, 53.1667, 17.2500
+Wysmierzyce, 51.6333, 20.8167
+Wysoka, 53.1833, 17.0833
+Wysokie Mazowieckie, 52.9333, 22.5333
+Wyszków, 52.6000, 21.4667
+Wyszogród, 52.3833, 20.1833
+Zabkowice Slaskie(Frankenstein), 50.6000, 16.8833
+Zabludów, 53.0167, 23.3333
+Zabno, 50.1500, 20.8833
+Zabrze(Hindenburg), 50.3000, 18.7667
+Zagan(Sagan), 51.6167, 15.3167
+Zagórz, 49.5167, 22.2833
+Zagórów, 52.1833, 17.9167
+Zakliczyn, 49.8500, 20.8000
+Zaklików, 50.7833, 22.1000
+Zakopane, 49.3167, 19.9500
+Zakroczym, 52.4333, 20.6167
+Zambrów, 53.0000, 22.2500
+Zamch, 50.3333, 23.0000
+Zamosc, 50.7333, 23.2500
+Zarki, 50.6333, 19.3667
+Zary(Sorau), 51.6333, 15.1500
+Zasieki, 51.7167, 14.7167
+Zawadzkie(Andreashütte), 50.6167, 18.4833
+Zawichost, 50.8167, 21.8667
+Zawiercie, 50.5000, 19.4167
+Zbaszyn, 52.2667, 15.9167
+Zbaszynek(Neu Bentschen), 52.2500, 15.8333
+Zdunska Wola, 51.6000, 18.9500
+Zduny, 51.6500, 17.4000
+Zelechów, 51.8167, 21.9000
+Zelów, 51.4667, 19.2167
+Zerków, 52.0833, 17.5667
+Zgierz, 51.8667, 19.4167
+Zgorzelec, 51.2000, 15.0167
+Ziebice(Münsterberg), 50.6167, 17.0000
+Zielona Góra(Grünberg), 51.9333, 15.5167
+Zlocieniec(Falkenburg), 53.5500, 16.0167
+Zloczew, 51.4167, 18.6000
+Zlotoryja(Goldberg), 51.1333, 15.9167
+Zlotów(Flatow), 53.3667, 17.0333
+Zmigród(Trachenberg), 51.4833, 16.9167
+Znin, 52.8667, 17.7167
+Zukowo, 54.3500, 18.3667
+Zulkiew, 50.0667, 20.0000
+Zuromin, 53.0667, 19.9167
+Zwierzyniec, 50.6167, 22.9667
+Zwolen, 51.3667, 21.5833
+Zychlin, 52.2500, 19.6500
+Zyrardów, 52.0667, 20.4167
+Zyrzyn, 51.5000, 22.1167
+Zywiec, 49.6833, 19.2000
+Zólkiewka, 50.9167, 22.8500
