@@ -1,0 +1,8 @@
+Adamstown, -25.0667, -130.0833
+Bounty Bay, -25.0667, -130.0833
+Henderson Island, -24.3667, -128.3167
+Pitcairn Island, -25.0667, -130.1000
+Point Christian, -25.0667, -130.1167
+St Paul's Point, -25.0667, -130.0833
+The Rope, -25.0667, -130.0833
+Young's Rock, -25.0500, -130.1167
