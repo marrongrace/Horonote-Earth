@@ -1,0 +1,152 @@
+Rabo del Buey, 18.0369, -66.2408
+Radioville, 18.4778, -66.7517
+Rafael Arroyo, 18.3664, -66.5469
+Rafael Capo, 18.4092, -66.7825
+Ramon Colon, 18.3136, -65.9769
+Ramon Nevares, 18.4006, -66.0672
+Ramon Pabon, 18.3356, -66.3694
+Real Abajo, 18.0794, -66.5661
+Real Anon, 18.1214, -66.5731
+Real Arriba, 18.0978, -66.5636
+Recio, 17.9736, -65.9586
+Regadera, 18.4417, -66.3325
+Reparto Sevilla, 18.4042, -66.0203
+Reparto Universitario, 18.3961, -66.0417
+Reunion, 17.9575, -66.1431
+Rexmanor, 17.9853, -66.1039
+Rinco, 18.0500, -66.5442
+Rincón, 18.3422, -67.2503
+Rio, 18.2300, -65.8592
+Rio Abajo(Humacao), 18.1528, -65.8033
+Rio Abajo(Vega Baja), 18.4256, -66.3867
+Rio Blanco, 18.2203, -65.7889
+Rio Canas, 18.0511, -66.4267
+Rio Canas Abajo, 18.0403, -66.4681
+Rio Grande, 18.3822, -65.8317
+Rio Hondo, 18.2147, -66.2500
+Rio Jueyes, 18.0231, -66.3333
+Rio Lajas, 18.3967, -66.2681
+Rio Piedras, 18.3994, -66.0503
+Rivera y Lomas, 18.3294, -66.2703
+Riverview, 18.4169, -66.1733
+Robles, 18.1356, -66.2489
+Rodriguez Hevia, 18.1944, -66.1706
+Rolling Hills, 18.3819, -65.9842
+Roosevelt, 18.1975, -65.9653
+Rosa Maria, 18.3869, -65.9528
+Rosario, 18.1644, -67.0794
+Royal Gardens, 18.3781, -66.1797
+Royal Town, 18.3678, -66.1722
+Rucio, 18.0939, -66.6922
+Sabalos, 18.1786, -67.1497
+Sabana(Vega Baja), 18.4628, -66.3589
+Sabana(Bayamon), 18.3319, -66.1878
+Sabana(Luquillo), 18.3267, -65.7281
+Sabana Abajo, 18.4117, -65.9831
+Sabana Alta, 18.1169, -67.1514
+Sabana Eneas, 18.0881, -67.0814
+Sabana Gardens, 18.4164, -65.9728
+Sabana Grande, 18.0797, -66.9608
+Sabana Hoyos(Coamo), 18.0389, -66.3314
+Sabana Hoyos(Arecibo), 18.4358, -66.6142
+Sabana Llana, 18.0264, -66.2517
+Sabana Llana Abajo, 18.0214, -66.5283
+Sabana Llana Arriba, 18.0333, -66.5133
+Sabana Seca(Manati), 18.4178, -66.4753
+Sabana Seca(Toa Baja), 18.4289, -66.1850
+Sabanetas, 18.0144, -66.5850
+Sagrado Corazon, 18.3769, -66.0528
+Saldana, 18.2931, -65.7053
+Salinas(Guanica), 17.9367, -66.9542
+Salinas(Salinas), 17.9794, -66.2983
+Samuel Davila, 18.3517, -65.8208
+San Agustin(San German), 18.1292, -67.0742
+San Agustin(San Juan), 18.3967, -66.0386
+San Anton, 18.0056, -66.6061
+San Antonio(Aguadilla), 18.4942, -67.0989
+San Antonio(Ponce), 18.0075, -66.6331
+San Antonio(Dorado), 18.4508, -66.3031
+San Cristobal, 18.2186, -65.7283
+San Diego, 18.1000, -66.3375
+San Eladio, 18.2156, -65.7856
+San Felipe, 17.9722, -66.2156
+San Fernando, 18.3733, -66.0633
+San Francisco(Arecibo), 18.4506, -66.7142
+San Francisco(San Juan), 18.3814, -66.0819
+San Gerardo, 18.3764, -66.0575
+San Germán, 18.0836, -67.0453
+San Isidro(Loiza), 18.3958, -65.8850
+San Isidro(Sabana Grande), 18.0783, -66.9547
+San Jose(Mayaguez), 18.1778, -67.1731
+San Jose(Toa Baja), 18.4003, -66.2561
+San Jose(San Juan), 18.4200, -66.0333
+San Jose(Manati), 18.4400, -66.4883
+San Juan, 18.4683, -66.1061
+San Lorenzo(Moca), 18.3706, -67.1089
+San Lorenzo(San Lorenzo), 18.1914, -65.9614
+San Luis(Arecibo), 18.4533, -66.6078
+San Luis(Naguabo), 18.2042, -65.7117
+San Martin, 18.3953, -66.0050
+San Miquel, 18.3697, -65.7019
+San Pedro(Fajardo), 18.3122, -65.6619
+San Pedro(Arecibo), 18.4100, -66.6994
+San Ramon, 18.0758, -67.0175
+San Sebastian(San Sebastian), 18.3386, -66.9906
+San Sebastian(Bayamon), 18.3725, -66.1881
+San Turce, 18.4500, -66.0833
+San Vicente, 18.3558, -65.7408
+Sana Muerto, 18.2431, -66.4078
+Sanatorio Ruiz Soler, 18.4025, -66.1292
+Sandin, 18.4872, -66.4117
+Santa Ana, 18.4033, -66.0619
+Santa Barbara(Aguadilla), 18.4333, -67.1550
+Santa Barbara(Arecibo), 18.4694, -66.7047
+Santa Barbara(Jayuya), 18.2197, -66.6061
+Santa Barbara(Loiza), 18.3964, -65.9200
+Santa Clara(Cidra), 18.1714, -66.1492
+Santa Clara(Ponce), 18.0233, -66.6025
+Santa Clara(San Lorenzo), 18.1986, -65.9714
+Santa Cruz, 17.9836, -66.5958
+Santa Elena(Guayama), 17.9728, -66.0994
+Santa Elena(Guayanilla), 18.0283, -66.7914
+Santa Isabel, 17.9681, -66.4053
+Santa Juanita, 18.3647, -66.1617
+Santa Maria(Ponce), 18.0061, -66.6183
+Santa Maria(Ceiba), 18.2756, -65.6408
+Santa Maria(Sabana Grande), 18.0758, -66.9578
+Santa Maria(San Juan), 18.3781, -66.0872
+Santa Maria(Vieques), 18.1542, -65.4325
+Santa Marta(San German), 18.0814, -67.0294
+Santa Monica, 18.3925, -66.1744
+Santa Rita(Fajardo), 18.3208, -65.6428
+Santa Rita(San Juan), 18.4044, -66.0567
+Santa Rosa, 18.3883, -66.1422
+Santa Rosa Tres, 18.3697, -66.1339
+Santa Teresa, 18.1425, -65.8078
+Santa Teresita, 18.4511, -66.0456
+Santana, 18.4483, -66.6706
+Santiago(Aguadilla), 18.4928, -67.0667
+Santiago(Santa Isabel), 17.9981, -66.3522
+Santiago Iglesias, 18.3850, -66.0997
+Santiago y Lima, 18.2067, -65.7061
+Santo Domingo, 18.0653, -66.7528
+Santurce, 18.1972, -67.1406
+Seboruco, 18.0200, -66.7217
+Segui, 18.3111, -66.5675
+Segundo Castillo, 18.1664, -67.1500
+Selgas, 18.3631, -66.5667
+Semil, 18.1244, -66.5169
+Serrano, 17.9944, -66.5003
+Shanghai, 18.2097, -65.7450
+Sierra Bayamon, 18.4036, -66.1703
+Sierra Brava, 18.3519, -66.0939
+Sierra Linda, 18.3833, -66.1817
+Soroco, 18.3711, -65.6261
+Sosa, 18.0233, -67.1578
+St Just, 18.3700, -66.0122
+Suarez, 18.4322, -65.8539
+Suchville, 18.3972, -66.1211
+Sumidero, 18.2206, -66.1292
+Summit Hills, 18.4017, -66.1033
+Suromar, 18.1897, -65.7272
+Susua, 18.0353, -66.9117

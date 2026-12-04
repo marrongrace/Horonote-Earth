@@ -1,0 +1,206 @@
+Mabi, 18.3125, -65.6850
+Macana, 18.0578, -66.7739
+Machuchal, 18.0464, -66.9442
+Macun, 18.4064, -66.2147
+Magas Abajo, 18.0222, -66.7836
+Magas Arriba, 18.0194, -66.7694
+Magdalena, 17.9739, -66.2806
+Magnolia Gardens, 18.3783, -66.1683
+Maguayo, 18.0122, -67.0839
+Magueyes(Ponce), 18.0456, -66.6497
+Magueyes(Guanica), 18.0217, -66.8883
+Maizales, 18.2347, -65.7606
+Malecon, 18.2219, -67.1611
+Maleza, 18.4792, -67.1286
+Malpica, 18.3558, -65.8686
+Mameyal, 18.4750, -66.2747
+Mameyes(Palmer P O), 18.3722, -65.7706
+Manatí, 18.4294, -66.4925
+Mani, 18.2428, -67.1700
+Mantilla, 18.4500, -67.0142
+Manzanillo, 17.9772, -66.5372
+Maracayo, 18.4847, -66.8528
+Maraguez, 18.0911, -66.5792
+Margarita(Cabo Rojo), 18.0906, -67.1094
+Margarita(Juana Dias), 18.1167, -66.5392
+Margarita(Luquillo), 18.3553, -65.6992
+Maria Jimenez, 18.2667, -65.9419
+Mariana(Carolina), 18.3356, -65.9536
+Mariana(Naguabo), 18.2383, -65.7122
+Mariani, 18.0089, -66.6183
+Maricao, 18.1828, -66.9803
+Marruecos, 18.4419, -66.0708
+Martin Pena, 18.4292, -66.0531
+Martorell, 18.0781, -65.8986
+Marueno, 18.0842, -66.6678
+Mata y Orsini, 18.2686, -67.0800
+Matias, 18.3717, -67.2247
+Matilde, 18.2700, -66.8436
+Matojillo, 18.4325, -66.8478
+Maunabo, 18.0092, -65.8997
+Mayaguez Terrace, 18.2175, -67.1481
+Mayagüez, 18.2031, -67.1400
+Mayo, 18.1322, -65.8061
+Media Quijada, 17.9850, -66.8378
+Mediania Alta, 18.4264, -65.8439
+Medina, 18.3003, -66.2989
+Melillas, 18.2086, -65.8439
+Membrillo, 18.4825, -66.8708
+Milagros, 18.2569, -66.8553
+Mini Mini, 18.4242, -65.8450
+Minillas, 18.0792, -66.9831
+Miraflores(Arecibo), 18.4256, -66.6519
+Miraflores(Humacao), 18.1269, -65.7975
+Miramar(San Juan), 18.4542, -66.0842
+Miramar(Mayaguez), 18.2144, -67.1558
+Miranda, 18.3886, -66.3842
+Moca, 18.3967, -67.1136
+Monserrate(Carolina), 18.4069, -65.9492
+Monserrate(Luquillo), 18.3814, -65.7311
+Monserrate(Vega Baja), 18.4386, -66.3600
+Montana(Arecibo), 18.3633, -66.6069
+Montana(Aguadilla), 18.4900, -67.0994
+Monte Carlo, 18.4489, -66.3919
+Monte Grande(Arecibo), 18.4647, -66.6950
+Monte Grande(Cabo Rojo), 18.0894, -67.1078
+Montebello, 18.3700, -66.5236
+Monteflores, 18.4397, -66.0558
+Monterrey, 18.4233, -66.3139
+Mora, 18.4700, -67.0328
+Morales Diaz, 18.0397, -67.1272
+Morals, 18.2336, -66.0592
+Morovis, 18.3278, -66.4069
+Moscou, 18.1506, -65.4331
+Muelle de Ponce, 17.9694, -66.6208
+Munoz Grillo, 18.1775, -66.0908
+Munoz Rivera, 18.3761, -66.1069
+Munoz Torruellas, 18.2567, -66.9858
+Naguabo, 18.2136, -65.7353
+Naranjales, 18.2117, -66.9992
+Naranjito, 18.3028, -66.2453
+Negrito, 18.3275, -66.5339
+Nemesio Canales, 18.4228, -66.0797
+Nogueras, 18.1469, -66.1661
+Notre Dame, 18.2333, -66.0450
+Nuevo, 18.4278, -67.1544
+Obrero(San Juan), 18.4361, -66.0528
+Obrero(Arecibo), 18.4747, -66.7425
+Oceanview, 18.4722, -66.7364
+Ojo De Agua, 18.4508, -66.3997
+Olimpo, 18.0039, -66.1086
+Olivares, 18.0042, -67.0711
+Ollas Hondas, 18.0489, -66.5294
+Oriente, 18.4433, -66.7147
+Orocovis, 18.2289, -66.3914
+Ortiga, 18.1678, -66.4478
+Ortiz, 18.3286, -66.3203
+Padilla, 18.3239, -66.3450
+Pajaro Puertorriqueno, 18.3653, -66.1892
+Pajaros, 18.3706, -66.2172
+Palma Sola, 18.0969, -66.4600
+Palmarejo(Corozal), 18.3200, -66.2975
+Palmarejo(Ponce), 18.0442, -66.5536
+Palmarejo(Lajas), 18.0422, -67.0772
+Palmarejo(Loiza), 18.3981, -65.8908
+Palmer, 18.3722, -65.7706
+Palo Alto, 18.4236, -66.4483
+Palo Blanco, 18.4292, -66.6492
+Palo Seco, 18.4631, -66.1450
+Paloma, 18.4386, -66.8050
+Palomar, 18.4544, -66.8753
+Palomas(Comerio), 18.2344, -66.2567
+Palomas(Yauco), 18.0156, -66.8736
+Parabueyon, 18.0947, -67.1625
+Parada de Senal Fulminante, 18.0619, -67.0408
+Parada de Senal Irizarry, 18.0336, -67.0253
+Paraiso, 18.2839, -65.7011
+Parcelas Falu, 18.4050, -66.0164
+Parcelas Penuelas, 18.0008, -66.3417
+Parguera, 17.9767, -67.0486
+Park Gardens, 18.3908, -66.0325
+Parkhurst, 18.1789, -65.8756
+Parkside, 18.4094, -66.1033
+Parkville, 18.3700, -66.0975
+Parque, 18.4547, -66.0606
+Paso Seco, 18.0047, -66.3903
+Pastillito, 18.0108, -66.4864
+Pastillo(Ponce), 18.0392, -66.6625
+Pastillo(Juana Dias), 17.9939, -66.4853
+Pastillo Cana, 18.0414, -66.6647
+Pasto Viejo, 18.1725, -65.7906
+Patagonia, 18.1467, -65.8342
+Patillas, 18.0083, -66.0161
+Paulina, 18.3556, -65.6817
+Pellejas, 18.2053, -66.7017
+Pena Cortada, 18.2242, -67.1597
+Pena Pobre, 18.2175, -65.8225
+Perchas, 18.3106, -66.9811
+Perez Morris, 18.4172, -66.0539
+Peñuelas, 18.0583, -66.7219
+Peñuelas, 18.0111, -66.3514
+Pica, 17.9650, -66.1242
+Pico, 18.1308, -67.0442
+Piedra Aguzada, 18.0400, -66.4933
+Piedras Blancas, 18.0189, -66.7989
+Pina, 18.3683, -66.2250
+Pinas, 18.1864, -66.2281
+Pinones, 18.4522, -65.9578
+Pitahaya(Humacao), 18.1839, -65.8258
+Pitahaya(Arroyo), 17.9961, -66.0514
+Pitahaya(Luquillo), 18.3442, -65.7169
+Plan Bonito, 18.1444, -67.1639
+Plantaje, 18.4450, -66.1736
+Playa Cortada, 17.9786, -66.4417
+Playa de Fajardo, 18.3347, -65.6328
+Playa de Guanica, 17.9669, -66.9086
+Playa de Guayanes, 18.0636, -65.8222
+Playa de Guayanilla, 18.0081, -66.7722
+Playa de Humacao, 18.1692, -65.7436
+Playa de Naguabo, 18.1922, -65.7169
+Playa de Ponce, 17.9839, -66.6211
+Playa de Salinas, 17.9644, -66.3008
+Playa de Santa Isabel, 17.9572, -66.4097
+Playa Grande, 18.2575, -67.1792
+Playa Pajaro, 18.0503, -67.8667
+Playa Sardinera, 18.3475, -65.6364
+Playita, 18.0467, -65.9078
+Playita Cortada, 17.9869, -66.4394
+Playita Machete, 17.9514, -66.1142
+Poblado Cerro Gordo, 18.4828, -66.3447
+Poblado Mediania Alta, 18.4264, -65.8439
+Poblado Santana, 18.4483, -66.6706
+Poblado Sitios, 18.0250, -66.7933
+Poblados Abalos, 18.1833, -67.1500
+Poblados Jacaguas, 18.0564, -66.5286
+Pole Ojea, 17.9769, -67.1856
+Ponce, 18.0131, -66.6144
+Ponce de Leon(Guaynabo), 18.3731, -66.1008
+Ponce de Leon(Ponce), 18.0081, -66.6242
+Providencia, 17.9894, -66.0039
+Proyecto Barracon, 18.1378, -65.4581
+Pueblito de Ponce, 18.4358, -66.9678
+Pueblo Norte, 18.0914, -67.1469
+Pueblo Nuevo(Camuy), 18.4625, -66.8547
+Pueblo Nuevo(Maricao), 18.1831, -66.9761
+Pueblo Nuevo(Cabo Rojo), 18.0906, -67.1506
+Pueblo Seco, 18.3703, -66.0253
+Pueblo Sur, 18.0867, -67.1458
+Puente Blanco, 18.4292, -66.1353
+Puerto de Jobos, 17.9542, -66.1839
+Puerto Maunabo, 17.9942, -65.8881
+Puerto Nuevo, 18.4136, -66.0822
+Puerto Nuevo Norte, 18.4178, -66.0897
+Puerto Real, 18.0775, -67.1892
+Pugnado Afuera, 18.4311, -66.4144
+Punta Brava(Ponce), 18.0078, -66.5339
+Punta Brava(Bayamon), 18.4072, -66.1703
+Punta Brava(Camuy), 18.4394, -66.8792
+Punta Las Marias, 18.4536, -66.0403
+Punta Santiago, 18.1683, -65.7486
+Punto Cubano, 18.4072, -66.3083
+Quebrada, 18.3586, -66.8325
+Quebrada Grande, 18.1867, -66.2767
+Quebrada Seca, 18.2386, -65.6653
+Quebradillas, 18.4758, -66.9389
+Quemados, 18.1844, -65.9872
+Quinta Esperanza, 17.9703, -66.5681

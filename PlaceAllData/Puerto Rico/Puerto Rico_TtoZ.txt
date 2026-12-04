@@ -1,0 +1,86 @@
+Tablonal, 18.3981, -67.1672
+Tablones, 18.2431, -65.7456
+Tabonuco, 18.2853, -66.8883
+Tallaboa, 17.9969, -66.7167
+Tallaboa Alta, 18.0531, -66.7006
+Tallaboa Poniente, 18.0339, -66.7344
+Tamarindo, 18.4375, -67.1556
+Tiburones(Barceloneta), 18.4336, -66.5811
+Tiburones(Ponce), 17.9858, -66.5414
+Tintillo, 18.4069, -66.1294
+Tio, 18.3722, -66.1756
+Toa Alta, 18.3903, -66.2486
+Toa Baja, 18.4458, -66.2600
+Toita, 18.1325, -66.1903
+Toma de Agua, 18.3550, -65.9008
+Tomas de Castro, 18.1897, -66.0267
+Torrecillas, 18.3408, -66.4350
+Torres, 18.1464, -66.2761
+Torrimar, 18.3897, -66.1178
+Tosquero, 18.3900, -67.2039
+Tras Talleres, 18.4478, -66.0797
+Tres Hermanos, 18.2864, -67.1903
+Trujillo Alto, 18.3567, -66.0078
+Trujillo Bajo, 18.3700, -65.9558
+Truman, 18.4194, -66.0400
+Tuque, 17.9889, -66.6572
+Turabo, 18.2192, -66.0631
+Union, 17.9950, -66.5458
+United States Naval Reservoir, 18.4108, -66.0944
+University Gardens, 18.4078, -66.0656
+Utuado, 18.2675, -66.7008
+Uvero Desembarcadero, 18.0481, -67.9047
+Valencia(Bayamon), 18.4017, -66.1917
+Valencia(Juncos), 18.2281, -65.9189
+Van Scoy, 18.3508, -66.1964
+Vapor, 18.3058, -65.6728
+Varela, 18.3781, -66.6311
+Vavas, 18.0011, -66.5783
+Vayas, 18.0542, -66.5844
+Vazquez, 18.0678, -66.2389
+Vega Alta, 18.4142, -66.3317
+Vega Baja, 18.4464, -66.3881
+Vegas, 18.1306, -66.1100
+Velazquez, 17.9753, -66.4172
+Ventura, 18.0167, -66.5436
+Vertedero, 18.0822, -66.2456
+Victoria, 18.4067, -67.1547
+Vieques(Vieques), 18.1511, -65.4431
+Vieques(Loiza), 18.4269, -65.8333
+Villa Andalucia, 18.3842, -66.0275
+Villa Blanca, 18.2456, -66.0511
+Villa Borinquen(San Juan), 18.4147, -66.0897
+Villa Borinquen(Caguas), 18.1769, -66.0453
+Villa Caparra, 18.4097, -66.1114
+Villa Capri, 18.3939, -66.0314
+Villa Carolina, 18.3997, -65.9625
+Villa Clementina, 18.3697, -66.0944
+Villa Contessa, 18.3811, -66.1692
+Villa de Rey, 18.2167, -66.0617
+Villa Espana, 18.4008, -66.1392
+Villa Esperanza, 18.0217, -66.6019
+Villa Flores, 18.0103, -66.5908
+Villa Fontana, 18.4064, -65.9739
+Villa Graciela, 18.2397, -65.9236
+Villa Grillasca, 18.0022, -66.6239
+Villa Mar, 18.4447, -66.0289
+Villa Milagros, 18.0269, -66.8617
+Villa Nevares, 18.3939, -66.0697
+Villa Palmeras, 18.4422, -66.0506
+Villa Perez, 18.1928, -66.7794
+Villa Prades, 18.4089, -66.0253
+Villa Rica, 18.3981, -66.1711
+Villalba, 18.1292, -66.4925
+Villodas, 17.9769, -66.1794
+Vinet, 18.4019, -67.1336
+Vista Alegre(Maunabo), 18.0136, -65.8981
+Vista Alegre(Baymon), 18.3967, -66.1625
+Vista Verde, 18.1869, -67.1539
+Vistamar, 18.4294, -65.9792
+Volcan, 18.4111, -66.1853
+Yabucoa, 18.0525, -65.8797
+Yauco, 18.0369, -66.8503
+Yeguada, 18.4811, -66.8828
+Yuquiyu, 18.3481, -65.7289
+Zanja Blanca, 18.1022, -66.4083
+Zanja Negra, 18.0967, -66.3992

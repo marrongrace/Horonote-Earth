@@ -1,0 +1,239 @@
+Aceitunas, 18.4453, -67.0653
+Acevedo, 18.2639, -66.9839
+Adjuntas, 18.1647, -66.7225
+Aguacate, 18.5042, -67.1061
+Aguada, 18.3814, -67.1886
+Aguadilla, 18.4294, -67.1544
+Aguas Buenas, 18.2589, -66.1033
+Aguas Claras, 18.2547, -65.6539
+Aguas Saladas Blancas, 18.0331, -66.4967
+Aguilita, 18.0253, -66.5350
+Aibonito, 18.1419, -66.2664
+Alcantavilla, 18.4792, -66.8536
+Aldea Cintron, 18.2994, -65.6450
+Alegria, 18.3767, -66.1978
+Algarrobo, 17.9825, -66.0847
+Alianza, 18.4536, -66.8539
+Allende, 18.4039, -66.6036
+Almacigo Bajo, 18.0567, -66.8667
+Altagracia, 18.4400, -66.4778
+Altamesa, 18.3825, -66.0942
+Altamira, 18.3997, -66.1044
+Altavista, 18.0142, -66.5867
+Amelia, 18.4369, -66.1172
+Amuelas, 18.0342, -66.5058
+Angeles, 18.2869, -66.7997
+Anton Ruiz, 18.1872, -65.8089
+Aquilino, 18.2578, -67.1192
+Arecibo, 18.4744, -66.7161
+Arenal, 17.9781, -66.3158
+Arenales, 18.4803, -67.1183
+Arenas(Guanica), 18.0250, -66.9086
+Arenas(Loiza), 18.4503, -65.8978
+Arroyo, 17.9678, -66.0617
+Arturo Lluberas, 18.0481, -66.8636
+Arus, 18.0022, -66.5286
+Asomante(Aibonito), 18.1319, -66.2786
+Asomante(Arecibo), 18.3814, -66.5967
+Añasco, 18.2847, -67.1400
+Bahomamey, 18.3333, -66.9833
+Bairoa, 18.2611, -66.0408
+Bajadero, 18.4286, -66.6836
+Bajandas, 18.1597, -65.7819
+Balboa, 18.2047, -67.1339
+Baldorioty de Castro, 18.0125, -66.6278
+Baldrich, 18.4133, -66.0628
+Ballaja(Arecibo), 18.4278, -66.6272
+Ballaja(Cabo Rojo), 18.0808, -67.1383
+Balneario de Cana Gorda, 17.9547, -66.8831
+Banos de Coamo, 18.0397, -66.3744
+Barceloneta, 18.4525, -66.5389
+Barinas, 18.0156, -66.8436
+Barranca, 18.4656, -66.7539
+Barrancas(Barranquitas), 18.2256, -66.3139
+Barrancas(Guayama), 17.9500, -66.1300
+Barranquitas, 18.1886, -66.3067
+Barriada Jaime L Drew, 18.0347, -66.6192
+Barriada Monte Santo, 18.1331, -65.4517
+Barrio Indios, 17.9950, -66.8131
+Barrio Nuevo, 18.2797, -66.1936
+Bartolo, 18.3633, -65.8389
+Bay View, 18.4489, -66.1353
+Bayamon Gardens, 18.3797, -66.1803
+Bayamoncito, 18.2386, -66.1706
+Bayamón, 18.4006, -66.1586
+Bayaney, 18.3711, -66.7936
+Beatriz, 18.1597, -66.0964
+Belgie, 18.0086, -66.6097
+Beltran, 18.3428, -65.6336
+Belvedere, 18.0933, -67.1858
+Benitez, 18.2747, -65.8822
+Berio, 18.2725, -66.3444
+Besosa, 17.9750, -66.2028
+Betances, 18.0306, -67.1353
+Beverly Hills, 18.3350, -66.0956
+Biafara, 18.4106, -66.6622
+Bizarreta, 17.9975, -66.4575
+Blasina, 18.3772, -65.8178
+Boca Chica, 17.9864, -66.5289
+Boqueron(Cabo Rojo), 18.0289, -67.1694
+Boqueron(Juana Dias), 18.0658, -66.5044
+Boqueron(Luquillo), 18.3531, -65.6878
+Boquillas, 18.4644, -66.4886
+Borinquen, 18.0267, -66.6133
+Borras, 18.3564, -65.6928
+Botijas, 18.2433, -66.3675
+Branderi, 17.9692, -66.0892
+Brenas, 18.4692, -66.3414
+Bucana, 18.0072, -66.5917
+Bucarabones, 18.3981, -66.2189
+Bucare, 18.3664, -66.0875
+Buen Consejo, 18.3967, -66.0456
+Buena Vista(Arecibo), 18.4306, -66.6867
+Buena Vista(Cayay), 18.1211, -66.1792
+Buena Vista(Humacao), 18.1175, -65.7986
+Buena Vista(Mayguez), 18.1986, -67.1392
+Buena Vista(Ponce), 18.0081, -66.5981
+Buenaventura, 18.3767, -65.9403
+Buenos Aires, 18.4406, -66.0631
+Buyones, 17.9936, -66.5511
+Cabo Rojo, 18.0886, -67.1461
+Cacao, 18.1169, -66.3450
+Caguas, 18.2361, -66.0489
+Caguax, 18.2392, -66.0314
+Calzada, 18.0103, -66.5672
+Camaceyes, 18.4681, -67.1456
+Camarones, 18.3411, -66.5083
+Cambalache, 18.0261, -66.8300
+Cambute, 18.3636, -65.9214
+Campamento, 18.2553, -65.9797
+Campamento Borinquen, 17.9739, -66.8692
+Campamento Buena Vista, 18.1522, -66.9942
+Campamento Crozier, 18.3242, -66.6858
+Campamento de Ninos, 18.3431, -65.7556
+Campamento Eliza Colberg, 18.3411, -65.8286
+Campamento Guajataca, 18.3722, -66.9183
+Campamento Guavate, 18.1161, -66.0647
+Campamento Pinones, 18.4439, -65.9578
+Campamento Punta Lima, 18.1839, -65.7008
+Campamento Radley, 18.3356, -66.7175
+Campamento Real, 18.0769, -66.0556
+Campamento Santana, 18.1408, -66.9686
+Campamento Susua, 18.0722, -66.9072
+Campamento Zarzal, 18.3481, -65.7864
+Campanilla, 18.4233, -66.2372
+Campo Alegre, 18.4381, -66.4639
+Campo Rico, 18.3417, -65.8958
+Campo Tortuguero, 18.4592, -66.4208
+Camuy, 18.4858, -66.8453
+Cana, 18.3531, -66.1886
+Canaboncito, 18.2136, -66.0897
+Canas, 18.0044, -66.8903
+Candelaria, 18.4061, -66.2092
+Canovanas, 18.3811, -65.9017
+Canta Gallo, 18.3556, -66.1214
+Cantagallo, 18.2444, -65.9353
+Cantera, 18.4267, -66.0433
+Cantero, 18.4583, -66.2406
+Canto de Sapo, 18.3497, -65.9678
+Caonillas, 18.1547, -66.2558
+Capa, 18.3789, -67.0578
+Caparra Hills, 18.4061, -66.1028
+Caparra Terrace, 18.4014, -66.0864
+Capitanejo, 17.9933, -66.4950
+Carmelita, 18.3842, -65.7608
+Carmen, 18.0336, -66.1697
+Carola, 18.3783, -65.7939
+Carolina, 18.3828, -65.9578
+Carraizo Alto, 18.3444, -66.5469
+Carrizales, 18.4839, -66.7903
+Carro, 18.1917, -66.3383
+Casa Blanca(Ciales), 18.2378, -66.5222
+Casa Blanca(Luquillo), 18.3497, -65.7094
+Caserio Dr Gandara, 18.0139, -66.6017
+Caserio Dr Pila, 18.0217, -66.6042
+Casilla del Gobernador, 18.0714, -66.1431
+Castaner, 18.1825, -66.8325
+Cataño, 18.4433, -66.1186
+Cayey, 18.1139, -66.1664
+Cayuco, 18.2931, -66.7397
+Cayures, 18.0028, -66.3744
+Ceiba(Ceiba), 18.2661, -65.6489
+Ceiba(Vega Alta), 18.4483, -66.3511
+Celada, 18.2736, -65.9664
+Central Aguirre, 17.9500, -66.2167
+Central Cambalache, 18.4586, -66.6975
+Central Guamani, 17.9644, -66.1800
+Central Los Canos, 18.4297, -66.7172
+Centro Calvache, 18.3156, -67.2272
+Centro Medico Barrio Espino, 18.2867, -67.1100
+Centro Medico de la Universidad, 18.3981, -66.0736
+Centro Palmar, 18.4006, -67.1308
+Centro Puntas, 18.3653, -67.2639
+Cercadillo, 18.4564, -66.6497
+Cerrillos(Ponce), 18.0692, -66.5703
+Cerrillos(Cabo Rojo), 18.1369, -67.1486
+Cerro Corazon, 18.0150, -66.0839
+Cerro Gordo(Ciales), 18.3042, -66.4844
+Cerro Gordo(Vega Alta), 18.4828, -66.3447
+Cerro Tumbado, 18.0242, -66.0953
+Cespedes, 18.1403, -66.4681
+Charco Hondo, 18.4161, -66.7122
+Chardon, 17.9756, -66.4303
+Chun Chin, 17.9683, -66.1972
+Ciales, 18.3381, -66.4692
+Cidra, 18.1778, -66.1617
+Cimarrona, 17.9981, -66.1906
+Cintrona Segunda, 17.9983, -66.5578
+Clausells, 18.0128, -66.6333
+Coabey, 18.2094, -66.5611
+Coamo, 18.0819, -66.3583
+Coco, 18.0092, -66.2597
+Colinas de la Parguera, 17.9792, -67.0586
+College Park, 18.3853, -66.0883
+Collores, 18.2003, -66.6225
+Colonia Lujan, 18.1233, -65.4431
+Colonia Providencia, 17.9894, -66.0039
+Colonia Puerto Real, 18.1125, -65.4819
+Coloso, 18.3839, -67.1606
+Columbia, 18.0064, -65.9069
+Combate, 18.4317, -66.4314
+Comerío, 18.2200, -66.2264
+Cometa, 18.1447, -65.8292
+Comunas, 18.0892, -65.8442
+Concordia, 17.9817, -66.0372
+Condado, 18.4564, -66.0711
+Conde Avila, 18.1181, -67.1708
+Condelaria, 18.1978, -67.1542
+Constancia, 18.0067, -66.5997
+Consumo, 18.2108, -67.0325
+Convento, 18.3533, -65.6614
+Coquí, 17.9761, -66.2275
+Corazon, 17.9947, -66.0853
+Corcega, 18.3197, -67.2428
+Corcovado, 18.4606, -66.7767
+Cordova Davila, 18.4311, -66.4831
+Cornelia, 18.1536, -67.1703
+Corozal(Adjuntas), 18.0822, -66.7061
+Corozal(Corozal), 18.3431, -66.3172
+Corozo, 17.9839, -67.1847
+Corral Viejo, 18.0819, -66.6533
+Corrales, 18.4481, -67.1139
+Coto, 18.0986, -67.0508
+Coto Laurel, 18.0517, -66.5517
+Coto Norte, 18.4500, -66.4522
+Coto Sur, 18.4208, -66.4642
+Country Club, 18.4117, -65.9919
+Cristina, 18.0506, -66.5003
+Cruce Davila, 18.4328, -66.5658
+Cruce Magueyes, 18.4200, -66.5717
+Cuarto de Tierra, 18.0103, -66.5383
+Cuatro Calles(Hatillo), 18.4308, -66.7956
+Cuatro Calles(Juana Dias), 18.0450, -66.4589
+Cuatro Calles(Cabo Rojo), 18.0283, -67.1394
+Cuatro Caminos, 18.0481, -67.1481
+Cuba, 18.3939, -67.1053
+Cucharillas, 18.4375, -66.1542
+Cuebas, 18.0478, -66.7111
+Cuesta de las Piedras, 18.1850, -67.1433
+Culebra, 18.3053, -65.3111

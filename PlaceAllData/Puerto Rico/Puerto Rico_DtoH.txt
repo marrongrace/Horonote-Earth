@@ -1,0 +1,345 @@
+Daguao, 18.2283, -65.6836
+De Diego, 18.3794, -66.0703
+Delicias, 18.1050, -67.1561
+Descalabrado, 18.0083, -66.4350
+Desembarcadero Mosquito, 18.1344, -65.5119
+Destino, 18.1303, -65.4367
+Desvio Dolores, 18.3853, -65.8564
+Desvio Valdes, 18.4836, -66.6631
+Dewey, 18.3000, -65.3000
+Divisoria, 18.1639, -66.5108
+Domingo Ruiz, 18.4475, -66.6822
+Dominguito, 18.4231, -66.7483
+Dorado, 18.4608, -66.2681
+Dos Bocas, 18.3400, -66.6711
+Dos Pinos, 18.4067, -66.0386
+Duque, 18.2414, -65.7508
+El Alto, 18.4708, -66.4908
+El Banco, 18.2361, -65.7056
+El Bronce, 18.0356, -66.5789
+El Brujo, 18.0517, -67.1144
+El Cachete, 18.4308, -66.5283
+El Campamento, 18.3667, -66.4667
+El Cantito, 18.4500, -66.5106
+El Cerro, 18.0578, -67.1831
+El Chino, 18.0511, -66.0969
+El Cinco(Caguas), 18.2100, -66.0064
+El Cinco(Hormigueros), 18.1397, -67.1214
+El Comandante, 18.4033, -65.9922
+El Combate, 17.9803, -67.2125
+El Condado, 18.2386, -66.0386
+El Coto(Arecibo), 18.4628, -66.7369
+El Coto(Dorado), 18.4319, -66.2872
+El Dique, 18.4211, -66.7139
+El Espino(Arecibo), 18.4097, -66.6264
+El Espino(Anasco), 18.2806, -67.1164
+El Faro, 18.0033, -66.7889
+El Guano, 18.2667, -66.7072
+El Laberinto, 18.3158, -66.1025
+El Madrigal, 18.0392, -66.6369
+El Mango, 18.2361, -65.8800
+El Minao, 18.3589, -66.0861
+El Naranjito, 18.1753, -66.0314
+El Ocho, 18.3447, -66.1961
+El Pajuil, 18.4303, -66.7883
+El Polvorin, 18.4319, -66.2839
+El Porton, 18.3411, -66.2003
+El Pueblito, 18.4306, -66.4483
+El Pueblo del Nino, 18.3828, -65.8542
+El Pulguero, 18.4619, -66.4711
+El Recreo, 18.0778, -67.0317
+El Retiro, 18.0786, -67.0344
+El Rosario, 18.0286, -66.8572
+El Saco, 18.4133, -66.7972
+El Salto, 18.2964, -66.9106
+El Tumbao, 18.0069, -66.9003
+El Valle, 18.0431, -67.0558
+El Verde(Rio Grande), 18.3408, -65.8261
+El Verde(Caguas), 18.2267, -66.0531
+El Vigia, 18.0222, -66.6211
+Eleanor Roosevelt, 18.4183, -66.0644
+Electra, 18.1447, -65.8422
+Elizabeth, 18.0808, -67.1839
+Ensenada, 17.9708, -66.9339
+Escuela Dr Liborio Cordova, 18.3403, -66.4353
+Escuela La Prieta, 18.2511, -66.1956
+Escuela Negroni, 18.0394, -67.1281
+Espanta Sueno, 18.3231, -65.6592
+Esperanza(Ponce), 17.9969, -66.5744
+Esperanza(Salinas), 17.9647, -66.2572
+Esperanza(Caguas), 18.2089, -66.0681
+Esperanza(Naguabo), 18.2203, -65.7106
+Esperanza(Vieques), 18.0992, -65.4711
+Espinosa, 18.4172, -66.3192
+Estacion Botija, 18.2089, -65.7078
+Estacion Naguabo, 18.2061, -65.7300
+Estacion Santa Isabel, 17.9872, -66.4000
+Estebania, 18.1561, -67.1550
+Extension Country Club, 18.4167, -65.9978
+Extension Mariani, 18.0058, -66.6244
+Factor, 18.4444, -66.6353
+Fagot, 18.0156, -66.6014
+Fairview, 18.3689, -65.9200
+Fajardo, 18.3269, -65.6522
+Faria, 18.3725, -66.1978
+Faro La Fortaleza, 18.4664, -66.1236
+Feliciano, 18.4656, -67.1258
+Fermina, 18.1783, -65.8544
+Finca Juanita, 18.0042, -67.0539
+Finca La Corza, 18.2056, -67.0694
+Finca Marini, 18.2172, -67.0831
+Finca Pinones, 18.4492, -65.9583
+Finca San Miguel, 18.2558, -67.0881
+Flamboyant Gardens, 18.3919, -66.1608
+Flamingo Garden, 18.3764, -66.1664
+Floral Park, 18.4200, -66.0533
+Florida(Naguabo), 18.2386, -65.7825
+Florida(Barceloneta), 18.3653, -66.5675
+Forest Hills, 18.3883, -66.1639
+Fort Bundy, 18.2164, -65.6933
+Fortuna(Ponce), 17.9961, -66.5425
+Fortuna(Salinas), 17.9825, -66.2572
+Fortuna(Fajardo), 18.3056, -65.6464
+Fraternidad, 18.0117, -66.9075
+Fuerte San Cristobal, 18.4694, -66.1114
+Fuerte San Geronimo, 18.4653, -66.0856
+Fuig, 17.9897, -66.9164
+Galateo Bajo, 18.4575, -67.0036
+Galicias, 17.9958, -66.5150
+Gandara, 18.1775, -66.1464
+Garcia, 18.1458, -67.1561
+Garden Hills, 18.4008, -66.1144
+Garita, 18.0978, -67.1753
+Garona, 18.0128, -65.9264
+Garrochales, 18.4597, -66.6114
+Guanabana, 18.0131, -67.1175
+Guanaiibo, 18.1453, -67.1381
+Guanajibo Castillo, 18.1667, -67.1553
+Guaniquilla, 18.0661, -67.1800
+Guaraguao, 18.1272, -66.6706
+Guayabal, 18.0833, -66.5017
+Guayabo Dulce, 18.1914, -66.8119
+Guayama, 17.9861, -66.1142
+Guayanilla, 18.0211, -66.7922
+Guaydia, 18.0258, -66.7894
+Guaynabo, 18.3594, -66.1114
+Guaypao, 18.0158, -66.7322
+Gurabo, 18.2564, -65.9733
+Guánica, 17.9736, -66.9083
+Hacienda Aldea, 18.2894, -66.5439
+Hacienda Alicia, 18.2533, -67.1019
+Hacienda Alomar, 17.9600, -66.3925
+Hacienda Altura, 18.0017, -66.4153
+Hacienda Amelia, 18.0119, -66.4711
+Hacienda Americo, 18.1419, -66.8156
+Hacienda Ana Maria, 18.0556, -66.5658
+Hacienda Anadon, 18.0917, -66.5394
+Hacienda Arbela, 18.1586, -66.8244
+Hacienda Arbona, 18.0894, -66.5389
+Hacienda Arcadia, 18.1267, -65.5214
+Hacienda Artau, 18.2481, -66.7386
+Hacienda Asuncion, 18.1656, -66.8319
+Hacienda Balare, 18.1908, -66.9792
+Hacienda Ballester, 18.2194, -66.8833
+Hacienda Barrancas, 18.0378, -66.5917
+Hacienda Batiz, 18.1069, -66.6625
+Hacienda Beatriz Soledad, 18.0272, -67.0350
+Hacienda Belgodere, 18.1050, -66.7706
+Hacienda Bermudez, 18.2500, -67.0706
+Hacienda Bianchi, 18.1719, -66.7892
+Hacienda Buena Vista, 18.0258, -66.3728
+Hacienda Buena Vista, 18.1958, -66.8461
+Hacienda Burenes, 18.1042, -66.6428
+Hacienda Butler, 18.2864, -66.5925
+Hacienda Candelaria, 18.1444, -66.9147
+Hacienda Cano Verde, 18.0167, -66.5850
+Hacienda Carbonell, 18.2747, -66.6300
+Hacienda Carmelita, 18.1450, -66.6119
+Hacienda Carmen, 17.9767, -66.2922
+Hacienda Casey, 18.2522, -67.0764
+Hacienda Catalina, 18.0967, -66.7939
+Hacienda Chesari, 18.1175, -66.7761
+Hacienda Cintrona Primera, 18.0178, -66.5194
+Hacienda Cipriano, 18.2408, -67.0633
+Hacienda Clavell, 18.0372, -66.2169
+Hacienda Colom, 18.2781, -66.5203
+Hacienda Concepcion, 18.1347, -66.8239
+Hacienda Constancia, 18.2139, -66.9419
+Hacienda Constanza, 18.2103, -67.0911
+Hacienda Corcega, 18.1314, -67.0200
+Hacienda Corega, 18.1364, -66.3211
+Hacienda Cortada, 18.1403, -66.5858
+Hacienda Coto, 18.1031, -67.0694
+Hacienda Cristina, 18.0464, -66.5042
+Hacienda Delicias, 18.2036, -66.9911
+Hacienda Desengano, 18.0231, -67.1097
+Hacienda El Banco, 18.1742, -66.6519
+Hacienda El Fenix, 18.2053, -66.8133
+Hacienda El Progreso, 18.1825, -66.6650
+Hacienda El Semil, 18.1311, -66.5206
+Hacienda El Tesoro, 18.1217, -66.6011
+Hacienda Esmeralda, 18.0192, -66.3736
+Hacienda Esperanza(Adjuntas), 18.1764, -66.7978
+Hacienda Esperanza(Las Marias), 18.2394, -67.0453
+Hacienda Espino, 18.2514, -66.9217
+Hacienda Eugenia, 18.2997, -67.1881
+Hacienda Fajardo, 18.2031, -67.0297
+Hacienda Fe, 18.0253, -66.5436
+Hacienda Felicia, 17.9747, -66.0817
+Hacienda Felicita, 18.0089, -66.0256
+Hacienda Fernandez Rosal, 18.1122, -66.8333
+Hacienda Figueroa, 18.1922, -66.5131
+Hacienda Flor de Alba, 18.2869, -66.5153
+Hacienda Florida(Santa Isabel), 17.9644, -66.3992
+Hacienda Florida(Yauco), 18.0314, -66.8467
+Hacienda Fortuna, 18.1614, -66.8642
+Hacienda Garau, 18.2711, -66.5486
+Hacienda Gloria, 18.1144, -66.7675
+Hacienda Grande, 18.2211, -65.7017
+Hacienda Gripinas, 18.1978, -66.5769
+Hacienda Guayo, 18.1139, -66.5339
+Hacienda Hucar, 18.0139, -66.2400
+Hacienda Iberia, 18.1919, -66.8586
+Hacienda Indiera, 18.1653, -66.8714
+Hacienda Jauca, 18.1869, -66.6406
+Hacienda Josefa(Las Marias), 18.2039, -66.9486
+Hacienda Josefa(Ponce), 18.0483, -66.6639
+Hacienda Juanita, 18.2403, -67.0136
+Hacienda Julia(Hormigueros), 18.1239, -67.0928
+Hacienda Julia(Guayama), 18.0147, -66.2006
+Hacienda Jurutungo, 18.1414, -66.5764
+Hacienda La Abras, 18.3375, -66.6083
+Hacienda La Balear, 18.2003, -66.8303
+Hacienda La Catalana, 18.2736, -66.6011
+Hacienda La Concordia, 18.0864, -66.5639
+Hacienda La Delfina, 18.1550, -66.9231
+Hacienda La Esperanza, 18.1928, -66.6794
+Hacienda La Gloria, 18.1369, -66.6294
+Hacienda La Isolina, 18.2964, -66.5908
+Hacienda La Juanita, 18.1419, -66.8458
+Hacienda La Luisa, 18.1497, -66.9050
+Hacienda La Milagrosa, 18.2206, -67.0028
+Hacienda La Mocha, 18.1300, -66.6333
+Hacienda La Ratina, 18.1039, -67.1292
+Hacienda La Rosita, 18.1361, -66.9092
+Hacienda La Vega, 18.1714, -66.9183
+Hacienda Lamberti, 18.2633, -67.0650
+Hacienda Las Magas, 18.1061, -66.5389
+Hacienda Las Pinas, 18.1372, -66.8653
+Hacienda Lealtad, 18.2353, -66.8844
+Hacienda Leonor, 18.1342, -66.8333
+Hacienda Limon(Jayuya), 18.2808, -66.5942
+Hacienda Limon(Villaluba), 18.1597, -66.4456
+Hacienda Llanada, 18.1811, -66.8956
+Hacienda Los Planes, 18.1922, -66.5886
+Hacienda Loyola, 18.0947, -66.7592
+Hacienda Luciana, 18.0614, -66.5122
+Hacienda Luisa, 18.0258, -67.0644
+Hacienda Manuela, 18.1917, -66.9228
+Hacienda Maraguez, 18.0892, -66.5944
+Hacienda Margarita, 17.9736, -66.3053
+Hacienda Maria, 18.3136, -66.4450
+Hacienda Maria Antonia, 18.1725, -66.8508
+Hacienda Marques, 18.2903, -66.5756
+Hacienda Mata, 18.2653, -67.0786
+Hacienda Matilde, 17.9964, -66.6372
+Hacienda Mejias, 18.1233, -66.8103
+Hacienda Mercado, 18.0606, -66.5053
+Hacienda Merle, 18.2228, -67.0264
+Hacienda Miramar, 18.1331, -66.5394
+Hacienda Miranda, 18.0236, -66.4558
+Hacienda Mogote, 18.1147, -66.8103
+Hacienda Molina, 18.0967, -66.6347
+Hacienda Monserrate(Ponce), 18.0753, -66.5767
+Hacienda Monserrate(Lares), 18.1925, -66.8808
+Hacienda Morales, 18.2744, -67.0958
+Hacienda Noez, 18.1561, -66.7656
+Hacienda Oliva, 18.0656, -66.7489
+Hacienda Olivieri, 18.1300, -66.7764
+Hacienda Pales, 17.9747, -66.3583
+Hacienda Paraiso, 18.1036, -66.5728
+Hacienda Penonales, 18.2978, -66.5136
+Hacienda Piedra Gorda, 18.3156, -66.5906
+Hacienda Pietri, 18.1742, -66.7717
+Hacienda Pintado, 18.1244, -66.8153
+Hacienda Plato Indio, 18.2258, -67.0339
+Hacienda Polmares, 18.1789, -67.0189
+Hacienda Poncena, 18.0536, -66.5436
+Hacienda Porvenir, 18.2589, -66.8797
+Hacienda Potala, 18.0028, -66.5106
+Hacienda Ralate, 18.2128, -66.5147
+Hacienda Recurso, 18.1950, -67.0653
+Hacienda Resolucion, 18.0258, -67.0825
+Hacienda Restaurada, 18.0036, -66.5892
+Hacienda Resurreccion, 18.1397, -66.8506
+Hacienda Retiro, 18.1975, -67.0214
+Hacienda Reynes, 18.2794, -66.5492
+Hacienda Ripoli, 18.2075, -66.8019
+Hacienda Rivera, 18.2197, -66.8117
+Hacienda Roig, 18.1058, -66.8394
+Hacienda Rolon, 18.1956, -67.0386
+Hacienda Rosali, 18.1253, -66.5781
+Hacienda Rosario, 18.1444, -66.7789
+Hacienda Salome, 18.2447, -67.0836
+Hacienda San Alberto, 18.2117, -66.8192
+Hacienda San Antonio, 18.1897, -66.9992
+Hacienda San Carlos, 18.1381, -66.5589
+Hacienda San Clemente, 18.1428, -66.5458
+Hacienda San Isidoro, 17.9797, -65.9728
+Hacienda San Jose(Adjunats), 18.2211, -66.7811
+Hacienda San Jose(Arecibo), 18.3633, -66.5922
+Hacienda San Lorenzo, 18.1558, -66.8508
+Hacienda San Narciso, 18.1372, -66.6122
+Hacienda San Pedro, 18.2750, -66.9339
+Hacienda Santa Anita, 18.1281, -66.8017
+Hacienda Santa Barbara, 18.2558, -66.5631
+Hacienda Santa Clara, 18.1478, -66.8319
+Hacienda Santa Elena(Adjuntas), 18.2217, -66.7239
+Hacienda Santa Elena(Ciales), 18.3058, -66.5328
+Hacienda Santa Maria, 18.1419, -66.8628
+Hacienda Santa Rita(Maricao), 18.1733, -66.9819
+Hacienda Santa Rita(Ponce), 18.1292, -66.5914
+Hacienda Santa Rosa(Adjuntas), 18.1581, -66.7911
+Hacienda Santa Rosa(Jayuya), 18.1856, -66.6208
+Hacienda Santiago, 18.1914, -66.9136
+Hacienda Tabonuco, 18.1697, -66.5197
+Hacienda Teresa(Salinas), 17.9647, -66.2744
+Hacienda Teresa(Maricao), 18.2006, -66.9681
+Hacienda Teresa(Ponce), 18.0211, -66.5528
+Hacienda Tetuan, 18.2767, -66.6100
+Hacienda Tres Hermanas, 18.2344, -66.7381
+Hacienda Ursula, 18.0061, -66.4875
+Hacienda Usera, 18.0969, -66.6142
+Hacienda Vaquinas, 18.1564, -66.7825
+Hacienda Vega Grande, 18.2764, -66.5814
+Hacienda Veremos, 18.2294, -67.0522
+Hacienda Vertedero, 18.1086, -66.5514
+Hacienda Vicario, 18.1264, -66.8319
+Hacienda Vilella, 18.2239, -66.8603
+Hacienda Vista Alegre, 18.0683, -66.5483
+Hacienda Yani, 18.1236, -66.5767
+Hatillo, 18.4883, -66.8258
+Hato Abajo, 18.4494, -66.7478
+Hato Arriba, 18.3578, -67.0344
+Hato Candal, 18.3764, -65.7875
+Hato Rey, 18.4167, -66.0500
+Hato Tejas, 18.4075, -66.1897
+Hato Viejo, 18.3656, -66.4767
+Hector A Pinero, 18.4256, -66.0542
+Helechal, 18.1617, -66.3108
+Highland Park, 18.3917, -66.0194
+Higuey, 18.4250, -67.1544
+Higuillals, 18.4472, -66.7264
+Higuillar, 18.4408, -66.2925
+Honduras, 18.4339, -65.8700
+Hormigüeros, 18.1417, -67.1278
+Hospital Bella Vista, 18.1889, -67.1194
+Hospital del Maestro, 18.4139, -66.0692
+Hospital General Rodriguez, 18.4697, -66.1200
+Hospital Sagrado Corazon-Tapia, 18.4433, -66.0550
+Hospital San Martin, 18.4008, -66.0389
+Hoya Grande, 18.1572, -67.1272
+Hoyo Mulas, 18.3992, -65.9525
+Hucares, 18.1894, -65.7097
+Humacao, 18.1517, -65.8278
+Hyde Park, 18.4094, -66.0617

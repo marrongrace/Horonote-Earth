@@ -1,0 +1,178 @@
+Iglesia, 18.4314, -67.1542
+Iglesia Arenale Altos, 18.4561, -67.0164
+Iglesia Ceiba Alta, 18.4558, -67.0886
+Iglesia del Nino Jesus, 18.3631, -66.4119
+Iglesia Virgen de la Provide, 18.2503, -66.1944
+Imbery, 18.4389, -66.5528
+Indiera Alta, 18.1536, -66.8850
+Ingenio, 18.4442, -66.2264
+Isabel Josefa, 18.1064, -67.1269
+Isabel Segunda(Vieques), 18.1511, -65.4431
+Isabela, 18.5028, -67.0247
+Isidra, 18.3411, -65.6422
+Isleta, 18.3756, -67.1089
+Islote, 18.4892, -66.5972
+Jacaguas, 18.0564, -66.5286
+Jacana, 18.0819, -66.2967
+Jagual, 18.1636, -65.9958
+Jaguas(Penuenas), 18.0783, -66.7261
+Jaguas(Salinas), 17.9708, -66.2650
+Jagueyes, 18.1122, -66.5089
+Jajome, 18.0653, -66.1606
+Jardines de Arecibo, 18.4725, -66.7514
+Jardines de Caparra, 18.3958, -66.1306
+Jardines de Monte Hatillo, 18.3900, -66.0108
+Jardines de Ponce, 18.0442, -66.5950
+Jardines del Caribe, 18.0144, -66.6492
+Jarealito, 18.4811, -66.6911
+Jauca, 17.9711, -66.3661
+Jayuya, 18.2206, -66.5919
+Jayuya Abajo, 18.2200, -66.6158
+Jobos(Aguadilla), 18.4989, -67.0719
+Jobos(Guayama), 17.9572, -66.1658
+Jose Mercado, 18.2194, -66.0242
+Josefa(Anasco), 18.2778, -67.1214
+Josefa(Fajardo), 18.3142, -65.6500
+Josefa(Guayama), 17.9519, -66.1561
+Joya de los Santos, 18.4678, -66.7369
+Joyuda, 18.1169, -67.1828
+Juana Diaz, 18.0544, -66.5069
+Juana Matos, 18.4386, -66.1303
+Juncos, 18.2294, -65.9214
+Junio, 18.1878, -65.7864
+Korea, 18.3781, -65.7817
+La Aldea(Arecibo), 18.4358, -66.6072
+La Aldea(Bayamon), 18.3789, -66.1753
+La Alianza, 18.3994, -66.6028
+La Arena, 18.4192, -66.1864
+La Barra, 18.2822, -66.0447
+La Bayamonesa, 18.3047, -66.0639
+La Boca, 18.4833, -66.5386
+La Capital, 18.0428, -66.8158
+La Casa de Piedra, 18.4278, -66.9242
+La Ceramica, 18.4211, -65.9836
+La Changa, 18.2997, -66.0622
+La Cuesta, 18.4206, -66.8167
+La Cumbre, 18.3619, -66.0761
+La Dolores, 18.3775, -65.8561
+La Esperanza(Arecibo), 18.3839, -66.7472
+La Esperanza(Guaynabo), 18.3675, -66.1117
+La Estancita, 18.2536, -66.7625
+La Fe, 18.2139, -65.7622
+La Glorieta, 18.4592, -66.4831
+La Gonzalez, 18.3336, -66.9978
+La Granja, 18.4250, -66.4047
+La Guaba, 18.0894, -66.2711
+La Guinea, 18.4236, -66.7253
+La Guitarra, 18.2053, -66.2556
+La Joya, 18.0028, -66.8739
+La Jurado, 18.1900, -66.0908
+La Luna, 17.9808, -66.8903
+La Marina, 18.3450, -65.8958
+La Mina, 18.3572, -67.1692
+La Monserrate, 18.4494, -66.2392
+La Muda, 18.3311, -66.0992
+La Parada, 18.3069, -67.0239
+La Pica(Jayuya), 18.1608, -66.6500
+La Pica(Sabana Grande), 18.0644, -66.9550
+La Pica(Camuy), 18.4669, -66.8653
+La Placita, 18.1253, -66.1811
+La Plata, 18.1564, -66.2333
+La Playa, 18.2856, -66.6642
+La Plaza, 18.1408, -66.0428
+La Plena, 18.0486, -66.2050
+La Pradera, 18.1772, -66.0606
+La Puente, 18.2789, -67.1886
+La Quinta, 18.0283, -66.8628
+La Rambla, 18.0286, -66.6006
+La Rampla, 18.2200, -66.0850
+La Romana, 18.4061, -66.6003
+La Soledad, 18.2436, -67.1369
+La Suiza, 18.1458, -65.8058
+La Torre, 18.4578, -65.9811
+La Tosca, 18.2997, -67.2092
+La Trocha, 18.4431, -66.3819
+La Vega(Barranquitas), 18.1903, -66.3169
+La Vega(Isabela), 18.4044, -67.0028
+La Vega(Rio Grande), 18.3503, -65.7692
+La Zanja, 18.0336, -66.3133
+Lajas, 18.0519, -67.0597
+Lajas Arriba, 18.0394, -67.0114
+Lamboglia, 17.9800, -65.9728
+Lares, 18.2967, -66.8775
+Las Americas, 18.4031, -66.0744
+Las Arenas(Cabo Rojo), 18.0264, -67.1497
+Las Arenas(Toa Alta), 18.3922, -66.2144
+Las Cantaras, 18.3772, -66.6717
+Las Carolinas, 18.2561, -66.0653
+Las Carreras, 18.4317, -65.8392
+Las Casas, 18.4319, -66.0414
+Las Claras, 18.4475, -66.6939
+Las Coles, 18.3858, -65.7719
+Las Corozas, 18.3669, -67.1775
+Las Croabas, 18.3667, -65.6264
+Las Cruces(Carolina), 18.3958, -65.9844
+Las Cruces(Cidra), 18.1703, -66.0978
+Las Cunetas, 18.4469, -66.7550
+Las Delicias, 18.0361, -66.6458
+Las Flores, 18.0489, -66.3639
+Las Guaras, 18.0617, -66.9794
+Las Guasimas, 17.9806, -66.0725
+Las Llanadas, 18.3981, -66.6953
+Las Lomas(Juana Dias), 18.0639, -66.5103
+Las Lomas(San Juan), 18.3936, -66.0956
+Las Mareas, 17.9400, -66.1450
+Las Marias(Anasco), 18.2953, -67.1467
+Las Marias(Coamo), 18.0575, -66.3881
+Las Mercedes(Loiza), 18.4222, -65.8919
+Las Mercedes(Arecibo), 18.4581, -66.7208
+Las Mercedes(Las Piedras), 18.1772, -65.8675
+Las Monjitas, 18.0394, -66.5861
+Las Ochenta, 17.9867, -66.3183
+Las Ollas, 18.0350, -66.4247
+Las Palmas(Arroyo), 17.9864, -66.0311
+Las Palmas(Cabo Rojo), 17.9869, -67.1344
+Las Palmas(Catano), 18.4258, -66.1444
+Las Piedras, 18.1850, -65.8667
+Las Pinas, 18.2536, -65.9181
+Las Torres, 18.2211, -65.8336
+Las Tres T, 18.3619, -65.8058
+Las Vegas(Mayaguez), 18.1872, -67.0311
+Las Vegas(Catano), 18.4333, -66.1456
+Las Viudas, 18.0539, -66.5278
+Laura, 18.0733, -65.8892
+Lavadero, 18.1319, -67.1003
+Lechuga, 18.4533, -66.8036
+Leprocomio, 18.3617, -66.0289
+Levittown, 18.4519, -66.1819
+Limas, 18.0039, -66.8331
+Limon, 18.1892, -67.0711
+Limones(Naguabo), 18.2528, -65.7072
+Limones(Yabucoa), 18.0856, -65.9028
+Llanos, 18.0314, -67.1097
+Llanos Tuna, 18.0706, -67.1322
+Loiza Valley, 18.3769, -65.9142
+Lomas Verdes, 18.3767, -66.1497
+Los Angeles, 18.4311, -66.0078
+Los Caobos, 18.4069, -66.0986
+Los Colericos, 18.4742, -66.7281
+Los Indios, 18.0047, -66.8050
+Los Llanos, 18.0572, -66.4061
+Los Maestros, 18.4078, -66.0350
+Los Magos, 18.4353, -66.1894
+Los Molinos, 18.4717, -66.4864
+Los Muertos, 18.3722, -66.6656
+Los Naranjos, 18.4742, -66.3950
+Los Pampanos, 18.0003, -66.6336
+Los Penas, 18.3986, -66.0228
+Los Perros, 18.1644, -65.7825
+Los Puertos(Coamo), 18.0436, -66.3953
+Los Puertos(Dorado), 18.4361, -66.3103
+Los Rabanos, 18.1833, -66.8333
+Loíza, 18.4508, -66.0531
+Loíza Aldea, 18.4333, -65.8811
+Lucchetti, 18.0356, -66.8450
+Luis Cintron, 18.3047, -65.6431
+Luis Llorens Torres, 18.4500, -66.0419
+Luquillo, 18.3744, -65.7169
+Luyando, 18.3664, -67.1578
