@@ -1,0 +1,120 @@
+Quezon(Nueva Ecija), 15.5667, 120.8167
+Quezon(Quezon), 14.0167, 122.1833
+Ragay, 13.8167, 122.7833
+Rapu-Rapu, 13.1833, 124.1333
+Real, 14.6667, 121.6000
+Rio Tuba, 8.5000, 117.4167
+Rizal(Nueva Ecija), 15.7167, 121.1000
+Rizal(Manila Metro) > Pasay, 14.5500, 121.0000
+Romblon, 12.5833, 122.2500
+Rosales, 15.9000, 120.6333
+Rosario(Cavite), 14.4000, 120.8667
+Rosario(Batangas), 13.8500, 121.2000
+Rosario(La Union), 16.2333, 120.4833
+Roxas(Palawan), 10.3333, 119.3500
+Roxas(Mindoro Oriental), 12.5833, 121.5167
+Roxas(Isabela), 17.1333, 121.6000
+Roxas(Capiz), 11.5833, 122.7500
+Sablayan, 12.8333, 120.7667
+Sadanga, 17.1500, 121.0333
+Sagay, 10.9333, 123.4333
+Salay, 8.8667, 124.7833
+Salcedo, 11.1500, 125.6667
+Salug, 8.1167, 122.7833
+Salvador, 7.9000, 123.8333
+Samal(Peñaplata), 7.0833, 125.7000
+Samboan, 9.5333, 123.3000
+San Agustin(Isabela), 16.5000, 121.7500
+San Agustin(Mindoro Occidental), 12.4167, 120.9833
+San Antonio(Northern Samar), 12.4167, 124.2833
+San Antonio(Zambales), 14.9500, 120.0833
+San Carlos(Negros Occidental), 10.5000, 123.4167
+San Carlos(Pangasinan), 15.9167, 120.3333
+San Dionisio, 11.2667, 123.1000
+San Emilio, 17.2333, 120.6167
+San Fabian, 16.0833, 120.4167
+San Felipe, 15.0667, 120.0667
+San Fernando(La Union), 16.6167, 120.3167
+San Fernando(Masbate), 12.5000, 123.7667
+San Fernando(Pampanga), 15.0167, 120.6833
+San Francisco(Agusan del Sur), 8.5000, 125.9333
+San Francisco(Southern Leyte), 10.0667, 125.1500
+San Isidro, 11.4000, 124.3500
+San Jacinto, 12.5667, 123.7333
+San Joaquin, 10.5833, 122.1333
+San Jose(Antique), 10.7500, 121.9333
+San Jose(Nueva Ecija), 15.8000, 121.0000
+San Jose(Mindoro Occidental), 12.4500, 121.0500
+San Jose de Buan, 12.0333, 125.0167
+San Juan(Batangas), 13.8333, 121.4000
+San Juan(La Union), 16.6667, 120.3333
+San Juan(Surigao del Sur), 8.4167, 126.3333
+San Juan del Monte, 14.6000, 121.0333
+San Julian, 11.7500, 125.4500
+San Manuel, 16.0667, 120.6667
+San Marcelino, 14.9667, 120.1500
+San Mateo, 14.7000, 121.1167
+San Miguel, 15.1500, 120.9833
+San Narciso(Quezon), 13.5667, 122.5667
+San Narciso(Zambales), 15.0167, 120.0833
+San Nicolas(Pangasinan), 16.0667, 120.7667
+San Nicolas(Ilocos Norte), 18.1500, 120.6333
+San Pablo(Lagna), 14.0667, 121.3167
+San Pablo(Zamboanga del Sur), 7.6667, 123.4500
+San Pascual, 13.1333, 122.9833
+San Policarpio, 12.1833, 125.5000
+San Quintin, 16.0000, 120.8333
+San Ramon, 13.2667, 124.0833
+San Remigio, 11.0833, 123.9333
+San Roque, 14.4833, 120.9000
+Santa, 17.4833, 120.4333
+Santa Barbara, 10.8333, 122.5167
+Santa Catalina, 9.3333, 122.8500
+Santa Cruz(Davao del Sur), 6.8333, 125.4167
+Santa Cruz(Laguna), 14.2833, 121.4167
+Santa Cruz(Marinduque), 13.4833, 122.0333
+Santa Cruz(Mindoro Occidental), 13.0667, 120.7167
+Santa Cruz(Zambales), 15.7667, 119.9167
+Santa Cruz(Tubajon,Surigao del Norte), 10.3167, 125.5500
+Santa Fe(Cebu), 11.1500, 123.7833
+Santa Fe(Nueva Vizcaya), 16.1667, 120.9500
+Santa Fe(Romblon), 12.1667, 122.0000
+Santa Josefa, 8.0333, 125.9500
+Santa Maria(Bulacan), 14.8167, 120.9667
+Santa Maria(Ilocos Sur), 17.3667, 120.4833
+Santa Rita, 11.4500, 124.9333
+Santander, 9.4167, 123.3333
+Santiago, 16.6833, 121.5500
+Santo Tomas, 7.4833, 125.6333
+Sapao, 10.0167, 126.0333
+Sara, 11.2667, 123.0167
+Sariaya, 13.9667, 121.5333
+Si Tangkay, 4.6667, 119.4000
+Siasi, 5.5500, 120.8167
+Siaton, 9.0667, 123.0333
+Sibalom, 10.7833, 122.0167
+Sierra Bullones, 9.8500, 124.3333
+Silang, 14.2333, 120.9667
+Silay, 10.8000, 122.9667
+Sindangan, 8.2333, 123.0000
+Siniloan, 14.4167, 121.4500
+Siocon, 7.7000, 122.1333
+Sipalay, 9.7500, 122.4000
+Sipocot, 13.7667, 122.9667
+Siraway, 7.5667, 122.1333
+Siruma, 14.0000, 123.2500
+Sison, 9.6667, 125.5167
+Socorro, 9.6167, 125.9667
+Sogod(Cebu), 10.7500, 124.0000
+Sogod(Southern Leyte), 10.3833, 124.9833
+Solano, 16.5167, 121.1833
+Sorsogon, 12.9667, 124.0000
+South Ubian, 5.1833, 120.5000
+Sual, 16.0667, 120.0833
+Subic, 14.8833, 120.2333
+Sugbay, 7.5167, 123.3167
+Sugod, 12.0500, 124.1500
+Sulat, 11.8167, 125.4500
+Sultan sa Barongis, 6.7667, 124.6333
+Sumilao, 8.3000, 124.9500
+Surigao, 9.7500, 125.5000

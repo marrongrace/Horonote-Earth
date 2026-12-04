@@ -1,0 +1,178 @@
+Gabaldon, 15.4667, 121.3167
+Gamay, 12.3833, 125.3000
+Ganassi, 7.8167, 124.1000
+Gapan, 15.3167, 120.9500
+Garchitorena, 13.8667, 123.6667
+Garcia Hernandez, 9.6167, 124.3000
+Gasan, 13.3167, 121.8500
+General Luna, 9.7833, 126.1500
+General MacArthur(Pambuhan Sur), 11.2500, 125.5333
+General Santos(Dadiangas), 6.1167, 125.1833
+General Tinio, 15.3500, 121.0500
+Gerona, 15.6000, 120.6000
+Getulio, 10.7500, 122.6667
+Gigmoto, 13.7833, 124.3833
+Gingoog, 8.8333, 125.1167
+Giporlos, 11.1167, 125.4500
+Glan, 5.8167, 125.1667
+Goa, 13.7000, 123.4833
+Gonzaga, 18.2667, 122.0000
+Governor Generoso, 6.6500, 126.0833
+Granada, 10.6667, 123.0333
+Guagua, 14.9667, 120.6333
+Gubat, 12.9167, 124.1167
+Guihulngan, 10.1167, 123.2667
+Guijalo, 13.7333, 123.8667
+Guimba, 15.6667, 120.7667
+Guimbal, 10.6667, 122.3167
+Guinayang, 14.7000, 121.1333
+Guinayangan, 13.9000, 122.4500
+Guindulman, 9.7667, 124.4833
+Guinobatan, 13.1833, 123.6000
+Guiong, 6.4167, 122.0167
+Guisijan, 11.0833, 122.0500
+Guiuan, 11.0333, 125.7167
+Gumaca, 13.9167, 122.1000
+Gumahang, 12.5833, 123.2667
+Hagonoy, 14.8333, 120.7333
+Hernani, 11.3333, 125.6167
+Hibaiyo, 10.2667, 123.3333
+Hilongos, 10.3833, 124.7500
+Himamaylan, 10.1000, 122.8667
+Hinabangan, 11.7000, 125.0667
+Hinatuan, 8.3833, 126.3333
+Hindang, 10.4333, 124.7333
+Hingatungan, 10.5833, 125.1833
+Hinigaran, 10.2833, 122.8500
+Hinoba-An, 9.5833, 122.4667
+Hinundayan, 10.3500, 125.2500
+Iba, 15.3333, 119.9667
+Ibajay, 11.8167, 122.1667
+Idio, 11.6167, 122.1000
+Iguig, 17.7500, 121.7333
+Ilagan, 17.1667, 121.9000
+Iligan, 8.2333, 124.2333
+Ilijan, 13.6333, 121.0667
+Ilin, 12.2500, 121.0333
+Iloilo, 10.7000, 122.5667
+Impasugong, 8.3167, 125.0000
+Inagawan, 9.5500, 118.6500
+Indanan, 5.9667, 120.9833
+Infanta(Quezon), 14.7500, 121.6500
+Infanta(Pangasinan), 15.8333, 119.9167
+Initao, 8.5000, 124.3000
+Ipil, 7.7833, 122.5833
+Iraan, 9.0667, 117.7000
+Iriga, 13.4167, 123.4167
+Irosin, 12.7000, 124.0333
+Isabel, 10.9333, 124.4333
+Isabela(Negros Occidental), 10.2000, 122.9833
+Isabela(Basilan), 6.7000, 121.9667
+Isulan, 6.5667, 124.6167
+Jabonga, 9.3333, 125.5333
+Jalajala, 14.3500, 121.3167
+Janiuay, 10.9667, 122.5000
+Jaro(Leyte), 11.1833, 124.7833
+Jaro(Iloilo), 10.7167, 122.5500
+Jasaan, 8.6500, 124.7500
+Jerusalim(Talusan), 7.4333, 122.8167
+Jetafe, 10.1500, 124.1500
+Jiabong, 11.7667, 124.9500
+Jimenez, 8.3333, 123.8333
+Jolo, 6.0500, 121.0000
+Jones, 16.5500, 121.7000
+Jordan, 10.6667, 122.5833
+Jose Abad Santos, 5.6333, 125.4500
+Jose Panganiban, 14.2833, 122.6833
+Jovellar, 13.0667, 123.6000
+Juagdan, 10.0000, 124.5833
+Kabacan, 7.1333, 124.8167
+Kabankalan, 9.9833, 122.8167
+Kabasalan, 7.8000, 122.7500
+Kabayan, 16.6167, 120.8500
+Kalaong, 6.0667, 124.4667
+Kalibo, 11.7167, 122.3667
+Kanemi, 6.9167, 123.9667
+Kapalong, 7.5833, 125.7000
+Kapangan, 16.5833, 120.5833
+Kapatagan, 7.8667, 123.7333
+Karomatan, 7.7667, 123.7333
+Katipunan, 8.5167, 123.2833
+Kauswagan, 8.1833, 124.0833
+Kawayan, 11.6833, 124.3500
+Kawit, 14.4500, 120.9000
+Kayapa, 16.3667, 120.8833
+Kiamba, 5.9833, 124.6167
+Kibawe, 7.5667, 125.0000
+Kidapawan, 7.0167, 125.0500
+Kinogitan, 9.0000, 124.8000
+Kling, 5.9667, 124.7000
+Kolambugan, 8.1167, 123.9167
+Koronadal, 6.5000, 124.8500
+Kumalarang, 7.7333, 123.1333
+La Carlota, 10.4167, 122.9167
+La Castellana, 10.3333, 123.0500
+La Paz, 8.3167, 125.7167
+La Trinidad, 16.4667, 120.5833
+La Union, 6.7000, 126.0833
+Labason, 8.0667, 122.5167
+Labo, 14.1500, 122.8500
+Lagay, 14.1000, 122.2000
+Lagayan, 17.7167, 120.7000
+Lagonglong, 8.8000, 124.7833
+Lagonoy, 13.7333, 123.5167
+Lais, 6.3333, 125.6500
+Laiya, 13.6667, 121.4000
+Lala, 7.9833, 123.7667
+Lambunao, 11.0500, 122.4833
+Lamitan, 6.6500, 122.1333
+Landang Gua, 6.9667, 122.2500
+Lanuza, 9.2333, 126.0667
+Laoag, 18.2000, 120.6000
+Laoang, 12.5667, 125.0000
+Lapu-Lapu(Opon), 10.3167, 123.9500
+Lapuyan, 7.6000, 123.2000
+Larap, 14.3000, 122.6500
+Larena, 9.2500, 123.5833
+Las Navas, 12.3500, 125.0333
+Las Piñas, 14.4833, 120.9833
+Laur, 15.5833, 121.1833
+Lavezares, 12.5333, 124.3333
+Lawa, 6.2000, 125.6833
+Lazi, 9.1333, 123.6333
+Lebak, 6.5333, 124.0500
+Legazpi, 13.1333, 123.7333
+Lemery, 13.8833, 120.9167
+Leon, 10.7833, 122.3833
+Leyte, 11.3833, 124.4833
+Lianga, 8.6333, 126.1000
+Libagon, 10.3000, 125.0500
+Libona, 8.3333, 124.7333
+Ligao(Albay), 13.2333, 123.5333
+Ligao(Sultan Kudarat), 6.2833, 124.1500
+Lilio, 14.1333, 121.4333
+Liloan, 10.1500, 125.1167
+Liloy, 8.1333, 122.6667
+Limay, 14.5667, 120.6000
+Lingayen, 16.0167, 120.2333
+Lingig, 8.0333, 126.4000
+Lipa, 13.9500, 121.1667
+Llorente, 11.4167, 125.5500
+Loay, 9.6000, 124.0167
+Lobo, 13.6500, 121.2167
+Locsin, 13.1500, 123.7167
+Looc, 12.2667, 121.9833
+Loon, 9.8000, 123.7833
+Loreto(Agusan del Sur), 8.2000, 125.7500
+Loreto(Surigao del Norte), 10.3500, 125.5667
+Lubang, 13.8667, 120.1167
+Lubao, 14.9333, 120.6000
+Lubuagan, 17.3500, 121.1667
+Lucban, 14.1000, 121.5500
+Lucena, 13.9333, 121.6167
+Lumban, 14.3000, 121.4500
+Luna(La Union), 16.8500, 120.3833
+Luna(Kalinga-Apayao), 18.3000, 121.3500
+Lupao, 15.8833, 120.9000
+Lupon, 6.9000, 126.0000
+Lutao, 10.0000, 124.0667

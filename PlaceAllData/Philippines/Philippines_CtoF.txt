@@ -1,0 +1,153 @@
+Cabadbaran, 9.1333, 125.5333
+Cabagan, 17.4333, 121.7667
+Cabalian, 10.2667, 125.1667
+Cabanatuan, 15.4833, 120.9667
+Cabangan, 15.1667, 120.0500
+Cabiao, 15.2500, 120.8500
+Cabucgayan, 11.4833, 124.5667
+Cabugao, 17.8000, 120.4500
+Cadiz, 10.9500, 123.3000
+Cagayan de Oro, 8.4833, 124.6500
+Cagayan de Sulu, 7.0167, 118.5000
+Cagayancillo, 9.5667, 121.2000
+Cagwait, 8.9167, 126.3000
+Caibiran, 11.5667, 124.5833
+Calabanga, 13.7000, 123.2000
+Calaca, 13.9333, 120.8167
+Calamba(Negros Oriental), 10.1833, 123.2833
+Calamba(Misamis Occidental), 8.5833, 123.6500
+Calamba(Laguna), 14.2167, 121.1667
+Calapan, 13.4167, 121.1667
+Calape, 9.9000, 123.8667
+Calatagan, 13.8333, 120.6333
+Calauan, 14.1500, 121.3167
+Calayan, 19.2667, 121.4667
+Calbayog, 12.0667, 124.6000
+Calbiga, 11.6333, 125.0167
+Calinog, 11.1167, 122.5333
+Calintaan, 12.5833, 120.9333
+Callang, 17.0333, 121.6333
+Calolbon, 13.6000, 124.1000
+Caloocan, 14.6500, 120.9667
+Calubian, 11.4500, 124.4333
+Camiling, 15.7000, 120.4000
+Candelaria, 15.6333, 119.9333
+Candijay, 9.8167, 124.5000
+Candon, 17.2000, 120.4500
+Canicanian, 14.7667, 122.0167
+Canipaan, 8.5833, 117.2667
+Canlaon, 10.3667, 123.2000
+Capalonga, 14.3333, 122.5000
+Capas, 15.3333, 120.5833
+Capiz > Roxas, 11.5833, 122.7500
+Capul, 12.4167, 124.1833
+Caraga, 7.3333, 126.5667
+Caramay, 10.1833, 119.2333
+Caramoan, 13.7667, 123.8667
+Caramoran, 13.9833, 124.1333
+Carcar, 10.1000, 123.6333
+Caridad(Leyte), 10.8333, 124.7500
+Caridad(Cavite), 14.4833, 120.8833
+Carigara, 11.3000, 124.6833
+Carles, 11.5667, 123.1333
+Carmen(Romblon), 12.6167, 122.1167
+Carmen(Cebu), 10.5833, 124.0167
+Carmen(Bohol), 9.8333, 124.2000
+Carmen(Agusan del Norte), 8.9833, 125.2833
+Carmona, 14.3167, 121.0500
+Carranglan, 15.9667, 121.0667
+Carrascal, 9.3667, 125.9333
+Caruray, 10.3333, 119.0000
+Casiguran(Aurora), 16.2833, 122.1167
+Casiguran(Sorsogon), 12.8667, 124.0000
+Cataiñgan, 12.0000, 124.0000
+Catanauan, 13.6000, 122.3167
+Catarman(Camiguin), 9.1333, 124.6667
+Catarman(Northern Samar), 12.5000, 124.6333
+Catbalogan, 11.7667, 124.8833
+Cateel, 7.8000, 126.4500
+Catubig, 12.4000, 125.0500
+Cauayan(Isabela), 16.9333, 121.7667
+Cauayan(Negros Occidental), 9.9667, 122.6167
+Cavite, 14.4833, 120.9167
+Cawayan, 11.9333, 123.7667
+Cayapoñga, 5.8000, 125.5500
+Cebu, 10.3000, 123.9000
+Cervantes, 16.9833, 120.7333
+Clarin, 9.9667, 124.0167
+Clark Air Force Base, 15.1833, 120.5333
+Claver, 9.5833, 125.7333
+Claveria(Cagayan), 18.6167, 121.0833
+Claveria(Misamis Oriental), 8.6333, 124.9167
+Compostela, 7.6667, 126.0333
+Concepcion(Iloilo), 11.2167, 123.1000
+Concepcion(Negros Occidental), 10.7000, 123.0500
+Concepcion(Romblon), 12.4000, 122.1000
+Concepcion(Tarlac), 15.3167, 120.6500
+Conner, 17.8000, 121.3167
+Cordon, 16.6667, 121.4667
+Coron, 12.0000, 120.2000
+Corregidor, 14.3833, 120.5833
+Cortes, 9.2833, 126.1833
+Cotabato, 7.2167, 124.2500
+Cuambog, 7.3333, 125.8667
+Culaba, 11.6667, 124.5333
+Culaman, 5.9667, 125.6667
+Culasi(Eastern Samar), 10.7167, 125.7167
+Culasi(Antique), 11.4333, 122.0500
+Culasian, 8.8500, 117.4833
+Culion, 11.8833, 120.0167
+Curuan, 7.2167, 122.2333
+Cuyapo, 15.7667, 120.6667
+Cuyo, 10.8500, 121.0000
+Daanbantayan, 11.2333, 124.0000
+Dadiangas > General Santos, 6.1167, 125.1833
+Daet, 14.0833, 122.9167
+Dagupan, 16.0500, 120.3333
+Dalaguete, 9.7667, 123.5333
+Danao(Cebu), 10.5333, 124.0333
+Danao(Romblon), 12.4833, 122.6500
+Dansalan, 8.0000, 124.3000
+Dao, 10.5167, 121.9500
+Dapa, 9.7667, 126.0500
+Dapdap, 14.2333, 122.2500
+Dapitan, 8.6500, 123.4167
+Daraga(Albay), 13.1667, 123.7167
+Daraga(Masbate), 11.9000, 123.8667
+Dasol, 15.9833, 119.8667
+Datu Piang, 7.0167, 124.5000
+Dauin, 9.2000, 123.2667
+Davao, 7.0667, 125.6000
+Davila, 18.4833, 120.5833
+Del Gallego, 13.9333, 122.6000
+Despujols, 12.5167, 122.0167
+Diffun, 16.5667, 121.5500
+Digos, 6.7500, 125.3333
+Dikulum, 7.9000, 122.2333
+Dimasalang, 12.2000, 123.8500
+Dimataling, 7.5333, 123.3667
+Dinagat, 9.9833, 125.5833
+Dinalupihan, 14.8667, 120.4667
+Dinas, 7.6333, 123.3333
+Dingras, 18.1000, 120.7000
+Dipaculao, 15.8500, 121.5333
+Dipolog, 8.5833, 123.3333
+Donsol, 12.9000, 123.6000
+Dulag, 10.9500, 125.0333
+Dumaguete, 9.3000, 123.3000
+Dumalag, 11.3000, 122.6167
+Dumalinao, 7.8167, 123.3833
+Dumangas, 10.8167, 122.7000
+Dumanjug, 10.0667, 123.4333
+Dupax, 16.2833, 121.0833
+Echague, 16.7000, 121.6667
+El Nido, 11.1833, 119.3833
+El Salvador, 8.5667, 124.5333
+Enrile, 17.5667, 121.7000
+Erenas, 12.4167, 124.3167
+Escalante, 10.8333, 123.5500
+Esperanza(Agusan del Sur), 8.7167, 125.6000
+Esperanza(Masbate), 11.7333, 124.0500
+Estancia, 11.4667, 123.1500
+Fabrica, 10.9000, 123.3833
+Faire, 17.8833, 121.5667
