@@ -47,13 +47,13 @@ GLOBAL_COUNTRIES = [
     "New Zealand", "Nicaragua", "Niger", "Nigeria", "Niue", "Norfolk Islands", "North Carolina", "North Dakota", "North Macedonia", "Northern Mariana Islands",
     "Norway", "Ohio", "Oklahoma", "Oman", "Oregon", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea",
     "Paraguay", "Pennsylvania", "Peru", "Philippines", "Pitcairn", "Poland", "Portugal", "Puerto Rico", "Qatar", "Reunion",
-    "Rhode Island", "Romania", "Russia", "Rwanda", "Saint Helena", "Saint Kitts-Nevis", "Saint Lucia", "Saint Pierre and Miquelon", "Saint Vincent and Grenadines", "Samoa",
+    "Rhode Island", "Romania", "Russia", "Rwanda", "Saint Helena", "Saint Kitts-Nevis", "Saint Lucia", "Saint Pierre and Miquelon", "Saint Vincent and Grenadines",
     "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands",
     "Somalia", "South Africa", "South Carolina", "South Dakota", "South Georgia", "Spain", "Sri Lanka", "Sudan", "Suriname",
     "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Tennessee", "Texas", "Thailand", "Togo",
     "Tokelau Islands", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos", "Tuvalu", "Uganda", "Ukraine",
     "United Arab Emirates", "United Kingdom", "Uruguay", "Utah", "Uzbekistan", "Vanuatu", "Vatican City State", "Venezuela", "Vermont", "Vietnam", "Virgin Islands",
-    "Virginia", "Wake Island", "Wallis and Futuna", "Washington", "Wasington D.C.(Dist of Columbia)","West Virginia", "Western Sahara", "Wisconsin", "Wyoming", "Yemen", "Yugoslavia", "Zambia",
+    "Virginia", "Wake Island", "Wallis and Futuna", "Washington", "Wasington D.C.(Dist of Columbia)","West Virginia", "Western Sahara", "Western Samoa", "Wisconsin", "Wyoming", "Yemen", "Yugoslavia", "Zambia",
     "Zimbabwe"
     ]
 
