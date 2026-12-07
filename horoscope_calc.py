@@ -487,7 +487,7 @@ def detect_patterns(bodies):
         comp_sorted = sorted(comp, key=lambda x: priority.index(x) if x in priority else 99)
         m_names = " & ".join([get_p_name(m) for m in comp_sorted])
         
-        avg_pos = sum([body_map[k] for k in comp_sorted]) / len(comp_sorted)
+        // avg_pos = sum([body_map[k] for k in comp_sorted]) / len(comp_sorted)
         s_idx = int((avg_pos % 360) // 30)
         s_keys = list(SIGN_DATA.keys())
         s_loc = get_s_name(s_keys[s_idx]) if s_idx < len(s_keys) else ""
