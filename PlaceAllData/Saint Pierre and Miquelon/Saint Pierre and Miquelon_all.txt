@@ -1,0 +1,4 @@
+Langlade Island, 46.8333, -56.3333
+Miquelon Island, 47.0500, -56.3333
+St-Pierre, 46.6667, -56.1667
+St-Pierre Island, 46.7833, -56.1833
