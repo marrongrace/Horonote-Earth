@@ -1,0 +1,5 @@
+Porto Alegre, 0.0333, 6.5333
+Príncipe Island, 1.6167, 7.4167
+Santo António, 1.6500, 7.4333
+São Tomé, 0.3333, 6.7333
+São Tomé Island, 0.2000, 6.6500
