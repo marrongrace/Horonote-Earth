@@ -1,0 +1,15 @@
+Barrouallie, 13.2333, -61.2833
+Bequia Island, 13.0167, -61.2167
+Calliaqua, 13.1333, -61.2000
+Canouan Island, 12.7167, -61.3333
+Carriacou Island, 12.5000, -61.4500
+Chateaubelair, 13.2833, -61.2500
+Cheltenham, 12.8833, -61.1833
+Dumfries, 12.4667, -61.4500
+Fancy, 13.3667, -61.1833
+Georgetown, 13.2667, -61.1333
+Hillsboro, 12.4833, -61.4667
+Kingstown, 13.1500, -61.2333
+Layou, 13.2000, -61.2833
+Port Elizabeth, 13.0500, -61.2167
+Wallibou, 13.3167, -61.2500
