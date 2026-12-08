@@ -1,0 +1,11 @@
+Anse La Raye, 13.9500, -61.0500
+Canaries, 13.9167, -61.0667
+Castries, 14.0167, -61.0000
+Choiseul, 13.7833, -61.0500
+Dennery, 13.9167, -60.9000
+Desruisseaux, 13.7833, -60.9333
+Gros Islet, 14.0833, -60.9667
+Laborie, 13.7500, -61.0000
+Micoud, 13.8333, -60.9000
+Soufriére, 13.8667, -61.0667
+Vieux Fort, 13.7333, -60.9500
