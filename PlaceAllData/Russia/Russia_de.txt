@@ -1,0 +1,249 @@
+D'adino, 55.7333, 105.7500
+D'at'kovo, 53.6000, 34.3333
+D'atlovo, 56.2333, 36.2667
+D'ogtevo, 49.1750, 40.6500
+D'urt'uli, 55.4833, 54.8667
+Dagestanskije Ogni, 42.1167, 48.2000
+Dagomys, 43.6667, 39.6833
+Dal'n'aja, 45.9333, 142.0667
+Dal'n'aja Muja, 54.3500, 103.6167
+Dal'ne-Rusanovo, 54.2500, 36.7500
+Dal'negorsk, 44.5833, 135.5833
+Dal'neje-Konstantinovo, 55.8167, 44.1000
+Dal'nerecensk, 45.9167, 133.7167
+Dal'stroja, 68.3167, -177.6500
+Dalmatovo, 56.2667, 62.9333
+Dambuki, 54.3500, 127.6333
+Danilov, 58.2000, 40.2000
+Danilovka(Volgogradskaya Oblast), 50.3500, 44.1000
+Danilovka(Penzenskaya Oblast), 52.5500, 45.3833
+Danilovo, 55.6667, 38.7667
+Danilovskoje, 56.8000, 35.7500
+Danki, 54.9167, 37.5667
+Dankov, 53.2500, 39.1333
+Darasun, 51.6667, 114.0000
+Darjevka, 47.7000, 39.6833
+Darovoje, 54.5667, 38.3667
+Datta, 49.3000, 140.3667
+Daurija, 49.9333, 116.8667
+Daurskoje, 55.2333, 92.0833
+Davenda, 53.5500, 119.3000
+Davlekanovo, 54.2167, 55.0500
+Davydkovo(Moskovskaya Oblast,Odintsovo), 55.5833, 37.2000
+Davydkovo(Moskovskaya Oblast,Klin), 56.2833, 36.8167
+Davydovka, 51.1667, 39.4167
+Davydovo, 55.6167, 38.8667
+Davydovskoje, 55.8667, 36.8000
+De-Kastri, 51.4667, 140.7833
+Debesy, 57.6500, 53.8167
+Dedenevo, 56.2500, 37.5167
+Dedilovskije Vyselki, 54.3333, 38.0500
+Dedinovo, 55.0500, 39.1167
+Dedovici, 57.5333, 29.9333
+Dedovsk, 55.8667, 37.1167
+Degt'arsk, 56.7000, 60.1000
+Delingde, 70.1333, 114.0000
+Dem'ansk, 57.6333, 32.4667
+Demaki, 58.4333, 51.7167
+Demidov, 55.2667, 31.5167
+Demidovo, 59.2833, 38.2833
+Demjanovo, 60.3667, 47.0500
+Demjansk, 57.6333, 32.4667
+Demjanskoje, 59.6000, 69.3000
+Demjas, 51.2167, 49.1333
+Den'kovo, 56.0167, 36.3500
+Deneznikovo, 55.4333, 38.1167
+Deniskovici, 52.3167, 31.7167
+Denisovka, 66.2333, 55.3333
+Denisovo, 54.4667, 37.8500
+Der'uzino, 56.3000, 38.2667
+Derbent, 42.0500, 48.3000
+Derbetovka, 45.8000, 43.0833
+Derbeškinskij, 55.8667, 53.5000
+Derev'anka, 61.5667, 34.4500
+Dergaci, 51.2333, 48.7667
+Derzavino, 53.2167, 52.3667
+Detcino, 54.8167, 36.3167
+Detskosel'skij, 59.7333, 30.4667
+Dev'atern'a, 56.2000, 53.4000
+Dev'atiny, 60.9333, 36.7667
+Didbiran, 51.9667, 139.3333
+Digora, 43.1667, 44.1500
+Dijag, 65.8000, 57.6500
+Dikaja, 59.2500, 39.5000
+Dikson, 73.5000, 80.5833
+Dimitrovgrad, 54.2333, 49.6500
+Dinamo, 50.2500, 41.6333
+Dinskaja, 45.2167, 39.2333
+Divejevo, 55.0500, 43.2500
+Divenskaja, 59.2000, 30.0167
+Divnogorsk, 55.9667, 92.3667
+Divnoje, 45.9167, 43.3667
+Djakonovo, 54.5667, 38.3333
+Djakovka, 50.7167, 46.7667
+Dmitr'ašovka, 52.1500, 39.0667
+Dmitrijev Usad(Mordoviya,Zubovo-Polyansky), 54.1333, 43.1333
+Dmitrijev Usad(Mordoviya,Atyuryevsky), 54.2333, 43.3000
+Dmitrijev-L'govskij, 52.1333, 35.0833
+Dmitrijevka, 55.1667, 75.6000
+Dmitrijevskoje(Stavropol'skiy Kray), 45.8000, 41.9000
+Dmitrijevskoje(Tul'skaya Oblast), 54.6667, 37.6333
+Dmitrijevy Gory, 55.2000, 41.7833
+Dmitrov, 56.3500, 37.5167
+Dmitrovcy, 55.2667, 38.9167
+Dmitrovsk-Orlovskij, 52.5000, 35.1500
+Dmitrovskij Pogost, 55.3167, 39.8167
+Dneprovskoje, 55.6667, 33.9167
+Dno, 57.8333, 29.9833
+Dobr'anka, 58.4500, 56.4000
+Dobrinka(Volgogradskaya Oblast,Surovikinsky), 48.8167, 42.9667
+Dobrinka(Volgogradskaya Oblast,Uryupinsky), 50.8167, 41.8500
+Dobrinka(Lipetskaya Oblast), 52.1500, 40.4833
+Dobroje(Tverskaya Oblast), 57.1000, 32.0333
+Dobroje(Lipetskaya Oblast), 52.8667, 39.8000
+Dobrovol'sk, 54.7667, 22.5167
+Dokšukino, 43.5500, 43.8333
+Dol'skoje, 54.7833, 36.4333
+Dolgaja, 55.8167, 64.2500
+Dolgij Most, 56.7500, 96.8000
+Dolgoje, 52.0667, 37.5667
+Dolgoprudnyj, 55.9333, 37.5167
+Dolgorukovo, 52.3167, 38.3500
+Dolgošcelje, 66.0500, 43.4000
+Dolinsk, 47.3500, 142.8000
+Dolmatovskij, 57.4833, 42.3000
+Dolzanskaja, 46.6167, 37.8000
+Dolzicy(Pskovskaya Oblast,Dnovsky), 58.0000, 29.8500
+Dolzicy(Pskovskaya Oblast,Plyussky), 58.5167, 29.1333
+Domacha, 52.4667, 34.9667
+Domanici, 53.0333, 33.4167
+Domaška, 53.0000, 50.7833
+Dombaj, 43.2833, 41.6167
+Dombarovskij, 50.7667, 59.5333
+Domnino, 54.1667, 38.1833
+Domodedovo, 55.4333, 37.7667
+Doneck, 48.3500, 40.0333
+Donskoj(Tul'skaya Oblast), 53.9667, 38.3333
+Donskoj(Rostovskaya Oblast), 47.4167, 40.2333
+Donskoje(Lipetskaya Oblast), 52.6167, 39.0000
+Donskoje(Stavropol'skiy Kray), 45.3500, 41.9833
+Dorino, 56.4667, 36.1500
+Dormidontovka, 47.7500, 134.9500
+Dorochovo, 55.5500, 36.3833
+Dorogobuz, 54.9167, 33.3000
+Dorošata, 57.3500, 51.1333
+Dorošicha, 56.8667, 35.8333
+Dosatuj, 50.3833, 118.6333
+Doscatoje, 55.3833, 42.1167
+Dovol'noje, 54.5000, 79.6667
+Drakino, 54.8667, 37.2833
+Drezna, 55.7333, 38.8500
+Drobylëvo, 55.7333, 35.8833
+Drobyšovo, 53.9667, 74.6667
+Droskovo, 52.5167, 37.0833
+Drov'anaja, 51.5833, 113.0333
+Drozzanoje, 54.7333, 47.5667
+Druzba, 55.8833, 37.7500
+Druzina, 68.2333, 145.3000
+Druznaja Gorka, 59.2833, 30.1333
+Dub'onki, 54.4500, 46.3000
+Dubenskij, 51.4500, 56.6333
+Dubinino, 56.1500, 37.0167
+Dubjazy, 56.1333, 49.2167
+Dubki(Sankt-Peterburg), 60.0000, 30.0000
+Dubki(Moskovskaya Oblast), 55.6833, 37.2333
+Dubna(Moskovskaya Oblast), 56.7333, 37.1667
+Dubna(Tul'skaya Oblast), 54.1500, 36.9667
+Dubnevo, 55.1000, 38.1333
+Dubovaja Rošca, 53.1833, 36.0667
+Dubovka(Vologodskaya Oblast), 49.0500, 44.8333
+Dubovka(Voronezhkaya Oblast), 51.4333, 41.4167
+Dubovoje, 53.1333, 40.0833
+Dubovskij, 56.3500, 46.8000
+Dubovskoje, 47.4167, 42.7667
+Dubovyj Ovrag, 48.3333, 44.6167
+Dubovyj Umet, 52.9833, 50.2833
+Dubrova(Permskaya Oblast,Chastinsky), 56.9833, 54.5500
+Dubrova(Permskaya Oblast,Okhansky), 57.7000, 55.0167
+Dubrovici, 54.6500, 39.9333
+Dubrovicy, 56.7667, 39.1667
+Dubrovino, 55.4667, 83.2833
+Dubrovka(Kaluzhskaya Oblast), 54.7333, 36.3500
+Dubrovka(Vologodskaya Oblast), 59.2167, 36.2167
+Dubrovka(Leningradskaya Oblast), 59.8500, 30.9333
+Dubrovka(Bryanskaya Oblast), 53.7000, 33.5000
+Dubrovki, 53.8167, 43.3167
+Dubrovnoje, 57.9667, 69.4167
+Dubrovo, 59.8500, 33.5667
+Dubrovskoje, 58.7500, 111.1667
+Duchovnickoje, 52.4667, 48.2500
+Duchovšcina, 55.2000, 32.4167
+Dudackino, 59.9500, 32.8833
+Dudinka, 69.4167, 86.2500
+Dudkin, 47.8833, 40.5333
+Dudorovskij, 53.6667, 35.3667
+Due, 50.8333, 142.1000
+Dugino, 47.1500, 39.4500
+Dugna, 54.4167, 36.8500
+Dul'apino, 57.2500, 40.8167
+Dul'durga, 50.6833, 113.6000
+Dulovka, 57.5333, 28.3333
+Duminici, 53.9167, 35.1000
+Dunaj(Primorskiy Kray), 42.8667, 132.3667
+Dunaj(Leningradskaya Oblast), 59.9667, 30.9333
+Dunajevo, 52.0833, 117.0333
+Dunilovo(Ivanovskaya Oblast), 57.0000, 41.4500
+Dunilovo(Yaroslavskaya Oblast), 57.7667, 38.9167
+Dupl'atka, 51.1167, 42.3333
+Dupli, 54.3500, 36.9000
+Durasovka, 51.6833, 44.9167
+Durnikino, 51.6500, 42.8167
+Dutovo, 63.7833, 56.5833
+Duvan, 55.7000, 57.9000
+Dušekan, 60.6500, 109.0500
+Dušonovo, 56.0667, 38.3000
+Dvojnovskij, 51.0500, 42.4500
+Dvorcy, 54.6167, 36.0000
+Dvorec, 58.3833, 99.9333
+Dvoriši, 58.2000, 35.2167
+Dvornikovo, 55.5000, 38.6333
+Dvulucnoje, 50.0333, 38.0333
+Dylym, 43.0667, 46.6333
+Dzalinda, 53.4833, 123.9000
+Dzardzan, 68.7167, 124.0333
+Dzaur, 50.0333, 138.5000
+Dzazator, 49.7500, 87.3833
+Dzerzhinskij, 55.6333, 37.8333
+Dzerzinsk, 56.2500, 43.4000
+Dzerzinskoje, 56.8167, 95.3000
+Dzubga, 44.3333, 38.7167
+Dëgtevo, 49.1833, 40.6500
+Echabi, 53.5000, 142.9833
+Edisseja, 44.0500, 44.5500
+Egvekinot, 66.3167, -179.1667
+Ekimcan, 53.0667, 132.9667
+Ekonda, 65.7833, 105.2833
+El'ban, 50.1000, 136.5167
+El'brusskij, 43.6333, 42.1667
+El'buzd, 46.8833, 39.6833
+El'dikan, 60.8000, 135.1833
+El'ton, 49.1333, 46.8333
+Elektrogorsk, 55.8833, 38.7833
+Elektrostal', 55.7833, 38.4667
+Elektrougli, 55.7167, 38.2167
+Elektrozavod, 52.5667, 54.0167
+Elisenvaara, 61.4167, 29.7667
+Elista, 46.2667, 44.2333
+Emi, 50.6000, 97.8167
+Emmaus, 56.7833, 36.1167
+Engazimo, 57.8500, 114.9333
+Engel's, 51.5000, 46.1167
+Enmelen, 65.0167, -175.9000
+Enurmino, 66.9500, -171.8167
+Erdnijevskij, 46.8667, 46.2833
+Erken-Jurt, 44.4500, 41.9000
+Ertil', 51.8500, 40.8167
+Erzin, 50.2500, 95.1667
+Etyka, 51.0000, 116.8333
+Evensk, 61.9500, 159.2333
+Ezva, 61.7833, 50.6667

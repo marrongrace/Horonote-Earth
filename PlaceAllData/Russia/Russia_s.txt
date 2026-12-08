@@ -1,0 +1,730 @@
+S'amozero, 61.9000, 33.3000
+S'amza, 60.0167, 41.0333
+S'as'stroj, 60.1333, 32.5667
+S'ava, 58.0167, 46.3667
+S'avta, 67.1333, 61.7500
+S'umsi, 57.1167, 51.6167
+S'urkum, 50.1333, 140.5167
+S'uz'um, 58.0333, 47.5333
+S'uzikozero, 61.8000, 37.3333
+Sabajevo, 53.9833, 45.7167
+Sabicy, 58.8333, 29.3000
+Sablinskoje, 44.5167, 43.2333
+Saburovo, 55.8833, 37.2667
+Sadon, 42.8500, 44.0000
+Sadovoje(Kalmykiya), 46.9333, 44.3833
+Sadovoje(Kalmykiya), 47.7667, 44.5000
+Sadovoje Pervoje, 51.5500, 40.4833
+Safakulevo, 54.9833, 62.5500
+Safonovo(Smolenskaya Oblast,South), 55.1000, 33.2500
+Safonovo(Arkhangel'skaya Oblast), 65.7000, 47.6500
+Safonovo(Moskovskaya Oblast,Sarpinsky), 55.5500, 38.2833
+Saguny, 50.6000, 39.7167
+Sagutjevo, 52.4667, 33.4667
+Sajanogorsk, 53.1333, 91.4833
+Sajantuj, 51.7333, 107.5000
+Sajasan, 43.0500, 46.2833
+Sajukino, 52.7833, 41.9833
+Sakhalin, 51.0000, 143.0000
+Sakhalin Island, 51.0000, 143.0000
+Sal'sk, 46.4667, 41.5500
+Salair, 54.2167, 85.7833
+Salarjovo, 55.6167, 37.4333
+Salauš, 55.9833, 52.8833
+Salavat, 53.3500, 55.9167
+Salazgor', 54.1167, 43.1500
+Salba, 53.2333, 92.6000
+Salechard, 66.5500, 66.6667
+Salgan, 55.2333, 45.5000
+Salmi, 61.3667, 31.8833
+Salobel'ak, 57.1167, 48.0833
+Salomatino, 50.0167, 44.8333
+Saloslovo, 55.7000, 37.1500
+Saltanovka(Bryanskaya Oblast), 52.7833, 34.2833
+Saltykovka(Saratovskaya Oblast), 52.1167, 44.0833
+Saltykovka(Moskovskaya Oblast), 55.7667, 37.9167
+Samagaltaj, 50.6000, 95.0500
+Samara(Kuibyschew), 53.2000, 50.1500
+Samarga, 47.2833, 138.8000
+Samarka, 44.7333, 134.2167
+Samarskoje(Bashkortostan), 52.0333, 58.1667
+Samarskoje(Rostovskaya Oblast), 46.9333, 39.6833
+Sambek(Rostovskaya Oblast,Neklinovsky), 47.3333, 39.0167
+Sambek(Rostovskaya Oblast,Northeast/Oktyabrsky), 47.7500, 39.8000
+Samet', 57.8167, 40.7333
+Samoded, 63.6333, 40.4833
+Samofalovka, 48.9500, 44.2167
+Samojlovka, 51.2000, 43.7167
+Samosdelka, 46.0333, 47.8833
+Samovol'no-Ivanovka, 52.5500, 50.8833
+Sampur, 52.3167, 41.6167
+Samus', 56.7667, 84.7333
+Sancursk, 56.9500, 47.2500
+Sandata, 46.2667, 41.7667
+Sandogora, 58.2000, 40.9833
+Sandovo, 58.4667, 36.4167
+Sangar, 63.9167, 127.5167
+Sanino, 59.8333, 29.9000
+Sap'ornaja, 59.7667, 30.6833
+Sap'ornyj, 59.7667, 30.6833
+Saperkino, 54.0833, 51.6333
+Sapkovo, 54.5667, 39.1667
+Sapozok, 53.9333, 40.6833
+Sara, 54.6333, 46.7667
+Sarai, 53.7333, 41.0000
+Saraj-Gir, 53.6000, 53.4000
+Sarajskij, 47.3167, 40.7500
+Sarala, 54.8667, 89.2333
+Saranpaul', 64.2333, 60.8833
+Saransk, 54.1833, 45.1833
+Sarapul, 56.4667, 53.8000
+Sarapul'skoje, 48.8667, 135.9833
+Saratov, 51.5667, 46.0333
+Saratovka, 51.2000, 54.9000
+Sarbaj, 53.6500, 51.5667
+Sargatskoje, 55.6167, 73.5000
+Sarmakovo, 43.7167, 43.2000
+Sarmanovo, 55.2500, 52.6000
+Sarpa, 47.1167, 45.4833
+Sars, 56.5500, 57.1167
+Sarvadyk, 46.1167, 44.1167
+Saryg-Sep, 51.5000, 95.6000
+Saskylach, 71.9167, 114.0167
+Sasovo, 54.3500, 41.9000
+Sasykoli, 47.5500, 47.0000
+Satis, 55.0333, 43.8000
+Satka, 55.0500, 59.0167
+Sauškin, 49.5000, 43.5333
+Sav'olovo, 56.8667, 37.3667
+Savinka(Moskovskaya Oblast), 54.4500, 38.8667
+Savinka(Volgogradskaya Oblast), 50.1000, 47.1000
+Savino, 56.5833, 41.2167
+Savino-Borisovskaja, 62.6333, 44.5667
+Savinsk, 52.1667, 140.3833
+Savinskij, 62.9667, 40.1333
+Savruši, 55.0333, 50.6667
+Savvatejevka, 52.3333, 103.6500
+Savvino(Moskovskaya Oblast,West), 55.7167, 36.8000
+Savvino(Moskovskaya Oblast,North), 56.5500, 37.7833
+Savvo-Borz'a, 50.7667, 118.3000
+Sayansk, 54.0333, 102.1000
+Sazino, 56.3333, 58.1833
+Sazonovo, 59.0667, 35.2333
+Schaut, 43.7167, 42.5333
+Schodn'a, 55.9500, 37.3000
+Sebez, 56.2833, 28.4833
+Secenovo, 55.2167, 45.9000
+Sedanovo, 56.9667, 101.3667
+Sedel'nikovo, 56.9500, 75.3000
+Sedtim, 66.4167, 56.3333
+Segeza, 63.7333, 34.3167
+Seitovka, 46.7167, 48.0500
+Sejmcan, 62.8833, 152.4333
+Sekaci, 50.5000, 43.6167
+Sekretarka, 52.6000, 44.1833
+Sel'co(Arkhangel'skaya Oblast), 63.3000, 41.3667
+Sel'co(Bryanskaya Oblast), 53.3667, 34.1000
+Sel'cy(Tverskaya Oblast), 57.9500, 35.9833
+Sel'cy(Leningradskaya Oblast), 59.9500, 30.7167
+Sel'gon, 49.6000, 135.4333
+Sel'vacevo, 55.4167, 37.9500
+Selec, 52.5500, 33.5833
+Selecn'a, 52.3833, 34.3833
+Selemdzinsk, 52.6000, 131.1333
+Selenduma, 50.9167, 106.1667
+Selenginsk, 52.1000, 107.0167
+Selezen'ovo(Leningradskaya Oblast), 60.7500, 28.6500
+Selezen'ovo(Kostromskaya Oblast), 59.2000, 42.3000
+Selezn'ovo, 60.7500, 28.6500
+Selezni(Tambovskaya Oblast), 52.8000, 41.2500
+Selezni(Smolenskaya Oblast), 55.6500, 31.4833
+Selichino, 50.3667, 137.6333
+Seliksa, 53.2167, 45.3000
+Selitrennoje, 47.1833, 47.4500
+Selivanovskaja, 48.8667, 41.7000
+Selizarovo, 56.8500, 33.4500
+Selišce(Arkhangel'skaya Oblast), 64.9667, 46.3000
+Selišce(Tverskaya Oblast), 56.8833, 33.2667
+Selty, 57.3167, 52.1667
+Sem'ono-Aleksandrovka, 51.0500, 40.2000
+Sem'onov, 56.8000, 44.5000
+Sem'onovskoje(Moskovskaya Oblast,South), 55.0500, 37.7667
+Sem'onovskoje(Moskovskaya Oblast,Southeast), 55.3000, 38.3500
+Semcy, 52.8500, 33.4667
+Semertak, 52.9500, 132.5667
+Semibalki, 47.0000, 39.0500
+Semibratovo, 57.3000, 39.5333
+Semibugry, 46.1833, 48.2667
+Semides'atnoje, 51.3500, 38.7333
+Semigorsk, 56.7000, 104.6833
+Semikarakorsk, 47.5167, 40.8000
+Semikarakorskij, 47.5167, 40.8000
+Semilej, 53.9500, 45.3500
+Semilovo, 55.0667, 42.1667
+Semiluki, 51.6833, 39.0333
+Semioz'ornyj, 53.7333, 120.4167
+Semiozerje, 49.8667, 110.3833
+Semjany, 56.0333, 45.9833
+Seml'ovo, 55.0500, 33.9667
+Semza, 66.1500, 44.1333
+Sengilej, 53.9667, 48.7667
+Sennaja, 45.2500, 37.0167
+Sennoj(Saratovskaya Oblast), 52.1833, 46.9500
+Sennoj(Volgogradskaya Oblast), 50.2667, 43.6167
+Sentelek, 51.2167, 83.7333
+Sepyc, 58.1833, 54.1333
+Ser'ga, 57.7667, 56.8667
+Ser'odka, 58.1667, 28.2000
+Ser'ogovo, 62.3333, 50.6000
+Serafimovic, 49.6000, 42.7167
+Serdez, 57.2833, 48.2833
+Serdobsk, 52.4667, 44.2167
+Serebr'anka(Omskaya Oblast), 57.2167, 70.7000
+Serebr'anka(Moskovskaya Oblast), 55.7500, 37.9167
+Serebr'anyje Prudy, 54.4667, 38.7333
+Serebrovo, 55.4000, 97.8667
+Sereda(Moskovskaya Oblast), 55.9000, 35.5167
+Sereda(Yaroslavskaya Oblast), 58.0000, 40.4500
+Seredejskij, 54.0500, 35.2333
+Seredici, 53.5833, 35.8500
+Seredn'ovo, 55.5833, 37.3000
+Serednikovo(Moskovskaya Oblast,Southeast), 55.2500, 39.6667
+Serednikovo(Moskovskaya Oblast,Northwest), 55.9333, 37.2333
+Sergac, 55.5333, 45.4667
+Sergeja Kirova Islands, 77.2000, 89.5000
+Sergejevka(Primorskiy Kray,South), 43.3500, 133.3667
+Sergejevka(Primorskiy Kray,West), 44.3667, 131.6500
+Sergejevo, 57.3000, 86.0333
+Sergijev Posad(Zagorsk), 56.3000, 38.1333
+Sergijevka, 51.7667, 41.0833
+Sergijevskaja(Volgogradskaya Oblast), 50.2667, 43.7833
+Sergijevskaja(Vologodskaya Oblast), 60.2667, 43.9000
+Sergijevskij, 51.9333, 51.9000
+Sergino, 62.5000, 65.6333
+Sergokala, 42.4500, 47.6667
+Serjol, 60.0333, 48.9667
+Serkovo, 54.4667, 38.7667
+Serman, 53.5667, 46.3667
+Sernovodsk, 53.9333, 51.2833
+Sernur, 56.9333, 49.1500
+Seroglazka, 47.0167, 47.4833
+Serov, 59.4833, 60.5167
+Serpejsk, 54.3333, 34.9833
+Serpuchov, 54.9167, 37.4167
+Seryševo, 51.1333, 128.3333
+Sestroreck, 60.1000, 29.9667
+Setraki, 49.3833, 40.8167
+Severnaja Zeml'a, 79.5000, 98.0000
+Severnaja Zeml'a Islands, 79.5000, 98.0000
+Severnoje(Orenburgskaya Oblast), 54.1000, 52.5333
+Severnoje(Kostromskaya Oblast), 58.0333, 41.4333
+Severnoje(Stavropol'skiy Kray), 44.8167, 42.8500
+Severnoje(Novosibirskaya Oblast), 56.3500, 78.3833
+Severnyj(Moskovskaya Oblast), 55.9333, 37.5500
+Severnyj(Komi), 67.6333, 64.1000
+Severnyj Kommunar, 58.3833, 54.0333
+Severnyj Prijut, 43.2667, 41.8500
+Severo-Jenisejskij, 60.3667, 93.0167
+Severo-Kuril'sk, 50.6667, 156.1333
+Severo-Zadonsk, 54.0333, 38.4000
+Severodvinsk(Molotovsk), 64.5667, 39.8333
+Severomorsk, 69.0833, 33.4000
+Severoural'sk, 60.1500, 59.9500
+Severskaja, 44.8500, 38.7000
+Severucha, 58.4667, 63.4167
+Sevsk, 52.1500, 34.5000
+Sešan, 66.7667, -171.4333
+Sešca, 53.7500, 33.3833
+Sešcinskij, 53.7500, 33.3833
+Sialejevskaja P'atina, 53.8167, 44.5333
+Sibaj, 52.7000, 58.6500
+Sibici, 46.0667, 135.3667
+Sibircevo, 44.2000, 132.4333
+Sidel'kino, 54.5333, 51.1333
+Sidorovo, 58.8000, 40.9667
+Sidory, 50.1333, 43.3167
+Sig, 65.5833, 34.2167
+Siglan, 59.0333, 152.4167
+Sija, 63.6333, 41.6333
+Sikt'ach, 69.9167, 125.0333
+Sim, 54.9833, 57.6833
+Sima, 56.6833, 39.5500
+Simonicha, 56.5167, 53.8333
+Simušir Island, 46.9667, 152.0333
+Sin'avka, 47.2833, 39.2833
+Sin'kovo(Ryazanskaya Oblast), 54.6167, 38.9333
+Sin'kovo(Moskovskaya Oblast), 56.3833, 37.3167
+Sin'kovo(Tverskaya Oblast), 56.4333, 36.0667
+Sin'uga, 57.7500, 115.2167
+Sinda, 48.9500, 136.3000
+Sindor, 62.8333, 51.9500
+Sinegorje, 59.7000, 50.6667
+Sinegorsk, 47.1667, 142.5000
+Sinegorskij, 48.0000, 40.8833
+Sinen'kije, 51.2500, 45.7667
+Sinez'orki, 53.0333, 34.4333
+Sinije Lip'agi, 51.3833, 38.4833
+Sinskoje, 61.1333, 126.8000
+Sireniki, 64.4167, -173.9500
+Sirotinskaja, 49.2667, 43.6500
+Sitn'a-Šcelkanovo, 54.9667, 37.9833
+Sitniki, 56.4500, 44.1000
+Sitnikovo, 56.3833, 67.8833
+Sivaki, 52.6500, 126.7500
+Siverskij, 59.3500, 30.0833
+Sivkovo, 55.4333, 35.8833
+Sivomaskinskij, 66.6667, 62.5833
+Siz'absk, 65.0833, 53.8167
+Sizaja, 58.1167, 100.6333
+Siziman, 50.7167, 140.4333
+Sjanovo, 54.9833, 37.4167
+Skal'nyj, 58.3667, 57.9833
+Skalino, 58.5333, 40.2167
+Sklad(T'um'ati), 71.9167, 123.5500
+Skomoroški, 54.0833, 36.9500
+Skopin, 53.8500, 39.5500
+Skorodnoje, 51.0833, 37.2333
+Skovorodino, 53.9833, 123.9167
+Skriplivka, 57.5333, 30.6333
+Skuratovskij, 54.1167, 37.6000
+Skurišenskaja, 49.8667, 42.9500
+Sl'ud'anka, 51.6333, 103.7000
+Sladkij, 46.1667, 42.2833
+Sladkovo, 55.5333, 70.3333
+Slagovišci, 53.9500, 35.9000
+Slancy, 59.1000, 28.0667
+Slastucha, 51.9500, 44.5333
+Slautnoje, 63.0000, 167.9833
+Slav'anka, 42.8833, 131.3500
+Slav'ansk-Na-Kubani, 45.2500, 38.1333
+Slava, 52.1333, 129.4000
+Slavgorod, 53.0000, 78.6667
+Slavitino, 56.6833, 39.2167
+Slavkino, 52.9667, 47.1833
+Slavkovici, 57.6500, 29.0833
+Slavsk(Heinrichswalde), 55.0500, 21.6833
+Slašcevskaja, 49.8667, 42.3500
+Slednevo, 56.4167, 38.6000
+Slepino, 59.1833, 29.0333
+Sloboda(Smolenskaya Oblast), 55.5000, 31.8500
+Sloboda(Voronezhkaya Oblast), 51.1500, 40.2833
+Slobodka, 54.3667, 37.5500
+Slobodskoj, 58.7000, 50.2000
+Slonovka, 50.6500, 37.7500
+Slovinka, 58.0333, 43.1167
+Sludy, 58.8667, 36.8667
+Smachtino, 54.8500, 36.4167
+Smidovic, 48.6000, 133.8167
+Smirnych, 49.7167, 142.6333
+Smol'aninovo, 43.3167, 132.4667
+Smolensk, 54.7833, 32.0500
+Smolenskoje, 52.3333, 85.0833
+Smorodovka, 57.1333, 29.8667
+Smuskovoje, 47.3333, 45.9167
+Smycka, 56.0667, 35.9333
+Smyšl'ajevka, 53.2500, 50.3667
+Snagost', 51.3500, 34.9000
+Sobinka, 55.9833, 40.0167
+Sobolekovo, 55.6500, 51.8833
+Sobolev, 51.9333, 51.7167
+Sobolevo, 55.5167, 38.7167
+Sobolino, 53.3833, 119.7000
+Socgorodok, 50.1833, 38.1500
+Sochondo, 51.8167, 112.5333
+Soci, 43.5833, 39.7500
+Sofijsk(Khabarovskiy Kray,West), 52.2500, 133.9667
+Sofijsk(Khabarovskiy Kray,East), 51.5667, 139.8667
+Sofjanga, 65.8667, 31.2500
+Sofjino, 55.5000, 38.1833
+Sofrino, 56.1500, 37.9333
+Sofronovo, 59.8000, 36.9000
+Sogda, 50.4000, 132.2000
+Sojana, 65.8000, 43.3333
+Sojda, 61.1833, 37.6667
+Sokol(Vologodskaya Oblast), 59.4667, 40.1667
+Sokol(Sakhalinskaya Oblast), 47.2333, 142.7500
+Sokol(Sakha/Yakutiya), 72.4000, 126.8000
+Sokol'nikovo, 55.3500, 35.8167
+Sokol'skoje, 57.1333, 43.2167
+Sokolka, 55.5667, 51.5000
+Sokolova Pustyn', 54.8500, 38.0500
+Sokolovo(Komi), 65.3500, 56.9500
+Sokolovo(Bryanskaya Oblast), 52.9167, 34.6500
+Sokolovo(Altayskiy Kray), 52.5500, 84.7667
+Sokolovo(Tambovskaya Oblast), 52.8167, 42.4333
+Sokolovo(Moskovskaya Oblast), 56.0333, 36.9167
+Sokolovo-Kundr'ucenskij, 47.8333, 39.9500
+Sokrutovka, 47.9000, 46.5500
+Sokur(Saratovskaya Oblast), 52.0167, 45.8000
+Sokur(Novosibirskaya Oblast), 55.2167, 83.2167
+Sol'cy, 58.1333, 30.3333
+Sol'onoje, 44.0500, 40.8833
+Sol'onoje Zajmišce, 47.9333, 46.1167
+Sol'vycegodsk, 61.3500, 46.8667
+Soldatskaja, 43.8000, 43.8167
+Soldatsko-Stepnoje, 49.5333, 45.5000
+Solenoje, 46.2333, 42.5333
+Solenoje Zajmišce, 47.9333, 46.1167
+Solginskij, 61.0833, 41.3167
+Soligalic, 59.0833, 42.2833
+Solikamsk, 59.6500, 56.7833
+Solncedar, 44.5667, 38.0167
+Solncevo, 55.6500, 37.4000
+Solnecnogorsk, 56.1833, 36.9833
+Solodca, 49.6500, 44.2833
+Solodniki, 48.4167, 45.2667
+Solomennikova, 58.3333, 89.0333
+Solomennoje, 61.8500, 34.3167
+Solonešnoje, 51.6667, 84.3500
+Solonka, 50.2167, 41.4667
+Solotca, 54.8000, 39.8500
+Solovjovka, 60.7667, 30.1500
+Solovjovsk(Amurskaya), 54.2333, 124.4333
+Solovjovsk(Chitinskaya Oblast), 49.9167, 115.7000
+Solton, 52.8333, 86.4667
+Solza, 64.5500, 39.4833
+Somino, 59.3500, 34.8667
+Somnitel'nyj, 52.2000, 139.0667
+Somovo(Orlovskaya Oblast), 52.8833, 34.9667
+Somovo(Voronezhkaya Oblast), 51.7333, 39.3833
+Sonduga, 60.1333, 41.9167
+Sonkovo, 57.7833, 37.1500
+Sonostrov, 66.1500, 34.1667
+Sopki, 57.1000, 30.9167
+Sorocinsk, 52.4333, 53.1667
+Sorockino, 57.0333, 68.8667
+Sorok, 52.3333, 100.2000
+Sorokino(Altayskiy Kray), 53.7500, 84.9667
+Sorokino(Krasnoyarskiy Kray,Mansky/North), 55.8667, 93.2500
+Sorokino(Krasnoyarskiy Kray,Krasnoturansky), 54.2167, 91.5167
+Sorovskije, 59.8833, 71.5667
+Sorsk(Dzerzhinskiy), 54.0000, 90.2333
+Sortavala, 61.7000, 30.6833
+Sorvizi, 57.8667, 48.5333
+Sos'va(Sverdlovskaya Oblast), 59.1667, 61.8333
+Sos'va(Khanty-Mansiyskiy), 63.6667, 62.1000
+Sosedka, 53.2500, 42.6667
+Sosedno, 58.2333, 28.7000
+Sosenki, 55.5667, 37.4333
+Soskovo, 52.7500, 35.3833
+Sosnicy, 57.6333, 30.4167
+Sosnogorsk, 63.6167, 53.8500
+Sosnovaja Maza, 52.5000, 47.8833
+Sosnovec, 64.4333, 34.4500
+Sosnovica, 60.3500, 40.8333
+Sosnovka(Chuvashiya), 56.2167, 47.2167
+Sosnovka(Tambovskaya Oblast), 53.2333, 41.3667
+Sosnovka(Ul'yanovskaya Oblast), 54.1000, 46.6333
+Sosnovka(Kirovskaya Oblast,South), 56.2833, 51.2833
+Sosnovka(Kirovskaya Oblast,Central), 57.8000, 51.7167
+Sosnovka(Udmurtiya), 57.2667, 53.5167
+Sosnovka(Murmanskaya Oblast), 66.5000, 40.5333
+Sosnovka(Penzenskaya Oblast), 52.4333, 43.4833
+Sosnovka(Buryatiya), 54.1500, 109.5833
+Sosnovka(Tul'skaya Oblast), 54.5167, 38.1333
+Sosnovka(Moskovskaya Oblast), 54.9000, 38.6833
+Sosnovka(Tomskaya Oblast), 59.1667, 81.3000
+Sosnovo(Leningradskaya Oblast), 60.5500, 30.2500
+Sosnovo(Permskaya Oblast), 56.7000, 54.5833
+Sosnovo-Oz'orskoje, 52.5167, 111.5000
+Sosnovoborsk, 53.3000, 46.2667
+Sosnovskij, 54.6000, 73.1667
+Sosnovskoje, 55.8000, 43.1667
+Sosnovyj Bor(Permskaya Oblast), 57.1167, 55.0500
+Sosnovyj Bor(Leningradskaya Oblast), 59.9167, 29.1167
+Sosnovyj Solonec, 53.2833, 49.5500
+Sotnicyno, 54.2833, 41.8167
+Sovetka, 47.5000, 39.2500
+Sovetsk(Tul'skaya Oblast), 53.9333, 37.6500
+Sovetsk(Kirovskaya Oblast), 57.6167, 48.9667
+Sovetsk(Tilsit,Kaliningradskaya), 55.0833, 21.8833
+Sovetskaja(Krasnoyarskiy Kray), 44.7667, 41.1833
+Sovetskaja(Rostovskaya Oblast), 49.0000, 42.1167
+Sovetskaja(Stavropol'skiy Kray), 44.0333, 44.0500
+Sovetskaja Gavan', 48.9667, 140.3000
+Sovetskij(Mariy-El), 56.7667, 48.5333
+Sovetskij(Leningradskaya Oblast), 60.5333, 28.6833
+Sovetskij(Orenburgskaya Oblast), 51.0667, 56.4833
+Sovetskoje(Chechnya), 42.8667, 45.6833
+Sovetskoje(Belgorodskaya Oblast), 50.3500, 39.0167
+Sovetskoje(Kalmykiya), 47.3000, 44.5167
+Sovetskoje(Saratovskaya Oblast), 51.4500, 46.7333
+Sovetskoje(Kabardino-Balkariya), 43.3167, 43.6000
+Sovpolje, 65.3000, 43.9167
+Sozimskij, 59.7333, 52.2667
+Spas-Demensk, 54.4167, 34.0167
+Spas-Klepiki, 55.1333, 40.2167
+Spas-Zaulok, 56.4833, 36.5667
+Spass, 55.9167, 35.9167
+Spassk-Dal'nij, 44.6167, 132.8000
+Spassk-R'azanskij, 54.4000, 40.3833
+Spasskij, 53.7000, 59.2000
+Spasskoje(Orlovskaya Oblast), 53.1000, 36.4000
+Spasskoje(Nizhegorodskaya Oblast), 55.8667, 45.7000
+Spasskoje(Tul'skaya Oblast), 54.0833, 38.4667
+Spirovo, 57.4333, 34.9833
+Splavnucha, 51.0833, 45.3667
+Spokojnaja, 44.2500, 41.4167
+Spornoje, 62.3333, 151.0500
+Sredn'aja Achtuba, 48.7167, 44.8667
+Sredn'aja Ol'okma, 55.4333, 120.5500
+Srednegorje, 60.5667, 29.4167
+Srednekolymsk, 67.4500, 153.6833
+Srednij Ikorec, 51.0833, 39.7500
+Srednij Kalar, 55.8500, 117.4000
+Srednij Urgal, 51.1500, 132.9833
+Srednij Vas'ugan, 59.2667, 78.2500
+Sretensk, 52.2500, 117.7167
+Sretenskoje, 56.4667, 96.4167
+St Petersburg(Leningrad,Petrograd), 59.9167, 30.2500
+Stancionno-Ojašinskij, 55.4667, 83.8833
+Stanovoj Kolodez', 52.8500, 36.2667
+Star', 53.6167, 34.1500
+Staraja, 59.9167, 30.6333
+Staraja Belica, 51.9833, 35.2167
+Staraja Belogorka, 52.0833, 53.2833
+Staraja Duginka, 54.3333, 38.7500
+Staraja Kriuša, 50.2000, 41.1500
+Staraja Kulatka, 52.7167, 47.6167
+Staraja Kupavna, 55.8000, 38.1667
+Staraja Kupavnal, 55.8000, 38.1667
+Staraja Majna, 54.6000, 48.9500
+Staraja Poltavka, 50.4667, 46.4667
+Staraja Porubezka, 52.0500, 49.1833
+Staraja Racejka, 53.3667, 48.0500
+Staraja Russa, 58.0000, 31.3833
+Staraja Ruza, 55.6500, 36.3333
+Staraja Sachca, 54.4167, 49.9667
+Staraja Sitn'a, 54.9333, 38.1500
+Staraja Terizmorga, 54.2667, 44.5333
+Staraja Toropa, 56.2833, 31.6667
+Staraja Veduga, 51.8000, 38.5167
+Staraja Vicuga, 57.2667, 41.8833
+Starbejevo, 55.9167, 37.4667
+Starica(Tverskaya Oblast), 56.5000, 34.9333
+Starica(Astrakhankaya Oblast), 48.2167, 45.9333
+Starica(Leningradskaya Oblast), 59.0667, 29.5000
+Starij R'ad, 58.0833, 34.9000
+Starina, 59.6167, 44.7000
+Starnikovo, 55.3667, 38.4000
+Staro-Podgorodneje, 54.7667, 38.9500
+Staroalejskoje, 51.0000, 82.0167
+Starobacaty, 54.2333, 86.1167
+Starobaltacevo, 56.0167, 55.9333
+Starocerkasskaja, 47.2500, 40.0500
+Starocuruchajtuj, 50.2000, 119.2500
+Starod'umejevo, 55.2667, 54.3667
+Staroderev'ankov-Skaja, 46.1333, 38.9667
+Starodub, 52.5833, 32.7667
+Starogan'kino, 53.9167, 52.2500
+Staroje, 59.2667, 40.6667
+Staroje Bojsarovo, 55.5167, 53.9000
+Staroje Drozzanoje, 54.7333, 47.5667
+Staroje Ibrajkino, 54.8667, 51.0333
+Staroje Jaškino, 52.8167, 52.9500
+Staroje Jermakovo, 54.0667, 51.9833
+Staroje Olenicevo, 45.5667, 47.1833
+Staroje Rachino, 58.1333, 32.6500
+Staroje Sindrovo, 54.4167, 44.1000
+Staroje Slavkino, 52.5667, 45.1333
+Staroje Ustje, 53.4667, 41.8500
+Staroje Šajgovo, 54.3000, 44.4333
+Staroje Šajmurzino, 54.7500, 47.9667
+Starojurjevo, 53.3500, 40.7000
+Starokurucevo, 55.1500, 54.0667
+Staroleuškovskaja, 45.9833, 39.7333
+Starominskaja, 46.5167, 39.0667
+Staromušta, 55.8167, 54.2333
+Staronikolajevo, 55.6167, 36.2667
+Staroseslavino, 53.2000, 40.4167
+Starosoldatskoje, 56.2000, 72.6167
+Starosubchangulovo, 53.1000, 57.4333
+Starotimoškino, 53.7167, 47.5333
+Starotitarovskaja, 45.2333, 37.1500
+Staroutkinsk, 57.2333, 59.3333
+Starozil'sk, 56.5667, 47.2833
+Starozil'skij, 56.5667, 47.2833
+Starozilovo, 54.2333, 39.9167
+Starošcerbinovskaja, 46.6167, 38.6667
+Starošešminsk, 55.3667, 51.2500
+Staryj Ajbesi, 54.9500, 47.0500
+Staryj Bagr'az, 54.9000, 51.6500
+Staryj Bir'uz'ak, 44.7833, 46.9000
+Staryj Bol'ševik, 55.9500, 37.7833
+Staryj Chop'or, 51.5000, 42.9667
+Staryj Cindant, 50.5500, 115.5500
+Staryj Kistruss, 54.4667, 40.5667
+Staryj Lesken, 43.3333, 43.9167
+Staryj Medved', 58.3000, 30.5000
+Staryj Oskol, 51.3167, 37.8500
+Staryj Tukšum, 53.7000, 48.5500
+Staryje Burasy, 52.2667, 46.1500
+Staryje Maty, 55.2333, 53.9167
+Staryje Turdaki, 53.9167, 45.4833
+Staryje Z'atcy, 57.3500, 52.6500
+Stavropol'(Voroshilovsk), 45.0333, 41.9833
+Stavrovo, 56.1333, 40.0000
+Stegalovka, 52.4000, 38.3167
+Stekl'anka, 59.1333, 41.6167
+Steklino, 56.8500, 32.1667
+Steksovo, 55.2833, 43.4167
+Stepancevo(Moskovskaya Oblast), 56.3667, 36.1667
+Stepancevo(Vladimirskaya Oblast), 56.1333, 41.7000
+Stepanovka(Tyumenskaya Oblast), 57.2167, 67.4333
+Stepanovka(Orenburgskaya Oblast), 52.0667, 53.0333
+Stepanovo, 55.7167, 38.4667
+Stepanovskoje, 55.7833, 37.1667
+Stepanšcino, 55.2500, 38.5000
+Stepnoj, 48.9333, 45.6000
+Stepnoje(Stavropol'skiy Kray), 44.2833, 44.6000
+Stepnoje(Saratovskaya Oblast), 51.4000, 46.8667
+Stepurino, 56.4000, 35.2667
+Sterlibaševo, 53.4667, 55.2500
+Sterlitamak, 53.6167, 55.9667
+Stezki, 53.1000, 41.2167
+Stodolišce, 54.1833, 32.6500
+Stojba, 52.8167, 131.7167
+Stolbišci, 55.6500, 49.2333
+Stolbovo, 52.6333, 34.7833
+Stolpino, 57.4000, 42.9167
+Storozevaja, 43.8833, 41.4500
+Storozevsk, 61.9500, 52.2667
+Straševici, 56.8167, 34.6000
+Strel'na(Murmanskaya Oblast), 66.1000, 38.6667
+Strel'na(Sankt-Peterburg), 59.8500, 30.0333
+Strel'skaja, 59.4667, 47.7833
+Streleckije Vyselki, 54.2000, 38.9500
+Strelica, 51.6167, 38.9167
+Strelka, 58.0833, 93.0167
+Strelka-Cun'a, 61.7500, 102.8000
+Strelkovo, 55.4667, 37.6167
+Stremilovo, 55.1500, 37.1500
+Strizi, 58.5000, 49.2167
+Stroitel', 50.7833, 36.4333
+Stromyn', 56.0500, 38.4833
+Strugi-Krasnyje, 58.2833, 29.1000
+Strunino, 56.3833, 38.5667
+Strupna, 54.7167, 38.8000
+Stud'onoje(Novosibirskaya Oblast), 53.6167, 77.5167
+Stud'onoje(Orenburgskaya Oblast), 51.6000, 53.1667
+Studenec, 54.8667, 48.2667
+Stupino, 54.8833, 38.0833
+Subbotino, 53.0667, 91.9167
+Subchankulovo, 54.5667, 53.8167
+Suchaja, 52.5333, 107.1000
+Suchana, 68.7500, 118.0000
+Suchinici, 54.1000, 35.3333
+Suchobezvodnoje, 57.0500, 44.8333
+Suchoborka, 59.1000, 49.9667
+Suchodol(Tul'skaya Oblast), 54.4500, 37.3667
+Suchodol(Samarskaya Oblast), 53.9167, 51.2333
+Suchodol'skij, 53.7167, 38.2833
+Suchoj, 47.1000, 41.3500
+Suchoj Log, 56.9167, 62.0167
+Suchoj Pit, 58.8000, 92.8167
+Suchorecka, 52.8167, 52.4500
+Suchotinka, 52.5167, 41.5833
+Suchotinskij, 47.3000, 44.5167
+Suchov Pervyj, 49.9833, 43.4667
+Suchoverkovo, 56.6167, 35.5833
+Sud'bodarovka, 52.3167, 54.1167
+Suda, 59.1500, 37.5500
+Sudaj, 58.9667, 43.1333
+Sudbišci, 52.9500, 37.6500
+Sudislavl', 57.8833, 41.7167
+Sudnikovo, 55.8833, 36.0333
+Sudogda, 55.9500, 40.8333
+Sudza, 51.2000, 35.2667
+Sugonovo, 54.6833, 36.6833
+Sugurovo, 53.4167, 46.4833
+Sukkozero, 63.1833, 32.3000
+Sukmanovka, 51.7833, 41.5667
+Sukovo, 54.9000, 38.3167
+Sukroml'a, 56.8833, 34.7333
+Suksun, 57.1167, 57.4000
+Sulak(Saratovskaya Oblast), 51.8667, 48.3500
+Sulak(Dagestan), 43.2667, 47.5333
+Suleja, 55.1500, 58.8333
+Sulgino, 55.8333, 35.9167
+Sulin, 48.9000, 40.1167
+Sulinskij, 47.8667, 40.1000
+Sultan-Saly, 47.3500, 39.5833
+Sum'atino, 55.0000, 36.3500
+Sumarokovo, 55.7667, 35.9167
+Sumki, 55.0500, 65.7333
+Sumkino, 58.1500, 68.3500
+Sumskij Posad, 64.2500, 35.4167
+Sumy, 54.8000, 80.4333
+Suna, 57.8500, 50.0833
+Suntar, 62.1667, 117.6667
+Suojärvi, 62.0833, 32.3500
+Suordach, 66.7167, 132.0667
+Suponevo, 53.2000, 34.3000
+Sura, 53.8833, 45.7500
+Surava, 52.9500, 41.3000
+Suraz, 53.0167, 32.4000
+Surgut, 61.2333, 73.3333
+Surovaticha, 55.7500, 43.9333
+Surovikino, 48.6000, 42.8500
+Surovo, 55.6167, 105.6000
+Sursk, 53.0667, 45.7000
+Surskij Majdan, 55.0167, 46.5333
+Surskoje, 54.5000, 46.7333
+Susanino(Khabarovskiy Kray), 52.7833, 140.1000
+Susanino(Leningradskaya Oblast), 59.5000, 30.3667
+Susanino(Kostromskaya Oblast), 58.1500, 41.6000
+Suslonger, 56.3000, 48.2167
+Susuman, 62.7833, 148.1667
+Sut-Chol', 51.4000, 91.2833
+Suvo, 53.6500, 110.0000
+Suvorka, 56.5500, 103.4000
+Suvorov, 54.1167, 36.5000
+Suvorovo, 56.1167, 35.9000
+Suz'omka, 52.3167, 34.0833
+Suzdal', 56.4167, 40.4333
+Suzun, 53.7833, 82.3167
+Sušn'aki Pervoje, 57.8833, 88.7833
+Sv'atoslavka, 51.3333, 43.4333
+Svataj, 67.9500, 151.9000
+Sveca, 58.2667, 47.5333
+Sven', 53.1500, 34.3500
+Sverbejevo, 53.6000, 123.2500
+Sverdlovo(Saratovskaya Oblast), 51.2667, 44.5667
+Sverdlovo(Tverskaya Oblast), 56.6333, 36.6167
+Sverdlovsk(Ekaterinburk), 56.8500, 60.6000
+Svetlaja, 46.5500, 138.3000
+Svetlogorsk, 54.9500, 20.1667
+Svetlograd, 45.3333, 42.8333
+Svetloje, 57.0500, 53.6333
+Svetlyj(Irkutskaya Oblast), 58.4333, 115.9167
+Svetlyj(Kaliningradskaya), 54.6833, 20.1333
+Svetlyj(Orenburgskaya Oblast), 50.7833, 60.8833
+Svetlyj Jar, 48.4833, 44.7667
+Svetogorsk, 61.1167, 28.8500
+Svezen'kaja, 54.0167, 42.4333
+Svir'stroj, 60.8000, 33.7167
+Svirica, 60.4833, 32.8500
+Svirsk, 53.0667, 103.3500
+Svitino, 54.9000, 35.8167
+Svišcovka, 52.8500, 43.7333
+Svoboda(Rostovskaya Oblast), 47.2000, 40.6500
+Svoboda(Kurskaya Oblast), 51.9667, 36.2833
+Svobodnaja, 46.8000, 143.3833
+Svobodnyj(Saratovskaya Oblast), 52.3333, 46.3667
+Svobodnyj(Amurskaya), 51.4000, 128.1333
+Svojna, 54.1500, 36.6500
+Syalach, 66.2000, 124.0000
+Sycova, 57.5833, 69.3333
+Sycovka, 55.8333, 34.2833
+Syktyvkar, 61.6667, 50.7667
+Syloga, 63.8333, 43.6500
+Sym, 60.3333, 88.3833
+Syn'a, 65.3667, 57.7000
+Synkovo, 55.3500, 37.6333
+Syntul, 55.0000, 41.3000
+Syrcan, 57.3667, 50.2500
+Syrskij, 52.5667, 39.4833
+Sysert', 56.4833, 60.8167
+Systyg-Chem, 52.6667, 95.5000
+Syt'kovo, 56.5167, 34.0167
+Syzran', 53.1500, 48.4500

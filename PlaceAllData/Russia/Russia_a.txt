@@ -1,0 +1,342 @@
+Abagajtuj, 49.5833, 117.8167
+Abaj, 50.4500, 85.0833
+Abakan, 53.7167, 91.4333
+Abakanovo, 59.3000, 37.6500
+Abalak, 58.1333, 68.6000
+Aban, 56.6833, 96.0667
+Abatskij, 56.3000, 70.4667
+Abaza, 52.6500, 90.1000
+Abdrachmanovo, 54.7667, 52.5000
+Abdulino, 53.7000, 53.6667
+Abdulovo, 54.2667, 53.4500
+Abez', 66.5333, 61.7000
+Abinsk, 44.8667, 38.1500
+Abramcevo, 55.8333, 37.8333
+Abramovka, 51.2000, 41.0167
+Abramovskaja, 65.1833, 51.7167
+Abrau-D'urso, 44.7167, 37.6167
+Abzanovo, 53.8333, 58.6000
+Acchoj-Martan, 43.1833, 45.3000
+Achtuba, 51.6167, 44.3667
+Achtubinsk, 48.2833, 46.1667
+Achty, 41.4667, 47.7167
+Achtyrskij, 44.8667, 38.3333
+Acikak, 54.1833, 106.3000
+Acikulak, 44.5667, 44.8333
+Acimovy Vtoryje, 60.0667, 75.2000
+Acinsk, 56.2833, 90.5000
+Acisu, 42.6333, 47.6667
+Acit, 56.8000, 57.9000
+Acujevo, 45.7167, 37.7500
+Acvez, 58.3500, 47.7667
+Adak, 66.5000, 59.6333
+Adamovka, 51.5333, 59.9333
+Adamovskoje, 54.8667, 35.9500
+Adaševo, 53.9333, 44.3167
+Adimi, 47.3333, 138.9333
+Adler, 43.4500, 39.9167
+Adrianovka, 51.5667, 114.5000
+Adujevo, 54.9833, 35.9833
+Adyge, 44.3167, 41.9500
+Adyk, 45.8000, 45.6333
+Adz'vavom, 66.6000, 59.2000
+Adzima, 48.1333, 139.6667
+Afanasjevka, 50.7833, 38.6000
+Afanasjevo(Tul'skaya Oblast), 54.3333, 37.0167
+Afanasjevo(Moskovskaya Oblast), 55.3000, 36.2000
+Afanasjevskoje, 56.8167, 58.2833
+Afipskij, 44.9167, 38.8333
+Afonicha, 68.2167, 53.2833
+Afrikanda, 67.4167, 32.7167
+Aga, 51.2000, 115.1667
+Agafonovka, 50.6000, 47.4333
+Agapa, 71.4500, 89.2500
+Agapovka, 53.3000, 59.4667
+Agejevo, 54.1667, 36.4833
+Aginskoje(Aginskiy Buryatskiy), 51.1000, 114.5333
+Aginskoje(Krasnoyarskiy Kray), 55.2500, 94.9167
+Agnije-Afanasjevskij, 51.9500, 138.7500
+Agraf'novka, 47.7500, 39.4833
+Agrafënovka, 47.7500, 39.4833
+Agryz, 56.5500, 53.0000
+Agvali, 42.5500, 46.1000
+Aim, 58.8333, 134.2000
+Ajan(Khabarovsk), 56.4500, 138.1667
+Ajan(Buryatia), 54.7167, 110.9167
+Ajdar, 50.0500, 38.9333
+Ajdyrlinskij, 52.0500, 59.8333
+Ajkino, 62.2500, 49.9333
+Ajutinskij, 47.7667, 40.1333
+Ak-Dovurak, 51.2667, 90.5167
+Akatjevo, 54.9833, 38.7500
+Akatova, 55.1500, 31.8000
+Akbulak, 51.0167, 55.6167
+Akima, 53.1000, 115.7333
+Akjar, 51.8333, 58.2333
+Akkani, 65.5000, -171.1667
+Akkermanovka, 51.2333, 58.2500
+Aks'onovo, 58.8500, 101.7167
+Aks'onovo-Zilovskoje, 53.0667, 117.5333
+Aksaj, 47.2500, 39.8667
+Aksakovo, 54.0333, 54.1500
+Aksarka, 66.6000, 67.7667
+Aksenkino, 53.9833, 53.1000
+Aksentjevo, 55.4167, 35.9000
+Aksinjino(Moskovskaya Oblast,Shchyolkovo), 56.0333, 38.2000
+Aksinjino(Moskovskaya Oblast,Odintsovo), 55.7333, 36.9833
+Aksubajevo, 54.8667, 50.8333
+Aksënovo, 55.6667, 38.2500
+Akt'ubinskij, 54.8167, 52.7833
+Aktanyš, 55.7167, 54.0833
+Aktaš, 50.3000, 87.7333
+Akulici Pervyje, 53.1833, 33.2167
+Akulovo(Moskovskaya Oblast), 55.5167, 36.7000
+Akulovo(Vladimirskaya Oblast), 56.0833, 38.9833
+Akuticha, 52.4500, 84.4833
+Akuša, 42.2833, 47.3500
+Akša, 50.2667, 113.2833
+Al'menevo, 54.9500, 63.5667
+Al'metjevsk, 54.8833, 52.3333
+Al'mez, 60.0500, 48.0500
+Al'n'aš, 56.7333, 54.7167
+Al'oškino, 58.5833, 100.5333
+Al'ošn'a(Bryanskaya Oblast), 53.6333, 33.4833
+Al'ošn'a(Tul'skaya Oblast), 54.2333, 37.2667
+Alabino, 55.5167, 37.0167
+Alad'ino, 54.8167, 38.2000
+Aladjino, 56.3500, 37.0667
+Alagir, 43.0500, 44.2333
+Alak'ul'a, 59.7333, 29.9333
+Alakurtti, 66.9500, 30.3000
+Alapajevsk, 57.8667, 61.7000
+Alatyr', 54.8500, 46.6000
+Albazino, 53.3833, 124.0833
+Aldan, 58.6167, 125.4000
+Alechovšcina, 60.4167, 33.8667
+Alejsk, 52.4667, 82.7500
+Aleksandrijskaja, 43.9000, 47.1333
+Aleksandro-Nevskaja, 43.9167, 46.5833
+Aleksandro-Nevskij, 53.4667, 40.2167
+Aleksandrov, 56.4000, 38.7167
+Aleksandrov Gaj, 50.1500, 48.5667
+Aleksandrovka(Rostovskaya Oblast), 46.7833, 39.0167
+Aleksandrovka(Samarskaya Oblast), 52.6000, 50.6167
+Aleksandrovka(Krasnoyarskiy Kray), 56.5333, 90.7833
+Aleksandrovka(Rostovskaya Oblast), 47.4333, 39.2167
+Aleksandrovsk-Sachalinskij, 50.9000, 142.1667
+Aleksandrovskaja(Leningradskaya Oblast), 59.7333, 30.3500
+Aleksandrovskaja(Sankt-Peterburg), 60.0500, 29.9833
+Aleksandrovskij, 51.0500, 36.7333
+Aleksandrovskij Zavod, 50.9167, 117.9500
+Aleksandrovskij Šl'uz, 59.4333, 89.3333
+Aleksandrovskoje(Stavropol'skiy Kray), 44.7000, 43.0000
+Aleksandrovskoje(Tomskaya Oblast,Aleksandrovsky), 60.4333, 77.8333
+Aleksandrovskoje(Tomskaya Oblast,Tomsky), 56.7333, 85.3833
+Aleksaškino, 50.9500, 47.7000
+Aleksejevka(Saratovskaya Oblast), 52.3000, 48.0167
+Aleksejevka(Omskaya Oblast), 55.3667, 72.0500
+Aleksejevka(Novosibirskaya Oblast), 54.5167, 81.1333
+Aleksejevka(Altayskiy Kray), 52.5000, 79.5500
+Aleksejevka(Samarskaya Oblast,Borsky), 52.5833, 51.2833
+Aleksejevka(Samarskaya Oblast,Kinel), 53.2500, 50.5000
+Aleksejevka(Penzenskaya Oblast), 53.0333, 42.7667
+Aleksejevka(Saratovskaya Oblast), 51.8167, 43.9333
+Aleksejevka(Belgorodskaya Oblast), 50.6167, 38.7000
+Aleksejevka(Kaluzhskaya Oblast), 54.6833, 36.5667
+Aleksejevka(Rostovskaya Oblast,Matveyevo-Kurgansky), 47.6333, 38.8167
+Aleksejevka(Rostovskaya Oblast,Rodionovo-Nesvetaysky), 47.6833, 39.9000
+Aleksejevo-Lozovskoje, 49.4000, 40.6500
+Aleksejevo-Tuzlovka, 47.8333, 39.4000
+Aleksejevsk, 57.8333, 108.3833
+Aleksejevskaja, 50.2833, 42.1833
+Aleksejevskoje, 55.3000, 50.1000
+Aleksin, 54.5167, 37.0833
+Alešino(Kaluzhskaya Oblast), 55.0667, 36.0833
+Alešino(Moskovskaya Oblast), 56.1500, 37.7500
+Aleški, 51.6333, 41.7667
+Aleškovo, 54.8833, 36.3833
+Algaci, 50.7167, 117.7833
+Algasovo, 53.6833, 41.6667
+Alikovo, 55.7500, 46.7500
+Allach-Jun', 61.1333, 138.0500
+Almaznij, 48.0333, 40.0500
+Almaznyj, 48.0333, 40.0500
+Almazovo, 55.8500, 38.0333
+Alnaši, 56.1833, 52.4667
+Alovo, 54.6333, 46.4500
+Altaj, 53.4500, 91.8000
+Altajskij, 51.9667, 85.3667
+Altan(Chitinskaya Oblast,Krasnochikoysky), 49.8833, 109.0667
+Altan(Chitinskaya Oblast,Kyrinsky), 49.5167, 111.5333
+Altata, 51.1167, 48.7333
+Altay, 60.3333, 68.9667
+Altuchovo, 52.6667, 34.3333
+Altynaj, 57.0667, 62.0000
+Alygdzer, 53.6333, 98.2667
+Alzamaj, 55.5500, 98.6500
+Amazar, 53.9000, 120.8833
+Ambarcik(Krasnoyarskiy Kray), 55.1500, 95.7667
+Ambarcik(Sakha/Yakutiya), 69.6500, 162.3333
+Ambarnyj, 65.9333, 33.7167
+Amderma, 69.7500, 61.6500
+Amerevo, 55.9167, 38.0500
+Amga, 60.8833, 132.0000
+Amguema, 66.9667, -179.2667
+Amursk, 50.2167, 136.8667
+Amz'a, 56.2167, 54.3833
+An'kovo, 56.9500, 39.9500
+An'ujsk, 68.3000, 161.6333
+Anadyr', 64.7500, 177.4833
+Anapa, 44.8833, 37.3167
+Anastasijevka, 47.5667, 38.5167
+Anastasijevskaja, 45.2167, 37.8833
+Anaš, 54.8667, 91.0000
+Anciferovo(Novgorodskaya Oblast), 58.9667, 34.0167
+Anciferovo(Moskovskaya Oblast), 55.5500, 38.8167
+Andomskij Pogost, 61.2333, 36.6000
+Andr'ušino, 59.2000, 62.9833
+Andreapol', 56.6500, 32.2500
+Andrejevka(Moskovskaya Oblast), 55.1167, 38.6167
+Andrejevka(Moskovskaya Oblast), 55.9833, 37.1333
+Andrejevka(Orenburgskaya Oblast), 52.3167, 51.9167
+Andrejevka(Bashkortostan), 55.7000, 54.3833
+Andrejevo, 55.9333, 41.1333
+Andrejevsk, 58.1000, 114.1333
+Andrejevskaja, 47.3500, 43.0333
+Andrejevskoje(Kaluzhskaya Oblast), 54.3833, 36.2000
+Andrejevskoje(Moskovskaya Oblast), 55.7667, 36.5833
+Andrejevskoje(Vladimirskaya Oblast), 56.4000, 39.0167
+Andrejkovici, 52.4167, 33.0000
+Andronovskoje, 60.6500, 34.7667
+Androsovka, 52.6833, 49.5833
+Andzijevskij, 44.2333, 43.0833
+Anga, 53.9667, 106.2000
+Angarsk, 52.5667, 103.9000
+Angaul, 53.8167, 100.3000
+Anichovo, 51.4833, 60.2500
+Anikino(Omskaya Oblast), 56.5333, 73.9333
+Anikino(Chitinskaya Oblast), 53.4333, 120.3333
+Anikovo, 59.3833, 43.7500
+Aniskino, 55.9000, 38.1000
+Aniva, 46.7167, 142.5333
+Anjudin, 62.5500, 58.2000
+Anna, 51.4833, 40.4167
+Annenskij Most, 60.7500, 37.1667
+Annenskoje, 53.1333, 60.4333
+Annino, 59.7667, 30.0500
+Anninskije Mineral'nyje Vody, 52.7333, 140.2000
+Anno-Rebrikovo, 49.6000, 40.2000
+Anopino, 55.7000, 40.6667
+Anpilogovo, 51.7833, 36.0167
+Antipino(Tyumenskaya Oblast), 57.8167, 66.5667
+Antipino(Tverskaya Oblast), 55.9167, 33.2667
+Antipovka, 49.8333, 45.3333
+Antonovka, 54.9167, 49.5000
+Antropovo(Kostromskaya Oblast), 58.4333, 43.0000
+Antropovo(Moskovskaya Oblast), 55.2500, 37.6500
+Antun', 47.6000, 135.7667
+Antuševo(Vologodskaya Oblast), 59.9000, 37.6667
+Antuševo(Vologodskaya Oblast), 59.9833, 42.3000
+Antykan, 54.9167, 135.2000
+Anucino(Penzenskaya Oblast), 52.9667, 43.8667
+Anucino(Primorskiy Kray), 43.9667, 133.0333
+Anzero-Sudzensk, 56.1167, 86.0000
+Apastovo, 55.1833, 48.5000
+Apatity, 67.5667, 33.3000
+Aprel'sk, 58.1667, 114.5667
+Aprel'skij, 53.5000, 126.2667
+Aprelevka, 55.5500, 37.0667
+Apšeronsk, 44.4667, 39.7333
+Ar'ofino, 58.2667, 39.2500
+Arbagar, 51.9333, 116.2500
+Arbaz, 57.6833, 48.3000
+Arbuzovo, 56.3500, 32.4500
+Archangel'sk(Archangel), 64.5667, 40.5333
+Archangel'skaja, 45.6833, 40.2500
+Archangel'skoje(Stavropol'skiy Kray), 44.6167, 44.0833
+Archangel'skoje(Nizhegorodskaya Oblast), 55.2167, 44.0833
+Archangel'skoje(Ul'yanovskaya Oblast), 54.4333, 48.6667
+Archangel'skoje(Voronezhskya Oblast), 51.4500, 40.9167
+Archangel'skoje(Tul'skaya Oblast), 53.2667, 37.7000
+Archangel'skoje(Moskovskaya Oblast), 55.3167, 35.9667
+Archangel'skoje(Moskovskaya Oblast), 55.7833, 37.3000
+Archara, 49.4500, 130.1167
+Archipelag Nordenšel'da, 76.7500, 96.0000
+Archipelag Nordenšel'da Islands, 76.7500, 96.0000
+Archipo-Osipovka, 44.3667, 38.5500
+Archipovka, 56.6333, 41.2333
+Archipovo, 66.4333, 45.8667
+Archonskaja, 43.1167, 44.5000
+Ardatov(Nizhegorodskaya Oblast), 55.2500, 43.1000
+Ardatov(Mordoviya), 54.8500, 46.2167
+Ardon, 43.2000, 44.3000
+Arefjevo, 57.0167, 90.6667
+Argada, 54.2333, 110.6833
+Argajaš, 55.4833, 60.8667
+Argun, 43.2667, 45.8667
+Argut, 49.8500, 87.0500
+Ariadnoje, 45.1333, 134.4167
+Aristovo, 54.6167, 36.6667
+Arja, 57.5000, 46.0000
+Arka, 60.0500, 142.2000
+Arkadak, 51.9667, 43.4667
+Arkticeskogo Instituta Island, 75.3333, 81.9167
+Arkticeskogo Island, 75.3333, 81.9167
+Arkul', 57.2833, 50.0500
+Arl'uk, 55.4333, 84.8333
+Arlan, 55.9667, 54.2500
+Armavir, 45.0000, 41.1333
+Armizonskoje, 55.9500, 67.7000
+Arnejevo, 54.9667, 37.5833
+Aromaševo, 56.8667, 68.6500
+Arpacin, 47.2333, 40.1833
+Arsenjev, 44.1667, 133.2500
+Arsenjevo, 53.7333, 36.6667
+Arsk, 56.1000, 49.9000
+Art'om, 43.3667, 132.2167
+Art'omovsk, 54.3500, 93.4333
+Art'omovskij(Sverdlovskaya Oblast), 57.3500, 61.9000
+Art'omovskij(Irkutskaya Oblast), 58.2000, 114.7500
+Art'omovskij(Primorskiy Kray), 43.4500, 132.3667
+Arti, 56.4333, 58.5333
+Artybaš, 51.8000, 87.2667
+Artyk, 64.2000, 145.1000
+Arzamas, 55.3833, 43.8333
+Aršan(Buryatiya), 51.9000, 102.4500
+Aršan(Irkutskaya Oblast), 53.9000, 99.9000
+Aršan'-Zel'men', 47.6000, 44.6000
+Asbest, 57.0000, 61.5000
+Asekejevo, 53.6000, 52.8167
+Asino, 57.0000, 86.1500
+Askino, 56.0833, 56.5667
+Askiz, 53.1333, 90.5333
+Astaškovo, 55.5333, 38.6333
+Astrachan', 46.3500, 48.0500
+Astrachanskij, 46.2000, 47.2667
+At'aševo, 54.6000, 46.1000
+At'urjevo, 54.3500, 43.3167
+Atagaj, 55.1000, 99.3833
+Atalanka, 54.8333, 103.0833
+Atamanovka, 51.9333, 113.6167
+Atamanovo, 56.4000, 93.6000
+Atary, 57.5333, 49.3000
+Atemar, 54.1833, 45.4000
+Atepcevo, 55.3333, 36.7667
+Atka, 60.8333, 151.8000
+Atkarsk, 51.8667, 45.0000
+Atlasovo, 46.0167, 142.1500
+Atmanov Ugol, 53.1167, 41.3833
+Atmis, 53.4667, 43.9500
+Atnis, 58.8000, 69.6333
+Avgustovka, 52.2667, 50.7333
+Azamatovo, 53.3000, 53.4667
+Azanka, 58.0333, 64.8000
+Azanovo, 56.7167, 48.2167
+Azejevo, 54.6833, 42.0333
+Aznakajevo, 54.8833, 53.0667
+Azov, 47.1167, 39.4167
+Aša, 55.0000, 57.2667
+Ašap, 57.1167, 56.5000
+Ašcerino, 55.6000, 37.7667
+Ašitkovo, 55.4333, 38.6000
+Ašlyk, 57.5500, 68.6667

@@ -1,0 +1,440 @@
+V'alki, 55.6500, 38.0833
+V'artsil'a, 62.1833, 30.6833
+V'atskije Pol'any, 56.2333, 51.0667
+V'atskoje(Yaroslavskaya Oblast), 57.8667, 40.2667
+V'atskoje(Khabarovskiy Kray), 48.7333, 135.7167
+V'az'ma, 55.2167, 34.3000
+V'aza, 49.2667, 41.0167
+V'azemskij, 47.5333, 134.8000
+V'azniki, 56.2500, 42.1667
+V'azovaja, 57.6500, 45.7333
+V'azovka(Volgogradskaya Oblast), 50.8667, 43.9500
+V'azovka(Ul'yanovskaya Oblast), 52.8667, 48.4000
+V'azovka(Astrakhankaya Oblast), 48.3167, 45.6000
+V'azovka(Saratovskaya Oblast), 51.8000, 45.7833
+V'azovoje(Kurskaya Oblast), 51.9000, 36.9833
+V'azovoje(Belgorodskaya Oblast), 51.1500, 37.0167
+Vaca, 55.8000, 42.7667
+Vachrušev, 48.9833, 142.9667
+Vachtan, 57.9667, 46.7000
+Vaci, 42.0833, 47.2167
+Vad, 55.5333, 44.2000
+Vadino, 55.2667, 33.2667
+Vadinsk, 53.7167, 43.0667
+Vagaj(Tyumenskaya Oblast,Omutinsky), 56.4667, 67.3000
+Vagaj(Tyumenskaya Oblast,Vagaysky), 57.9333, 69.0167
+Vajgac, 70.4167, 58.7667
+Valaam, 61.3833, 30.9500
+Valamaz, 57.5333, 52.0833
+Valdaj(Novgorodskaya Oblast), 57.9833, 33.2333
+Valdaj(Kareliya), 63.4333, 35.5000
+Valentin, 43.1333, 134.2833
+Valentinovka, 55.9167, 37.9333
+Valujec, 52.7667, 33.3833
+Valujevka, 46.7333, 43.7167
+Valujevo, 55.5833, 37.3500
+Valujki, 50.2167, 38.1333
+Vanavara, 60.3667, 102.2667
+Vanino, 49.0833, 140.2500
+Vankarem, 67.8500, -175.8333
+Vanskoje, 58.9333, 36.8667
+Varandej, 68.8000, 58.0000
+Varegovo, 57.7833, 39.2833
+Varenikovskaja, 45.1167, 37.6167
+Varenovka, 47.3000, 39.0333
+Varfolomejevka, 50.0167, 48.2000
+Vargaši, 55.3833, 65.8000
+Varlamovo, 54.6333, 60.6667
+Varna, 53.4000, 60.9667
+Varnavino, 57.4000, 45.0667
+Varzi, 56.0500, 52.8333
+Varzino, 68.3167, 38.3167
+Varzuga, 67.4000, 36.5333
+Vas'kin Bor, 58.3333, 65.4667
+Vas'unino, 55.2500, 37.0167
+Vasil'sursk, 56.1333, 46.0167
+Vasiljevka, 46.8667, 134.0500
+Vasiljevo(Tatarstan), 55.8667, 48.7000
+Vasiljevo(Arkhangel'skaya Oblast), 60.7667, 38.9833
+Vasiljevskij Moch, 57.0167, 35.9167
+Vasiljevskoje(Moskovskaya Oblast), 56.3333, 37.9000
+Vasiljevskoje(Mariy-El), 56.5167, 45.8167
+Vasiljevskoje(Ivanovskaya Oblast), 56.9333, 41.6667
+Vasiljevskoje(Moskovskaya Oblast), 55.0000, 37.4167
+Vasis, 57.3667, 74.7333
+Vaskelovo, 60.3667, 30.3667
+Vatulino, 55.6500, 36.1500
+Vaulovo, 56.1500, 39.2833
+Vavoz, 56.7833, 51.9167
+Vazgort, 64.0167, 47.0333
+Vašutino, 55.9333, 37.4333
+Vednoje, 57.1333, 36.1667
+Vedomša, 56.7333, 38.3500
+Vedrovo, 57.5500, 42.8667
+Vejdelevka, 50.1500, 38.4500
+Vekšor, 60.5500, 49.4333
+Vel'gija, 58.3833, 33.9833
+Vel'sk, 61.0833, 42.0833
+Vel't, 68.0500, 49.9167
+Velegoz, 54.7000, 37.2667
+Velet'ma, 55.3333, 42.4167
+Velickovo, 54.9833, 36.7667
+Velikaja(Kirovskaya Oblast), 59.2167, 49.0667
+Velikaja(Chukotskiy), 64.0667, 176.2000
+Velikaja Kema, 45.5000, 137.2000
+Velikij Dvor, 56.7667, 37.4167
+Velikij Ustjug, 60.7667, 46.3167
+Velikije Luki, 56.3333, 30.5333
+Velikoarchan-Gel'skoje, 50.8500, 40.7667
+Velikodvorskaja, 60.3000, 41.9667
+Velikodvorskij, 55.2500, 40.6833
+Velikoje(Vologodskaya Oblast), 59.5333, 36.9833
+Velikoje(Yaroslavskaya Oblast), 57.3500, 39.7833
+Velikookt'abr'skij, 57.4333, 33.8167
+Velikorusskoje, 54.6500, 74.6333
+Velikovisocnoje, 67.2667, 52.0167
+Velikovo, 59.3000, 42.1333
+Veliz, 55.6333, 31.2000
+Velizany, 57.5667, 65.8167
+Veljaminovo(Moskovskaya Oblast,Domodedovsky), 55.2000, 37.8667
+Veljaminovo(Moskovskaya Oblast,Istrinsky), 55.8833, 36.8667
+Vengerovo, 55.6833, 76.7500
+Venëv, 54.3500, 38.2667
+Verbilki, 56.5333, 37.6000
+Verbinskij, 47.8833, 40.0333
+Verbovskij, 55.5333, 42.0000
+Verch'aja Irmen', 54.5833, 82.2333
+Verchazovka, 50.9333, 48.7667
+Vercheje Talyzino, 55.1000, 45.8167
+Verchn'aja Amga, 59.5000, 126.1333
+Verchn'aja Cebula, 56.0333, 87.6000
+Verchn'aja Chava, 51.8333, 39.9333
+Verchn'aja Chila, 52.1000, 115.9000
+Verchn'aja Gniluša, 50.2667, 40.3833
+Verchn'aja Grajvoronka, 51.6833, 37.7667
+Verchn'aja Inta, 66.0000, 60.3333
+Verchn'aja Irmen', 54.5833, 82.2333
+Verchn'aja Orl'anka, 53.7333, 51.0667
+Verchn'aja Pyšma, 56.9167, 60.6167
+Verchn'aja Salda, 58.0333, 60.5500
+Verchn'aja Serebr'akovka, 47.3500, 42.2333
+Verchn'aja Sin'acicha, 57.9833, 61.6667
+Verchn'aja Sysert', 56.4333, 60.7667
+Verchn'aja Tarka, 56.6167, 77.5000
+Verchn'aja Tišanka, 51.3167, 40.5333
+Verchn'aja Tojma, 62.2167, 45.0000
+Verchn'aja Troica, 57.2500, 37.1333
+Verchn'aja Tura, 58.3667, 59.8167
+Verchn'aja Zaimka, 55.8500, 110.1500
+Verchn'aja Zima, 53.8000, 101.7833
+Verchnaja Buzinovka, 49.0667, 43.2000
+Verchnaja Dobrinka, 50.7667, 45.0500
+Verchnaja Maza, 52.9667, 47.9333
+Verchnaja Tereška, 52.9000, 47.4000
+Verchne-Anikin, 48.1500, 39.9833
+Verchneaks'onovskij, 48.3500, 42.6333
+Verchnebakanskij, 44.8667, 37.6500
+Verchnebuzanskij, 46.6333, 48.0333
+Verchnecaricynskij, 48.3833, 43.9500
+Verchnedneprovskij, 54.9833, 33.3500
+Verchneimbatskoje, 63.1833, 87.9667
+Verchnejarkejev, 55.4500, 54.3167
+Verchnejarkejevo, 55.4500, 54.3167
+Verchneje Šachlovo, 55.0333, 37.2500
+Verchnemakejevka, 49.1667, 41.0500
+Verchnesjezzeje, 52.7333, 51.2500
+Verchnespasskoje, 52.6500, 41.7833
+Verchnetulomskij, 68.6333, 31.7500
+Verchneural'sk, 53.8833, 59.2167
+Verchneusinskoje, 52.2333, 93.0167
+Verchnevil'ujsk, 63.4500, 120.3000
+Verchnij Amyl, 53.1333, 94.5000
+Verchnij Avz'an, 53.5333, 57.5500
+Verchnij Balyklej, 49.5667, 45.1667
+Verchnij Baskuncak, 48.2333, 46.7333
+Verchnij Byk, 50.7167, 41.2333
+Verchnij Ikorec, 51.1833, 39.7667
+Verchnij Krasnyj Pereval, 46.5500, 134.6167
+Verchnij Kuzebar, 53.3667, 93.2500
+Verchnij Landech, 56.8500, 42.6000
+Verchnij Leb'azinskij, 46.7500, 47.8333
+Verchnij Lomov, 53.4667, 43.5667
+Verchnij Lomovec, 52.2167, 38.6167
+Verchnij Mamon, 50.1667, 40.3833
+Verchnij Most, 57.5167, 28.8333
+Verchnij Nejvinskij, 57.2833, 60.1500
+Verchnij Petr'ak, 57.4833, 77.5000
+Verchnij Tagil, 57.3667, 59.9333
+Verchnij Takermen', 55.6500, 52.7167
+Verchnij Ufalej, 56.0667, 60.2333
+Verchnij Ul'chun, 49.5667, 112.5333
+Verchnij Uslon, 55.7833, 48.9500
+Verchnij Šergol'dzin, 50.2000, 108.3333
+Verchnij-Karacan, 51.4000, 41.7667
+Verchnije Dvoriki, 56.4667, 38.3667
+Verchnije Kigi, 55.4167, 58.6167
+Verchnije Korobki, 50.3167, 44.6333
+Verchnije Lipki, 49.6333, 43.8500
+Verchnije Tatyšly, 56.2833, 55.8667
+Verchnyje Nikul'asy, 60.4167, 30.7500
+Verchojansk, 67.5833, 133.4500
+Vercholensk, 54.1000, 105.5833
+Verchopuja, 61.5667, 41.5167
+Verchososna, 50.7333, 38.2333
+Verchoturje, 58.8667, 60.8000
+Verchoturovo, 58.3667, 95.3500
+Verchovazje, 60.7500, 42.0000
+Verchovino, 59.5500, 43.3167
+Verchovje, 52.8167, 37.2333
+Verchovl'an', 55.0500, 38.3500
+Verchozim, 52.9333, 46.3833
+Verchošizemje, 58.0167, 49.1167
+Verduga, 58.7667, 29.2000
+Vereb'jo, 58.6833, 32.7000
+Vereja(Moskovskaya Oblast,Ramensky), 55.6167, 38.0333
+Vereja(Moskovskaya Oblast,Orekhovo-Zuyevsky), 55.7667, 39.1000
+Vereja(Moskovskaya Oblast,Naro-Fominsky), 55.3500, 36.1833
+Veretje, 54.1333, 36.2833
+Verešcagino(Krasnoyarskiy Kray), 64.2333, 87.6167
+Verešcagino(Permskaya Oblast), 58.0833, 54.6667
+Verigino, 56.7000, 38.1333
+Vert'acij, 48.9500, 43.8833
+Vertkovo, 56.1167, 36.4167
+Vertlinskoje, 56.2333, 36.9667
+Veršina Tei, 53.3333, 89.6000
+Veršino-Darasunskij, 52.3333, 115.5333
+Veršino-Šachtaminskij, 51.3500, 117.8333
+Ves'olo-Voznesenka, 47.1500, 38.3333
+Ves'oloje(Volgogradskaya Oblast), 50.2833, 45.2500
+Ves'oloje(Rostovskaya Oblast), 47.1667, 38.7500
+Ves'olyj(Rostovskaya Oblast,Vesyolovsky), 47.1000, 40.7500
+Ves'olyj(Rostovskaya Oblast,Myasnikovsky), 47.3333, 39.3000
+Ves'olyj Jar(Primorskiy Kray), 43.9500, 135.4667
+Ves'olyj Jar(Altayskiy Kray), 51.3000, 81.1167
+Veselovskoje, 54.0000, 78.7167
+Vesjegonsk, 58.6667, 37.2667
+Vetju, 62.9500, 50.7333
+Vetl'anka, 52.8667, 51.1500
+Vetluga, 57.8500, 45.7833
+Vetluzskij(Nizhegorodskaya Oblast), 57.1833, 45.1167
+Vetluzskij(Kostromskaya Oblast), 58.3833, 45.4333
+Vetoškino, 57.3000, 49.7333
+Vešenskaja, 49.6333, 41.7167
+Veškajma(Ul'yanovskaya Oblast,West), 54.0667, 47.0333
+Veškajma(Ul'yanovskaya Oblast,East), 54.0500, 47.1333
+Veški, 55.9333, 37.6167
+Vichorevka, 56.2000, 101.1500
+Vicuga, 57.2167, 41.9333
+Vidim, 56.4833, 103.1500
+Vidlica, 61.1667, 32.3500
+Vidnoje, 55.5667, 37.6833
+Vidogošci, 56.7000, 36.3833
+Viktor, 66.1500, 58.1167
+Vikulovo, 56.8167, 70.6167
+Vil'a, 55.2500, 42.2167
+Vil'gort(Permskaya Oblast), 60.5667, 56.4500
+Vil'gort(Komi), 61.6217, 50.7606
+Vil'ujsk, 63.7500, 121.5833
+Vil'va, 58.6167, 56.8667
+Vilenki, 54.2667, 38.9167
+Vinogradovo(Moskovskaya Oblast,Mytishchinsky), 55.9500, 37.5333
+Vinogradovo(Moskovskaya Oblast,Voskresensky), 55.4167, 38.5333
+Vinogrobol', 51.8500, 36.4333
+Viny, 58.3667, 32.2167
+Vinzili, 56.9667, 65.7667
+Virandozero, 64.0833, 35.9667
+Visim, 57.6500, 59.5000
+Visl'ajevo, 54.4167, 36.7167
+Visn'aki, 55.7833, 37.9000
+Vistina, 59.7833, 28.4833
+Vitim, 59.4667, 112.5667
+Vitimskij, 58.2333, 113.3000
+Vizinga, 61.0833, 50.0667
+Viškil', 58.0833, 48.3167
+Višn'akovo, 55.7500, 38.1667
+Višnevoje, 52.6333, 43.4333
+Vjuny, 55.5167, 82.9167
+Vladikavkaz(Ordzonikidze,Dzaudzhikau), 43.0500, 44.6667
+Vladimir, 56.1667, 40.4167
+Vladimirskij Tupik, 55.7000, 33.3000
+Vladimirskoje, 56.8167, 45.1167
+Vladivostok, 43.1667, 131.9333
+Vladycnoje, 58.8167, 39.4833
+Vlaskovo, 56.1833, 36.5167
+Vlasovo(Sakha/Yakutiya), 70.8000, 135.0000
+Vlasovo(Moskovskaya Oblast), 56.6333, 38.2333
+Vlazovici, 53.0167, 32.3000
+Vnukovo, 55.6333, 37.2667
+Vochrinka, 55.4000, 38.3000
+Vochtoga, 58.7833, 41.1167
+Vodnyj, 63.5333, 53.3000
+Vodosalma, 64.4833, 30.7333
+Vodovatovo, 55.4000, 43.5667
+Vodzimonje, 56.8167, 51.6333
+Vognema, 59.9833, 38.1667
+Voj-Voz(Komi,Pechorsky), 64.3333, 55.1167
+Voj-Voz(Komi,Sosnogorsky), 62.9333, 54.9333
+Vojevodskoje, 52.7833, 85.5833
+Vojnica, 65.2000, 30.2500
+Vol'naja Gorka, 58.7167, 30.8500
+Vol'noje(Astrakhankaya Oblast), 47.1500, 47.6333
+Vol'noje(Omskaya Oblast), 54.2833, 71.3500
+Vol'nyj, 45.9167, 45.2333
+Vol'sk, 52.0333, 47.3833
+Vol'teva, 64.5000, 44.2000
+Volcanka, 52.5500, 49.9833
+Volcansk, 59.9333, 60.0667
+Volcenskij, 48.2333, 40.1167
+Volchov, 59.9167, 32.3333
+Volcicha, 52.0333, 80.3833
+Volcki, 52.4833, 40.7000
+Volga, 57.9500, 38.4000
+Volgino, 58.4500, 33.8667
+Volgodonsk, 47.5500, 42.1333
+Volgograd(Stalingrad,Tsaritsyn), 48.7333, 44.4167
+Volgorecensk, 57.5000, 41.0333
+Volkovo(Vologodskaya Oblast), 59.2500, 41.4500
+Volkovo(Moskovskaya Oblast), 55.7667, 36.2500
+Volkovskoje, 54.8167, 37.2167
+Volocajevka Vtoraja, 48.5667, 134.5667
+Volocanka, 71.0000, 94.4667
+Volockaja, 60.2833, 42.9833
+Volodarka, 52.7167, 83.6333
+Volodarsk, 56.2167, 43.1667
+Volodarskij(Moskovskaya Oblast), 55.5000, 37.9500
+Volodarskij(Astrakhankaya Oblast), 46.4000, 48.5333
+Volodino, 57.1000, 83.9000
+Vologda, 59.2000, 39.9167
+Voloje, 54.1500, 34.5833
+Volokolamsk, 56.0333, 35.9500
+Volokonovka, 50.4833, 37.8500
+Volokovaja, 66.4667, 48.1667
+Volonga, 67.1167, 47.6833
+Volosovo, 59.4333, 29.4833
+Volot, 57.9333, 30.7000
+Volovo(Tul'skaya Oblast), 53.5833, 38.0333
+Volovo(Lipetskaya Oblast), 52.0500, 37.8833
+Vološino(Rostovskaya Oblast,Millerovsky), 48.9167, 39.9333
+Vološino(Rostovskaya Oblast,Rodionovo-Nesvetaysky), 47.5167, 39.6667
+Vološka, 61.3333, 40.1000
+Vološno, 58.4833, 28.4833
+Volyncy, 57.8000, 45.4667
+Volzsk, 55.8833, 48.3500
+Volzskij(Volgogradskaya Oblast), 48.8333, 44.7333
+Volzskij(Samarskaya Oblast), 53.4500, 50.1167
+Vondanka, 59.1167, 47.8167
+Vonozero, 60.3667, 34.4333
+Vorbjovo, 57.3833, 102.3000
+Vorga, 53.7500, 32.7500
+Vorkuta, 67.4500, 63.9667
+Vorob'jovo, 59.6333, 40.9167
+Vorobjevka, 50.6500, 40.9333
+Vorobjevo(Moskovskaya Oblast), 56.1833, 35.7500
+Vorobjevo(Novosibirskaya Oblast), 56.1333, 76.5333
+Vorobji, 55.1500, 36.8000
+Vorobjovka, 50.6333, 40.9333
+Voroncovka(Sverdlovskaya Oblast), 59.6500, 60.2333
+Voroncovka(Voronezhkaya Oblast), 50.6167, 40.3500
+Voroncovka(Irkutskaya Oblast), 58.8500, 112.9333
+Voroncovo(Pskovskaya Oblast), 57.3000, 28.7000
+Voroncovo(Ryazanskaya Oblast), 55.2667, 40.4500
+Voronez, 51.6667, 39.1667
+Voronino, 56.4000, 36.8667
+Voronjo(Kostromskaya Oblast), 58.0000, 42.0167
+Voronjo(Murmanskaya Oblast), 68.4500, 35.3500
+Voronki, 55.8000, 37.2667
+Voronok, 52.3833, 32.6667
+Voronovkova Niva, 57.0667, 29.2667
+Voronovo(Moskovskaya Oblast), 56.0167, 83.8667
+Voronovo(Tomskaya Oblast), 55.3167, 37.1667
+Vorotajevka, 51.9333, 47.2667
+Vorotynec, 56.0667, 45.8667
+Vorotynsk, 54.4167, 36.0833
+Vorozejka, 58.2000, 90.0333
+Vorsma, 55.9833, 43.2667
+Voschod, 47.4000, 41.8333
+Vosja, 59.0167, 41.1833
+Voskresenka(Chitinskaya Oblast), 53.2500, 119.5167
+Voskresenka(Saratovskaya Oblast), 51.0167, 46.4667
+Voskresenki, 54.9500, 38.0667
+Voskresenovskoje, 59.7167, 30.7833
+Voskresensk, 55.3167, 38.7000
+Voskresenskoje(Saratovskaya Oblast), 51.8500, 46.9333
+Voskresenskoje(Nizhegorodskaya Oblast), 56.8500, 45.4333
+Voskresenskoje(Bashkortostan), 53.1333, 56.1667
+Voskresenskoje(Vladimirskaya Oblast), 56.3333, 38.4833
+Voskresenskoje(Tul'skaya Oblast), 54.1167, 37.1167
+Voskresenskoje(Yaroslavskaya Oblast), 57.8167, 37.6667
+Voskresenskoje(Vologodskaya Oblast,Cherepovetsky), 59.4333, 37.9333
+Voskresenskoje(Vologodskaya Oblast,Southeast), 58.9000, 38.6000
+Voskresenskoje(Lipetskaya Oblast), 53.2000, 38.7167
+Vostocnaja Kambal'nica, 68.3000, 46.0000
+Vostocnyj(Sverdlovskaya Oblast), 58.8000, 61.8667
+Vostocnyj(Sakhalinskaya Oblast), 53.4833, 143.0500
+Vostocnyj(Sakhalinskaya Oblast), 48.2833, 142.5667
+Vostocnyj(Moskovskaya Oblast), 55.8000, 37.8833
+Vostr'akovo, 55.3833, 37.8167
+Vostrecovo, 45.8833, 134.9667
+Vostrovo, 52.1500, 80.6333
+Vot'pa, 60.2167, 62.9500
+Votkinsk, 57.0500, 53.9833
+Vozajol', 62.8333, 51.2833
+Vozd' Proletariata, 55.4333, 39.3167
+Vozdvizenka, 53.1667, 54.2333
+Vozdvizenskoje(Stavropol'skiy Kray), 45.8333, 43.6667
+Vozdvizenskoje(Moskovskaya Oblast), 56.2000, 38.0667
+Vozdvizenskoje(Nizhegorodskaya Oblast), 56.9667, 45.6167
+Vozgaly, 58.1500, 50.1833
+Vozgora, 64.5333, 48.4167
+Vozhega, 60.4833, 40.2000
+Voznesenje, 61.0167, 35.4500
+Voznesenovka, 46.2667, 44.3500
+Voznesenskoje(Stavropol'skiy Kray), 45.8167, 43.4167
+Voznesenskoje(Nizhegorodskaya Oblast), 54.9000, 42.7667
+Vozrozdenije, 52.7000, 48.2000
+Vozzajevka, 50.7333, 128.6833
+Vracevo, 54.8833, 39.1667
+Vschody, 54.7000, 34.1000
+Vsevolozsk, 60.0167, 30.6667
+Vtoroje Potapovo, 55.9333, 37.9667
+Vtoryje Levyje Lamki, 53.2833, 41.0667
+Vurnary, 55.4833, 46.9667
+Vvedenovka, 51.3167, 128.2000
+Vvedenskoje, 55.7000, 36.9000
+Vyborg, 60.7000, 28.7500
+Vycegodskij, 61.2667, 46.8000
+Vydrino(Irkutskaya Oblast), 56.8333, 99.0333
+Vydrino(Buryatiya), 51.4500, 104.6500
+Vygonici, 53.1333, 34.0833
+Vyjezdnoje, 55.3833, 43.7833
+Vyjezzij Log, 54.9667, 93.9500
+Vyksa, 55.3000, 42.1833
+Vylkovo, 53.0833, 81.4333
+Vyntja, 60.5167, 67.3000
+Vypolzovo, 57.8833, 33.7000
+Vyrica, 59.4167, 30.3500
+Vyselki, 45.5833, 39.6333
+Vyskod', 57.7667, 30.0667
+Vysock, 60.6000, 28.5667
+Vysokaja Gora, 55.9333, 49.3167
+Vysokinici, 54.9000, 36.9167
+Vysokogornyj, 50.1500, 139.1500
+Vysokogorsk, 44.3833, 135.3833
+Vysokoje(Tverskaya Oblast), 56.7167, 34.9167
+Vysokoje(Kaluzhskaya Oblast), 54.0333, 33.7333
+Vysokoje(Tul'skaya Oblast), 54.5000, 37.0500
+Vysokoje(Moskovskaya Oblast), 55.9833, 37.1500
+Vysokovsk, 56.3167, 36.5500
+Vytegra, 61.0000, 36.4000
+Vyša, 53.8667, 42.4000
+Vyšelej, 53.4333, 45.4833
+Vyšesteblijevskaja, 45.2000, 37.0000
+Vyšgorodok, 57.0333, 28.0167
+Vyška, 57.5167, 35.9500
+Vyškov, 52.4833, 31.6833
+Vyšneol'šanoje, 52.1333, 37.6500
+Vyšnij Volocok, 57.5833, 34.5667
+Vzmorje, 47.8500, 142.5167
+Vzvad, 58.1667, 31.4833
+Yndin, 61.4000, 55.1667
+Ynykcanskij, 60.2500, 137.7167

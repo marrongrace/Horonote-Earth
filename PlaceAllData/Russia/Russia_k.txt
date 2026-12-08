@@ -1,0 +1,1044 @@
+K'achta, 50.4333, 106.4167
+K'us'ur, 70.6500, 127.2500
+Kabanovka, 53.6500, 51.3000
+Kabanovo, 55.3333, 70.8667
+Kabansk, 52.0500, 106.6500
+Kabardinka, 44.6500, 37.9500
+Kablukovo(Tverskaya Oblast), 56.8333, 36.2000
+Kablukovo(Moskovskaya Oblast), 56.0333, 38.1667
+Kacalinskaja, 49.1167, 44.0500
+Kacanovo, 57.4667, 27.7667
+Kacbachskij, 52.9667, 59.6667
+Kachib, 42.4167, 46.6000
+Kackanar, 58.7000, 59.6333
+Kacug, 53.9667, 105.8667
+Kadeshiki, 58.1333, 49.1833
+Kadnikov, 59.5000, 40.3333
+Kadnikovskij, 60.3167, 40.2500
+Kadom, 54.5667, 42.5000
+Kadoškino, 54.0167, 44.4167
+Kaduj, 59.2000, 37.1500
+Kadyj, 57.7833, 43.1833
+Kadykcan, 63.0333, 146.8333
+Kadyšovo, 54.3333, 46.7500
+Kadzerom, 64.6833, 55.9000
+Kagal'nickaja, 46.8833, 40.1500
+Kagal'nik, 47.0833, 39.3167
+Kajasan, 55.2000, 62.2667
+Kajasula, 44.3167, 44.9833
+Kajmonovo, 56.8333, 104.9000
+Kajmysovy, 59.8000, 76.5167
+Kajsackoje, 49.7333, 46.8500
+Kakino, 55.2000, 44.8833
+Kal'azin, 57.2500, 37.8667
+Kal'tino, 59.9667, 30.6667
+Kalac, 50.4167, 41.0167
+Kalac-Kurtlak, 49.0000, 42.4333
+Kalac-Na-Donu, 48.7167, 43.5167
+Kalacinsk, 55.0500, 74.5667
+Kalais, 52.6333, 42.6333
+Kalajka, 58.4667, 111.7667
+Kalakan, 55.1333, 116.7500
+Kalanguj, 51.0167, 116.5167
+Kalašnikovo, 57.2833, 35.2167
+Kalevala, 65.2167, 31.1333
+Kalga, 50.9500, 118.8000
+Kalgacicha, 63.3333, 36.7333
+Kalikino(Orenburgskaya Oblast), 52.9167, 54.0833
+Kalikino(Lipetskaya Oblast), 52.9500, 39.8333
+Kalinin, 47.1833, 42.1667
+Kaliningrad(Moskovskaya Oblast), 55.9167, 37.8167
+Kaliningrad(Königsberg,Kaliningradskaya), 54.7167, 20.5000
+Kalinino(Krasnoyarskiy Kray), 45.1167, 39.0000
+Kalinino(Amurskaya), 49.4000, 129.3333
+Kalinino(Permskaya Oblast), 57.3333, 56.3333
+Kalinino(Astrakhanskaya Oblast), 46.3500, 48.8833
+Kalininsk, 51.5000, 44.4667
+Kalininskaja(Rostovskaya Oblast), 47.8667, 42.2500
+Kalininskaja(Krasnoyarskiy Kray), 45.4833, 38.6667
+Kalinovka, 51.9000, 34.4667
+Kalinovo, 54.9000, 37.2833
+Kalistraticha, 52.9833, 83.5833
+Kalmyckije Mysy, 51.8833, 82.2667
+Kalmykov, 49.0167, 42.8167
+Kalnibolotskaja, 46.0167, 40.4667
+Kaltan, 53.5000, 87.2833
+Kaluga, 54.5167, 36.2667
+Kalugino, 54.9833, 37.1833
+Kama(Sverdlovskaya Oblast), 60.1333, 62.1667
+Kama(Udmurtiya), 56.3167, 54.1000
+Kambarka, 56.2833, 54.2000
+Kamen'-na-Obi, 53.7833, 81.3333
+Kamen'-Rybolov, 44.7667, 132.0333
+Kamenka(Moskovskaya Oblast), 55.2167, 36.9833
+Kamenka(Moskovskaya Oblast), 56.1833, 37.3000
+Kamenka(Moskovskaya Oblast), 54.7167, 38.3167
+Kamenka(Voronezhkaya Oblast), 50.7167, 39.4167
+Kamenka(Tambovskaya Oblast), 52.0667, 41.8167
+Kamenka(Penzenskaya Oblast), 53.2167, 44.0500
+Kamenka(Ivanovskaya Oblast), 57.3833, 41.8167
+Kamenka(Nizhegorodskaya Oblast), 56.1833, 45.5833
+Kamenka(Arkhangel'skaya Oblast), 65.9000, 44.0833
+Kamenka(Primorskiy Kray), 44.4667, 136.0167
+Kamenka(Krasnoyarskiy Kray), 58.5500, 95.8500
+Kamenka(Leningradskaya Oblast), 59.9833, 30.8833
+Kamennogorsk, 60.9667, 29.1167
+Kamennomostskij, 44.3000, 40.2000
+Kamennyj Brod, 47.4333, 39.8500
+Kamennyj Jar, 48.4500, 45.5667
+Kamenolomni, 47.6667, 40.2167
+Kamensk, 51.9667, 106.6000
+Kamensk-Ural'skij, 56.4667, 61.9000
+Kamensk-Šachtinskij, 48.3500, 40.3167
+Kamenskij, 50.8833, 45.4833
+Kamenskoje(Moskovskaya Oblast), 55.2667, 36.8333
+Kamenskoje(Koryakskiy), 62.5000, 166.2000
+Kameškovo, 56.3500, 41.0000
+Kaminskij, 57.1667, 41.4667
+Kamniokan, 56.2833, 111.9500
+Kamskij, 60.0667, 53.2167
+Kamskoje Ustje, 55.2167, 49.2667
+Kamyz'ak, 46.1167, 48.0833
+Kamyšet, 55.2000, 98.7000
+Kamyšev(Rostovskaya Oblast,Orlovsky), 46.6500, 42.6333
+Kamyšev(Rostovskaya Oblast,Zimovnikovsky), 46.8833, 42.5167
+Kamyševatskaja, 46.4167, 37.9500
+Kamyševskaja, 47.6167, 41.8167
+Kamyšin, 50.1000, 45.4000
+Kamyšla, 54.1167, 52.1667
+Kamyšlov, 56.8667, 62.7167
+Kamyšovyj, 46.4333, 45.2000
+Kan'ovka, 67.1333, 39.6667
+Kan'utino, 55.5500, 33.2333
+Kanadej, 53.1667, 47.5000
+Kanajevka(Penzenskaya Oblast), 53.1167, 45.5833
+Kanajevka(Saratovskaya Oblast), 52.2000, 49.6667
+Kananikol'skoje, 52.7833, 57.4833
+Kanava(Komi), 61.1167, 54.9667
+Kanava(Kalmykiya), 47.2167, 45.4000
+Kanavka, 50.3167, 48.5500
+Kanaš, 55.5167, 47.5000
+Kandabulak, 53.9667, 50.7333
+Kandalakša, 67.1500, 32.3500
+Kandat, 57.1333, 89.0333
+Kandry, 54.5667, 54.1167
+Kanevskaja, 46.0833, 38.9500
+Kangalassy, 62.3833, 129.9833
+Kangil, 52.2500, 116.3333
+Kanin Nos, 68.6500, 43.2333
+Kankunskij, 57.6167, 126.1333
+Kansk, 56.2167, 95.6833
+Kantemirovka, 49.6833, 39.8500
+Kanzanavolok, 62.3833, 36.9667
+Kapkinka, 48.1333, 43.8500
+Kaporskoje, 59.7500, 29.9667
+Kapralicha, 56.1833, 67.2500
+Kapustin Jar, 48.6000, 45.7500
+Kapyrevšcina, 55.2500, 32.8833
+Kara, 69.2333, 65.0000
+Karabanovo, 56.3167, 38.7000
+Karabaš(Tatarstan), 54.7000, 52.6000
+Karabaš(Chelyabinskaya Oblast), 55.4833, 60.2333
+Karabudachkent, 42.6833, 47.5667
+Karabula, 58.1333, 97.3833
+Karacajevsk, 43.7500, 41.9000
+Karacev, 53.1167, 35.0000
+Karaci, 57.9833, 50.4667
+Karaftit, 54.2000, 111.9000
+Karagaj, 58.2667, 54.9333
+Karagicevskij, 50.1833, 42.9167
+Karaicev, 48.6167, 42.2167
+Karaidel', 55.8333, 56.8833
+Karaidel'skij, 55.8167, 57.0833
+Karaksar, 51.2667, 115.9667
+Karakul', 57.4333, 70.8500
+Karakul'skoje, 54.0667, 62.4333
+Karakulino, 56.0167, 53.7167
+Karalat, 45.9167, 48.3000
+Karalon, 57.0333, 115.8667
+Karam, 55.1500, 107.6167
+Karamyševo(Krasnoyarskiy Kray), 57.5667, 100.9167
+Karamyševo(Pskovskaya Oblast), 57.7500, 28.7500
+Karamyševo(Kaluzhskaya Oblast), 54.7667, 36.1167
+Karamzino, 56.0000, 34.5500
+Karasuk, 53.7333, 78.0333
+Karata, 42.5833, 46.3500
+Karatuzskoje, 53.6000, 92.8833
+Karaul, 70.1000, 83.1333
+Karauzek, 47.2500, 48.4167
+Karavannoje(Astrakhanskaya Oblast), 45.9833, 47.1333
+Karavannoje(Kirovskaya Oblast), 57.7833, 47.6833
+Karaš, 56.9000, 39.4000
+Kardymovo, 54.9000, 32.4333
+Kardzin, 43.2667, 44.2667
+Karel'skij Gorodok, 58.0667, 36.5000
+Karepino, 61.0333, 57.0333
+Kargali, 55.2000, 50.9000
+Kargalinskaja, 43.7333, 46.5000
+Karganaj, 65.3500, 175.4167
+Kargapolje, 55.9500, 64.4500
+Kargasok, 59.1167, 80.8833
+Kargat, 55.1667, 80.2833
+Karginskaja, 49.3500, 41.6333
+Kargopol', 61.5000, 38.9667
+Karino, 54.7000, 38.9333
+Karinskoje, 55.7000, 36.6833
+Karintorf, 58.5500, 50.1833
+Karjepolje, 65.5667, 43.6667
+Karkalaj, 57.0000, 52.4000
+Karluk, 53.4500, 105.9667
+Karmanovo, 55.8667, 34.8667
+Karniki, 54.2000, 38.0833
+Karpinsk, 59.7500, 60.0167
+Karpogory, 64.0000, 44.4000
+Karpovo(Vologodskaya Oblast), 60.0333, 36.7167
+Karpovo(Moskovskaya Oblast), 55.5833, 38.5667
+Karpunicha, 57.7000, 45.3333
+Karpuninskij, 58.7167, 61.8333
+Karsovaj, 58.2333, 53.1833
+Karsun, 54.1833, 46.9833
+Kartajol', 64.5333, 53.2333
+Kartaly, 53.0500, 60.6667
+Karvala, 59.6833, 30.1500
+Karym, 60.1167, 66.6833
+Karymskoje(Chitinskaya Oblast), 51.6167, 114.3500
+Karymskoje(Irkutskaya Oblast), 54.1167, 101.8167
+Karza, 58.5833, 80.8333
+Kasilovo, 50.6333, 35.6167
+Kasimov, 54.9333, 41.4000
+Kasli, 55.8833, 60.7667
+Kasn'a, 55.4000, 34.3333
+Kaspijsk, 42.8667, 47.6333
+Kaspijskij, 45.3667, 47.4000
+Kaspl'a, 55.0000, 31.6333
+Kastornoje, 51.8333, 38.1000
+Kasumkent, 41.6833, 48.1167
+Kata, 58.7667, 102.6667
+Katajevo, 50.9500, 108.6833
+Katajsk, 56.3000, 62.5833
+Katangli, 51.7000, 143.2333
+Katav-Ivanovsk, 54.7500, 58.2000
+Katašin, 52.6000, 32.1667
+Katešovo, 54.1333, 37.0000
+Katni, 57.9833, 47.7667
+Katricev, 49.3833, 45.5500
+Katunino, 58.0167, 45.6500
+Katunki, 56.8333, 43.2333
+Kavaca, 60.2667, 169.8500
+Kavalerovo, 44.2500, 135.0667
+Kaverino(Ryazanskaya Oblast), 54.1667, 41.7833
+Kaverino(Moskovskaya Oblast), 56.1833, 36.2500
+Kavykuci-Gazimurskije, 51.3667, 118.1667
+Kaz'minskoje, 44.5833, 41.6833
+Kazacij, 46.9667, 40.0500
+Kazacinskoje(Krasnoyarskiy Kray), 57.8167, 93.2833
+Kazacinskoje(Irkutskaya Oblast), 56.2667, 107.6000
+Kazacje, 70.7333, 136.2167
+Kazacka, 51.4667, 43.9333
+Kazakevicevo, 48.2833, 134.7667
+Kazaki, 52.6333, 38.2667
+Kazal'cevo, 59.3000, 80.5000
+Kazan', 55.8167, 49.1333
+Kazanovka, 53.7667, 38.5667
+Kazanskaja, 49.8000, 41.1500
+Kazanskoje(Moskovskaya Oblast), 54.9833, 37.6500
+Kazanskoje(Tyumenskaya Oblast), 55.6333, 69.2333
+Kazatkul', 55.0333, 76.0500
+Kazim, 60.3333, 51.5000
+Kazinka(Belgorodskaya Oblast), 50.2333, 37.8333
+Kazinka(Lipetskaya Oblast), 52.5333, 39.7000
+Kaznacejevo, 54.5167, 37.2667
+Kazym, 63.6667, 67.2333
+Kašary, 49.0500, 41.0000
+Kašin, 57.3500, 37.6167
+Kašira, 54.8500, 38.1667
+Keb'uty, 45.8333, 44.2333
+Kedon, 64.1333, 159.2333
+Kedrovka, 55.5333, 86.0500
+Kedvavom, 64.2500, 53.4500
+Kega, 65.1667, 36.9000
+Kel'd'ušovo, 55.0167, 44.9833
+Kem', 64.9500, 34.6000
+Kemerovo, 55.3333, 86.0833
+Keml'a, 54.7000, 45.2500
+Kenga, 57.4500, 80.9500
+Kepina, 65.4000, 41.8333
+Kercel', 59.3000, 64.7667
+Kercemja, 61.4667, 53.8333
+Kercevskij, 59.9167, 56.2833
+Keret', 66.2667, 33.5667
+Kerga, 62.6500, 46.0000
+Kerki, 63.7167, 54.0833
+Keros, 60.7333, 52.8333
+Kerva, 55.6167, 39.5833
+Kerzenec, 56.4667, 44.4333
+Kes'ma, 58.4500, 37.0667
+Keskozero, 61.4000, 33.2000
+Kesova Gora, 57.5833, 37.2833
+Kesten'ga, 65.9167, 31.7833
+Ketoj Island, 47.3333, 152.4667
+Ketovo, 55.3500, 65.3000
+Keul', 58.4167, 102.8167
+Kevdo-Mel'sitovo, 53.1500, 43.9000
+Kevsala, 45.8000, 42.6833
+Kez, 57.8833, 53.7167
+Kezma, 58.9833, 101.1500
+Khabarovsk, 48.4500, 135.1000
+Kichcik, 53.4000, 156.0500
+Kickino, 47.0833, 44.0333
+Kicma, 57.2000, 48.9167
+Kicmengskij Gorodok, 59.9833, 45.8000
+Kijasovo, 56.3500, 53.1167
+Kijevka(Stavropol'skiy Kray), 46.0833, 42.9500
+Kijevka(Saratovskaya Oblast), 50.7667, 48.4667
+Kijevskoje, 45.0500, 37.8667
+Kijkašor, 60.7667, 49.4000
+Kikerino, 59.4667, 29.5833
+Kikimorka, 58.1667, 49.4500
+Kiknur, 57.3167, 47.2333
+Kikvidze, 50.7333, 43.0500
+Kil'dinstroj, 68.8000, 33.1000
+Kil'mez', 57.0667, 51.3500
+Kilemary, 56.7833, 46.8667
+Kimil'tej, 54.1333, 101.9833
+Kimovsk, 53.9667, 38.5333
+Kimry, 56.8667, 37.3500
+Kindel'a, 51.6000, 52.9667
+Kindikan, 56.0333, 115.2500
+Kinel', 53.2333, 50.6500
+Kinel'-Cerkassy, 53.4833, 51.4833
+Kinel'-Cerkasy, 53.4833, 51.4833
+Kinešma, 57.4333, 42.1500
+Kingisepp, 59.3667, 28.6000
+Kingiseppa, 59.3667, 28.6000
+Kintus, 60.1500, 71.4167
+Kipijevo, 65.6667, 54.5000
+Kir'a, 55.0667, 46.8833
+Kirejevo, 50.0167, 44.4833
+Kirejevsk, 53.9333, 37.9333
+Kirejkovo, 53.6333, 35.8167
+Kirensk, 57.7667, 108.1333
+Kirgiz-Mijaki, 53.6333, 54.7833
+Kirillov, 59.8667, 38.3833
+Kirillovka, 55.9500, 37.3333
+Kirillovo(Penzenskaya Oblast), 53.7833, 42.6667
+Kirillovo(Nizhegorodskaya Oblast), 57.1167, 45.4500
+Kirillovskoje, 60.4667, 29.2833
+Kiriši, 59.4500, 32.0333
+Kirjanovskaja Kontora, 58.3000, 104.2167
+Kirov(Kaluzhskaya Oblast), 54.0833, 34.3333
+Kirov(V'atka,Kirovskaya Oblast), 58.6333, 49.7000
+Kirovgrad, 57.4333, 60.0667
+Kirovo, 55.5500, 63.7667
+Kirovo-Cepeck, 58.5500, 50.0167
+Kirovsk(Murmanskaya Oblast), 67.6167, 33.6667
+Kirovsk(Leningradskaya Oblast), 59.8667, 31.0000
+Kirovskij(Kamchatskaya Oblast), 54.3000, 155.7833
+Kirovskij(Amurskaya), 54.4333, 126.9167
+Kirovskij(Primorskiy Kray), 45.1167, 133.5000
+Kirpicnyj Zavod, 60.0167, 30.8000
+Kirpil'skaja, 45.3833, 39.7167
+Kirs, 59.3500, 52.2333
+Kirsanov, 52.6333, 42.7167
+Kirsanovka, 52.5000, 52.8833
+Kirza, 54.2333, 81.6667
+Kirzac, 56.1500, 38.8667
+Kisel'ovka, 47.3000, 44.1167
+Kisel'ovsk, 54.0000, 86.6500
+Kisl'akovskaja, 46.4500, 39.6667
+Kislovo, 49.9000, 45.4167
+Kislovodsk, 43.9167, 42.7333
+Kisnema, 60.3333, 37.6500
+Kista, 46.0833, 43.1000
+Kistendej, 52.1333, 43.6500
+Kistruss, 54.4667, 40.5667
+Kitenëvo, 56.3500, 36.2167
+Kivak, 64.2667, -172.9500
+Kiverici, 57.3667, 36.6000
+Kiz'oma, 61.1333, 44.8333
+Kizel, 59.0500, 57.6667
+Kizevatovo, 53.2167, 45.3000
+Kizil'skoje, 52.7333, 58.9000
+Kizil'unt, 43.2000, 46.8833
+Kiziljurt, 43.2000, 46.8833
+Kizinga, 51.8500, 109.9167
+Kizl'ar, 43.8333, 46.6667
+Kizner, 56.2833, 51.5167
+Kišaly, 54.3833, 43.2000
+Kl'as'ma, 55.9833, 37.8333
+Kl'avlino, 54.2833, 52.0167
+Kl'az'ma, 55.9667, 37.4500
+Kl'ucevaja, 65.2667, 41.5333
+Kl'ucevskij, 53.5500, 119.4333
+Kl'uci(Altayskiy Kray), 52.2667, 79.1667
+Kl'uci(Saratovskaya Oblast), 51.9833, 46.5167
+Kl'uci(Saratovskaya Oblast), 51.4333, 45.1833
+Kl'uci(Kamchatskaya Oblast), 56.3000, 160.8500
+Kl'ucovka, 51.3667, 55.8000
+Kl'ukvenka, 58.5667, 85.9167
+Klad'kovo, 55.4000, 38.8500
+Kladbišci, 55.5333, 45.5500
+Klementjevo, 55.6333, 36.0167
+Kletn'a, 53.3833, 33.2000
+Kletskaja, 49.3167, 43.0667
+Kletskij, 49.3167, 43.0667
+Kletsko-Poctovskij, 49.6000, 43.0500
+Klevenka, 52.1167, 49.5500
+Klicka, 50.4333, 118.0000
+Klimino, 58.6500, 98.7000
+Klimov Zavod, 54.8333, 34.9167
+Klimovo(Bryanskaya Oblast), 52.3833, 32.1833
+Klimovo(Moskovskaya Oblast), 55.3667, 38.8667
+Klimovsk, 55.3667, 37.5333
+Klimovskoje, 54.7000, 37.8000
+Klin(Moskovskaya Oblast,Klin), 56.3333, 36.7333
+Klin(Moskovskaya Oblast,Naro-Fominsk), 55.3167, 36.3333
+Klin-Bel'din, 54.7500, 39.2167
+Klincovka, 51.6833, 49.1833
+Klincy, 52.7833, 32.2333
+Klobuticy, 58.5833, 29.5833
+Klukhori, 43.7833, 41.9000
+Klënovka, 57.7500, 54.3167
+Klënovo, 55.3167, 37.3500
+Kn'aginino, 55.8167, 45.0500
+Kn'azaja-Bajgora, 52.3833, 40.0333
+Kn'azevka, 57.5833, 74.1667
+Kn'azji Gory, 56.0833, 35.2333
+Kn'azovo, 59.6667, 43.9000
+Knevicy, 57.9333, 32.2333
+Kob', 55.4167, 101.4000
+Kob'aj, 63.5667, 126.5000
+Koboldo, 52.9667, 132.7000
+Kobona, 60.0167, 31.6000
+Koboza, 58.8167, 35.0167
+Kobra, 60.0500, 50.7333
+Kobrinskoje, 59.4167, 30.1167
+Kocelajevo, 54.0167, 44.0333
+Kocemary, 54.8333, 40.9667
+Kocen'ajevka, 53.8667, 46.9833
+Kocen'ga, 60.1500, 43.5500
+Kocenga, 55.9167, 104.1000
+Kocerdyk, 54.5833, 62.9667
+Kocerga, 55.2500, 103.7667
+Kocetovka(Nizhegorodskaya Oblast), 55.2667, 46.1167
+Kocetovka(Tambovskaya Oblast), 52.9667, 40.4833
+Kocevar, 60.4333, 42.1833
+Kocevo, 59.6000, 54.3000
+Kochma, 56.9333, 41.1000
+Kocki(Altayskiy Kray), 52.4000, 80.6667
+Kocki(Novosibirskaya Oblast), 54.3333, 80.4833
+Kockurovo, 54.0333, 45.4333
+Kocmes, 66.2000, 60.7333
+Kocon'ovo, 55.0333, 82.2000
+Kocubej, 44.4000, 46.5500
+Kocubejevskoje, 44.6833, 41.6833
+Kodacdikost, 63.1833, 55.8167
+Kodino, 63.7167, 39.6833
+Kojda, 66.3833, 42.5167
+Kojgorodok, 60.4333, 50.9667
+Kojsug, 47.1167, 39.6833
+Kokorevka, 52.5833, 34.2667
+Kokoškino, 55.6333, 37.1833
+Kokoškinskij, 55.6333, 37.1833
+Kokpaš, 51.2000, 87.7500
+Koksovyj, 48.2000, 40.6500
+Kokuj, 52.2167, 117.5500
+Kokšamary, 56.1667, 47.7500
+Kol'covo, 54.4500, 36.6667
+Kol'cuga, 55.7167, 37.2000
+Kol'cugino, 56.3000, 39.3833
+Kol'ubakino, 55.6667, 36.5333
+Kol'upanovo, 54.4333, 36.2333
+Kola, 68.8833, 33.0167
+Kolbaci, 54.3667, 123.0333
+Koleno, 51.8667, 44.1167
+Koli, 59.5000, 34.5000
+Kolmogorovo, 59.2500, 91.3333
+Kolobovo, 56.7000, 41.3500
+Kolodn'a, 54.8000, 32.1500
+Kologriv, 58.8500, 44.2833
+Kologrivovka, 51.7333, 45.3333
+Kolojar, 52.5667, 46.9667
+Kolokol'covka(Samarskaya Oblast), 52.6000, 49.8000
+Kolokol'covka(Saratovskaya Oblast), 51.2000, 44.6000
+Kolomenskaja Sloboda, 54.3667, 38.2500
+Kolomna, 55.0833, 38.8167
+Kolosovka, 56.4667, 73.6000
+Kolpaševo, 58.3333, 82.8333
+Kolpino, 59.7500, 30.6000
+Kolpny, 52.2500, 37.0333
+Koltovskaja, 52.7833, 44.2667
+Koltubanovskij, 52.9500, 52.0333
+Koltuši, 59.9333, 30.6667
+Koluškino, 48.6500, 40.9333
+Kolyberovo, 55.2667, 38.7333
+Kolycevo, 55.5000, 37.8667
+Kolymskaja, 68.7333, 158.7333
+Kolyvan'(Altayskiy Kray), 51.3000, 82.5667
+Kolyvan'(Novosibirskaya Oblast), 55.3000, 82.7500
+Kolyšlej, 52.7000, 44.5333
+Kolyšovo, 54.9000, 36.9500
+Koma, 55.0333, 91.3167
+Komarici, 52.4500, 34.7833
+Komarovo, 58.6500, 33.4333
+Komarovy, 60.4333, 75.8333
+Komissarovka, 48.1167, 40.1500
+Komissarovo, 44.9833, 131.7667
+Komissarovskij, 47.4833, 42.9833
+Kommunal'naja, 52.0500, 115.1000
+Kommunar(Kostromskaya Oblast), 58.1667, 43.5500
+Kommunar(Khakasiya), 54.3333, 89.3000
+Kommunarka, 55.5667, 37.4833
+Kommunary, 60.9000, 29.7833
+Komsomol'sk(Kemerovskaya Oblast), 55.6333, 88.1833
+Komsomol'sk(Tomskaya Oblast), 57.4500, 86.0333
+Komsomol'sk(Ivanovskaya Oblast), 57.0333, 40.3500
+Komsomol'sk-na-Amure, 50.5833, 137.0333
+Komsomol'skij(Sakhalinskaya Oblast), 50.3667, 142.1667
+Komsomol'skij(Mordoviya), 54.4500, 45.8167
+Komsomol'skoje(Buryatiya), 52.4833, 111.1000
+Komsomol'skoje(Saratovskaya Oblast), 50.7667, 47.0500
+Komsomol'skoje(Chuvashiya), 55.2667, 47.5500
+Komsomolec Island, 80.5000, 95.0000
+Kon'-Kolodez', 52.1333, 39.1833
+Kon'ovo(Arkhangel'skaya Oblast), 62.1333, 39.2667
+Kon'ovo(Tyumenskaya Oblast), 56.3000, 70.7167
+Konakovo, 56.7000, 36.7667
+Koncanskoje-Suvorovskoje, 58.6500, 34.0667
+Konda, 61.3333, 63.9667
+Kondega, 60.2333, 33.5000
+Kondinskoje, 59.6667, 67.3667
+Kondol', 52.8167, 45.0500
+Kondopoga, 62.2000, 34.2833
+Kondratjevo(Leningradskaya Oblast), 60.6333, 28.1333
+Kondratjevo(Irkutskaya Oblast), 57.3500, 98.1833
+Kondrovka, 54.6000, 43.2833
+Kondrovo, 54.8000, 35.9333
+Konecbor, 64.8667, 57.7333
+Konergino, 65.9000, -178.8333
+Konkudera, 57.5500, 112.5000
+Konobejevo, 55.4000, 38.6667
+Konovalovka, 53.1000, 51.5667
+Konoša, 60.9667, 40.2500
+Konstantinovka(Kirovskaya Oblast), 56.6833, 50.8833
+Konstantinovka(Leningradskaya Oblast), 59.7833, 30.1333
+Konstantinovo, 56.5500, 38.0333
+Konstantinovsk, 47.5833, 41.1000
+Konstantinovskij(Rostovskaya Oblast), 47.5833, 41.1000
+Konstantinovskij(Yaroslavskaya Oblast), 57.8333, 39.6000
+Konstantinovskije Porogi, 60.5667, 37.0667
+Kontejevo, 58.4333, 41.3500
+Konyševka, 51.8500, 35.3000
+Kopanovka, 47.4500, 46.8000
+Kopanskaja, 46.2833, 38.4833
+Kopejsk, 55.1167, 61.6167
+Kopjevo, 55.0500, 89.8333
+Kopnino, 56.8833, 38.4833
+Koporje, 59.7333, 29.0167
+Koppi, 48.5333, 140.1167
+Kopt'ovo, 56.7167, 40.5167
+Kopylovka, 58.6667, 82.3667
+Kopylovo(Vologodskaya Oblast), 60.5833, 45.0333
+Kopylovo(Moskovskaya Oblast), 56.4333, 36.4167
+Kor'azma, 61.3000, 47.1000
+Kor'onevo, 55.6667, 38.0000
+Korablino, 53.9167, 40.0167
+Korcevo, 58.8667, 42.2167
+Korcovo, 58.8667, 42.2167
+Kordovo, 54.1000, 93.2833
+Korekozevo, 54.3333, 36.1833
+Korelakša, 65.5500, 32.3667
+Koren'ovo(Moskovskaya Oblast), 55.6667, 38.0000
+Koren'ovo(Kurskaya Oblast), 51.4167, 34.9167
+Korenovsk, 45.4833, 39.4667
+Korf, 60.3167, 165.8333
+Korfovskij, 48.2167, 135.0500
+Korgašino, 54.7500, 37.6833
+Korkino(Chelyabinskaya Oblast), 54.9000, 61.3833
+Korkino(Irkutskaya Oblast), 54.3833, 105.2333
+Korl'aki, 57.1000, 46.9500
+Korliki, 61.5167, 82.3667
+Kormilovka, 55.0000, 74.1000
+Kormovoje, 46.2833, 43.5000
+Korn'ovo, 60.0500, 30.7500
+Kornejevka, 51.7500, 48.7667
+Kornilovo, 53.5333, 81.0833
+Kornouchovo, 55.5500, 49.8833
+Koroca, 50.8000, 37.1833
+Korol'ovšcina, 55.8167, 31.7500
+Korotkova, 56.7167, 107.9167
+Korotojak, 50.9833, 39.1667
+Korotovo, 58.9500, 37.4667
+Korotyš, 52.3667, 37.4500
+Korovino(Kurskaya Oblast), 51.4167, 36.7500
+Korovino(Orenburgskaya Oblast), 53.8167, 53.0500
+Korsakov, 46.6333, 142.7667
+Korsakovo, 53.2667, 37.3500
+Kortkeros, 61.8167, 51.4667
+Korzevka, 54.2000, 46.3667
+Korševo, 51.1833, 40.1167
+Koršunovo, 58.6167, 110.1667
+Kosa(Buryatiya), 54.7833, 108.8667
+Kosa(Komi-Permyatskiy), 59.9333, 54.9167
+Kosaja Gora, 54.1167, 37.5500
+Kosikovo, 59.8667, 43.3833
+Kosino(Kirovskaya Oblast), 58.3833, 51.2833
+Kosino(Moskovskaya Oblast), 55.7167, 37.8667
+Kosju, 65.6333, 59.0500
+Kosjuvom, 66.2833, 59.8333
+Koslan, 63.4667, 48.8667
+Kosmynino, 57.5833, 40.7667
+Kosogor, 57.1167, 47.5667
+Kosolapovo, 56.9500, 49.6167
+Kost'kovo, 60.0333, 33.2333
+Kosterevo, 55.9333, 39.6167
+Kostino(Moskovskaya Oblast), 56.3000, 37.7167
+Kostino(Moskovskaya Oblast), 55.9167, 37.8500
+Kostino(Samarskaya Oblast), 52.1833, 51.3333
+Kostino(Orenburgskaya Oblast), 52.4000, 51.6500
+Kostino-Otdelec, 51.5500, 41.4333
+Kostomukša, 64.6833, 30.8167
+Kostroma, 57.7667, 40.9167
+Kostrovo, 55.8833, 36.7000
+Kotel'nic, 58.3000, 48.3333
+Kotel'niki, 55.6500, 37.8667
+Kotel'nikovo, 47.6333, 43.1500
+Kotel'nyj Island, 75.7500, 138.7333
+Kotikovo, 49.1333, 144.2167
+Kotkino, 67.0333, 51.0500
+Kotl'akovo, 56.2833, 35.8167
+Kotlas, 61.2667, 46.5833
+Kotly, 59.6000, 28.7500
+Kotorovo, 54.9000, 41.5833
+Kotovo, 50.3000, 44.8333
+Kotovsk, 52.6000, 41.5333
+Kourak, 54.8333, 84.6667
+Kova, 58.3000, 100.3500
+Kovaksa, 55.5167, 43.5000
+Kovarzino, 60.1500, 38.5500
+Kovdor, 67.5667, 30.3667
+Kovernino, 57.1167, 43.8167
+Kovrina Vtoraja, 47.0167, 41.7333
+Kovrov, 56.3667, 41.3000
+Kovylkin, 48.2667, 41.4667
+Kovylkino, 54.0333, 43.9333
+Kovza, 61.1500, 38.9667
+Kovzinskij Zavod, 60.4000, 37.0667
+Koz'mino, 61.9333, 48.3167
+Koz'modemjansk, 56.3333, 46.6000
+Koz'mogorodskoje, 65.5333, 44.9167
+Koza, 57.7833, 48.9500
+Kozany, 52.8000, 31.7333
+Kozdinga, 63.7167, 47.5333
+Kozel'sk, 54.0333, 35.8000
+Kozevnikovo, 56.2667, 84.0000
+Kozim, 65.8000, 59.4667
+Kozino, 55.9000, 37.1833
+Kozlov Bereg, 58.9500, 27.7333
+Kozlovka(Penzenskaya Oblast), 52.5500, 45.6833
+Kozlovka(Voronezhkaya Oblast,Ternovsky), 51.6500, 41.2667
+Kozlovka(Voronezhkaya Oblast,Buturlinovsky), 50.8667, 40.4500
+Kozlovka(Chuvashiya), 55.8667, 48.2333
+Kozlovo(Tverskaya Oblast,Konakovsky), 56.5167, 36.2667
+Kozlovo(Tverskaya Oblast,Spirovsky), 57.5667, 35.4833
+Kozpos'olok, 63.1667, 38.1000
+Kozuchovo, 55.7167, 37.9000
+Kozul'ka, 56.1667, 91.4000
+Kozurla, 55.3500, 79.0333
+Koš-Agac, 50.0000, 88.6667
+Košelevka, 55.1500, 38.0833
+Košelicha, 55.0333, 43.5500
+Košerovo, 55.6333, 38.3667
+Koški, 54.2000, 50.4667
+Koškino, 56.3333, 50.8167
+Kr'uckov, 48.0167, 45.6667
+Kr'uckovo, 57.0500, 35.5667
+Kr'ukov, 47.4000, 42.4667
+Kr'ukovo(Rostovskaya Oblast), 47.6667, 39.2167
+Kr'ukovo(Moskovskaya Oblast,Naro-Fominsk), 55.4667, 36.5333
+Kr'ukovo(Moskovskaya Oblast,Zelenograd), 55.9833, 37.1667
+Kr'ukovo(Chukotskiy), 66.5000, 159.5167
+Krai-Russkije, 57.3833, 46.8333
+Krainka, 54.1167, 36.3500
+Krajcikovo, 56.2667, 73.3333
+Krajeva, 44.9000, 131.1333
+Krajneje, 47.4833, 46.0167
+Krajnovka, 43.9500, 47.4000
+Krakovo, 53.6000, 50.8500
+Krapivinskij, 55.0000, 86.8167
+Krapivna, 53.6333, 35.5167
+Kras'ukovskaja, 47.5167, 40.1000
+Krasavino, 60.9667, 46.4333
+Krasavka, 51.1833, 43.4000
+Krasino, 70.7500, 54.4500
+Krasivka, 52.2667, 42.5167
+Kraskino, 42.7333, 130.8000
+Kraskovo, 55.6500, 37.9833
+Krasn'anka, 51.0667, 47.9333
+Krasnaja Gora(Bryanskaya Oblast), 53.0167, 31.6167
+Krasnaja Gora(Vologodskaya Oblast), 60.2667, 35.7000
+Krasnaja Gorbatka, 55.8667, 41.7667
+Krasnaja Gorka, 56.2000, 43.0667
+Krasnaja Jaranga, 65.6667, -172.8333
+Krasnaja Jaruga, 50.8000, 35.6500
+Krasnaja Pachra, 55.4500, 37.2833
+Krasnaja Pol'ana(Rostovskaya Oblast), 46.1000, 41.5000
+Krasnaja Pol'ana(Kirovskaya Oblast), 56.2500, 51.1500
+Krasnaja Pol'ana(Orenburgskaya Oblast), 52.2167, 53.6333
+Krasnaja Poljana(Krasnoyarskiy Kray), 43.6833, 40.2167
+Krasnaja Zar'a, 52.7833, 37.6833
+Krasneno, 64.6333, 174.8000
+Krasnoarmejsk(Saratovskaya Oblast), 51.0333, 45.7000
+Krasnoarmejsk(Moskovskaya Oblast), 56.1333, 38.1333
+Krasnoarmejskaja, 45.3833, 38.2000
+Krasnoarmejskij(Rostovskaya Oblast), 47.0167, 42.2000
+Krasnoarmejskij(Chukotskiy), 69.5833, 172.0000
+Krasnoarmejskoje(Chuvashiya), 55.7667, 47.1833
+Krasnoarmejskoje(Samarskaya Oblast), 52.7333, 50.0333
+Krasnoborsk(Ul'yanovskaya Oblast), 53.7667, 48.0667
+Krasnoborsk(Arkhangel'skaya Oblast), 61.5667, 45.8833
+Krasnobrodskij, 54.1667, 86.4667
+Krasnodar(Ekaterinodar), 45.0333, 39.0000
+Krasnofarfornyj, 59.1333, 31.8500
+Krasnoflotskoje, 50.0667, 41.2333
+Krasnogorodskoje, 56.8333, 28.2833
+Krasnogorsk(Sakhalinskaya Oblast), 48.4000, 142.1000
+Krasnogorsk(Moskovskaya Oblast), 55.8333, 37.3333
+Krasnogorskij(Mariy-El) 56.1500, 48.3333
+Krasnogorskij(Chelyabinskaya Oblast), 54.6000, 61.2500
+Krasnogorskoje(Udmurtiya), 57.7000, 52.5000
+Krasnogorskoje(Altayskiy Kray), 52.3000, 86.2000
+Krasnogovardejskij, 57.3667, 62.3333
+Krasnogvardejskij, 54.0667, 37.7667
+Krasnogvardejskoje(Stavropol'skiy Kray), 45.8500, 41.5167
+Krasnogvardejskoje(Belgorodskaya Oblast), 50.6500, 38.4000
+Krasnojarka(Omskaya Oblast), 59.4333, 60.5000
+Krasnojarka(Sverdlovskaya Oblast), 55.3333, 73.0667
+Krasnojarovo, 51.4500, 128.4667
+Krasnojarsk, 56.0167, 92.8333
+Krasnojarskij, 51.9667, 59.9167
+Krasnoje(Lipetskaya Oblast), 52.8500, 38.7833
+Krasnoje(Bryanskaya Oblast), 53.1000, 33.9167
+Krasnoje(Krasnoyarskiy Kray), 46.7333, 39.5667
+Krasnoje(Belgorodskaya Oblast,Valuysky/Rovenkovsky), 50.3500, 38.8333
+Krasnoje(Belgorodskaya Oblast,Krasnogvardeysky), 50.9333, 38.6833
+Krasnoje(Moskovskaya Oblast), 54.4333, 38.6333
+Krasnoje(Kemerovskaya Oblast), 54.6167, 85.3833
+Krasnoje(Kirovskaya Oblast), 59.2000, 47.8167
+Krasnoje Echo, 55.8000, 40.7000
+Krasnoje Gorodišce, 54.0667, 38.7333
+Krasnoje Selo(Leningradskaya Oblast), 59.7333, 30.0833
+Krasnoje Selo(Kalmykiya), 48.0333, 45.2167
+Krasnoje Selo(Rostovskaya Oblast), 48.7667, 42.3333
+Krasnoje Znam'a, 57.4333, 35.2167
+Krasnoje-Na-Volge, 57.5167, 41.2333
+Krasnokamsk, 58.0667, 55.8000
+Krasnolesje(Hardteck), 54.4000, 22.3833
+Krasnolesnyj, 51.8833, 39.5833
+Krasnomajskij, 57.6167, 34.3667
+Krasnookt'abr'skij(Mariy-El), 56.6667, 47.7500
+Krasnookt'abr'skij(Volgogradskaya Oblast), 48.8833, 44.7500
+Krasnoostrovskij, 60.3000, 28.6667
+Krasnorecenskij, 44.6833, 135.2333
+Krasnosel'kup, 65.6833, 82.4667
+Krasnoslobodsk(Mordoviya), 54.4333, 43.8000
+Krasnoslobodsk(Volgogradskaya Oblast), 48.7000, 44.5667
+Krasnoturansk, 54.2667, 91.4833
+Krasnoturjinsk, 59.7667, 60.2000
+Krasnoufimsk, 56.6167, 57.7667
+Krasnoural'sk, 58.3500, 60.0500
+Krasnousol'skij, 53.9000, 56.4500
+Krasnovidovo, 55.3500, 49.0667
+Krasnovišersk, 60.3833, 56.9833
+Krasnoz'orskoje, 53.9833, 79.2333
+Krasnozatonskij, 61.6833, 50.9667
+Krasnozavodsk, 56.4500, 38.2167
+Krasnoznamensk(Haselberg), 54.9500, 22.5000
+Krasnošcelje, 67.3500, 37.0333
+Krasnošcokovo, 51.6667, 82.7500
+Krasnyj(Sakhalinskaya Oblast), 46.2500, 141.2500
+Krasnyj(Smolenskaya Oblast), 54.5667, 31.4333
+Krasnyj Bogatyr', 56.0333, 41.1333
+Krasnyj Bor(Leningradskaya Oblast), 59.6833, 30.6833
+Krasnyj Bor(Tatarstan), 55.8833, 53.1000
+Krasnyj Bor(Nizhegorodskaya Oblast), 55.2833, 43.9833
+Krasnyj Cholm(Tverskaya Oblast), 58.0500, 37.1167
+Krasnyj Cholm(Orenburgskaya Oblast), 51.5833, 54.1500
+Krasnyj Cholm(Ryazanskaya Oblast), 54.1833, 40.7000
+Krasnyj Chuduk, 46.3000, 46.9333
+Krasnyj Cikoj, 50.3667, 108.7500
+Krasnyj Gorodok, 57.1833, 33.7333
+Krasnyj Gul'aj, 54.0167, 48.3667
+Krasnyj Jar(Astrakhankaya Oblast), 46.5500, 48.3500
+Krasnyj Jar(Tomskaya Oblast), 57.1167, 84.5500
+Krasnyj Jar(Omskaya Oblast), 55.2333, 72.9333
+Krasnyj Jar(Kemerovskaya Oblast), 55.9000, 86.9500
+Krasnyj Jar(Volgogradskaya Oblast,Zhirnovsky), 50.7000, 44.7667
+Krasnyj Jar(Volgogradskaya Oblast,Staropoltavsky), 50.6167, 45.7833
+Krasnyj Jar(Saratovskaya Oblast), 51.6333, 46.4167
+Krasnyj Jar(Samarskaya Oblast), 53.5000, 50.3667
+Krasnyj Kl'ic, 55.4333, 56.2000
+Krasnyj Kut, 50.9500, 46.9667
+Krasnyj Liman, 51.5333, 39.8333
+Krasnyj Log, 51.3833, 39.7667
+Krasnyj Luc, 57.0667, 30.0833
+Krasnyj Majak, 56.0500, 41.3833
+Krasnyj Manyc(Rostovskaya Oblast), 46.9833, 41.1167
+Krasnyj Manyc(Kalmykiya,Northwest), 46.5500, 42.1667
+Krasnyj Manyc(Kalmykiya,Central-Southeast), 45.5167, 44.7000
+Krasnyj Meliorator, 50.0333, 46.1000
+Krasnyj Okt'abr'(Moskovskaya Oblast), 55.6167, 36.5000
+Krasnyj Okt'abr'(Vladimirskaya Oblast,Kirzhachsky/Petushinsky), 56.1167, 38.8833
+Krasnyj Okt'abr'(Vladimirskaya Oblast,Kovrovsky/Vyaznikovsky), 56.1000, 41.3833
+Krasnyj Okt'abr'(Saratovskaya Oblast), 51.5500, 45.7000
+Krasnyj Okt'abr'(Kurganskaya Oblast), 55.6167, 64.8000
+Krasnyj Partizan, 46.3333, 43.1667
+Krasnyj Profintern, 57.7500, 40.4500
+Krasnyj Rog, 52.9500, 33.7500
+Krasnyj Steklovar, 56.2167, 48.7833
+Krasnyj Sulin, 47.9000, 40.0500
+Krasnyj Tekstil'šcik, 51.3833, 45.8333
+Krasnyj Tkac, 55.4667, 39.0833
+Krasnyje Baki, 57.1333, 45.1667
+Krasnyje Barrikady, 46.2333, 47.8833
+Krasnyje Cetai, 55.7000, 46.1500
+Krasnyje Gory, 58.9500, 29.4833
+Krasnyje Tkaci, 57.5000, 39.7500
+Krasucha, 57.3833, 33.2000
+Krecetovo, 60.9333, 38.5000
+Krecevicy, 58.6167, 31.3500
+Kremenskoj, 47.8167, 41.1333
+Kremenskoje, 55.1000, 35.9500
+Krest-Major, 67.6167, 144.7500
+Krestcy(Yaroslavskaya Oblast), 58.3833, 39.0000
+Krestcy(Novgorodskaya Oblast), 58.2500, 32.5167
+Krestjanskoje, 45.5667, 42.9333
+Krestovaja Guba, 74.1167, 55.5500
+Krestovo-Gorodišce, 54.1667, 48.6000
+Kresty, 55.2667, 37.1000
+Krešchonka, 55.8667, 80.1000
+Krimskij, 47.6500, 40.7333
+Kriniccno-Lugskoje, 47.7500, 39.2000
+Kriuša, 54.4667, 36.4000
+Kriv'acka, 58.6667, 45.4500
+Kriv'anskaja, 47.4000, 40.1667
+Krivcy, 55.4667, 38.2000
+Krivoj Buzan, 46.5167, 48.5500
+Krivonosovo, 49.9167, 39.2667
+Krivorozje, 48.8500, 40.7500
+Krivošeino, 57.3333, 83.9500
+Kromy, 52.7167, 35.7667
+Kronoki, 54.6000, 161.1667
+Kronštadt, 59.9833, 29.7500
+Kropotkin(Krasnoyarskiy Kray), 45.4333, 40.5667
+Kropotkin(Irkutskaya Oblast), 58.5000, 115.2833
+Kropufino, 60.3833, 39.1667
+Krotovka, 53.3000, 51.2000
+Krotovo, 56.9500, 69.3333
+Krugloje, 47.0167, 39.2500
+Kruglooz'ornoje, 55.2167, 79.0167
+Kruglyzi, 58.5167, 47.7000
+Krupec, 51.6333, 34.3500
+Krutaja(Tomskaya Oblast), 57.4000, 76.4500
+Krutaja(Komi), 63.0333, 54.6333
+Krutaja Gorka, 55.4167, 73.2500
+Krutcy, 57.1667, 29.3833
+Krutec(Vologodskaya Oblast), 60.2833, 39.4167
+Krutec(Vladimirskaya Oblast), 56.1667, 38.5500
+Kruticha(Altayskiy Kray), 53.9667, 81.2333
+Kruticha(Novosibirskaya Oblast), 56.8167, 77.1667
+Krutinka, 56.0167, 71.5167
+Krutoj Log, 57.8833, 58.2333
+Krutoj Majdan, 55.5833, 44.0667
+Krutoje, 52.4333, 37.4667
+Krutyje Verchi, 54.3167, 36.4333
+Krylovskaja, 46.1167, 39.3167
+Krym, 47.3167, 39.5167
+Krymsk, 44.9333, 37.9833
+Krymskij, 47.6667, 40.7667
+Ksenjevka, 53.5667, 118.7333
+Ksenofontova, 60.9667, 56.2000
+Kstovo, 56.1833, 44.1833
+Kubenskoje, 59.4333, 39.6667
+Kubinka, 55.5833, 36.7167
+Kubuchaj, 50.5000, 114.8000
+Kucema, 65.6167, 42.4667
+Kucen'ajevo, 54.7333, 46.4000
+Kuchterin Lug, 52.4167, 128.0833
+Kuchtinka, 54.4833, 38.1667
+Kucino, 55.7500, 37.9667
+Kucki, 53.0167, 44.4833
+Kudara, 52.2167, 106.6500
+Kudara-Somon, 50.1667, 107.4167
+Kudejevskij, 54.8667, 56.7667
+Kudever', 56.7833, 29.3833
+Kudinovo, 55.7500, 38.2000
+Kudrovo, 59.9000, 30.5167
+Kudymkar, 59.0167, 54.6167
+Kugarcino, 55.5500, 50.4833
+Kugej, 46.8833, 39.3167
+Kugesi, 56.0333, 47.3000
+Kuja(Arkhangel'skaya Oblast), 65.0833, 40.1000
+Kuja(Nenetskiy), 67.7667, 53.1667
+Kujbyšev(Novosibirskaya Oblast), 55.4500, 78.3167
+Kujbyšev(Tatarstan), 54.9500, 49.0833
+Kujbyševo, 47.8167, 38.9167
+Kujbyševskij Zaton, 55.1500, 49.2000
+Kujeda, 56.4333, 55.5833
+Kujman', 52.8667, 39.2667
+Kujtun, 54.3500, 101.4833
+Kukan, 49.2000, 133.4667
+Kukarino, 55.5167, 35.9833
+Kukmor, 56.2167, 50.9000
+Kukoboj, 58.7000, 39.9000
+Kukol', 59.8667, 32.5833
+Kukuj, 59.3500, 32.5500
+Kukuštan, 57.6333, 56.5000
+Kul'ci, 53.5500, 139.6000
+Kul'dur, 49.2167, 131.6333
+Kul'pino, 56.3000, 37.1500
+Kulagi, 52.9333, 32.4000
+Kulaj, 57.7000, 75.2500
+Kulakovo(Moskovskaya Oblast), 55.1000, 37.4667
+Kulakovo(Krasnoyarskiy Kray), 58.1000, 93.9500
+Kular, 70.6833, 134.3667
+Kulebaki, 55.4000, 42.5333
+Kulejevo, 59.6667, 80.9833
+Kulevcinskij, 53.2000, 61.4333
+Kulešovka, 47.0833, 39.5500
+Kulgunino, 53.5833, 56.9333
+Kuligi, 58.1833, 53.7667
+Kulikovka, 52.2333, 47.6000
+Kulikovo, 52.2333, 39.5833
+Kulikovskij, 50.8500, 42.5667
+Kuloj(Arkhangel'skaya Oblast,North), 64.9667, 43.4667
+Kuloj(Arkhangel'skaya Oblast,South), 61.0333, 42.4833
+Kulotino, 58.4500, 33.3500
+Kultuk, 51.7333, 103.7000
+Kulunda, 52.5833, 78.9500
+Kumakanda, 52.7333, 116.9167
+Kumara, 51.6167, 126.7833
+Kumeny, 58.1167, 49.9333
+Kumertau, 52.7667, 55.7833
+Kuminovskoje, 57.8000, 64.1167
+Kuminskij, 58.6667, 66.0667
+Kumli, 43.9667, 46.0667
+Kumora, 55.8833, 111.2167
+Kumuch, 42.1833, 47.1167
+Kumylzenskaja, 49.8833, 42.6000
+Kun'batar, 44.2833, 45.5667
+Kun'i Vyselki, 54.3000, 38.6833
+Kunašak, 55.7167, 61.6000
+Kunašir Island, 44.1667, 146.0000
+Kundat, 55.2333, 87.8500
+Kungur, 57.4167, 56.9500
+Kunja, 56.3000, 30.9833
+Kunost', 60.0167, 37.6333
+Kuntiki, 58.4833, 76.4000
+Kuolajärvi, 66.9667, 29.2000
+Kupanskoje, 56.8500, 38.7167
+Kupava, 51.1167, 42.9500
+Kupavna, 55.7500, 38.1333
+Kupino, 54.3667, 77.3000
+Kupuri, 54.7333, 130.5000
+Kurach, 41.6000, 47.7667
+Kuragino, 53.8833, 92.6667
+Kuraj, 56.7000, 95.4833
+Kurakino(Penzenskaya Oblast), 52.5500, 44.0500
+Kurakino(Kaluzhskaya Oblast), 54.5000, 35.8000
+Kurakovo, 54.0833, 37.2333
+Kurba, 57.5667, 39.5333
+Kurbatovo, 55.5667, 91.1667
+Kurbulik, 53.7500, 108.9500
+Kurcaloj, 43.2000, 46.0833
+Kurchatov, 51.6500, 35.6000
+Kurejskaja, 58.9333, 111.3333
+Kurgan, 55.4333, 65.3000
+Kurgatej, 54.3833, 99.4500
+Kurgolovo, 59.7667, 28.1000
+Kuril'sk, 45.2333, 147.8833
+Kurilovka, 50.7333, 48.0333
+Kurja(Altayskiy Kray), 51.6000, 82.3167
+Kurja(Komi), 61.7000, 57.1500
+Kurjanovskaja, 60.3167, 41.5500
+Kurkino(Moskovskaya Oblast), 55.8833, 37.3833
+Kurkino(Tul'skaya Oblast), 53.4333, 38.6667
+Kurlackoje, 47.3500, 39.0500
+Kurleja, 52.1833, 119.1833
+Kurlin, 51.8000, 51.0000
+Kurlovskij, 55.4500, 40.6000
+Kurmanajevka(Volgogradskaya Oblast), 49.8833, 42.6000
+Kurmanajevka(Orenburgskaya Oblast), 52.5167, 52.1000
+Kuropatkino, 46.5333, 45.3333
+Kurort-Darasun, 51.2000, 113.7333
+Kurovo, 55.8167, 36.0000
+Kurovskoje, 55.5667, 38.9167
+Kursavka, 44.4667, 42.5167
+Kursk, 51.7000, 36.2000
+Kurskaja, 44.0500, 44.4500
+Kurtamyš, 54.9167, 64.4500
+Kurtino, 54.9833, 38.2833
+Kurumkan, 54.3000, 110.3000
+Kurunzulaj, 51.0000, 117.1667
+Kusa, 55.3333, 59.4833
+Kustar'ovka, 54.2667, 42.2667
+Kutais, 44.5333, 39.3000
+Kutejnikovo, 47.5667, 39.7667
+Kutima, 57.1667, 108.2667
+Kutluškino, 55.2333, 50.4000
+Kutomara, 51.1000, 118.8167
+Kuttuzi, 59.7500, 30.0667
+Kutukovo, 54.4333, 40.5167
+Kutulik, 53.3500, 102.8000
+Kuvak-Nikol'skoje, 53.6167, 43.5000
+Kuvandyk, 51.4667, 57.3500
+Kuvšinovo, 57.0333, 34.1667
+Kuz'minici, 54.2667, 33.7000
+Kuz'mino(Moskovskaya Oblast,Sergiyevo-Posadsky), 56.6000, 37.9167
+Kuz'mino(Moskovskaya Oblast,Stupino), 55.1500, 37.8833
+Kuz'movka, 62.3167, 92.0333
+Kuzaranda, 62.3667, 35.6167
+Kuzedejevo, 53.3333, 87.1667
+Kuzener, 56.8000, 48.9333
+Kuzenkino, 57.7333, 33.9833
+Kuzkejevo, 55.7667, 52.8000
+Kuzmišcevo, 54.7667, 37.2000
+Kuznecicha, 54.7167, 49.6333
+Kuznecikovo, 56.2167, 36.5833
+Kuzneck, 53.1167, 46.6000
+Kuznecnoje, 61.1500, 29.8667
+Kuznecova, 46.2667, 138.0500
+Kuznecovka, 56.3000, 28.5500
+Kuznecovo(Moskovskaya Oblast,Naro-Fominsk), 55.4500, 36.9500
+Kuznecovo(Sverdlovskaya Oblast), 59.2500, 63.4667
+Kuznecovo(Moskovskaya Oblast,East), 55.5000, 38.3500
+Kuznecovskij, 47.4167, 40.9500
+Kuznecy, 55.8500, 38.6667
+Kuzomen'(Arkhangel'skaya Oblast), 64.2833, 42.8833
+Kuzomen'(Murmanskaya Oblast), 66.2833, 36.9000
+Kuzovatovo, 53.5500, 47.6833
+Kušalino, 57.1167, 36.0833
+Kušcovskaja, 46.5500, 39.6167
+Kuškušara, 64.9667, 40.3500
+Kušnarenkovo, 55.1000, 55.3667
+Kušumskij, 51.6333, 48.3500
+Kušva, 58.3000, 59.7500
+Kvarsa, 56.9667, 53.9500
+Kvašenki, 56.8000, 37.5500
+Kvitok, 56.0500, 98.5000
+Kykva, 57.3667, 53.8333
+Kyn, 57.8667, 58.6333
+Kyra, 49.6000, 111.9667
+Kyrcany, 57.6167, 50.1667
+Kyren, 51.6833, 102.1333
+Kyrta, 64.0667, 57.7000
+Kytlym, 59.5000, 59.2000
+Kytmanovo, 53.4667, 85.4667
+Kyzas, 52.3333, 89.3333
+Kyzyl, 51.7000, 94.4500
+Kyzyl-Chaja, 50.0500, 89.9000
+Kyzyl-Mazalyk, 51.1667, 90.5333
+Kyštovka, 56.5500, 76.6333
+Kyštym, 55.7000, 60.5667
+Kìkvidze, 50.8833, 42.7667
+Kšenskij, 51.8667, 37.7167

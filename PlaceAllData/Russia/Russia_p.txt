@@ -1,0 +1,569 @@
+P'al'ma, 62.4333, 35.8833
+P'atigorsk, 44.0500, 43.0667
+P'atnica(Moskovskaya Oblast,South), 54.7667, 38.1500
+P'atnica(Moskovskaya Oblast,North), 56.0833, 36.8000
+P'atnickoje(Kaluzhskaya Oblast), 54.3333, 35.8833
+P'atnickoje(Belgorodskaya Oblast), 50.4167, 37.8500
+P'atovskij, 54.6833, 36.0667
+P'azijeva Sel'ga, 61.4833, 34.4833
+P'ostraja Dresva, 61.5667, 156.6833
+Pacelma(Penzenskaya Oblast,North), 53.3333, 43.3333
+Pacelma(Penzenskaya Oblast,South), 53.2500, 43.3500
+Pachaca, 60.5667, 169.0500
+Pachomovo, 54.6333, 37.5500
+Pachotnyj Ugol, 52.9667, 41.9333
+Padany, 63.2833, 33.3667
+Padovka, 52.4667, 49.5167
+Padunskaja, 55.0333, 85.0333
+Paj, 61.2167, 34.4000
+Pal'co, 53.2833, 34.9333
+Palana, 59.1167, 159.9667
+Palatka, 60.1000, 150.9000
+Palech, 56.8000, 41.8500
+Palkino(Pskovskaya Oblast), 57.5333, 28.0167
+Palkino(Kostromskaya Oblast), 58.2500, 42.9333
+Pallasovka, 50.0500, 46.8833
+Palocka, 58.4167, 84.5333
+Paluga, 65.2667, 45.1833
+Pam'at' Parizskoj Kommuny, 56.1000, 44.5167
+Pam'ati 13 Borcov, 56.2167, 92.3333
+Pam'atnaja, 56.0167, 65.7000
+Panfilovo, 50.4333, 42.9167
+Panino(Tverskaya Oblast), 56.4167, 34.5667
+Panino(Voronezhkaya Oblast), 51.6333, 40.1333
+Panino-Nesterovo, 55.3833, 38.1833
+Pankratovo, 59.1667, 43.5000
+Panovo(Krasnoyarskiy Kray), 58.9667, 101.9667
+Panovo(Vologodskaya Oblast), 59.8000, 46.4500
+Pansionat, 55.9833, 37.6833
+Panycevo, 57.0833, 81.8167
+Papulovo, 60.5667, 48.0000
+Parabel', 58.7167, 81.5167
+Paramušir Island, 50.6667, 156.1333
+Paran'ga, 56.7167, 49.4000
+Parbig, 57.2333, 81.4000
+Paren', 62.4667, 163.0833
+Parfenjevo(Kostromskaya Oblast), 58.4833, 43.4167
+Parfenjevo(Arkhangel'skaya Oblast), 61.3500, 42.7167
+Parfentevo, 55.1000, 38.8167
+Parfino, 57.9667, 31.6833
+Pargolovo, 60.0667, 30.3000
+Paromaj, 52.8333, 143.0333
+Partizansk(Suchan), 43.1333, 133.1500
+Partizanskoje, 55.5000, 94.4000
+Paršino, 59.1667, 111.8000
+Patokino, 56.4500, 39.1000
+Pavda, 59.2500, 59.5000
+Pavel'cevo, 56.2500, 36.4333
+Pavelec, 53.8333, 39.2667
+Pavino, 59.1167, 46.1167
+Pavlišcevo(Kaluzhskaya Oblast), 55.1833, 35.9833
+Pavlišcevo(Moskovskaya Oblast), 55.5667, 35.9833
+Pavlogradka, 54.2000, 73.5500
+Pavlovka(Bashkortostan), 55.4167, 56.5500
+Pavlovka(Orenburgskaya Oblast), 51.9167, 54.7833
+Pavlovka(Ul'yanovskaya Oblast), 52.6833, 47.1500
+Pavlovo(Leningradskaya Oblast,Kirovsky), 59.8167, 30.9000
+Pavlovo(Leningradskaya Oblast,Vsevolozhsky), 59.9333, 30.6667
+Pavlovo(Vologodskaya Oblast), 60.0833, 45.2833
+Pavlovo(Nizhegorodskaya Oblast), 55.9667, 43.0667
+Pavlovsk(Voronezhkaya Oblast), 50.4500, 40.1333
+Pavlovsk(Sankt-Peterburg), 59.6833, 30.4500
+Pavlovsk(Altayskiy Kray), 53.3333, 82.9833
+Pavlovskaja, 46.1333, 39.8000
+Pavlovskaja Sloboda, 55.8167, 37.0833
+Pavlovskij, 57.8333, 54.8500
+Pavlovskij Posad, 55.7833, 38.6667
+Pavy, 58.0500, 29.5000
+Pavšino, 55.8167, 37.3500
+Pavšozero, 60.6333, 35.5667
+Pašija, 58.4333, 58.2667
+Pašino, 55.1833, 83.0000
+Paškovo(Yebreyskaya), 48.8833, 130.6333
+Paškovo(Penzenskaya Oblast), 53.6500, 42.4167
+Paškovskij, 45.0333, 39.1000
+Pašn'a, 63.3500, 56.4667
+Pašozero, 60.0333, 34.6167
+Pašskij Perevoz, 60.4000, 32.9833
+Pašukovo, 55.9167, 38.2667
+Pcevza, 59.3833, 32.3333
+Pecerniki, 54.6500, 39.2333
+Pecernikovskije Vyselki, 54.1667, 39.1667
+Pechenga(Petsamo), 69.5500, 31.2333
+Pechra-Jakovlevskaja, 55.8000, 37.9667
+Pechra-Pokrovskoje, 55.8333, 37.9500
+Peci, 54.8000, 44.3167
+Pecicy, 55.6000, 38.4500
+Pecora, 65.1667, 57.1833
+Pecory, 57.8167, 27.6000
+Pegyš, 63.4333, 50.5000
+Peklino, 53.5500, 33.5333
+Pektubajevo, 57.0333, 48.3833
+Pel'a-Chovanskaja, 54.6000, 44.9333
+Pel'ušn'a, 58.9333, 32.8667
+Peleduj, 59.6000, 112.7500
+Pelym, 59.6333, 63.0833
+Pen'agino, 55.8333, 37.3500
+Pen'akša, 56.3667, 44.9333
+Pen'ok, 55.5000, 81.5667
+Penkino, 54.8333, 38.8833
+Peno, 56.9167, 32.7500
+Peny, 51.0667, 35.9000
+Penza, 53.2167, 45.0000
+Penzino, 52.1167, 50.4500
+Perchuškovo, 55.6833, 37.1667
+Peredel, 55.2000, 35.6833
+Peredel'cy, 55.6000, 37.3500
+Peredelkino, 55.6500, 37.3500
+Peregino, 57.4500, 31.3500
+Perejaslavka, 47.9667, 135.1000
+Perejaslavskaja, 45.8500, 39.0333
+Perejez'na, 59.7167, 48.2000
+Perekopnoje, 51.2167, 48.0667
+Perekopskaja, 49.3500, 43.3333
+Perel'ub, 51.8667, 50.3667
+Perelazi, 53.0333, 31.4667
+Perelazovskij, 49.1500, 42.5500
+Perelazy, 53.0333, 31.4667
+Perelesinskij, 51.7333, 40.1167
+Perelešino, 51.7333, 40.1167
+Peremyšl', 54.2667, 36.1667
+Pereputje, 46.2833, 141.9000
+Pereslavl'-Zalesskij, 56.7333, 38.8500
+Peresypkino Pervoje, 52.9167, 42.9167
+Peretrusovo, 56.8500, 36.8833
+Perevolockij, 51.5333, 55.1000
+Perevoz(Nizhegorodskaya Oblast), 55.6000, 44.5333
+Perevoz(Leningradskaya Oblast), 59.7167, 30.7833
+Perevoz(Irkutskaya Oblast), 59.0000, 116.9500
+Perešcepnoje, 50.5333, 45.1000
+Perl'ovka, 51.8500, 38.8500
+Perm'(Molotov), 58.0000, 56.2500
+Permas, 59.3333, 45.5667
+Permisi, 54.1000, 45.8000
+Pernovo, 55.9667, 39.1667
+Pertominsk, 64.7833, 38.4167
+Pertovo, 54.3667, 41.5167
+Pervesinka, 52.2167, 43.2500
+Pervoavgustovskij, 52.2333, 35.0500
+Pervoje Pole, 63.0833, 179.3167
+Pervomajsk(Nizhegorodskaya Oblast), 54.8833, 43.8167
+Pervomajsk(Krasnoyarskiy Kray), 58.0333, 94.0833
+Pervomajskij(Bashkortostan), 53.6833, 55.9500
+Pervomajskij(Orenburgskaya Oblast), 51.5333, 55.1000
+Pervomajskij(Chitinskaya Oblast), 51.6667, 115.6333
+Pervomajskij(Sverdlovskaya Oblast), 59.4833, 61.4000
+Pervomajskij(Chelyabinskaya Oblast), 54.8667, 61.1333
+Pervomajskij(Moskovskaya Oblast,Southwest), 55.5333, 37.1500
+Pervomajskij(Tul'skaya Oblast), 54.0500, 37.5333
+Pervomajskij(Moskovskaya Oblast,Northeast), 55.9500, 37.8667
+Pervomajskij(Arkhangel'skaya Oblast), 64.4333, 40.7833
+Pervomajskij(Samarskaya Oblast), 53.3667, 51.6333
+Pervomajskij(Saratovskaya Oblast), 51.3667, 48.9000
+Pervomajskij(Tambovskaya Oblast), 53.2500, 40.3000
+Pervomajskij(Smolenskaya Oblast), 54.0667, 32.4833
+Pervomajskoje(Rostovskaya Oblast), 46.3500, 43.6167
+Pervomajskoje(Stavropol'skiy Kray), 46.0500, 42.2167
+Pervomajskoje(Chuvashiya), 55.0833, 47.3667
+Pervomajskoje(Tomskaya Oblast), 57.1000, 86.2000
+Pervomajskoje(Altayskiy Kray), 53.7219, 84.0222
+Pervomajskoje(Bryanskaya Oblast), 52.9333, 33.6000
+Pervomajskoje(Saratovskaya Oblast,Krasnokutsky), 50.9333, 46.7667
+Pervomajskoje(Saratovskaya Oblast,Fyodorovsky), 51.4667, 47.6167
+Pervomajskoje(Rostovskaya Oblast), 48.8333, 41.2333
+Pervomaskij, 53.6833, 55.9500
+Pervoural'sk, 56.9000, 59.9667
+Pervušino, 58.0333, 41.9333
+Pes', 58.9167, 34.3167
+Pescanka, 51.3000, 43.6667
+Pescanoje, 62.1500, 35.8000
+Pescanokopskoje, 46.2000, 41.0667
+Pesjane, 56.0167, 38.8000
+Peski(Voronezhkaya Oblast), 51.2667, 42.4500
+Peski(Moskovskaya Oblast), 55.2167, 38.7667
+Peskovatskoje, 54.0500, 36.2667
+Peskovka, 59.0667, 52.3667
+Pesocenskij, 54.1667, 36.1000
+Pesocn'a, 54.1167, 40.8333
+Pesocnoje, 58.0167, 39.1667
+Pesocnyj, 60.1167, 30.1333
+Pest'aki, 56.7167, 42.6667
+Pestovo(Nizhegorodskaya Oblast), 57.2000, 46.7333
+Pestovo(Novgorodskaya Oblast), 58.6000, 35.8000
+Pestravka, 52.4000, 49.9667
+Pestrecy, 55.7667, 49.6500
+Pestrikovo, 55.0833, 38.8833
+Petrecovo, 61.3000, 57.1167
+Petrišcevo(Kaluzhskaya Oblast), 54.6167, 36.9500
+Petrišcevo(Moskovskaya Oblast), 55.5000, 36.3000
+Petro-Slav'anka, 59.8000, 30.5167
+Petrodvorec, 59.8833, 29.9000
+Petrokrepost', 59.9500, 31.0333
+Petrominsk, 64.7833, 38.4167
+Petropavlovka(Voronezhkaya Oblast), 50.1000, 40.9000
+Petropavlovka(Buryatiya), 50.6333, 105.3167
+Petropavlovsk, 56.3333, 57.1500
+Petropavlovsk-Kamcatskij, 53.0167, 158.6500
+Petropavlovskoje(Altayskiy Kray), 52.0667, 84.1333
+Petropavlovskoje(Irkutskaya Oblast), 58.2167, 108.9833
+Petrov Val, 50.1500, 45.2000
+Petrovka, 53.2167, 51.9667
+Petrovo(Novgorodskaya Oblast), 58.3667, 35.1500
+Petrovo(Moskovskaya Oblast), 55.0000, 38.1333
+Petrovo(Irkutskaya Oblast), 54.5000, 105.2500
+Petrovo-Dal'neje, 55.7500, 37.1833
+Petrovsk, 52.3167, 45.3833
+Petrovsk-Zabajkal'skij, 51.2833, 108.8333
+Petrovskaja, 45.4167, 37.9500
+Petrovskij(Ivanovskaya Oblast), 56.6500, 40.3167
+Petrovskij(Volgogradskaya Oblast), 50.7500, 41.9833
+Petrovskij(Tul'skaya Oblast), 54.4833, 36.9833
+Petrovskoje(Tambovskaya Oblast), 52.6500, 40.2500
+Petrovskoje(Moskovskaya Oblast,Central), 55.6000, 37.8833
+Petrovskoje(Moskovskaya Oblast,Southwest), 55.5333, 36.9833
+Petrovskoje(Moskovskaya Oblast,Southeast), 55.4500, 38.3500
+Petrovskoje(Yaroslavskaya Oblast), 57.0167, 39.2667
+Petrozavodsk, 61.7833, 34.3333
+Petrun', 66.4667, 60.7167
+Petrušino, 59.8000, 30.8333
+Petuchovo, 55.1000, 67.9667
+Petuški, 55.9167, 39.4667
+Pevek, 69.7000, 170.2833
+Pezas, 54.6500, 87.7667
+Pezenga, 59.1667, 44.2667
+Peški, 56.1333, 37.0667
+Peškovo, 47.0333, 39.4000
+Peškovo Grecovo, 54.4333, 37.6000
+Picajevo, 53.2500, 42.2000
+Piceury, 54.3167, 45.8333
+Pichtovka, 56.0000, 82.7000
+Pickir'ajevo, 54.2000, 42.4500
+Pigari, 51.4000, 49.7000
+Pikal'ovo, 59.5167, 34.1000
+Pikkola, 59.7000, 30.1333
+Pil'dozero, 65.7167, 33.4667
+Pil'gyn, 69.3000, -179.1333
+Pil'na, 55.5500, 45.9167
+Pil'ugino, 53.4167, 52.4333
+Pin'ug, 60.2500, 47.8000
+Pincuga, 58.3833, 96.9833
+Pinduši, 62.9333, 34.5833
+Pinega, 64.7000, 43.3167
+Pinerovka, 51.5667, 43.0667
+Pionerskij(Neukuhren), 54.9500, 20.3333
+Piroci, 55.0667, 38.9500
+Pirogovskij, 55.9833, 37.7333
+Pirovskoje, 57.6167, 92.2667
+Pisarevka, 49.8833, 40.2000
+Piscovo, 57.1833, 40.5333
+Pitelino, 54.5667, 41.8167
+Piterka, 50.7000, 47.4500
+Pitim, 53.2000, 42.3500
+Pitk'aranta, 61.5667, 31.4500
+Pivan', 50.4833, 137.1000
+Pizanka, 57.4667, 48.5500
+Pizma, 57.8667, 47.1000
+Pišcalje, 58.2333, 48.7000
+Pišnur, 57.7833, 47.9667
+Pjalka, 66.7167, 40.9833
+Pl'os, 57.4500, 41.5167
+Pl'oso, 59.7833, 35.7167
+Pl'usa, 58.4333, 29.3500
+Pl'uskovo, 52.7667, 33.8167
+Plachino, 54.4667, 39.3333
+Plaksino, 56.1833, 30.7000
+Plast, 54.3667, 60.8333
+Plastovo, 54.2833, 37.0500
+Plastun, 44.7500, 136.3167
+Plastunovskaja, 45.3000, 39.2667
+Platnirovskaja, 45.3833, 39.3833
+Platono-Petrovka, 46.9833, 39.4667
+Platonovka, 52.7167, 41.9500
+Platovo, 48.0833, 39.8833
+Plavsk, 53.7167, 37.3000
+Plechanovo, 54.2333, 37.5500
+Plechanovskoje, 52.6500, 39.8333
+Plechovo, 51.1167, 35.3000
+Pleseck, 62.7167, 40.3333
+Pletenevka, 54.5167, 36.1000
+Plešivka, 54.3833, 37.1500
+Plintovka, 60.0167, 30.7667
+Plodorodnoje, 46.7333, 41.1000
+Ploskij, 46.2833, 40.2500
+Ploskoje, 52.7500, 38.3500
+Ploskoš', 56.7667, 31.2667
+Plotbišce, 56.8333, 50.5833
+Plotina, 48.5500, 40.0833
+Pobedino, 49.8500, 142.8167
+Pocep, 52.9333, 33.4500
+Pochvistnevo, 53.6333, 52.1333
+Pocinki, 54.7000, 44.8500
+Pocinnaja Sopka, 58.4167, 34.3667
+Pocinok, 54.4167, 32.4500
+Pod'uga, 61.1000, 40.8833
+Podbel'skaja, 53.6167, 51.8333
+Podberezje(Pskovskaya Oblast), 56.9500, 30.6333
+Podberezje(Tverskaya Oblast), 56.7667, 37.1667
+Podborki, 54.1833, 35.9333
+Podborovje, 59.5000, 35.0333
+Podbuzje, 53.5000, 34.9333
+Podcerje, 63.9500, 57.5667
+Podchozeje, 54.3167, 38.5667
+Podcinnyj, 50.8667, 45.2167
+Poddemjur, 64.0833, 53.4333
+Poddolgoje, 53.2000, 38.0667
+Poddorje, 57.4667, 31.1167
+Podgorenskij, 50.4000, 39.6500
+Podgornaja, 50.4667, 41.1667
+Podgornoje(Tomskaya Oblast), 57.7833, 82.6000
+Podgornoje(Rostovskaya Oblast), 46.5500, 43.1167
+Podgornoje(Voronezhkaya Oblast,Podgorensky), 50.4500, 39.6167
+Podgornoje(Voronezhkaya Oblast,North), 51.7167, 39.1167
+Podjom-Michajlovka, 52.8167, 50.5333
+Podkamennaja Tunguska, 61.6000, 90.1500
+Podlesnoje, 51.8333, 47.0500
+Podlopatki, 50.9167, 107.0833
+Podmošje, 56.3833, 37.4000
+Podol'sk, 55.4333, 37.5500
+Podora, 62.3667, 54.3167
+Podosinovec, 60.2833, 47.0667
+Podoz'orskij, 57.2333, 40.3333
+Podporozje, 60.8833, 34.1167
+Podrezcicha, 59.3667, 51.4667
+Podt'osovo, 58.6000, 92.1000
+Poduškino, 55.7167, 37.2833
+Podymachino, 56.9833, 106.1833
+Podyvotje, 52.0500, 34.1333
+Pogar, 52.5500, 33.2667
+Pogibi, 52.2000, 141.7000
+Pogoreloje Gorodišce, 56.1333, 34.9333
+Pogost(Kostromskaya Oblast), 57.6500, 42.5500
+Pogost(Yaroslavskaya Oblast), 56.8667, 39.0667
+Pogozeje, 51.6000, 37.2667
+Pogranicnoje, 50.5333, 48.6333
+Pogranicnyj(Primorskiy Kray), 44.4167, 131.4000
+Pogranicnyj(Kalmykiya), 46.9500, 45.7667
+Pogromnoje, 52.5833, 52.5333
+Pogruznaja, 54.2333, 50.4833
+Poim, 53.0167, 43.1833
+Poiseevo, 55.5333, 53.5000
+Poisevo, 55.5333, 53.5000
+Pojarkovo, 49.6333, 128.6333
+Pokatejeva, 56.9833, 97.4167
+Pokojnoje, 44.8000, 44.2667
+Pokrov, 55.9167, 39.1667
+Pokrovka(Orenburgskaya Oblast), 53.7833, 53.3167
+Pokrovka(Astrakhankaya Oblast), 48.3667, 46.0667
+Pokrovka(Primorskiy Kray), 43.9500, 131.6500
+Pokrovsk, 61.4833, 129.1000
+Pokrovsk-Ural'skij, 60.1667, 59.8167
+Pokrovskaja Arcada, 52.9333, 44.2167
+Pokrovskoje(Ryazanskaya Oblast), 53.9000, 40.4333
+Pokrovskoje(Mordoviya), 54.0667, 43.6167
+Pokrovskoje(Tyumenskaya Oblast), 57.2333, 66.8000
+Pokrovskoje(Leningradskaya Oblast), 59.7333, 30.7667
+Pokrovskoje(Rostovskaya Oblast), 47.4167, 38.9000
+Pokrovskoje(Moskovskaya Oblast,West), 55.8833, 36.3167
+Pokrovskoje(Moskovskaya Oblast,North), 56.4167, 37.0500
+Pokrovskoje(Orlovskaya Oblast), 52.6333, 36.8500
+Pokur, 61.0333, 75.4333
+Pol'arnik, 66.9667, -179.3333
+Pol'arnyj(Murmanskaya Oblast), 69.2000, 33.3667
+Pol'arnyj(Chukotskiy), 69.1667, 178.8000
+Pol'kino, 71.1667, 99.2167
+Pol'noje-Jaltunovo, 53.9833, 41.8667
+Pola, 57.9333, 31.8333
+Poldnevica, 58.6167, 46.6333
+Polessk cLabiauc, 54.8667, 21.0833
+Polevaja, 51.6167, 36.5000
+Polevskoj, 56.4333, 60.1833
+Politotdel'skoje, 47.5500, 39.0833
+Polivanovo, 53.6000, 47.3833
+Polnovo-Seliger, 57.5333, 32.9167
+Polock, 52.7667, 59.7000
+Pologoje Zajmišce, 48.4833, 45.9500
+Pologrudovo, 57.1167, 74.2167
+Polom(Kirovskaya Oblast), 59.2167, 50.8333
+Polom(Udmurtiya), 57.7833, 53.4833
+Polotn'anyj, 54.7500, 36.0000
+Polovinnoje(Novosibirskaya Oblast), 53.7667, 79.2500
+Polovinnoje(Kurganskaya Oblast), 54.7167, 63.8333
+Polovo, 57.0500, 32.4500
+Pološkovo, 54.1333, 35.8833
+Poltavka, 54.3667, 71.7500
+Poltevy Pen'ki, 54.5833, 42.1000
+Polunocnoje, 60.8667, 60.4167
+Polur'adinki, 54.8500, 38.6833
+Poluškino, 55.6833, 38.0833
+Polynnoje, 46.8500, 46.9333
+Polysajevo, 54.5833, 86.2333
+Pominovo, 55.4333, 39.1833
+Pomozdino, 62.2000, 54.1000
+Pompejevka, 48.3833, 130.7667
+Pon'goma, 65.3500, 34.4167
+Ponazyrevo, 58.3500, 46.3167
+Ponezukaj, 44.8833, 39.3667
+Ponino, 58.2667, 52.8167
+Ponizovje, 55.2833, 31.0667
+Ponoj, 67.0833, 41.1167
+Ponomar'ovka(Novosibirskaya Oblast), 56.1333, 82.3833
+Ponomar'ovka(Orenburgskaya Oblast), 53.3167, 54.1333
+Pontonnyj, 59.7833, 30.6333
+Ponyri, 52.3167, 36.3333
+Poperecnoje, 52.3833, 110.7000
+Popigaj, 71.9167, 110.7833
+Popki, 50.1833, 44.5000
+Poplevinskij, 53.6833, 39.5500
+Popova, 42.9667, 131.7000
+Popovka(Rostovskaya Oblast), 49.2333, 41.2000
+Popovka(Vologodskaya Oblast), 60.1333, 39.3500
+Popovkino, 56.1167, 36.0167
+Poputnaja, 44.5167, 41.4500
+Porchov, 57.7667, 29.5667
+Porecje(Moskovskaya Oblast), 55.7167, 35.5500
+Porecje(Pskovskaya Oblast), 56.1000, 30.4833
+Porecje Rybnoje, 57.1000, 39.3833
+Poreckoje, 55.2000, 46.3333
+Porez, 57.6667, 51.1667
+Porjaguba, 66.7833, 33.7500
+Porog(Arkhangel'skaya Oblast), 63.8333, 38.4833
+Porog(Novgorodskaya Oblast), 59.2667, 33.4000
+Porogi, 59.7667, 30.7833
+Poronajsk, 49.2333, 143.0667
+Porosozero, 62.7167, 32.7000
+Porozskij, 56.0667, 101.7667
+Port-Katon, 46.8667, 38.7667
+Port-Vladimir, 69.4167, 33.1000
+Porzdni, 57.0000, 42.5500
+Pos'olki, 53.1333, 46.4833
+Pos'olok, 59.7167, 30.2000
+Posevnaja, 54.3000, 83.3333
+Posjet, 42.6500, 130.8333
+Pospelicha, 51.9500, 81.7667
+Potanino, 60.2667, 32.7833
+Potapovo Vtoroje, 55.9333, 37.9667
+Povenec, 62.8500, 34.7500
+Poverennyj, 46.7500, 43.2000
+Povetkino, 54.3333, 38.3833
+Povorino, 51.2000, 42.2333
+Pozarskoje, 46.2667, 134.0667
+Pozdejevka, 50.6000, 128.9333
+Pozva, 59.0833, 56.0833
+Pošechonje-Volodarsk, 58.5000, 39.1167
+Pr'amicyno, 51.6500, 35.9333
+Pr'aza, 61.7000, 33.5833
+Praskoveja, 44.7167, 44.2000
+Pravda, 47.0000, 142.0167
+Pravdinsk(Kaliningradskaya), 56.5333, 43.5667
+Pravdinsk(Nizhegorodskaya Oblast), 54.4500, 21.0167
+Pravdinskij, 56.0667, 37.8500
+Precistoje(Yaroslavskaya Oblast), 58.4500, 40.3167
+Precistoje(Smolenskaya Oblast,East), 55.6833, 34.9333
+Precistoje(Smolenskaya Oblast,West), 55.5167, 32.3667
+Predivinsk, 57.0667, 93.4500
+Pregradnaja, 43.9667, 41.2000
+Pregradnoje, 45.8167, 41.7500
+Preobrazenije, 42.9500, 133.9167
+Preobrazenovka, 48.0667, 131.9167
+Priargunsk, 50.4500, 119.0000
+Pribylovo, 60.4333, 28.6667
+Priiskovyj(Khakasiya), 54.6500, 88.7000
+Priiskovyj(Chitinskaya Oblast), 51.9500, 116.6500
+Prijutnoje, 46.1000, 43.5167
+Prijutovo, 53.9000, 53.9333
+Prikumsk, 44.7667, 44.1500
+Prilepy, 54.0500, 37.7000
+Priluki(Vologodskaya Oblast), 59.2667, 39.8833
+Priluki(Moskovskaya Oblast), 54.8500, 37.8833
+Primorje(Warnicken), 54.9500, 20.0333
+Primorka, 47.2667, 39.0500
+Primorsk(Volgogradskaya Oblast), 49.2667, 45.0500
+Primorsk(Fischhausen,Kaliningradskaya), 54.7333, 20.0167
+Primorsk(Leningradskaya Oblast), 60.3667, 28.6000
+Primorskij, 43.1167, 131.6333
+Primorsko-Achtarsk, 46.0500, 38.1833
+Priozernyj, 47.3833, 45.2333
+Priozërsk(Kakisalmi), 61.0333, 30.1333
+Prirecje, 55.1167, 101.0500
+Priselje, 55.1500, 32.8167
+Prislon, 56.8000, 37.2667
+Pristen', 51.2500, 36.6833
+Privodino, 61.0833, 46.4667
+Privokzal'nyj(Sverdlovskaya Oblast), 58.8833, 60.7167
+Privokzal'nyj(Moskovskaya Oblast), 55.9833, 35.9333
+Privol'naja, 46.1500, 38.7000
+Privol'noje, 50.9500, 46.1000
+Privolzje, 52.8667, 48.6167
+Privolzsk, 57.3833, 41.2833
+Privolzskij(Astrakhankaya Oblast), 46.4000, 48.0000
+Privolzskij(Saratovskaya Oblast), 51.4000, 46.0333
+Privolzskoje, 51.1000, 45.9500
+Prochladnyj, 43.7667, 44.0000
+Prochorkino, 59.5667, 79.4333
+Prochorovka, 54.1167, 38.1833
+Prognoj, 48.7500, 39.8500
+Progress, 49.7000, 129.6500
+Prokopjeva, 58.0500, 100.6500
+Prokopjevsk, 53.8833, 86.7500
+Prokutkino, 56.3167, 69.7667
+Prokutskoje, 56.3167, 69.7667
+Prokuševo, 59.9167, 34.9333
+Proletarij, 58.4333, 31.7333
+Proletarsk, 46.7000, 41.7333
+Proletarskaja, 46.7000, 41.7333
+Proletarskij(Belgorodskaya Oblast), 50.7833, 35.7833
+Proletarskij(Moskovskaya Oblast), 55.0167, 37.3833
+Prolysovo, 52.9000, 34.1500
+Promyslovka, 45.7333, 47.1667
+Promyšlennaja, 54.9167, 85.6667
+Promyšlennovskij, 55.4833, 86.2000
+Promyšlennyj, 67.5833, 63.9167
+Pron'a Gorodišce, 54.2500, 38.7167
+Pronin, 49.2000, 42.1833
+Pronsk, 54.1167, 39.6167
+Proryvnoje, 54.3833, 64.4333
+Proskoveja, 44.7167, 44.2000
+Prosnica, 58.4333, 50.2500
+Protasovo(Moskovskaya Oblast,North), 56.1333, 37.6000
+Protasovo(Tul'skaya Oblast), 54.1833, 37.0000
+Protasovo(Moskovskaya Oblast,Southeast), 54.8000, 38.5833
+Protva, 55.0167, 36.6833
+Providenija, 64.3833, -173.3000
+Prudentov, 49.6500, 46.3167
+Prudišci, 54.4000, 38.4333
+Prudki, 54.7667, 36.4833
+Psebaj, 44.1167, 40.7833
+Pselec, 51.2833, 36.5333
+Pskov, 57.8333, 28.3333
+Pucez, 56.9833, 43.1833
+Pudem, 58.3000, 52.1667
+Pudino, 57.5667, 79.4000
+Pudoz, 61.8000, 36.5333
+Pugac'ovo, 56.5833, 53.0333
+Pugacov, 52.0167, 48.8333
+Puir, 53.1667, 141.4167
+Puksoozero, 62.6333, 40.6000
+Pulon'ga, 66.2833, 40.0333
+Pumsi, 57.2000, 51.6500
+Punduga, 60.1333, 40.2000
+Purdoški, 54.6667, 43.5333
+Purech, 56.6500, 43.0833
+Puronga, 60.1500, 40.9000
+Pustin', 59.9000, 35.5333
+Pustozersk, 67.5500, 52.4500
+Pustoš', 60.1167, 42.7500
+Pustoška, 56.3333, 29.3667
+Put'atin, 42.8667, 132.4167
+Put'atino, 54.1667, 41.1167
+Putilkovo, 55.8667, 37.3833
+Pušcino, 54.8333, 37.6000
+Puškin, 59.7167, 30.4167
+Puškino(Saratovskaya Oblast), 51.2333, 46.9833
+Puškino(Moskovskaya Oblast), 56.0167, 37.8500
+Puškino(Tverskaya Oblast), 56.6000, 35.7667
+Puškinskij, 59.7167, 30.3000
+Puškinskije Gory, 57.0167, 28.9000
+Pycas, 56.4833, 52.4667
+Pyrkino, 53.4833, 45.1167
+Pytalovo, 57.0667, 27.9333
+Pyšma, 56.9333, 63.2167

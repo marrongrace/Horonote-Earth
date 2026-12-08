@@ -1,0 +1,247 @@
+J'orzovka, 48.9333, 44.6333
+Jablocnyj, 47.1667, 142.0667
+Jablonovo, 51.8500, 112.8167
+Jachroma, 56.2833, 37.5000
+Jadrin, 55.9333, 46.2000
+Jadromino, 55.9500, 36.6000
+Jagodnoje(Samarskaya Oblast), 53.6000, 49.0667
+Jagodnoje(Magadanskaya Oblast), 62.5500, 149.6667
+Jagodnyj, 59.7333, 65.0667
+Jagunovskij, 55.2833, 85.9833
+Jaja, 56.2000, 86.4333
+Jajl'u, 51.8000, 87.6000
+Jajva, 59.3333, 57.2500
+Jakkonen, 66.5500, 29.8667
+Jakovlevka, 44.4333, 133.4667
+Jakovlevo, 54.8000, 37.4333
+Jakutsk, 62.0000, 129.6667
+Jakša, 61.8000, 56.8167
+Jakšanga, 58.3833, 45.9333
+Jakšur-Bodja, 57.1833, 53.1500
+Jal'ciki, 55.1500, 48.0167
+Jal'gelevo, 59.7333, 29.9500
+Jalan', 58.3500, 91.8833
+Jalutorovsk, 56.6667, 66.3000
+Jam, 55.4833, 37.7500
+Jam-Izora, 59.7000, 30.6000
+Jamarovka, 50.6333, 110.2667
+Jamašurma, 55.9667, 49.6000
+Jaminskij, 50.3500, 42.2333
+Jamki, 59.5500, 66.7833
+Jamkino, 55.9167, 38.4000
+Jamm, 58.4333, 28.0500
+Jamsk, 59.5833, 154.1667
+Jamskaja Sloboda, 55.4833, 36.0167
+Jamuga, 56.4000, 36.6667
+Janaul, 56.2667, 54.9333
+Jandrakinot, 64.9000, -172.5333
+Jangarej, 68.7667, 61.4167
+Jangel'skij, 53.1333, 58.9833
+Jangulovo, 56.4333, 50.4167
+Janino, 59.9333, 30.6000
+Janskij, 68.4667, 134.8000
+Jantarnyj(Palmnicken), 54.8667, 19.9500
+Jantikovo, 55.5333, 47.8000
+Japtiksal'a, 69.3500, 72.5333
+Jar, 58.2500, 52.1000
+Jar-Sale, 66.8333, 70.8333
+Jaramor, 56.1167, 48.7333
+Jaransk, 57.3167, 47.9000
+Jarcevo, 55.0667, 32.6833
+Jarega, 63.4500, 53.4333
+Jaren'ga, 63.4500, 53.4333
+Jarenga, 62.7167, 49.5000
+Jarensk, 62.1833, 49.0333
+Jarkino, 59.1333, 99.3833
+Jarkovo, 57.4000, 67.0833
+Jarkul'-Mat'uškino, 55.8500, 76.1000
+Jarochta, 58.9667, 98.9667
+Jaropolec, 56.1333, 35.8167
+Jaroslavl', 57.6167, 39.8667
+Jaroslavskaja, 44.6000, 40.4500
+Jaroslavskij, 44.1667, 132.2167
+Jarsomovy, 60.2500, 73.6333
+Jasašnaja Tašla, 53.9167, 48.2667
+Jasenki, 51.5333, 38.2000
+Jasenovoje, 54.1667, 36.7833
+Jasenskaja, 46.3667, 38.2667
+Jasnogorsk, 54.4833, 37.7000
+Jasnomorskij, 46.7500, 141.9000
+Jasnyj(Amurskaya), 53.2833, 127.9833
+Jasnyj(Orenburgskaya Oblast), 51.0667, 59.9667
+Jastrebovka(Kaluzhskaya Oblast), 54.6000, 36.4000
+Jastrebovka(Kurskaya Oblast), 51.4500, 37.5333
+Javas, 54.4333, 42.8500
+Jaz, 54.9000, 45.2167
+Jazelbicy, 58.0333, 32.9667
+Jazevec, 65.7167, 46.5000
+Jazma, 66.9333, 44.4833
+Jazykovo, 54.3000, 47.4000
+Jašalta, 46.3333, 42.2833
+Jaškino, 55.9000, 85.4333
+Jaškul', 46.1833, 45.3500
+Jedarma, 58.7333, 102.6000
+Jedelevo, 53.4000, 47.7500
+Jednevo, 56.1000, 36.2333
+Jedogon, 54.2500, 100.2500
+Jedrovo, 57.9167, 33.6333
+Jefimovka, 52.2167, 52.0500
+Jefimovskij, 59.5000, 35.0333
+Jefremov, 53.1500, 38.1167
+Jefremova, 56.2167, 38.9833
+Jefremovka, 47.3167, 38.4833
+Jefremovo-Stepanovka, 48.7167, 40.8333
+Jefremovskaja, 55.4167, 38.9833
+Jegorjevka, 50.7000, 127.7000
+Jegorjevsk(Egoryevsk), 55.3833, 39.0333
+Jejsk, 46.7000, 38.2667
+Jekaterinino, 55.8167, 33.9667
+Jekaterininskoje, 56.8833, 74.5667
+Jekaterinoslavka, 50.3833, 129.1333
+Jekaterinovka(Saratovskaya Oblast), 52.0500, 44.3500
+Jekaterinovka(Krasnoyarskiy Kray), 46.7000, 38.7667
+Jekaterinovka(Rostovskaya Oblast), 47.5500, 38.3833
+Jekaterinovka(Samarskaya Oblast), 53.0667, 49.4667
+Jekaterinovka(Rostovskaya Oblast), 46.5333, 41.7000
+Jekaterinovskaja, 46.3333, 39.9667
+Jekimovici, 54.1167, 33.3000
+Jel'covka, 53.2500, 86.2500
+Jel'cy(Vladimirskaya Oblast), 56.1833, 38.7667
+Jel'cy(Tverskaya Oblast), 56.6667, 33.8500
+Jel'n'a, 54.5833, 33.1833
+Jel'niki, 54.6167, 43.8833
+Jelabuga, 55.7833, 52.0667
+Jelan'(Volgogradskaya Oblast), 50.9500, 43.7333
+Jelan'(Rostovskaya Oblast), 48.6833, 39.7833
+Jelan'(Sverdlovskaya Oblast), 57.6500, 63.7000
+Jelan'(Saratovskaya Oblast), 52.2167, 44.1833
+Jelan'-Koleno, 51.1500, 41.2333
+Jelan'-Kolenovskij, 51.1667, 41.1667
+Jelancy, 52.8167, 106.4167
+Jelanka, 55.6167, 75.3000
+Jelat'ma, 54.9667, 41.7500
+Jelaur(Ul'yanovskaya Oblast), 53.8333, 48.8000
+Jelaur(Tatarstan), 54.5667, 50.3500
+Jelchovka, 53.8500, 50.3000
+Jelec, 52.6167, 38.5000
+Jeleckij, 67.0500, 64.1667
+Jelenskij, 53.4833, 35.3833
+Jelizarovo, 58.5500, 44.8333
+Jelizavetinka, 51.7667, 59.7500
+Jelizavetopol'skoje, 52.8500, 60.6000
+Jelizavetovka, 46.6500, 38.8833
+Jelnat', 57.3333, 42.8167
+Jelovo, 57.0500, 54.9000
+Jelošnoje, 55.4500, 66.7333
+Jelšanka(Saratovskaya Oblast,Khvalynsky), 52.5833, 47.9833
+Jelšanka(Saratovskaya Oblast,Voskresensky), 51.8167, 46.3833
+Jelšanka Pervaja, 52.8833, 52.0333
+Jemantajevo, 53.5667, 53.8333
+Jemanzelinsk, 54.7500, 61.3333
+Jemca, 63.0667, 40.3333
+Jemel'stan, 61.2167, 52.4833
+Jemeljanovo, 56.1833, 92.6667
+Jen'uka, 57.9667, 121.7000
+Jendongin, 53.4500, 113.0167
+Jenisejsk, 58.4500, 92.1667
+Jenotajevka, 47.2500, 47.0500
+Jepac, 66.9667, 61.3667
+Jepichin, 48.2667, 45.2333
+Jepifan', 53.8167, 38.5500
+Jer'omino, 58.5833, 79.4167
+Jerachtur, 54.7167, 41.1500
+Jerbogacon, 61.2667, 108.0000
+Jercevo, 60.8000, 40.0833
+Jerdenevo, 54.9167, 36.4500
+Jeremejevka, 46.9667, 39.5500
+Jeremejevo, 55.9500, 37.0167
+Jeremino, 56.4500, 37.9667
+Jergac, 57.4667, 56.6500
+Jergeninskij, 47.1167, 44.4667
+Jermakovo, 53.1833, 49.6333
+Jermakovskaja, 48.0500, 41.2833
+Jermakovskoje, 53.2667, 92.4000
+Jermekejevo, 54.0833, 53.6667
+Jermica, 66.9333, 52.2500
+Jermilovka, 57.6667, 72.9167
+Jermiš', 54.7667, 42.2667
+Jermolajevo(Bashkortostan), 52.7167, 55.8000
+Jermolajevo(Krasnoyarskiy Kray), 55.2167, 92.1667
+Jermolino(Moskovskaya Oblast,Istra), 55.9500, 36.9000
+Jermolino(Kaluzhskaya Oblast), 55.2000, 36.6000
+Jermolino(Sverdlovskaya Oblast), 57.3333, 64.7167
+Jermolino(Moskovskaya Oblast,Taldom), 56.8000, 37.8167
+Jerofej Pavlovic, 53.9667, 122.0167
+Jeropol, 65.2500, 168.6667
+Jertarskij, 56.7833, 64.3000
+Jertom, 63.5333, 47.8000
+Jertoma, 63.5333, 47.8000
+Jerykly, 55.1833, 51.4333
+Jerši, 54.4000, 34.2000
+Jeršici, 53.6667, 32.7333
+Jeršov, 51.3333, 48.2833
+Jeršovo, 55.7667, 36.8667
+Jeršovskij, 52.4833, 59.1333
+Jes'ki, 57.9333, 36.3833
+Jesenovici, 57.2833, 34.2333
+Jessej, 68.4833, 102.1667
+Jessentuki, 44.0500, 42.8500
+Jevgašcino, 56.4333, 74.6833
+Jevlaš'ovo, 53.1167, 46.8500
+Jevra, 59.9333, 64.4500
+Jezicha, 58.1000, 47.6667
+Jezovo, 58.0333, 52.2333
+Joškar-Ola, 56.6333, 47.8667
+Juanlatgale, 57.0667, 27.9333
+Juchnov, 54.7500, 35.2333
+Judinki(Tul'skaya Oblast), 54.6167, 37.2833
+Judinki(Moskovskaya Oblast), 55.4500, 35.8000
+Judino(Tul'skaya Oblast), 54.1500, 38.3167
+Judino(Moskovskaya Oblast), 55.6667, 37.2000
+Judino(Tatarstan), 55.8500, 48.9167
+Judino(Yaroslavskaya Oblast), 58.7167, 39.2833
+Jug, 57.7167, 56.1667
+Jugo-Kamskij, 57.7000, 55.5833
+Jukamenskoje, 57.8833, 52.2500
+Juksa, 56.9167, 85.1667
+Juksejevo, 59.8667, 54.3167
+Jukta, 63.3833, 105.6833
+Juldybajevo, 52.3333, 57.8667
+Juma, 65.1167, 33.2667
+Jumaguzino, 52.9000, 56.3833
+Jumaševo, 54.9833, 54.4167
+Jur, 59.8667, 137.6500
+Jur'uzan', 54.8667, 58.4333
+Jurcevo, 60.0333, 32.6000
+Jurenino, 59.4000, 42.7833
+Jurga, 55.7000, 84.8500
+Jurgamyš, 55.3500, 64.4667
+Jurino, 56.3000, 46.3000
+Jurja, 59.0500, 49.2333
+Jurjev-Pol'skij, 56.5000, 39.6833
+Jurjevec, 57.3000, 43.1000
+Jurjevskoje, 55.0833, 36.2167
+Jurla, 59.2833, 54.3167
+Jurlovo(Moskovskaya Oblast,Solnechnogorsk), 55.9000, 37.2667
+Jurlovo(Moskovskaya Oblast,Mozhaysk), 55.3167, 35.8667
+Jurovo(Moskovskaya Oblast), 55.5000, 38.3667
+Jurovo(Kostromskaya Oblast), 57.5000, 43.8333
+Jurovskoje, 59.4833, 69.0333
+Jurty, 56.0500, 97.6167
+Jus'ki, 56.6500, 53.0833
+Jus'va, 58.9333, 54.9500
+Justa, 47.1167, 46.3000
+Jutaza, 54.5833, 53.2667
+Juza, 56.5833, 42.0167
+Juzno-Aleksandrovka, 55.8500, 96.1667
+Juzno-Jenisejskij, 58.8000, 94.6500
+Juzno-Sachalinsk, 46.9667, 142.7000
+Juzno-Suchokumsk, 44.6167, 45.5667
+Juzno-Ural'sk, 54.4333, 61.2500
+Juznyj(Nizhegorodskaya Oblast), 56.1333, 44.1500
+Juznyj(Rostovskaya Oblast), 47.3333, 41.8500
+Juznyj(Altayskiy Kray), 53.2333, 83.7000
+Juznyj(Chelyabinskaya Oblast), 53.5500, 60.0333
+Jušala, 57.0667, 64.2833
+Juškovo, 59.7667, 45.1833
+Juškozero, 64.7333, 32.1000

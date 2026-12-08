@@ -1,0 +1,482 @@
+M'ackovo(Vladimirskaya Oblast), 56.3500, 39.0500
+M'ackovo(Moskovskaya Oblast), 55.2167, 38.6667
+M'aglovo, 59.8833, 30.6833
+M'agozero, 60.3500, 34.8333
+M'akino, 55.8000, 37.3667
+M'akit, 61.4000, 152.1500
+M'akiševo, 56.5667, 28.8833
+M'aksa, 58.9000, 38.2000
+M'atlevo, 54.9000, 35.6500
+Maca, 59.9000, 117.5833
+Macecha, 50.8000, 43.2833
+Machackala, 42.9667, 47.5000
+Machalino, 53.0833, 46.2333
+Machmud-Mekteb, 44.4333, 45.2167
+Machn'ovo, 58.4500, 61.7000
+Mackassy, 52.7667, 45.5667
+Madajevo, 54.8000, 44.5167
+Madzalis, 42.1333, 47.8333
+Magadan, 59.5667, 150.8000
+Magansk, 55.8667, 93.2500
+Magaramkent, 41.6167, 48.3500
+Magdagaci, 53.4500, 125.8000
+Magnitka, 55.3500, 59.7167
+Magnitogorsk, 53.4500, 59.0667
+Magnitostroj, 51.7167, 53.0833
+Mago, 53.2500, 140.2167
+Majacnyj, 52.6833, 55.7333
+Majja, 61.7333, 130.3000
+Majkop, 44.5833, 40.1167
+Majkor, 59.0167, 55.9000
+Majna(Ul'yanovskaya Oblast), 54.1167, 47.6167
+Majna(Khakasiya), 53.0000, 91.4667
+Majno-Gytkino, 63.6000, 176.5000
+Majsk, 57.8167, 77.2667
+Majskij(Kabardino-Balkariya), 43.6333, 44.0667
+Majskij(Rostovskaya Oblast), 47.7167, 40.0500
+Majskij(Khabarovskiy Kray), 49.0000, 140.1667
+Majskij(Amurskaya), 52.3000, 129.6333
+Majskoje, 56.1333, 37.9167
+Makar-Ib, 63.6500, 49.4000
+Makarakskij, 55.6000, 88.0500
+Makaricha, 66.2500, 58.3333
+Makarje, 58.5833, 48.1833
+Makarjev, 57.8667, 43.8000
+Makarjevo, 56.1000, 45.1000
+Makarov, 48.6333, 142.8000
+Makarovo(Kaluzhskaya Oblast), 54.3667, 36.6667
+Makarovo(Saratovskaya Oblast), 52.3000, 43.3333
+Makarovo(Irkutskaya Oblast), 57.4833, 107.8667
+Makaševka, 51.5000, 42.6000
+Makkavejevo, 51.7333, 113.9667
+Maklakovo, 58.2667, 92.4833
+Makopse, 43.9833, 39.2167
+Makovskoje, 58.2000, 90.8667
+Maksaticha, 57.8000, 35.8833
+Maksimicha, 53.2500, 108.7167
+Maksimkin Jar, 58.7000, 86.8000
+Maksimovka(Primorskiy Kray), 46.0667, 137.8500
+Maksimovka(Samarskaya Oblast), 52.9833, 51.1667
+Maksimovo, 56.3333, 35.9667
+Makušino, 55.2167, 67.2167
+Mal'agurt, 57.6500, 52.5333
+Mal'cevo, 55.9333, 37.9500
+Mal'cevskaja, 49.0667, 40.3500
+Mal'cevsko-Polnenskaja, 48.9667, 40.2000
+Malachovka, 55.6500, 38.0000
+Malachovo(Tul'skaya Oblast,South), 54.3667, 37.5167
+Malachovo(Tul'skaya Oblast,North), 54.7500, 37.4500
+Malachovskij, 49.1333, 41.7167
+Malaja Bessergenovka, 47.1500, 38.6000
+Malaja Boršcovka, 56.5500, 36.8833
+Malaja Bykovka, 51.9000, 47.7500
+Malaja Doroginka, 54.1000, 38.9333
+Malaja Dubna, 55.8667, 38.9667
+Malaja Izmora, 53.5333, 42.8000
+Malaja Jekaterinovka, 51.4333, 44.2833
+Malaja Orlovka, 47.3000, 41.4000
+Malaja Pera, 64.1833, 54.7833
+Malaja Serdoba, 52.4667, 44.9333
+Malaja Višera, 58.8500, 32.2333
+Malen'ga, 63.8333, 36.4167
+Maleta, 50.8333, 108.4167
+Malgobek, 43.5333, 44.5667
+Malinki, 54.0833, 38.9833
+Malinniki, 56.2833, 38.4000
+Malino(Moskovskaya Oblast,Stupino), 55.1000, 38.1833
+Malino(Moskovskaya Oblast,Northwest), 55.9667, 37.2167
+Malinovka(Kemerovskaya Oblast), 53.4000, 87.2833
+Malinovka(Saratovskaya Oblast), 51.7833, 43.4333
+Malivo, 55.1167, 39.0333
+Malka(Kabardino-Balkariya), 43.7833, 43.3500
+Malka(Kamchatskaya Oblast), 53.3333, 157.5000
+Malmyz, 56.5167, 50.6833
+Maloarchangel'sk, 52.4000, 36.5000
+Maloarchangel'skoje, 50.4000, 108.8333
+Malodel'skaja, 50.1833, 43.8833
+Malojaroslavec, 55.0167, 36.4667
+Malojaz, 55.2167, 58.1500
+Maloje Goloustnoje, 52.3000, 105.3000
+Maloje Kozino, 56.4333, 43.6833
+Maloje Skuratovo, 53.5500, 37.0000
+Maloje Šcerbedino(Kalmykiya), 47.9333, 44.6833
+Maloje-Šcerbedino(Saratovskaya Oblast), 51.9833, 42.8333
+Malokirsanovka, 47.4667, 38.5167
+Malokrasnojarka, 56.4667, 76.0167
+Malonabatovskij, 48.9500, 43.6667
+Malošujka, 63.7500, 37.3667
+Malyje Alabuchi, 51.5500, 42.1667
+Malyje Derbety, 47.9333, 44.6833
+Malyje Jagury, 45.4333, 43.0167
+Malyje Karmakuly, 72.3833, 52.7333
+Malyje Porogi, 59.7833, 30.7000
+Malyn', 54.6000, 38.6667
+Malyševo, 57.8333, 35.6000
+Mama, 58.3000, 112.9000
+Mamadyš, 55.7333, 51.4167
+Mamakan, 57.8000, 114.0167
+Mamedkala, 42.1667, 48.1000
+Mamonovo(Moskovskaya Oblast), 55.6833, 37.3167
+Mamonovo(Heiligenbeil,Kaliningradskaya), 54.4667, 19.9500
+Mamontovo(Altayskiy Kray), 52.7167, 81.6167
+Mamontovo(Altayskiy Kray), 51.7500, 81.4167
+Mamraš, 41.7333, 48.3167
+Mamykovo, 54.6333, 50.6167
+Mamyl', 61.9500, 56.6833
+Man'kovo, 49.4000, 40.2833
+Man'kovo-Ber'ozovskaja, 48.7833, 41.5500
+Manajenki, 53.7000, 36.4500
+Mangut(Omskaya Oblast), 55.7833, 70.7667
+Mangut(Chitinskaya Oblast), 49.7000, 112.6333
+Manily, 62.4833, 165.6000
+Manino, 53.9667, 34.3333
+Mansurovo(Moskovskaya Oblast), 55.8667, 36.6000
+Manturovo(Kurskaya Oblast), 51.4667, 37.1167
+Manturovo(Kostromskaya Oblast), 58.3333, 44.7667
+Manuilovskaja, 60.4833, 40.6667
+Manz'a, 58.4833, 96.2500
+Manzurka, 53.5000, 106.0667
+Marasany, 57.4500, 54.4167
+Marcevo, 47.2500, 38.8833
+Marcha, 60.6167, 123.3000
+Marcugi, 55.3500, 38.5500
+Marevo, 57.3167, 32.0833
+Marfinka, 47.6000, 38.5333
+Marfino, 46.4167, 48.7333
+Margaritovka, 46.9167, 38.8667
+Mari-Malmyz, 56.5000, 50.8667
+Mari-Turek, 56.7833, 49.6000
+Marica, 51.7500, 35.2667
+Mariec, 56.5333, 49.8333
+Mariinsk, 56.2167, 87.7500
+Mariinskoje, 51.7167, 140.2167
+Marijec, 56.5333, 49.8333
+Marinovka, 48.6833, 43.8167
+Marinskij Posad, 56.1167, 47.7167
+Mariškino, 55.3500, 38.6167
+Marjanovka, 54.9667, 72.6333
+Marjanskaja, 45.1000, 38.6333
+Marjino(Leningradskaya Oblast), 59.9000, 31.0000
+Marjino(Leningradskaya Oblast), 59.8333, 29.9333
+Marjino(Tul'skaya Oblast), 54.4667, 37.2000
+Marjino(Yebreyskaya), 48.5167, 130.6333
+Marjino(Moskovskaya Oblast), 55.8667, 37.3000
+Marjinskaja, 43.8833, 43.4833
+Marjinsko, 58.8167, 28.5333
+Markelovo, 56.7000, 83.5500
+Markovo(Irkutskaya Oblast), 57.3333, 107.0667
+Markovo(Chukotskiy), 64.6667, 170.4167
+Markovo(Ivanovskaya Oblast), 57.0167, 40.5000
+Markovo(Vladimirskaya Oblast), 55.8667, 39.2833
+Marks, 51.7000, 46.7667
+Mars'aty, 60.0833, 60.4833
+Martemjanovskij, 55.9000, 80.3667
+Martisovo, 56.5667, 31.9167
+Martynovskij, 50.4833, 42.3000
+Marusino, 55.7000, 37.9833
+Maruškino, 55.6000, 37.2000
+Masl'anino, 54.3333, 84.2167
+Masl'anskaja, 55.9333, 70.1333
+Maslova, 59.7833, 30.8000
+Maslovka, 51.5500, 39.2333
+Maslovo, 60.1167, 60.5000
+Matockin Šar, 73.2667, 56.4500
+Maturino, 59.1000, 37.9167
+Matvejev-Kurgan, 47.5833, 38.8667
+Matvejevka, 53.5333, 53.4833
+Matvejevo(Permskaya Oblast), 57.7833, 57.8500
+Matvejevo(Kostromskaya Oblast), 58.6333, 43.5000
+Matyševo, 50.8167, 44.2000
+Maza, 57.2333, 44.2167
+Mazanovo, 51.6667, 128.8667
+Mazul'skij, 56.2667, 90.4667
+Maškino, 54.8833, 36.1333
+Maškovici, 54.1833, 36.2833
+Mcensk, 53.2833, 36.5833
+Mecetinskaja, 46.7667, 40.4500
+Mecetka, 50.9000, 40.0833
+Mechel'ta, 42.8000, 46.5000
+Mechonskoje, 56.1500, 64.5667
+Mechren'ga, 61.7667, 40.9500
+Mecigmen, 65.4667, -172.0833
+Mednogorsk, 51.4000, 57.6167
+Mednoje, 56.9333, 35.4833
+Mednyj Island, 54.7500, 167.5833
+Medvedevo(Vologodskaya Oblast), 60.0333, 43.0167
+Medvedevo(Mariy-El), 56.6167, 47.7833
+Medvedevo(Tomskaya Oblast), 60.6167, 77.3500
+Medvedevskoje, 58.9667, 35.9667
+Medvedickij, 50.7833, 44.7167
+Medvedok, 57.3833, 50.0833
+Medvedovskaja, 45.4500, 39.0167
+Medvezjegorsk, 62.9167, 34.3833
+Medvezji Oz'ora, 55.8667, 37.9833
+Medvezskaja, 64.9500, 57.5667
+Medvënka(Kurskaya Oblast), 51.4333, 36.1167
+Medvënka(Tul'skaya Oblast), 54.2500, 37.7000
+Medyn', 54.9667, 35.8667
+Meget, 52.4000, 104.0500
+Megra(Vologodskaya Oblast), 60.1667, 37.2167
+Megra(Arkhangel'skaya Oblast), 66.1500, 41.6167
+Mejnypil'gyno, 62.5333, 177.0333
+Mel'cany, 54.4667, 44.7167
+Mel'guny, 52.1500, 40.8667
+Mel'nikovo, 56.5667, 84.0833
+Melechovo, 56.2833, 41.2833
+Meleck, 57.4167, 90.2000
+Melekess, 54.2333, 49.6500
+Melenki, 55.3333, 41.6333
+Meleuz, 52.9667, 55.9167
+Melichovo(Belgorodskaya Oblast), 50.7000, 36.8000
+Melichovo(Moskovskaya Oblast), 55.1167, 37.6500
+Men'uša, 58.3833, 30.7000
+Mend'ukino, 54.7833, 38.8500
+Mendelejevsk, 55.9000, 52.3333
+Menzelinsk, 55.7167, 53.1333
+Mer'oza, 59.0333, 36.3833
+Merlejevo, 55.0833, 37.2167
+Mery, 55.8167, 36.6000
+Mes'agutovo, 55.5833, 58.3333
+Metallostroj, 59.7833, 30.5500
+Mezdurecensk, 53.7000, 88.0500
+Mezdurecenskij, 59.6000, 65.8833
+Mezen', 65.8333, 44.2167
+Mezinovskij, 55.5000, 40.3500
+Mezoz'ornyj, 54.1500, 59.3833
+Mešcerino(Tul'skaya Oblast), 53.6167, 37.3833
+Mešcerino(Moskovskaya Oblast), 55.1833, 38.3500
+Mešcerskij, 55.6667, 37.4167
+Mešcerskoje, 55.2833, 37.6333
+Mešcovsk, 54.3167, 35.2833
+Mešcura, 63.3333, 50.8667
+Mgaci, 51.0833, 142.2833
+Mglin, 53.0667, 32.8500
+Miass, 54.9833, 60.1000
+Micavicevnik, 64.2333, 57.9667
+Michajlov, 54.2333, 39.0333
+Michajlovka(Amurskaya), 49.2167, 129.9333
+Michajlovka(Primorskiy Kray), 43.9333, 132.0000
+Michajlovka(Astrakhankaya Oblast), 47.6333, 46.9000
+Michajlovka(Volgogradskaya Oblast), 50.0833, 43.2500
+Michajlovka(Voronezhkaya Oblast), 49.8833, 39.6333
+Michajlovka(Irkutskaya Oblast), 52.9500, 103.3000
+Michajlovka(Chitinskaya Oblast), 51.1167, 119.3333
+Michajlovka(Buryatiya,Northeast), 55.5000, 114.1500
+Michajlovka(Sankt-Peterburg), 60.0667, 30.2333
+Michajlovka(Leningradskaya Oblast), 59.7167, 30.0167
+Michajlovka(Altayskiy Kray), 51.8167, 79.7500
+Michajlovka(Novosibirskaya Oblast), 56.4333, 78.8833
+Michajlovka(Buryatiya,Zakamenensky), 50.4333, 104.1667
+Michajlovo, 56.9333, 45.0667
+Michajlovo-Aleksandrovskij, 49.2167, 40.2500
+Michajlovskaja, 50.9667, 41.8667
+Michajlovskij(Vologodskaya Oblast), 60.0833, 43.4833
+Michajlovskij(Nizhegorodskaya Oblast), 56.1833, 45.7833
+Michajlovskij(Altayskiy Kray), 51.6833, 79.7833
+Michajlovskoje(Moskovskaya Oblast), 55.8333, 36.3333
+Michajlovskoje(Moskovskaya Oblast), 55.5833, 37.5833
+Michajlovskoje(Nizhegorodskaya Oblast), 56.1833, 45.7833
+Michajlovskoje(Yaroslavskaya Oblast), 58.3833, 37.6667
+Michalevo, 55.4500, 38.4333
+Michali, 55.2833, 39.0833
+Michalkovo, 54.1833, 37.5500
+Michejevo, 57.1667, 104.8833
+Michel'sona, 55.7000, 37.9000
+Michel'sonovskij, 55.7000, 37.9000
+Michnevo, 55.1167, 37.9667
+Michninskaja, 60.4333, 46.2333
+Micurinsk, 52.9000, 40.5000
+Mignovici, 54.2667, 31.5667
+Migulinskaja, 49.7000, 41.2667
+Mikulino, 55.0333, 31.1167
+Mikun', 62.3500, 50.1000
+Mikšino, 57.2500, 35.7167
+Mil'atino(Moskovskaya Oblast), 55.6833, 35.8000
+Mil'atino(Kaluzhskaya Oblast), 54.4833, 34.3000
+Mil'kovo, 54.7167, 158.6167
+Mil'utinskaja, 48.6333, 41.6667
+Millerovo(Rostovskaya Oblast,Millerovsky), 48.9167, 40.4167
+Millerovo(Rostovskaya Oblast,Kuybyshevsky), 47.8167, 39.2500
+Millionnyj, 54.5000, 126.3167
+Miloslavskoje, 53.5667, 39.4000
+Min'kovo, 59.7000, 43.4667
+Mind'ak, 54.0333, 58.8000
+Mineral'nyje Vody, 44.2000, 43.1333
+Mingrel'skaja, 45.0167, 38.3333
+Minjar, 55.0667, 57.5500
+Minulovo, 60.0500, 30.7500
+Minusinsk, 53.7167, 91.7000
+Mirnoje Ozero, 57.7333, 78.7500
+Mirnyj(Sakha/Yakutiya), 62.5500, 113.8833
+Mirnyj(Samarskaya Oblast), 53.5000, 50.3000
+Mironovo, 58.3167, 109.6333
+Misailovo, 55.5667, 37.8167
+Misirevo, 56.2667, 36.7500
+Mit'ajevo(Kaluzhskaya Oblast), 55.2667, 36.5333
+Mit'ajevo(Sverdlovskaya Oblast), 60.2833, 61.1000
+Mit'akino, 54.4000, 38.8333
+Mit'akinskaja, 48.6000, 39.7833
+Mitino, 55.8500, 37.3500
+Mitiškovo, 54.6667, 33.5167
+Mitrofanovka, 49.9667, 39.7000
+Mitrofanovo, 63.2167, 56.0000
+Mius, 51.4333, 47.9333
+Mišelevka, 52.8500, 103.1500
+Mišicha, 51.6333, 105.5833
+Miškino(Leningradskaya Oblast), 59.7000, 30.7500
+Miškino(Kurganskaya Oblast), 55.3333, 63.9167
+Mišn'ovo, 53.9667, 36.3500
+Mišutino(Moskovskaya Oblast), 56.3833, 38.1000
+Mišutino(Vologodskaya Oblast), 59.5167, 36.0167
+Mocalejevka, 53.6333, 51.7667
+Mocališce, 56.3500, 48.3833
+Mocily, 54.3333, 38.6833
+Mogdy, 50.5833, 133.8500
+Mogoca, 53.7333, 119.7333
+Mogocin, 57.7167, 83.5667
+Mogojto, 54.4167, 110.4500
+Mogojtuj, 51.2833, 114.9167
+Mogzon, 51.7500, 111.9667
+Moisejevka, 58.0833, 76.2667
+Moisejevo Alabuška, 51.9000, 42.1000
+Mojnalyk, 51.3000, 95.5500
+Mokino, 57.4500, 49.1833
+Moklakan, 54.9333, 118.9333
+Mokraja Jel'muta, 46.8500, 41.6833
+Mokraja Ol'chovka, 50.4667, 44.9833
+Mokrous, 51.2333, 47.6167
+Mokrousovo, 55.8000, 66.7500
+Mokrušinskoje, 57.5167, 93.1833
+Mokryj Gašun, 46.8833, 42.7500
+Mokryj Kor, 54.5667, 37.9667
+Mokšan, 53.4333, 44.6167
+Molcanovka, 46.8667, 38.6167
+Molcanovo, 57.5833, 83.8000
+Molocnoje, 59.2833, 39.6833
+Molod'oznyj, 50.3833, 136.8000
+Molodi, 55.2833, 37.5167
+Molodoj Tud, 56.4333, 33.6000
+Molokovo(Tverskaya Oblast), 58.1667, 36.7500
+Molokovo(Moskovskaya Oblast), 55.5667, 37.8667
+Molvoticy, 57.4167, 32.3333
+Molzaninovo, 55.9333, 37.3667
+Monakino, 43.4000, 133.4833
+Monastyršcina, 54.3500, 31.8333
+Moncegorsk, 67.9000, 32.9667
+Mondy, 51.6667, 100.9833
+Monetnyj, 57.0500, 60.8833
+Mongoj, 53.9500, 113.8333
+Monino, 55.8333, 38.1833
+Monogarovo, 54.7000, 38.7500
+Mor'akovskij Zaton, 56.7500, 84.6833
+Morcy, 51.3000, 47.8500
+Mordino, 61.3500, 51.8667
+Mordovo(Saratovskaya Oblast), 51.1167, 45.8000
+Mordovo(Tambovskaya Oblast), 52.0833, 40.7667
+Mordovo-Adel'akovo, 53.7833, 51.6000
+Mordovskij Buguruslan, 53.8000, 52.5167
+Mordves, 54.5667, 38.2167
+Morec, 51.0500, 44.0500
+Morga, 54.4333, 46.4833
+Morgauši, 55.9667, 46.7833
+Morino, 57.9000, 30.3667
+Morki, 56.4167, 49.0167
+Morkiny Gory, 57.5500, 36.3000
+Morozkovo, 59.4833, 61.0167
+Morozovka, 50.1500, 39.6333
+Morozovsk, 48.3667, 41.8333
+Morozovskaja, 61.1667, 50.3000
+Morošecnoje, 56.4000, 156.2000
+Morskaja Masel'ga, 63.1000, 34.9000
+Morty, 55.8167, 51.7333
+Morzenga, 59.6167, 40.2000
+Moršansk, 53.4333, 41.8167
+Moršcichino, 55.9333, 37.3333
+Mosal'sk, 54.4833, 34.9833
+Moskal'vo, 53.5833, 142.5000
+Moskovskaja Slav'anka, 59.7500, 30.5000
+Moskva(Moscow), 55.7500, 37.5833
+Mosolovo, 54.2833, 40.5333
+Mosta, 56.5333, 42.1667
+Mostovaja, 56.2167, 33.1333
+Mostovskoj, 44.4167, 40.8000
+Mostovskoje, 55.7667, 66.3667
+Motorki, 56.8833, 51.4833
+Motorovo, 56.5167, 71.1667
+Motovilovo, 55.6000, 43.8500
+Motygino, 58.1833, 94.6667
+Motyklejka, 59.4333, 148.6333
+Motyzlej, 54.9000, 42.9000
+Mozajevka, 48.7333, 39.7500
+Mozajsk, 55.5000, 36.0167
+Mozajskij, 59.7167, 30.1167
+Mozarov Majdan, 55.6167, 45.8833
+Mozarovka, 51.1500, 59.0833
+Mozary, 53.8833, 41.0333
+Mozdok, 43.7333, 44.6333
+Mozga, 56.3833, 52.2833
+Mozolevo, 59.3167, 33.8500
+Mozuli, 56.6000, 28.1833
+Mošanicy, 54.9333, 38.3833
+Mošenskoje, 58.5167, 34.5833
+Moškino, 57.7500, 45.3333
+Moškovo, 55.3000, 83.6167
+Mošok, 55.8000, 41.2833
+Mrakovo, 52.7167, 56.6333
+Msta, 57.9167, 34.4833
+Mstera, 56.3833, 41.9333
+Muchanovo, 56.5167, 38.3333
+Muchen, 48.1667, 136.2167
+Muchino(Amurskaya), 52.2667, 127.2333
+Muchino(Kirovskaya Oblast), 58.1833, 51.0333
+Muchor-Konduj, 52.4167, 113.2667
+Muchoršibir', 51.0500, 107.8333
+Muchtolovo, 55.4500, 43.2167
+Mucikan, 53.0333, 120.4500
+Muckapskij, 51.8667, 42.4667
+Muckas, 64.0333, 48.4500
+Mudjuga, 63.7667, 39.2500
+Mugrejevskij, 56.6000, 42.3500
+Mugur-Aksy, 50.3500, 90.5000
+Muja, 56.4000, 115.6500
+Mujezerskij, 63.9500, 31.9167
+Mul'da, 67.4667, 63.5667
+Mullovka, 54.2167, 49.4167
+Mumra, 45.7833, 47.6833
+Mundybaš, 53.2333, 87.3167
+Munozero, 67.0833, 34.2000
+Muratkovo, 58.4333, 62.3833
+Muravjovka, 49.8333, 127.7333
+Muravjovo, 56.2333, 34.2333
+Muraši, 59.4000, 48.9167
+Muraški, 55.9833, 37.7500
+Murinja, 54.7833, 107.3500
+Murino(Leningradskaya Oblast), 60.0500, 30.4500
+Murino(Irkutskaya Oblast), 51.5000, 104.3833
+Murmansk, 68.9667, 33.0833
+Murmino, 54.6000, 40.0500
+Murom, 55.5667, 42.0333
+Muromcevo, 56.3833, 75.2333
+Murukta, 67.7667, 102.0167
+Musl'umovo, 55.3000, 53.2000
+Mustafino, 55.0167, 53.6333
+Mustajevo, 51.8000, 53.4167
+Mutoraj, 61.3333, 100.5000
+Muzac', 54.3667, 36.3500
+Muzi, 65.3667, 64.6667
+Muzici, 43.0500, 44.9833
+Myjeldino, 61.7667, 54.8000
+Myl'dzino, 59.0500, 78.4833
+Myla, 65.4167, 50.8000
+Mys Vchodnoj, 73.8833, 86.7167
+Mys Zelanija, 76.9333, 68.5833
+Mys Šmidta, 68.9333, -179.4333
+Myski, 53.7000, 87.8000
+Mysy, 60.5667, 53.9500
+Myt, 56.8000, 42.3500
+Mytišci, 55.9167, 37.7667
+Mytišino, 54.8000, 34.0167
+Myšega, 54.5167, 37.0333
+Myškino, 57.7833, 38.4500
+Mösovsk, 51.7333, 105.8833
+Mšinskaja, 59.0167, 29.9500

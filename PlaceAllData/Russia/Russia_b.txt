@@ -1,0 +1,630 @@
+Babajevo, 59.3833, 35.9333
+Babajurt, 43.6000, 46.7833
+Babenki, 55.3500, 37.1833
+Babino(Leningradskaya Oblast), 59.2333, 31.4333
+Babino(Vologodskaya Oblast), 59.8333, 40.8167
+Babino(Kirovskaya Oblast), 57.3667, 48.7500
+Babino(Tverskaya Oblast), 56.7333, 34.2833
+Babošino, 54.2167, 37.1333
+Babstovo, 48.1167, 132.4500
+Babuškin, 51.6833, 105.9000
+Babynino, 54.3833, 35.7167
+Bacalino, 57.7667, 67.2833
+Bachmetjevka, 51.1000, 44.7667
+Bachmutovo, 56.3667, 34.0500
+Bachta(Krasnoyarskiy Kray,Turukhansky), 62.4667, 89.0000
+Bachta(Krasnoyarskiy Kray,Divnogorsk), 55.7500, 92.4333
+Bachty, 55.7500, 92.4333
+Bacurka, 68.5333, 56.9500
+Bada, 51.3833, 109.9000
+Badarma, 57.7667, 102.6000
+Baga-Burul, 46.0000, 44.6000
+Bagajevskij, 47.3167, 40.3833
+Bagan, 54.1000, 77.6667
+Bagana, 54.3667, 51.4167
+Bagdarin, 54.4333, 113.6000
+Bagrationovsk(Preussisch Eylau), 54.3833, 20.6500
+Baj-Chak, 51.2167, 94.5667
+Baj-Sot, 51.7000, 95.3667
+Bajan-Gol, 52.8167, 99.9000
+Bajandaj, 53.0667, 105.5000
+Bajangol, 50.7333, 103.4500
+Bajcurovo, 51.3333, 42.6833
+Bajdonovo, 54.2833, 104.6333
+Bajer, 55.7333, 99.5000
+Bajevo, 53.2833, 80.7667
+Bajkal, 51.8833, 104.7833
+Bajkal'sk, 51.5500, 104.0833
+Bajkal'skoje, 55.3500, 109.2000
+Bajkalovo(Tyumenskaya Oblast), 57.7500, 67.6667
+Bajkalovo(Sverdlovskaya Oblast), 57.4000, 63.7667
+Bajkit, 61.6833, 96.4167
+Bajkovo, 54.7833, 44.8500
+Bajmak, 52.6000, 58.3167
+Bajr'aki, 54.7167, 53.4000
+Bajsa, 53.9667, 113.5500
+Bakal, 54.9333, 58.8000
+Bakaldy, 55.6500, 44.7333
+Bakaly, 55.1667, 53.8000
+Bakcar, 57.0167, 82.0833
+Bakino, 56.3333, 38.9833
+Bakinskaja, 44.7667, 39.3000
+Baklanka, 58.7167, 40.1000
+Bakluši, 52.1167, 43.3667
+Bakovka, 55.6833, 37.3333
+Bakruz'ak, 52.9833, 58.7000
+Baksan, 43.6667, 43.5333
+Bakury, 52.3667, 44.7000
+Bakšejevo(Moskovskaya Oblast), 55.7333, 39.8833
+Bakšejevo(Omskaya Oblast), 57.4333, 73.0000
+Bal'zino, 51.0500, 113.5833
+Balabanovo, 55.1833, 36.6667
+Balachcin, 54.1500, 89.3833
+Balachna, 56.5000, 43.6000
+Balachta, 55.4000, 91.6167
+Balad'ok, 53.6833, 133.1167
+Balagansk, 53.9500, 103.0333
+Balaj, 55.8667, 93.9833
+Balakirevo, 56.5000, 38.8500
+Balakovo, 52.0333, 47.7833
+Balaši, 51.4000, 49.9167
+Balašicha, 55.8167, 37.9667
+Balašov, 51.5333, 43.1333
+Balej, 51.6000, 116.6333
+Balezino, 57.9667, 53.0000
+Balgazyn, 51.1333, 95.0000
+Balobanovo, 55.8500, 38.2333
+Baltaj, 52.4667, 46.6333
+Baltasi, 56.3500, 50.2000
+Baltijsk(Pillau), 54.6500, 19.9167
+Balygycan, 63.9333, 154.2000
+Balyksa, 53.4167, 89.0833
+Bambujka, 55.7833, 115.8000
+Bannaja, 57.0833, 108.2000
+Bannikovo, 56.1167, 70.2833
+Bar, 51.2833, 107.5500
+Bar'atino(Kaluzhskaya Oblast), 54.7167, 36.8167
+Bar'atino(Kaluzhskaya Oblast), 54.3167, 34.5167
+Barabanovo, 54.7167, 38.1667
+Barabinsk, 55.3500, 78.3500
+Baranakovo, 58.1333, 82.9667
+Barancevo, 55.0667, 37.6333
+Baraniki, 46.5167, 41.8333
+Baranovskoje, 55.4167, 38.7500
+Barany(Udmurtiya), 57.6333, 52.2667
+Barany(Pskovskaya Oblast), 57.3333, 29.1500
+Baraševo, 54.5333, 42.8833
+Baraški, 65.6667, 52.1667
+Barbaši, 57.7000, 28.4000
+Barchaticha, 57.5667, 45.2167
+Barda, 56.9000, 55.6333
+Barguzin, 53.6167, 109.6167
+Barilo-Krepinskaja, 47.7500, 39.5333
+Barluk, 54.5333, 101.7167
+Barnaul, 53.3667, 83.7500
+Barsuki, 54.2500, 37.5000
+Barvicha, 55.7333, 37.2667
+Barybino(Moskovskaya Oblast,Domodedovo), 55.2667, 37.9000
+Barybino(Moskovskaya Oblast,Stupino), 54.9333, 37.7833
+Barykovo, 54.6333, 38.8000
+Barynino, 55.7833, 36.3500
+Baryš, 53.6500, 47.1333
+Baryševo, 54.9667, 83.1833
+Baryšniki, 56.9500, 46.5500
+Barzas, 55.7167, 86.3167
+Basakin, 48.1833, 42.3000
+Basjanovskij, 58.3167, 60.7333
+Baskakovka, 54.6000, 34.3167
+Batagaj, 67.6333, 134.6333
+Batagaj-Alyta, 67.8000, 130.4167
+Batagol, 52.3667, 100.7500
+Batajsk, 47.1667, 39.7333
+Batama, 53.8833, 101.6000
+Batamaj, 63.5167, 129.4500
+Bateckij, 58.6500, 30.3167
+Baturino(Moskovskaya Oblast), 55.5833, 37.5167
+Baturino(Tomskaya Oblast), 57.8000, 85.2000
+Baturinskaja, 45.7833, 39.3667
+Batyrëvo, 55.0667, 47.6333
+Baunt, 55.2667, 113.1333
+Bavleny, 56.4000, 39.5667
+Bavly, 54.4167, 53.2833
+Bavtugaj, 43.1833, 46.8167
+Bazar, 53.9667, 116.0833
+Bazarnyj Karabulak, 52.2667, 46.4167
+Bazarnyj Syzgan, 53.7500, 46.7667
+Bazarnyje Mataki, 54.9333, 49.9333
+Bazarovo, 54.7833, 38.1667
+Bazigan, 44.5500, 45.6833
+Bazkovskaja, 49.6000, 41.7167
+Bazoj, 55.7500, 83.3667
+Bašanta, 46.0833, 41.9333
+Baškino, 55.3000, 36.6833
+Bašmakovo, 53.2000, 43.0333
+Bebelevo, 54.5333, 36.5000
+Bednodemjanovsk, 53.9333, 43.1667
+Bedoba, 58.8000, 97.2000
+Begicevskij, 53.7833, 38.2500
+Begunici, 59.5833, 29.3167
+Begunicy, 59.5833, 29.3167
+Beja, 53.0500, 90.9000
+Bejtonovo, 53.2333, 124.4500
+Bekasovo, 55.4333, 36.8167
+Beketovo, 53.2167, 125.0167
+Beklemiševo(Ul'yanovskaya Oblast), 53.8667, 47.4167
+Beklemiševo(Chitinskaya Oblast), 52.1167, 112.6667
+Bekovo, 52.4667, 43.7167
+Bektyševo, 56.5667, 39.2333
+Bel'ajevka(Permskaya Oblast), 57.4667, 55.4667
+Bel'ajevka(Orenburgskaya Oblast), 51.4000, 56.4333
+Bel'ajevo, 55.5167, 31.1000
+Bel'aninovo, 55.9500, 37.6500
+Bel'anskij, 47.7500, 41.5500
+Bel'd'azki, 52.6500, 35.7000
+Bel'kovo, 56.2500, 38.8000
+Bel'ov, 53.8000, 36.1333
+Bel'skoje(Krasnoyarskiy Kray), 57.8167, 92.1500
+Bel'skoje(Ryazanskaya Oblast), 54.7333, 40.3667
+Bel'tyrskij, 53.0333, 90.2667
+Belaja(Kirovskaya Oblast), 57.9833, 51.7000
+Belaja(Kurskaya Oblast), 51.0500, 35.7167
+Belaja Ber'ozka, 52.3833, 33.4833
+Belaja Cholunica, 58.8333, 50.8000
+Belaja Gora, 58.5167, 31.7500
+Belaja Kalitva, 48.1833, 40.7667
+Belebej, 54.1167, 54.1167
+Belebelka, 57.5667, 30.9333
+Belenichino, 50.9333, 36.6167
+Belgorod, 50.6000, 36.5833
+Belica, 51.1167, 35.5667
+Belinskij, 52.9667, 43.4333
+Bellyk, 54.5333, 91.2833
+Beloglazovo, 56.0833, 72.6667
+Belogorje, 50.5000, 40.0167
+Belogornoje, 52.4167, 47.5833
+Belogorode, 54.3833, 38.5167
+Belogorsk(Amurskaya Oblast), 50.9500, 128.4167
+Belogorsk(Kemerovskaya Oblast), 55.0178, 88.4897
+Belogorskoje, 53.5833, 48.2000
+Belojarsk, 53.4667, 83.9000
+Belojarskij, 56.7500, 61.4000
+Beloje(Yaroslavskaya Oblast), 58.3833, 39.4000
+Beloje(Kurskaya Oblast), 51.0500, 35.7167
+Belokuricha, 51.9833, 84.9833
+Belomestnaja, 52.4000, 37.6167
+Belomestnaja Dvojn'a, 52.7000, 41.0500
+Belomorsk, 64.5333, 34.8000
+Beloomut, 54.9500, 39.3333
+Belorecensk, 44.7667, 39.8667
+Beloreck, 53.9667, 58.4000
+Belousovo, 55.0833, 36.6667
+Belovo(Kaluzhskaya Oblast), 54.4167, 86.3000
+Belovo(Altayskiy Kray), 52.9500, 82.2667
+Beloz'orsk, 60.0333, 37.8000
+Belošcelje, 64.8667, 46.9333
+Belugino, 54.7833, 37.9000
+Belušje, 66.9000, 47.5167
+Belyj, 55.8333, 32.9333
+Belyj Gorodok, 56.9667, 37.5000
+Belyj Jar(Tomskaya Oblast), 58.4333, 85.0167
+Belyj Jar(Ul'yanovskaya Oblast), 53.9500, 48.9667
+Belyj Jar(Khakasiya), 53.6000, 91.4000
+Belyj Kalodez', 50.0333, 38.6667
+Belyj Rast, 56.1333, 37.4333
+Belyje Berega, 53.2000, 34.6667
+Belyje Kolodezi, 54.9167, 38.7000
+Belyje Stolby, 55.3333, 37.8667
+Bemyz, 56.1333, 51.7333
+Ber'oznoje, 59.9167, 39.2833
+Ber'ozovka(Permskaya Oblast,Berezniki), 59.5833, 56.0333
+Ber'ozovka(Amurskaya), 50.5833, 127.8667
+Ber'ozovka(Irkutskaya Oblast), 57.7667, 116.1500
+Ber'ozovka(Tomskaya Oblast), 59.4000, 82.6333
+Ber'ozovka(Novosibirskaya Oblast), 54.0333, 76.5833
+Ber'ozovka(Krasnoyarskiy Kray), 56.0500, 93.1167
+Ber'ozovka(Altayskiy Kray), 51.8500, 82.9667
+Ber'ozovka(Leningradskaya Oblast), 59.9333, 30.8167
+Ber'ozovka(Lipetskaya Oblast), 53.4333, 38.8833
+Ber'ozovka(Saratovskaya Oblast,Beryozovsky), 52.1000, 45.1167
+Ber'ozovka(Komi), 65.0000, 56.4333
+Ber'ozovka(Permskaya Oblast), 57.6167, 57.3000
+Ber'ozovo(Saratovskaya Oblast), 51.9333, 48.4667
+Ber'ozovo(Khanty-Mansiyskiy), 63.9333, 65.0333
+Ber'ozovo(Tul'skaya Oblast,Venyovsky), 54.3167, 38.2833
+Ber'ozovo(Tul'skaya Oblast,Suvorovsky), 54.0500, 36.4000
+Ber'ozovskaja, 50.2667, 43.9833
+Ber'ozovskij, 55.6500, 86.2667
+Ber'ozovskij R'adok, 58.1000, 34.4833
+Ber'ozovskoje, 55.8333, 89.6000
+Berd'auš, 55.1500, 59.1500
+Berd'uzje, 55.8000, 68.3167
+Berdigest'ach, 62.1000, 126.6667
+Berdniki, 57.4167, 46.5500
+Berdsk, 54.7833, 83.0333
+Beregajevo, 57.1667, 87.5333
+Beregovoj, 55.2000, 73.2000
+Berendejevo, 56.6000, 39.0167
+Berezajka, 57.9833, 33.9000
+Berezanskaja, 45.7167, 39.5667
+Berezn'agi, 49.9833, 41.1000
+Bereznik, 62.8500, 42.6667
+Berezniki, 59.4000, 56.7667
+Berikul'skij, 55.5333, 88.1333
+Beringa Island, 55.2000, 166.0000
+Beringovskij, 63.0500, 179.3167
+Berkakit, 56.5667, 124.8000
+Berngardovka, 60.0167, 30.6000
+Bersut, 55.5333, 50.9000
+Besedino, 51.7000, 36.4667
+Besedy, 55.6167, 37.7833
+Beslan, 43.2000, 44.5500
+Beslenej, 44.2333, 41.7333
+Besp'atovo, 54.7500, 38.9000
+Bessarabka, 53.6167, 73.2833
+Bessonovka, 53.3000, 45.0500
+Best'ach, 61.8667, 129.9167
+Bestuzevo, 61.6167, 43.9667
+Betlica, 54.0167, 33.9500
+Bezanicy, 56.9667, 29.8833
+Bezeck, 57.7833, 36.6500
+Bezencuk, 52.9833, 49.4333
+Bezmenšur, 56.4833, 51.2833
+Bezta, 42.1333, 46.1333
+Bezym'anka, 49.9333, 43.2500
+Bezym'annaja, 51.3333, 46.4333
+Bezzubovo, 55.4500, 38.9167
+Biaza, 56.6333, 78.3000
+Bibir'ovo, 54.4667, 33.1333
+Bica, 57.8833, 70.6167
+Bicevinka, 59.7333, 37.6667
+Bicura, 50.6000, 107.5833
+Bicurina, 56.8500, 55.4167
+Bidzan, 47.9667, 131.9667
+Bijsk, 52.5667, 85.2500
+Bikbulovo, 55.6500, 53.4333
+Bikin, 46.8000, 134.2667
+Bikl'an', 55.6167, 52.1667
+Bil'arsk, 54.9667, 50.3667
+Bil'cir, 51.0333, 110.5667
+Bir'ucij, 46.8833, 39.5500
+Bir'ul'ka, 53.8667, 106.3500
+Bir'usa, 57.1667, 96.5000
+Bir'usinsk, 55.9500, 97.8167
+Bira(Khabarovskiy Kray), 49.2500, 137.2667
+Bira(Yebreyskaya), 49.0333, 132.5000
+Birakan, 49.0167, 131.7000
+Birandza, 54.5833, 136.3000
+Birikcul', 53.3333, 89.9333
+Biril'ussy, 57.1167, 90.5333
+Birobidzan, 48.8000, 132.9500
+Birofel'd, 48.4333, 132.7833
+Birsk, 55.4167, 55.5333
+Biserovo, 55.7833, 38.1167
+Biskamza, 53.5000, 89.5000
+Bitca, 55.5667, 37.6167
+Bijsk(Biysk), 52.5667, 85.2500
+Bikbulovo, 55.6500, 53.4333
+Bikin, 46.8000, 134.2667
+Bikl'an', 55.6167, 52.1667
+Bil'arsk, 54.9667, 50.3667
+Bil'cir, 51.0333, 110.5667
+Bir'ucij, 46.8833, 39.5500
+Bir'ul'ka, 53.8667, 106.3500
+Bir'usa, 57.1667, 96.5000
+Bir'usinsk, 55.9500, 97.8167
+Bira, 49.2500, 137.2667
+Bira, 49.0333, 132.5000
+Birakan, 49.0167, 131.7000
+Birandza, 54.5833, 136.3000
+Birikcul', 53.3333, 89.9333
+Biril'ussy, 57.1167, 90.5333
+Birobidzan, 48.8000, 132.9500
+Birofel'd, 48.4333, 132.7833
+Birsk, 55.4167, 55.5333
+Biserovo, 55.7833, 38.1167
+Biskamza, 53.5000, 89.5000
+Bitca, 55.5667, 37.6167
+Biz'aki, 55.9333, 52.4667
+Biz'ar, 57.5167, 56.1500
+Bizbul'ak, 53.7167, 54.2667
+Blagodarnyj, 45.1000, 43.4500
+Blagodatnoje, 51.5333, 34.9000
+Blagodatovka, 52.2333, 50.4500
+Blagovešcenka(Saratovskaya Oblast), 51.3167, 44.0500
+Blagovešcenka(Altayskiy Kray), 52.8333, 79.8667
+Blagovešcensk(Bashkortostan), 55.0167, 55.9833
+Blagovešcensk(Amurskaya), 50.2833, 127.5333
+Blagovešcenskoje, 58.1333, 62.9667
+Blinovskij, 49.3833, 42.3167
+Bobrov, 51.1000, 40.0333
+Bochan, 53.1500, 103.8000
+Bodajbo, 57.8500, 114.1667
+Bogatišcevo-Jepišino, 54.7833, 38.4167
+Bogatoje, 53.0667, 51.4000
+Bogatyje Saby, 56.0167, 50.4500
+Bogatyr', 53.4167, 50.0333
+Bogdanovic, 56.7833, 62.0167
+Bogdanovka(Samarskaya Oblast), 52.7000, 50.7667
+Bogdanovka(Orenburgskaya Oblast), 52.1667, 52.6167
+Bogol'ubovo(Smolenskaya Oblast), 55.5333, 32.9500
+Bogol'ubovo(Vladimirskaya Oblast), 56.2167, 40.5167
+Bogorodick, 53.7667, 38.1333
+Bogorodickoje, 46.3333, 41.1667
+Bogorodsk, 62.2667, 52.4667
+Bogorodsk, 56.1000, 43.5167
+Bogorodskoje(Moskovskaya Oblast,Kolomna), 55.0333, 38.4833
+Bogorodskoje(Rostovskaya Oblast), 46.3333, 43.8833
+Bogorodskoje(Kirovskaya Oblast), 57.8500, 50.7500
+Bogorodskoje(Khabarovskiy Kray), 52.3667, 140.5000
+Bogorodskoje(Moskovskaya Oblast,Ruza), 55.4333, 36.2333
+Bogotol, 56.2000, 89.5500
+Bogovarovo, 58.9833, 47.0167
+Bograd, 54.2167, 90.8500
+Bogucany, 58.3833, 97.4833
+Bogucar, 49.9500, 40.5500
+Bogunaj, 56.2333, 94.5833
+Bojarkino, 54.9500, 38.5167
+Bojarsk, 56.3167, 106.0667
+Bojevo, 51.4000, 39.3167
+Bokino, 52.6333, 41.4333
+Bokovskaja, 49.2500, 41.8167
+Boksitogorsk, 59.4667, 33.8500
+Bol'šaja, 59.6000, 41.8000
+Bol'šaja, 45.9833, 42.7000
+Bol'šaja Atn'a, 56.2500, 49.4500
+Bol'šaja Brembola, 56.7500, 38.9167
+Bol'šaja Cernigovka, 52.1167, 50.8667
+Bol'šaja Chalan', 50.9333, 37.4333
+Bol'šaja Chundala, 60.0667, 34.3000
+Bol'šaja Dmitrijevka, 51.3500, 45.2500
+Bol'šaja Dora, 59.0833, 37.6333
+Bol'šaja Dzalga, 45.9833, 42.6833
+Bol'šaja Glušica, 52.4000, 50.4667
+Bol'šaja Izora, 59.9333, 29.5667
+Bol'šaja Kamenka, 53.6500, 50.5167
+Bol'šaja Kandala, 54.5333, 49.3667
+Bol'šaja Karpunicha, 57.7000, 45.3333
+Bol'šaja Kaskara, 57.1833, 65.9667
+Bol'šaja Ket', 57.6500, 91.7500
+Bol'šaja Kirsanovka, 47.6667, 38.9000
+Bol'šaja Lipovica, 52.5500, 41.3333
+Bol'šaja Martynovka, 47.2833, 41.6667
+Bol'šaja Murta, 56.9167, 93.1167
+Bol'šaja Norja, 56.6833, 52.7167
+Bol'šaja Ol'šanka, 51.5333, 44.2833
+Bol'šaja Orlovka, 47.3333, 41.2667
+Bol'šaja Pas'ma, 58.6333, 43.8833
+Bol'šaja Recka, 51.9500, 104.7333
+Bol'šaja Rzaksa, 52.1333, 42.2167
+Bol'šaja Sosnova, 57.6667, 54.6000
+Bol'šaja Talovaja, 46.9667, 40.6167
+Bol'šaja Tarel', 53.7500, 106.6667
+Bol'šaja Tavolozka, 52.1167, 49.0667
+Bol'šaja Tavolzka, 52.1167, 49.0667
+Bol'šaja Uca, 56.6167, 52.0833
+Bol'šaja Usa, 56.7333, 55.1000
+Bol'šaja Višera, 58.9167, 32.1333
+Bol'šakovo(Moskovskaya Oblast), 55.9000, 37.2833
+Bol'šakovo(Kaliningradskaya), 54.8833, 21.6667
+Bol'šekrepinskaja, 47.6000, 39.3667
+Bol'šelig, 62.1167, 52.4167
+Bol'šerecje, 56.1000, 74.6333
+Bol'šereck, 52.4167, 156.4000
+Bol'šetroickoje, 50.5500, 37.2833
+Bol'šeustjikinskoje, 55.9500, 58.2667
+Bol'ševik(Leningradskaya Oblast), 59.8167, 30.5000
+Bol'ševik(Magadanskaya Oblast), 62.7333, 147.5000
+Bol'ševik Island, 78.6667, 102.5000
+Bol'šije Algaši, 55.3667, 46.4833
+Bol'šije Belynici, 54.6333, 38.8333
+Bol'šije Berezniki, 54.1833, 45.9667
+Bol'šije Gorki(Tverskaya Oblast), 56.4667, 35.8500
+Bol'šije Gorki(Leningradskaya Oblast), 59.7000, 29.8500
+Bol'šije Kajbicy, 55.4167, 48.2167
+Bol'šije Kl'uci, 55.9833, 48.7833
+Bol'šije Kl'ucišci, 54.1333, 48.2333
+Bol'šije Michalicyny, 58.4833, 48.2333
+Bol'šije Ozerki, 52.6000, 46.5500
+Bol'šije Pom'aly, 56.7000, 46.6667
+Bol'šije Rucji, 56.6000, 36.9667
+Bol'šije Saly, 47.4000, 39.6833
+Bol'šije Tarchany, 54.7000, 48.5667
+Bol'šije Ugli, 57.7833, 112.8500
+Bol'šije Uki, 56.9500, 72.6167
+Bol'šije Zdanovy, 58.6667, 49.0833
+Bol'šoj, 50.2167, 43.4333
+Bol'šoj Kamen', 43.1000, 132.3500
+Bol'šoj Kandarat', 54.4167, 47.0000
+Bol'šoj Karagaj, 57.9500, 70.2500
+Bol'šoj Kujaš, 55.8333, 61.1000
+Bol'šoj Kuvaj, 54.6167, 47.0833
+Bol'šoj Lug, 52.1167, 104.1667
+Bol'šoj Melik, 51.6333, 43.3000
+Bol'šoj Onguren, 53.6333, 107.6000
+Bol'šoj Porog, 52.5833, 92.3000
+Bol'šoj Simonogont, 59.8333, 29.8167
+Bol'šoj Sorokino, 56.6333, 69.8833
+Bol'šoj Sundyr', 56.1167, 46.7667
+Bol'šoj Tal'cy, 59.2167, 33.0000
+Bol'šoj Tolkaj, 53.5000, 51.9500
+Bol'šoj Uluj, 56.6500, 90.6000
+Bol'šoj Uzigont, 59.8000, 29.8833
+Bol'šoj Vjass, 53.8000, 45.5000
+Bol'šoj Vlasjevo, 53.4000, 140.9167
+Bol'šoje Aleksejevskoje, 55.2333, 38.2000
+Bol'šoje Boldino, 54.9833, 45.3167
+Bol'šoje Bun'kovo, 55.8500, 38.6167
+Bol'šoje Goloustnoje, 52.0167, 105.4167
+Bol'šoje Gorodišce(Pskovskaya Oblast), 57.2833, 30.5167
+Bol'šoje Gorodišce(Belgorodskaya Oblast), 50.6167, 37.1000
+Bol'šoje Ignatovo, 55.0333, 45.5667
+Bol'šoje Kibejevo, 56.9167, 47.0833
+Bol'šoje Korovino, 54.5000, 39.0333
+Bol'šoje Kozino, 56.4000, 43.7667
+Bol'šoje Manuškino, 59.8833, 30.8167
+Bol'šoje Michajlovskoje, 56.7833, 38.0667
+Bol'šoje Mikuškino, 53.9333, 51.7000
+Bol'šoje Muraškino, 55.7833, 44.7667
+Bol'šoje Nagatkino, 54.5167, 47.9667
+Bol'šoje Nurkejevo, 55.3667, 52.6667
+Bol'šoje Nyrsy, 55.7333, 50.3167
+Bol'šoje Ogar'ovo, 53.5500, 37.7167
+Bol'šoje Pikino, 56.4167, 44.3667
+Bol'šoje Polpino, 53.2333, 34.5000
+Bol'šoje Ramenje, 58.3500, 36.6667
+Bol'šoje Rybuškino, 55.4167, 45.8000
+Bol'šoje Sazonovo, 58.1000, 53.3500
+Bol'šoje Selo, 57.7167, 38.9333
+Bol'šoje Soldatskoje, 51.3500, 35.5167
+Bol'šoje Sudacje, 50.8167, 44.0833
+Bol'šoje Uro, 53.5333, 109.8000
+Bol'šoje Zagorje, 57.8500, 28.9500
+Bol'šoje Zokovo, 54.5833, 38.9500
+Bol'šoje Šem'akino, 55.0500, 48.6333
+Bolcary, 59.8167, 68.8000
+Bolchov, 53.4500, 36.0167
+Bolchuny, 47.9833, 46.4167
+Boldasevo, 54.7167, 45.5500
+Bolochovo, 54.0833, 37.8333
+Bologoje, 57.9000, 34.0333
+Bologovo, 56.9000, 31.7000
+Bolon', 49.9167, 136.1167
+Bolotnoje, 55.6833, 84.3833
+Boloto, 54.1667, 36.3333
+Bolotovskoje, 58.5500, 62.4667
+Boltino, 55.9667, 37.6833
+Bolycevo, 55.7667, 35.7167
+Bomnak, 54.7667, 128.8500
+Bond'uzskij, 55.9000, 52.3333
+Bondari, 52.9500, 42.0667
+Bor(Arkhangel'skaya Oblast), 63.0000, 42.6333
+Bor(Nizhegorodskaya Oblast), 56.3667, 44.0833
+Borilovo, 53.3667, 35.9667
+Borinskoje, 52.4500, 39.3667
+Borisoglebsk, 51.3833, 42.1000
+Borisoglebskij, 57.2667, 39.1500
+Borisovka(Belgorodskaya Oblast), 50.6000, 36.0167
+Borisovka(Lipetskaya Oblast), 52.8333, 39.9667
+Borisovo, 55.4167, 36.0500
+Borisovo-Sudskoje, 59.9000, 36.0167
+Borisovskaja, 60.2000, 39.8000
+Borki, 59.1333, 82.2500
+Borodino(Tverskaya Oblast), 56.8833, 37.0000
+Borodino(Krasnoyarskiy Kray), 55.9167, 94.9167
+Borodino(Moskovskaya Oblast), 55.5333, 35.8333
+Borodulino, 57.9833, 54.3333
+Borogoncy, 62.7000, 131.1333
+Borovici, 58.4000, 33.9167
+Borovl'anka, 52.6333, 84.4833
+Borovoj, 59.9167, 51.6333
+Borovsk, 55.2000, 36.5000
+Borovskaja, 60.7667, 41.1000
+Borovskij, 57.0500, 65.7333
+Borovskoje, 52.6500, 82.1333
+Borozdino, 54.1167, 38.3667
+Borskoje, 53.0333, 51.7167
+Borto, 53.5833, 111.8833
+Borz'a, 50.4000, 116.5167
+Boršcovo, 56.5000, 36.8500
+Botlich, 42.6500, 46.2333
+Botovo, 56.0500, 38.4333
+Boty, 52.4000, 118.5333
+Bošn'akovo, 49.6333, 142.1667
+Br'andino, 54.3833, 49.3833
+Br'anka, 59.1333, 93.4500
+Br'ansk, 53.2500, 34.3667
+Br'uchoveckaja, 45.8000, 38.9833
+Bratsk, 56.0833, 101.8000
+Bratskaja Kada, 55.0333, 102.1000
+Bredy, 52.4333, 60.3500
+Brejtovo, 58.3000, 37.8667
+Brodokalmak, 55.5833, 62.1000
+Bronevskaja, 61.7167, 39.1667
+Bronnicy, 55.4167, 38.2667
+Bronnikovo, 58.5333, 68.4167
+Brus'any, 53.2167, 49.4000
+Brusovo, 57.8500, 35.4000
+Brykalansk, 65.5000, 54.2000
+Brykovka, 52.5333, 48.5833
+Bryn'kovskaja, 46.0333, 38.5833
+Bud'onnovsk, 44.7667, 44.1500
+Bud'onnovskaja, 46.9333, 41.5500
+Bud'onnyj, 47.4500, 39.7667
+Budagovo, 54.6333, 100.1333
+Budarin, 47.9000, 42.6000
+Budogovišci, 53.6000, 36.3000
+Budogošc', 59.2833, 32.4500
+Bugajevka, 49.6500, 39.7000
+Bugrino, 68.8000, 49.1500
+Bugry(Novgorodskaya Oblast), 58.7667, 35.2500
+Bugry(Leningradskaya Oblast), 60.0667, 30.4000
+Bugul'dejka, 52.5500, 106.0833
+Bugul'ma, 54.5500, 52.8000
+Buguruslan, 53.6500, 52.4333
+Buinsk(Chuvashiya), 55.2000, 47.0500
+Buinsk(Tatarstan), 54.9500, 48.2833
+Buj, 58.5000, 41.5000
+Bujaki, 59.0500, 48.6667
+Bujnaksk, 42.8167, 47.1167
+Bujukly, 49.5000, 142.7833
+Bukacaca, 52.9833, 116.9167
+Bukan', 53.9167, 34.7000
+Bukanovskaja, 49.7000, 42.3000
+Bukarevo, 55.9500, 36.7333
+Bukrino, 54.8000, 36.2333
+Bukuka, 51.1833, 116.6500
+Bukukun, 49.4500, 111.1333
+Bulak, 51.0333, 115.3500
+Bulanaš, 57.2667, 62.0000
+Bulanicha, 52.8000, 84.9500
+Bulava, 51.9167, 140.4167
+Bulgakovo, 55.2333, 32.1333
+Bulugansk, 52.4000, 110.3833
+Bulycevo, 55.1000, 37.2500
+Bun'atino, 56.4000, 37.2500
+Bund'ur, 57.5333, 82.0167
+Bunyrëvo, 54.5667, 37.1500
+Buolkalach, 72.9333, 119.8333
+Bur, 58.7833, 107.0167
+Buraly, 55.0667, 52.8667
+Burangulovo, 53.4333, 58.3833
+Burannoje, 50.9833, 54.4667
+Buraševo, 56.7333, 35.8667
+Burcevo, 55.0333, 38.1500
+Bureja, 49.8667, 129.8000
+Burga, 58.7500, 32.4833
+Burla, 53.3167, 78.3500
+Burlit, 46.5500, 134.2333
+Burluk, 50.5667, 44.5500
+Burmakino, 57.4500, 40.3333
+Buron, 42.8000, 44.0500
+Bursol', 53.1833, 78.4500
+Burukan, 53.0333, 136.0500
+Burunducicha, 58.3500, 46.1167
+Busse, 51.2667, 126.9667
+Busskoje, 43.8333, 44.6167
+Buta, 55.0333, 51.9500
+Butka, 56.7833, 63.7833
+Butuj, 53.4500, 112.3667
+Buturlino(Moskovskaya Oblast), 54.9167, 37.4833
+Buturlino(Nizhegorodskaya Oblast), 55.5667, 44.9167
+Buturlinovka, 50.8333, 40.6000
+Butylicy, 55.5333, 41.5167
+Buzaninovo, 56.3833, 38.3000
+Buzarovo, 55.9833, 36.7833
+Buzinovka, 48.5333, 43.8833
+Buzlanovo, 55.7667, 37.2167
+Buzuluk, 52.7833, 52.2500
+Bušuicha, 59.0333, 40.4333
+Bušulej, 52.7500, 117.2167
+Bychki, 53.6333, 40.9000
+Bychki, 54.2500, 34.6500
+Bygi, 57.2167, 53.7333
+Bykov, 47.3500, 142.5333
+Bykovka, 55.4833, 37.6667
+Bykovo(Tul'skaya Oblast), 54.0167, 37.9000
+Bykovo(Moskovskaya Oblast), 55.6167, 38.0667
+Bykovo(Volgogradskaya Oblast), 49.7833, 45.3667
+Byrka, 50.6500, 118.5167
+Bystryj, 57.8333, 73.9667
+Bytoš', 53.8333, 34.1000

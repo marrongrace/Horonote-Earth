@@ -1,0 +1,371 @@
+Caa-Chol', 51.5333, 92.3833
+Caadajevka, 53.1500, 45.9333
+Caadajevo, 55.6667, 42.0333
+Caca, 48.1833, 44.6667
+Cadan, 51.2833, 91.5833
+Cadobec, 58.6667, 98.8500
+Cagan-Aman, 47.5667, 46.7167
+Cagda, 58.7500, 130.6167
+Cagoda, 59.1667, 35.2833
+Cajkovskij, 56.7833, 54.1500
+Cakir, 50.4500, 103.5833
+Cal'mny-Varre, 67.1667, 37.5500
+Calba, 52.7167, 131.4500
+Caldonka, 53.7833, 119.2000
+Calna, 61.9167, 34.0167
+Calpy, 55.0833, 53.1000
+Caltyr', 47.2833, 39.5000
+Camzinka, 54.4000, 45.7833
+Cancur, 53.8167, 106.9833
+Cany, 55.3167, 76.7667
+Capajevka, 54.6333, 35.8333
+Capajevsk, 52.9667, 49.6833
+Capel'ka, 58.0500, 28.9833
+Caplino, 64.4167, -172.2500
+Caplygin, 53.2333, 39.9667
+Car'ov, 48.6667, 45.3667
+Car'ovšcina, 53.6167, 44.7500
+Cara, 56.9000, 118.2000
+Carach, 59.0500, 62.2500
+Carevišcina, 52.4500, 46.7167
+Caronda, 60.5667, 38.9833
+Carozero, 60.4667, 38.6500
+Carymovo, 58.5167, 77.7000
+Caryšskoje, 51.4000, 83.5833
+Cascy, 55.6167, 36.8667
+Casovo, 62.0167, 50.6000
+Castoje, 54.1833, 37.7833
+Castooz'ornoje, 55.5667, 67.8833
+Castyje, 57.3167, 54.9833
+Causovo, 54.8167, 36.9167
+Cavan'ga, 66.1000, 37.7833
+Cašnikovo, 55.9833, 37.4167
+Cebarkul', 54.9667, 60.4167
+Ceboksary, 56.1500, 47.2500
+Cebotovka(Rostovskaya Oblast,Donetsk), 48.7000, 39.8500
+Cebotovka(Rostovskaya Oblast,Kamensky), 48.6833, 40.0000
+Cebsara, 59.2000, 38.8333
+Ceburgol', 45.5667, 38.1167
+Cechov(Moskovskaya Oblast), 55.1500, 37.4500
+Cechov(Sakhalinskaya Oblast), 47.4667, 141.9833
+Cecujsk, 58.0833, 108.7000
+Ceder, 51.4167, 94.7500
+Ceganly, 53.9000, 53.5667
+Cegdomyn, 51.1167, 133.0833
+Cegem Pervyj, 43.5667, 43.5833
+Cegitun', 66.5667, -171.1000
+Cekalin, 54.1000, 36.2500
+Cekan, 54.8500, 53.5667
+Cekanovskij, 56.2167, 101.4167
+Cekmaguš, 55.1333, 54.6667
+Cekujevo, 63.5667, 38.9333
+Cekunda, 50.8000, 132.1667
+Cekšino, 59.6500, 40.5500
+Cel'abinsk, 55.1667, 61.4000
+Cel'uš, 51.5333, 87.7667
+Celbasskaja, 45.9833, 39.3667
+Celina, 46.5333, 41.0333
+Celinnoje(Kurganskaya Oblast), 54.5167, 63.6500
+Celinnoje(Altayskiy Kray), 53.0667, 85.6667
+Celinnyj, 46.6667, 44.5333
+Celmozero, 64.3000, 31.8000
+Celno-Veršiny, 54.4333, 51.1000
+Celobitjevo, 55.9167, 37.6667
+Cemal, 51.4167, 86.0167
+Cembilej, 55.3167, 45.7167
+Cenca, 55.9500, 110.9833
+Cency, 56.0500, 36.0167
+Central'nyj(Kemerovskaya Oblast), 55.2000, 87.6667
+Central'nyj(Ryazanskaya Oblast), 53.6833, 39.6333
+Central'nyj(Tomskaya Oblast,Parabelsky), 57.6833, 80.9500
+Central'nyj(Tomskaya Oblast,Verkhneketsky), 58.7500, 84.4667
+Cepca, 57.9000, 53.4167
+Cepeckij, 58.4833, 51.2000
+Cepel'ovo, 55.1833, 37.5000
+Cer'omuchova, 54.9500, 51.1500
+Cerdakly, 54.3833, 48.8500
+Cerdyn', 60.3833, 56.4000
+Ceremchovo, 53.1500, 103.0833
+Ceremisinovo, 51.9000, 37.2500
+Ceremšan(Tatarstan,Apastovsky), 55.2500, 48.1167
+Ceremšan(Tatarstan,Cheremshansky), 54.6667, 51.5000
+Ceremšanka(Tomskaya Oblast), 59.1333, 76.8000
+Ceremšanka(Chelyabinskaya Oblast), 56.1167, 60.3167
+Ceremšany, 44.7000, 135.7167
+Cerepanovka, 57.1167, 54.1667
+Cerepanovo, 54.2167, 83.3667
+Cerepet', 54.1167, 36.3833
+Cerepovec, 59.1333, 37.9000
+Cerevkovo, 61.7667, 45.2000
+Cerga, 51.5833, 85.6333
+Cerkasovo, 54.5500, 36.8000
+Cerkasskoje, 52.4333, 47.2167
+Cerkassy, 52.6833, 38.7167
+Cerkašina, 58.6167, 108.5000
+Cerkesovskij, 50.6833, 42.5667
+Cerkessk, 44.2333, 42.0667
+Cerkizovo(Moskovskaya Oblast,Pushkino), 55.9667, 37.8000
+Cerkizovo(Moskovskaya Oblast,Khimki), 55.9500, 37.3667
+Cerkizovo(Moskovskaya Oblast,Kolomna), 55.2000, 38.7500
+Cerkovišce, 55.9000, 30.8500
+Cerlak, 54.1500, 74.8000
+Cerlakskij, 53.7833, 74.5167
+Cermen, 43.1833, 44.7000
+Cermoz, 58.8833, 56.1333
+Cern', 53.4500, 36.9167
+Cern'achovsk(Insterburg), 54.6333, 21.8167
+Cern'ajevo, 52.7500, 126.0000
+Cern'anka, 50.9167, 37.8167
+Cern'ovo(Pskovskaya Oblast), 58.6500, 28.2333
+Cern'ovo(Moskovskaya Oblast,Zaraysk), 54.7167, 38.6000
+Cern'ovo(Moskovskaya Oblast,Krasnogorsk), 55.8333, 37.3000
+Cernava, 53.6167, 39.1500
+Cernavka(Tambovskaya Oblast), 52.1833, 42.4167
+Cernavka(Saratovskaya Oblast), 52.3000, 47.2333
+Cerneckoje, 55.2500, 37.3333
+Cernigovka(Primorskiy Kray), 44.3500, 132.5500
+Cernigovka(Amurskaya), 49.6167, 129.9500
+Cernigovskaja, 44.6833, 39.6667
+Cernogolovka, 56.0000, 38.3667
+Cernogorsk, 53.8167, 91.3000
+Cernokol'skaja, 56.7000, 72.8167
+Cernorecje, 43.2500, 45.6833
+Cernovka(Novosibirskaya Oblast), 56.7833, 76.4667
+Cernovka(Amurskaya), 51.7167, 128.2000
+Cernovskije Kopi, 52.0000, 113.2500
+Cernovskoje(Kirovskaya Oblast), 58.7000, 47.3833
+Cernovskoje(Permskaya Oblast), 57.4833, 54.6000
+Cernucha, 55.6000, 43.7667
+Cernuška(Permskaya Oblast), 56.4833, 56.0500
+Cernuška(Irkutskaya Oblast), 52.9667, 101.9167
+Cernyševsk, 52.5833, 117.0000
+Cernyševskij, 63.0000, 112.2500
+Cernyškovskij, 48.4500, 42.2333
+Cerskij, 68.7500, 161.7500
+Certkovo, 49.3833, 40.1667
+Certolino, 56.2000, 33.9000
+Cerusti, 55.5500, 40.0167
+Cerv'anka, 57.6833, 99.5500
+Cervl'onnaja, 43.5000, 45.9000
+Cesma, 53.8333, 60.6667
+Chabaricha, 65.8333, 52.2667
+Chabarovo, 69.6500, 60.4000
+Chabarovsk, 48.4500, 135.1000
+Chabarovsk, 48.4500, 135.1000
+Chabary, 53.6167, 79.5500
+Chabez, 44.0333, 41.7833
+Chaboje, 59.8833, 30.7667
+Chada-Bulak, 50.6333, 116.3000
+Chadyzensk, 44.4167, 39.5500
+Chadzalmachi, 42.4333, 47.2167
+Chal'mer-Ju, 67.9667, 64.8333
+Chalilovo, 51.4000, 58.0667
+Chalturin, 58.5500, 48.8333
+Chamamat'urt, 43.6000, 46.5000
+Chamamatjurt, 43.6000, 46.5000
+Chanda, 55.0000, 107.2333
+Chandagajty, 50.7333, 92.0500
+Chandyga, 62.6667, 135.6000
+Changokurt, 61.9667, 64.3000
+Chani, 57.0833, 120.9667
+Chanino, 54.2167, 36.6167
+Chanty-Mansijsk, 61.0000, 69.1000
+Chapceranga, 49.7000, 112.4000
+Chapry, 47.2333, 39.5167
+Charabali, 47.4000, 47.2667
+Charagun, 51.6000, 111.0833
+Charal, 51.9667, 96.6500
+Charanor, 50.0833, 116.6667
+Charauz, 52.2667, 106.2833
+Charazargaj, 52.9500, 104.6833
+Charbala, 64.1167, 120.3167
+Charbatovo, 53.7667, 106.0000
+Charik, 54.2500, 101.6500
+Charino(Vologodskaya Oblast), 59.9500, 43.7333
+Charino(Tul'skaya Oblast), 54.5500, 37.8667
+Charitonovo(Arkhangel'skaya Oblast), 61.4500, 47.4667
+Charitonovo(Tverskaya Oblast), 56.8667, 36.7333
+Charlovka, 68.7833, 37.2500
+Charlu, 61.8000, 30.8667
+Charovsk, 59.9833, 40.1833
+Charutajuvom, 66.8167, 59.5000
+Chasav'urt, 43.2500, 46.6167
+Chasavjurt, 43.2500, 46.6167
+Chasurta, 52.2833, 108.8667
+Chatanga, 71.9667, 102.5000
+Chatun', 55.0000, 37.8333
+Chatyrka, 62.0500, 175.2500
+Chavertovo, 54.2833, 39.2000
+Chavki, 54.3333, 38.2167
+Chel'ul'ja, 61.7333, 30.6833
+Chernoye, 56.2500, 43.4000
+Cherpuci, 53.0167, 138.8667
+Chiitola, 61.2667, 29.6333
+Chilok, 51.3500, 110.4667
+Chilovo, 57.7667, 29.3833
+Chimki, 55.9000, 37.4333
+Chingansk, 49.1167, 131.1833
+Chirovo, 58.9333, 33.4000
+Chirvosti, 59.9500, 30.6167
+Chislavici, 54.1833, 32.1667
+Chiv, 41.7667, 47.9000
+Chlebnikovo(Mariy-El), 56.6333, 49.9333
+Chlebnikovo(Moskovskaya Oblast), 55.9667, 37.5167
+Chlebodarnyj, 46.6833, 40.8333
+Chlevnoje, 52.2000, 39.0833
+Chmel'niki, 56.8667, 38.2167
+Chmelevicy, 57.7500, 46.3667
+Chmelevo, 56.1500, 39.1333
+Chmelita, 55.4167, 33.8833
+Chobeju, 64.8833, 60.1667
+Chochloma, 56.9667, 43.9000
+Chochol'skij, 51.5667, 38.7500
+Chodarus, 52.6000, 99.3167
+Chodovaja Griva, 57.1333, 50.2667
+Chodovaricha, 68.9500, 53.6667
+Chogot, 53.2500, 105.8667
+Cholbon, 51.8833, 116.2500
+Cholm, 57.1500, 31.1833
+Cholm-Zirkovskij, 55.5167, 33.4833
+Cholmogorskaja, 63.8167, 40.6500
+Cholmogory, 64.2500, 41.6667
+Cholmsk, 47.0500, 142.0500
+Cholmskij, 44.8667, 38.4000
+Cholmy, 54.9333, 38.5500
+Choltobino, 54.1833, 38.4667
+Choltoson, 50.3333, 103.3333
+Choluj(Ivanovskaya Oblast), 56.5667, 41.8833
+Choluj(Vladimirskaya Oblast), 56.0667, 42.1333
+Chomicev, 48.1833, 45.0167
+Chomutovka, 51.9333, 34.5500
+Chomutovo(Irkutskaya Oblast), 52.4667, 104.4167
+Chomutovo(Orlovskaya Oblast), 52.8500, 37.4500
+Chomutovskaja, 47.0500, 40.0667
+Chon'atino, 55.1833, 38.1167
+Choncholoj, 51.1333, 108.2333
+Chonuu, 66.4500, 143.1000
+Chor, 47.8833, 134.9667
+Chorejver, 67.4167, 58.0500
+Chorinsk, 52.1667, 109.7667
+Chorlovo, 55.3333, 38.8167
+Chorol', 44.4167, 132.0667
+Chorošovo, 55.1333, 38.7833
+Chosedachard, 67.0333, 59.3667
+Chosrech, 41.9833, 47.3000
+Chosta, 43.5500, 39.8833
+Chot'kovo(Kaluzhskaya Oblast), 53.7667, 35.2333
+Chot'kovo(Moskovskaya Oblast), 56.2500, 38.0000
+Chot'kovo(Orlovskaya Oblast), 52.9333, 35.3833
+Chotilovo, 57.7333, 34.0833
+Chotisino, 54.4000, 36.5500
+Chotuš', 54.5333, 37.7333
+Chotynec, 53.1333, 35.4000
+Chovu-Aksy, 51.1833, 93.8833
+Chošeutovo, 47.0333, 47.8333
+Chr'ašcevka, 53.8000, 49.1000
+Chrebtovo, 56.5833, 38.2667
+Chrenovoje, 51.1167, 40.2833
+Chrešcatij, 49.6167, 39.7000
+Christoforovo, 60.8833, 47.2167
+Chrustal'nyj, 44.4000, 135.1000
+Chucni, 41.9500, 47.9167
+Chudojelan', 54.7000, 99.6167
+Chumalag, 43.2333, 44.4667
+Chunzach, 42.5500, 46.7167
+Churmuli, 51.0000, 136.8333
+Chutorskoj, 46.8667, 42.9833
+Chuzir, 53.1833, 107.3333
+Chušenga, 51.4500, 110.9167
+Chvalynsk, 52.5000, 48.1167
+Chvastovici, 53.4667, 35.1000
+Chvatovka, 52.3500, 46.5667
+Chvojnaja, 58.9000, 34.5333
+Chvorost'anka, 52.6000, 48.9833
+Chvostovo, 46.1333, 142.2333
+Cibisovka, 50.7833, 40.0833
+Cibizek, 54.4500, 93.6667
+Cicatka, 54.0500, 121.3000
+Cichacovo(Pskovskaya Oblast), 57.2833, 29.9000
+Cichacovo(Khabarovskiy Kray), 51.8333, 141.1167
+Ciganak, 51.7833, 43.3000
+Ciganaki, 47.9500, 43.0833
+Cigorak, 51.4333, 42.1500
+Cik, 55.0167, 82.4500
+Cikan, 54.9000, 105.6500
+Cikoj, 50.2667, 106.9000
+Cikola, 43.2000, 43.9167
+Cilekovo, 47.8333, 43.5000
+Ciml'ansk, 47.6333, 42.0667
+Cingaly, 60.2167, 69.7500
+Cingis, 54.1333, 81.6833
+Cinja-Voryk, 63.2167, 52.6333
+Cipikan, 54.9167, 113.3500
+Cir, 48.4833, 43.1667
+Cirgalandy, 50.6000, 97.3333
+Cirikovo, 55.3833, 37.2333
+Cismena, 56.0333, 36.2167
+Cistoje, 56.5333, 43.0333
+Cistooz'ornoje, 54.7167, 76.5500
+Cistopol', 55.3500, 50.6167
+Cistopolje, 47.5167, 39.4500
+Cita, 52.0500, 113.5000
+Civil'sk, 55.8833, 47.4833
+Ciza, 67.1000, 44.3167
+Cišmy, 54.5833, 55.3333
+Ckalovsk, 56.7667, 43.2667
+Ckalovskij, 55.9000, 38.0667
+Coboty, 55.6500, 37.3500
+Codro, 50.8333, 88.5667
+Cokurdach, 70.6333, 147.9167
+Cormoz, 58.8833, 56.1333
+Cornaja(Moskovskaya Oblast), 55.7500, 38.0667
+Cornaja(Nenetskiy), 68.5833, 56.5000
+Cornaja Cholunica, 58.8500, 51.7000
+Cornaja Gr'az'(Kaluzhskaya Oblast,Zhukovsky), 54.9667, 36.8000
+Cornaja Gr'az'(Moskovskaya Oblast), 55.9667, 37.3167
+Cornaja Gr'az'(Kaluzhskaya Oblast,Babyninsky), 54.5167, 35.8667
+Cornaja Recka, 59.9333, 30.9667
+Cornaja Sloboda, 60.8000, 37.7667
+Cornoje, 57.5333, 46.4167
+Cornolesskoje, 44.7000, 43.7000
+Cornomorskij, 44.8500, 38.4833
+Cornyj Jar, 48.0667, 46.1333
+Cornyj Mys(Murmanskaya Oblast), 68.3333, 38.6167
+Cornyj Mys(Novosibirskaya Oblast), 55.5500, 80.0667
+Cornyj Otrog, 51.9167, 55.9833
+Cornyj Rynok, 44.4000, 46.5500
+Crimea, 47.6667, 40.7667
+Cubaricha, 57.6167, 68.3667
+Cubarovo, 55.2000, 36.9333
+Cublas, 64.7333, 45.0000
+Cuchloma, 58.7500, 42.6833
+Cuckovo(Ryazanskaya Oblast), 54.2833, 41.4333
+Cuckovo(Vologodskaya Oblast), 59.6000, 41.2333
+Cudachar, 42.3500, 47.1833
+Cudovo, 59.1167, 31.6833
+Cufarovo, 54.1000, 47.3167
+Cugujevka, 44.1333, 133.8833
+Cugunaš, 52.8667, 87.7667
+Cuja, 59.2000, 112.4167
+Cul'man, 56.8667, 124.8667
+Culym, 55.1000, 80.9667
+Cum, 67.1000, 63.1167
+Cumakovo, 55.6833, 79.0333
+Cumbur-Kosa, 46.9500, 38.8833
+Cumikan, 54.7000, 135.3167
+Cunojar, 57.4500, 97.3000
+Cunskij(Krasnoyarskiy Kray), 57.4333, 97.5167
+Cunskij(Irkutskaya Oblast), 56.0833, 99.6833
+Cuny, 59.6500, 36.0667
+Cupa, 66.2667, 33.0000
+Cupalejka, 55.1833, 42.5500
+Cuprovo, 64.2333, 46.6000
+Cur, 57.1167, 52.9667
+Curaciki, 55.7333, 47.4333
+Curapca, 62.0000, 132.4000
+Curib, 42.2333, 46.8167
+Curovici, 52.1667, 32.0167
+Cusovoj, 58.2833, 57.8167
+Cutejevo, 55.2667, 47.7833
+Cutyr', 57.4000, 53.2833
+Cvetnogorsk, 54.2333, 90.4500

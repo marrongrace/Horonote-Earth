@@ -1,0 +1,220 @@
+R'abcevo, 54.6500, 32.3167
+R'abovskij, 50.0167, 41.8833
+R'ad, 57.9333, 35.0667
+R'azan', 54.6333, 39.7333
+R'azancevo, 56.7000, 39.2000
+R'azanovo, 55.4833, 37.5167
+R'azenoje, 47.5167, 38.8667
+R'azsk, 53.7167, 40.0667
+R'uminskoje, 56.5167, 38.7833
+R'umki, 59.7833, 30.0333
+Raboceostrovsk, 64.9833, 34.8000
+Rabocij, 59.1167, 79.0000
+Rabotki, 56.0500, 44.6333
+Rach'a, 60.0833, 30.8167
+Rachmanovka, 51.9500, 49.4833
+Rachmanovo, 55.7333, 38.6167
+Rad'kovka, 51.1000, 36.9667
+Radcenskoje, 49.8000, 40.5333
+Radišcevo, 52.8500, 47.8833
+Radofinnikovo, 59.1500, 30.9167
+Radogošca, 59.7833, 34.8500
+Radovicy, 55.1000, 39.5333
+Radutino, 52.6500, 33.9500
+Radykovskoje, 45.9333, 41.9500
+Ragozino, 59.2500, 77.8667
+Raguli, 45.6333, 43.7000
+Rajcichinsk, 49.7667, 129.4167
+Rajevskij, 54.0667, 54.9333
+Rajgorod, 48.4333, 44.9167
+Rajkuzi, 59.7833, 29.9500
+Rakitnoje(Belgorodskaya Oblast), 50.8500, 35.8333
+Rakitnoje(Primorskiy Kray), 45.6000, 134.2833
+Raksakiny, 60.6167, 73.8667
+Rakša, 53.5500, 41.6167
+Ramasucha, 52.7667, 33.5500
+Ramenje(Moskovskaya Oblast), 56.5667, 37.2167
+Ramenje(Vologodskaya Oblast), 60.2833, 43.7667
+Ramenskoje, 55.5667, 38.2333
+Rameški, 57.3500, 36.0500
+Ramon', 51.9000, 39.3333
+Ramuševo, 57.8333, 31.6167
+Ramzaj, 53.3000, 44.7333
+Rancevo(Tverskaya Oblast,West), 56.6667, 33.0333
+Rancevo(Tverskaya Oblast,Central), 56.9333, 34.0500
+Ranino, 52.9667, 40.2500
+Ranneje, 51.4833, 52.6167
+Rannij, 51.4833, 52.6167
+Rapatovo, 55.0667, 54.6167
+Raspopinskaja, 49.4000, 42.8667
+Rasskazovka, 55.6333, 37.3333
+Rasskazovo, 52.6667, 41.8833
+Rassudovo, 55.4833, 36.9000
+Rassvet, 43.9667, 46.7333
+Rassypnaja, 51.5833, 53.6167
+Rastorgujevo, 55.5500, 37.6833
+Rastovcy, 56.6500, 37.5833
+Rastunovo, 55.2667, 37.8333
+Rasšua Island, 47.7500, 153.0167
+Rat'kovo, 56.0167, 38.6333
+Ratcino(Moskovskaya Oblast), 55.2667, 38.6500
+Ratcino(Lipetskaya Oblast), 53.0333, 39.9167
+Raupal'an, 65.4667, -171.9833
+Razbegaj, 59.7833, 29.9333
+Razdol'noje, 43.5000, 131.8667
+Razdol'nyj, 46.6333, 42.9500
+Razdolinsk, 58.4167, 94.6333
+Razdolje, 52.4500, 103.2167
+Razdorskaja, 47.5500, 40.6333
+Razdory, 55.7500, 37.3000
+Razevo, 56.1500, 68.4167
+Razmachnino, 51.7833, 115.4667
+Razmitelevo, 59.9000, 30.6833
+Raznocinovka, 46.6167, 47.9500
+Raznomojka, 52.4833, 55.8667
+Razvil'noje, 46.2333, 41.3000
+Reboly, 63.8333, 30.7833
+Rebricha, 53.0833, 82.3333
+Recane, 56.4167, 31.6500
+Redkino, 56.6333, 36.2833
+Regozero, 65.4667, 31.1667
+Remennicy, 56.7167, 36.6000
+Remontnoje, 46.5500, 43.6500
+Repino, 60.1667, 29.8667
+Repjovka(Voronezhkaya Oblast), 51.0833, 38.6500
+Repjovka(Ul'yanovskaya Oblast), 53.1500, 48.1000
+Repolka, 59.2667, 29.5667
+Repolovo, 60.6667, 69.8333
+Rettichovka, 44.1667, 132.7833
+Reutov, 55.7667, 37.8667
+Rev'akino, 54.3667, 37.6667
+Revda(Murmanskaya Oblast), 67.9667, 34.5333
+Revda(Sverdlovskaya Oblast), 56.8000, 59.9500
+Rez, 57.3833, 61.4000
+Rezino, 55.8500, 75.3000
+Rešetnikovo, 56.4500, 36.5667
+Rešma, 57.4000, 42.5667
+Rešoty, 57.1500, 28.5000
+Rhev, 56.2500, 34.3333
+Riga, 56.6000, 106.2833
+Rimsko-Korsakovka, 51.5667, 48.5167
+Rocegda, 62.7000, 43.3833
+Rodinka, 57.4000, 43.5667
+Rodino(Altayskiy Kray), 52.5000, 80.2500
+Rodino(Kostromskaya Oblast), 58.9500, 44.9833
+Rodionovo-Nesvetajskaja, 47.6000, 39.7000
+Rodn'a, 56.3667, 34.9167
+Rodnicok, 51.4333, 42.9000
+Rodniki(Ivanovskaya Oblast), 57.1000, 41.7333
+Rodniki(Moskovskaya Oblast), 55.6500, 38.0667
+Rogacevo, 56.4333, 37.1667
+Rogacovka, 51.5000, 39.5667
+Rogalik, 48.9333, 40.0500
+Rognedino, 53.8000, 33.5500
+Rogovatoje, 51.2333, 38.3667
+Rogovo, 55.2167, 37.0833
+Rogovskaja, 45.7333, 38.7333
+Rogovskoje, 58.5500, 50.7167
+Rogozkino, 47.1667, 39.3500
+Romanova, 57.0667, 103.4000
+Romanovka(Saratovskaya Oblast,Romanovsky), 51.7500, 42.7500
+Romanovka(Saratovskaya Oblast,East), 51.4000, 47.3833
+Romanovka(Buryatiya), 53.2333, 112.7667
+Romanovka(Novosibirskaya Oblast), 54.6333, 76.0500
+Romanovka(Leningradskaya Oblast), 60.0500, 30.7000
+Romanovka(Volgogradskaya Oblast), 49.7833, 45.0833
+Romanovo(Altayskiy Kray,North), 53.9667, 80.5000
+Romanovo(Yaroslavskaya Oblast), 56.6500, 39.2333
+Romanovo(Altayskiy Kray,Romanovsky), 52.6167, 81.2333
+Romanovo(Sverdlovskaya Oblast), 59.1500, 61.5000
+Romaskino, 52.4833, 51.8000
+Romaški, 50.2167, 46.6833
+Romaškovo, 55.7333, 37.3333
+Romny, 50.7333, 129.2500
+Romodanovo, 54.4333, 45.3333
+Ronga, 56.7167, 48.5333
+Ropca, 63.0333, 52.2667
+Ropša, 59.7333, 29.8667
+Rosl'akovo, 69.0500, 33.1500
+Rosl'atino, 59.7667, 44.2500
+Roslavl', 53.9500, 32.8667
+Rossoš'(Voronezhkaya Oblast,Northwest), 51.1333, 38.4833
+Rossoš'(Voronezhkaya Oblast,Rossoshansky), 50.2000, 39.5667
+Rostov, 57.1833, 39.4167
+Rostov-na-Donu, 47.2333, 39.7000
+Rosvinskoje, 66.5333, 52.4333
+Roven'ki, 49.9333, 38.9000
+Rovnoje, 50.7833, 46.0833
+Rozdestvenka(Novosibirskaya Oblast), 55.3500, 77.4833
+Rozdestvenka(Tyumenskaya Oblast), 55.7000, 70.0000
+Rozdestveno(Samarskaya Oblast), 53.2500, 50.0667
+Rozdestveno(Yaroslavskaya Oblast), 57.7333, 37.9500
+Rozdestveno(Moskovskaya Oblast), 55.9500, 36.3833
+Rozdestveno(Tverskaya Oblast), 56.8500, 36.5500
+Rozdestvenskaja Chava, 51.6333, 39.6667
+Rozdestvenskoje(Voronezhkaya Oblast), 51.2333, 42.1667
+Rozdestvenskoje(Kostromskaya Oblast), 58.1500, 45.5833
+Rozdestvenskoje(Tambovskaya Oblast), 52.7833, 42.1667
+Rozdestvo, 57.6000, 33.8000
+Rozki, 56.6833, 50.5167
+Rošal', 55.6667, 39.8500
+Rošca, 54.7833, 36.8500
+Rošcino, 60.2500, 29.6167
+Rtišcevo, 52.2667, 43.7833
+Rubcovsk, 51.5500, 81.1667
+Rubl'ovo, 55.7833, 37.3500
+Ruchan', 53.5500, 32.8000
+Rucjuvom, 66.7000, 61.1333
+Rudkino, 51.4500, 39.0167
+Rudn'a(Volgogradskaya Oblast), 50.8000, 44.5500
+Rudn'a(Smolenskaya Oblast), 54.9500, 31.1000
+Rudnaja Pristan', 44.3667, 135.8000
+Rudnicnyj(Kemerovskaya Oblast), 56.1333, 86.2000
+Rudnicnyj(Sverdlovskaya Oblast), 59.7000, 60.3000
+Rudnicnyj(Kirovskaya Oblast), 59.6333, 52.4500
+Rudnyj, 44.3500, 134.9667
+Rudnëvo, 54.7333, 38.1500
+Rudovka, 53.1167, 42.3833
+Ruguj, 59.4667, 32.8333
+Rum'ancevo(Moskovskaya Oblast,Istra), 55.9667, 36.5333
+Rum'ancevo(Moskovskaya Oblast,Southwest), 55.6333, 37.4333
+Rusavkina-Popovšcina, 55.7000, 38.0667
+Russka, 58.9833, 28.5000
+Russkaja Bujlovka, 50.3667, 40.0500
+Russkaja Gavan', 76.1667, 62.5833
+Russkaja Pol'ana, 53.7833, 73.8833
+Russkaja Zuravka, 50.3500, 40.5500
+Russkij, 43.0500, 131.8333
+Russkij Aktaš, 55.0333, 52.1167
+Russkij Brod, 52.6000, 37.3667
+Russkij Kameškir, 52.8667, 46.1000
+Russkij Pervyj, 43.8333, 44.6167
+Russkij Turek, 57.0500, 50.2167
+Russkij Vozoj, 56.9500, 53.3667
+Russko-Vysockoje, 59.7000, 29.9333
+Russkoje, 47.7500, 38.9333
+Russkoje-Dobrino, 54.3667, 52.4667
+Rustajskij, 56.5167, 44.8167
+Rutul, 41.5500, 47.4167
+Ruza, 55.7000, 36.2000
+Ruzajevka, 54.0667, 44.9500
+Rybacij(Rossitten), 55.1500, 20.8500
+Rybinsk(Shcherbakov), 58.0500, 38.8667
+Rybinskije Budy, 51.2167, 35.9500
+Rybinskoje, 55.7833, 94.7833
+Rybkino, 54.2500, 43.7667
+Rybnaja Sloboda, 55.4667, 50.1500
+Rybnoje(Ryazanskaya Oblast), 54.7333, 39.5000
+Rybnoje(Krasnoyarskiy Kray), 58.1333, 94.5000
+Rybnovsk, 53.2000, 141.8333
+Rybuška, 51.2833, 45.4333
+Ryckovo, 58.1500, 61.7167
+Rykonec, 59.5500, 36.5667
+Ryl'sk, 51.6000, 34.7167
+Rylovici, 52.5167, 32.0667
+Rynok, 45.6500, 47.5667
+Rzaksa, 52.1500, 42.0333
+Rzaksa-Vyselki, 52.1500, 42.0333
+Rzanica, 53.4333, 33.9167
+Rzava, 51.2333, 36.7167
+Rzev, 56.2667, 34.3333

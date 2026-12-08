@@ -1,0 +1,431 @@
+Z'at'kovo, 53.6000, 80.3333
+Z'ukajka, 58.2000, 54.7167
+Z'ul'z'a, 52.5500, 116.2167
+Z'uzel'skij, 56.4833, 60.1167
+Z'uzino, 55.6667, 38.1167
+Zabajkal'sk, 49.6333, 117.3167
+Zabituj, 53.2667, 102.8333
+Zabolotje(Moskovskaya Oblast,Sergiyevo-Posadsky), 56.6667, 38.1000
+Zabolotje(Ryazanskaya Oblast), 54.4000, 38.9000
+Zabolotje(Moskovskaya Oblast,Ramensky), 55.5333, 38.2000
+Zaborje(Moskovskaya Oblast), 55.3833, 37.7833
+Zaborje(Bryanskaya Oblast), 53.1000, 31.7000
+Zaborje(Smolenskaya Oblast,Kardymovsky), 54.8500, 32.6833
+Zaborje(Smolenskaya Oblast,Demidovsky), 55.4000, 31.5667
+Zabory, 55.9667, 32.2833
+Zacharkovo, 55.7833, 37.3167
+Zacharovo(Ryazanskaya Oblast), 54.3667, 39.2833
+Zacharovo(Moskovskaya Oblast), 56.5167, 36.7333
+Zacharvan', 66.3500, 55.8000
+Zachozje, 59.7333, 30.8500
+Zachrebetnoje, 69.0000, 36.4167
+Zadonsk, 52.3833, 38.9500
+Zaerap, 59.3000, 36.6167
+Zagor'anskij, 55.9167, 37.9167
+Zagorskij, 47.3167, 142.4667
+Zagustaj, 51.9667, 110.7500
+Zaigrajevo, 51.8333, 108.2667
+Zaimka, 58.6833, 100.6667
+Zainsk, 55.3000, 52.1000
+Zaj-Karataj, 54.7000, 52.3667
+Zajarsk, 56.1667, 102.8667
+Zajcevka, 49.6833, 40.0000
+Zajcevo(Tul'skaya Oblast), 54.1333, 37.4333
+Zajcevo(Moskovskaya Oblast), 55.6500, 37.1833
+Zajmo-Obryv, 47.0333, 39.3167
+Zajsk, 55.9000, 42.5333
+Zakamensk, 50.3833, 103.2833
+Zakatnyj, 46.5333, 44.0667
+Zalari, 53.5667, 102.5333
+Zalegošc', 52.9333, 36.8833
+Zalesje(Vologodskaya Oblast), 58.7000, 36.1667
+Zalesje(Kaliningradskaya), 54.8500, 21.5333
+Zalesovo, 54.0000, 84.7833
+Zalucje, 57.6667, 31.7667
+Zamarino, 54.3000, 37.1833
+Zameznaja, 65.0333, 51.8333
+Zamjany, 46.8333, 47.6667
+Zamzor, 55.3500, 98.5833
+Zamševa, 59.1167, 89.2333
+Zanevka, 59.9333, 30.5167
+Zaokskij, 54.7333, 37.4000
+Zaokskoje, 54.7333, 37.4000
+Zaostrovje(Leningradskaya Oblast,Lodeynopolsky), 60.6333, 33.2667
+Zaostrovje(Leningradskaya Oblast,Priozersky), 60.8333, 30.3667
+Zaoz'orje(Moskovskaya Oblast), 55.5667, 38.0333
+Zaoz'orje(Yaroslavskaya Oblast), 57.2000, 38.2500
+Zaoz'ornyj, 55.9667, 94.7000
+Zapadnaja Dvina, 56.2667, 32.0667
+Zapl'usje, 58.4333, 29.7167
+Zaplavnoje(Volgogradskaya Oblast), 48.7167, 45.0167
+Zaplavnoje(Samarskaya Oblast), 52.9667, 51.7333
+Zapokrovskij, 50.8333, 119.0833
+Zapol'arnyj(Komi), 67.5000, 63.7000
+Zapol'arnyj(Murmanskaya Oblast), 69.4333, 30.8000
+Zapolje, 58.3833, 29.6833
+Zaporozskaja, 45.3833, 36.8667
+Zapovednoje, 55.0667, 21.4000
+Zapovednyj, 42.8667, 133.7500
+Zaprudn'a, 56.5667, 37.4333
+Zarajsk, 54.7667, 38.8833
+Zarecensk, 66.6667, 31.3833
+Zarecje(Tverskaya Oblast), 56.8667, 33.8333
+Zarecje(Vologodskaya Oblast), 58.9333, 39.6667
+Zarecje(Moskovskaya Oblast), 55.6833, 37.3833
+Zarecje(Arkhangel'skaya Oblast), 63.1333, 44.7667
+Zarecnyj(Penzenskaya Oblast), 53.2167, 45.2167
+Zarecnyj(Ryazanskaya Oblast), 53.7500, 39.5833
+Zarecnyj(Ivanovskaya Oblast), 57.4667, 42.3000
+Zarinskaja, 53.7167, 84.9667
+Zarkova, 58.0000, 87.2833
+Zarkovskij, 55.8667, 32.2833
+Zarubino(Primorskiy Kray), 42.6667, 131.0667
+Zarubino(Novgorodskaya Oblast), 58.7333, 33.4667
+Zaryn', 53.7833, 33.0667
+Zasosna, 50.6167, 38.3833
+Zastava, 59.2000, 46.7667
+Zasulje, 64.6833, 47.8000
+Zaton, 53.3000, 83.8167
+Zaval'noje, 52.0333, 39.8500
+Zavetnoje, 47.1167, 43.8667
+Zavety Iljica, 49.0333, 140.2833
+Zavidovka, 54.2667, 38.8167
+Zavidovo, 56.5333, 36.5333
+Zavitinsk, 50.1167, 129.4500
+Zavjalovo(Novosibirskaya Oblast), 54.5000, 82.4500
+Zavjalovo(Udmurtiya), 56.7833, 53.3833
+Zavod Michajlovskij, 56.5333, 54.2833
+Zavodo-Petrovskij, 56.8333, 66.7500
+Zavodoukovsk, 56.5500, 66.5333
+Zavodouspenskoje, 56.8500, 65.0000
+Zavodskoj(Altayskiy Kray), 53.0667, 84.4167
+Zavodskoj(Rostovskaya Oblast), 48.4000, 40.3167
+Zavolzje, 56.6167, 43.4333
+Zavolzsk, 57.5000, 42.1667
+Zavolzskoje, 46.9833, 47.6167
+Zavoronezskoje, 52.8833, 40.5500
+Zavorovo, 55.3333, 38.2167
+Zašejek, 67.4167, 32.4667
+Zdanova, 58.6167, 88.9667
+Zebl'aki, 58.3833, 45.7500
+Zegalovo(Moskovskaya Oblast), 55.9000, 37.9833
+Zegalovo(Mordoviya), 54.7167, 43.4167
+Zegdoci, 53.3333, 120.8167
+Zeja, 53.7500, 127.2500
+Zel'abino, 55.8667, 37.1833
+Zel'abuzskaja, 54.6000, 36.5333
+Zel'onaja Rošca(Leningradskaya Oblast), 60.1667, 29.1333
+Zel'onaja Rošca(Tatarstan), 54.4833, 52.0333
+Zel'onaja Rošca(Rostovskaya Oblast), 47.1167, 40.2167
+Zel'onodol'sk, 55.8500, 48.5500
+Zel'onoje Ozero, 53.6667, 116.6000
+Zeldybino, 56.2333, 39.0333
+Zelencovo, 59.8667, 44.9833
+Zelenec, 62.4833, 55.2667
+Zelenga, 46.1833, 48.6167
+Zelenoborskij, 66.8167, 32.3000
+Zelenogorsk, 60.2000, 29.7000
+Zelenograd, 56.0167, 37.1833
+Zelenogradsk, 54.9667, 20.4833
+Zelezn'a, 54.5167, 37.4667
+Zeleznodoroznyj(Komi,Vorkuta), 67.9667, 64.6333
+Zeleznodoroznyj(Moskovskaya Oblast), 55.7500, 38.0167
+Zeleznodoroznyj(Kaliningradskaya), 54.3667, 21.3167
+Zeleznodoroznyj(Komi,Knyazhpogostsky), 62.5833, 50.9167
+Zeleznogorsk, 52.3667, 35.3833
+Zeleznogorsk-Ilimskij, 56.6167, 104.1333
+Zemcug, 51.6833, 102.4000
+Zemcy, 56.2500, 32.3833
+Zemetcino, 53.5000, 42.6333
+Zeml'ansk, 51.9000, 38.7333
+Zemovo, 54.7500, 38.8167
+Zenzeli, 45.9333, 47.0500
+Zerdevka, 51.8500, 41.4667
+Zergenta, 47.7000, 45.2000
+Zernograd, 46.8333, 40.3167
+Zernovka, 54.8167, 37.7667
+Zest'anka, 51.6000, 49.4000
+Zestoki, 56.3167, 36.3667
+Zestylevo, 56.4000, 37.6500
+Zešart, 62.0833, 49.5667
+Zicicy, 55.1167, 31.2833
+Zigalovo, 54.8000, 105.1333
+Zigansk, 66.7500, 123.3333
+Zigazinskij, 53.8333, 57.3333
+Zigulevsk, 53.4167, 49.4500
+Ziguli, 53.3667, 49.3167
+Zijancurino, 51.5500, 56.9167
+Zikejevo, 53.7333, 34.8667
+Zil'ovo, 54.9833, 38.0333
+Zilair, 52.2333, 57.5000
+Zilaja Tambica, 62.5333, 36.1500
+Zilino, 54.9000, 21.9333
+Ziloj Bor, 59.1000, 34.6167
+Zima, 53.9167, 102.0667
+Zimn'ackij, 49.7333, 42.8833
+Zimonino, 53.7833, 31.8667
+Zimovniki, 47.1333, 42.4667
+Zimovskoje, 57.5167, 86.8667
+Zipkovšino, 51.8667, 112.9833
+Zir'akovo, 57.8833, 65.6167
+Zir'atino, 53.2500, 33.7333
+Zirgan, 53.2333, 55.9167
+Zirnov, 48.2167, 41.1000
+Zirnovsk, 51.0000, 44.7667
+Ziroškino, 55.3667, 38.0500
+Ziteli, 65.0667, 47.4333
+Zitjevo, 59.9000, 41.1000
+Zitkovo, 60.7000, 29.3333
+Zitkur, 48.9500, 46.2833
+Zitnoje, 45.8167, 47.6833
+Zizdra, 53.7500, 34.7333
+Zizica, 56.2833, 31.3500
+Zlatoust, 55.1667, 59.6667
+Zlatoustovsk, 52.9667, 133.6333
+Zlydnev, 48.7667, 45.8000
+Zlynka, 52.4167, 31.7333
+Zmeinogorsk, 51.1667, 82.2167
+Zmi'ovka, 52.6667, 36.3833
+Zmijovka, 52.6667, 36.3833
+Znamenka(Altayskiy Kray), 53.1667, 79.5000
+Znamenka(Smolenskaya Oblast), 54.9000, 34.5667
+Znamenka(Tambovskaya Oblast), 52.4000, 41.4333
+Znamenka(Irkutskaya Oblast), 54.7000, 104.8333
+Znamenka(Krasnoyarskiy Kray), 53.5333, 91.9000
+Znamensk, 54.6167, 21.2167
+Znamenskoje(Orlovskaya Oblast), 53.2833, 35.6833
+Znamenskoje(Moskovskaya Oblast), 55.7500, 37.1500
+Znamenskoje(Omskaya Oblast), 57.1333, 73.9167
+Znamenskoje(Penzenskaya Oblast), 53.3167, 42.9500
+Zol'noje, 53.4500, 49.8000
+Zolotaja Gora, 54.2667, 126.6000
+Zolotar'ovka, 53.0667, 45.3333
+Zolotari, 49.7667, 46.3500
+Zolotkovo, 55.5333, 41.1000
+Zolotoje, 50.8500, 45.8833
+Zolotucha, 47.8167, 46.7333
+Zolotuchino, 52.0833, 36.3833
+Zovka, 58.4333, 28.8667
+Zubcov, 56.1667, 34.5667
+Zubova Pol'ana, 54.0667, 42.8500
+Zubovka, 54.2667, 51.1000
+Zubovo(Vologodskaya Oblast), 60.3167, 36.9500
+Zubovo(Nizhegorodskaya Oblast), 56.8667, 44.1333
+Zubovo(Kaluzhskaya Oblast), 54.5500, 35.4833
+Zugdeli, 55.0500, 111.1667
+Zui, 57.1000, 31.6167
+Zujevka, 58.4167, 51.1667
+Zukopa, 56.5500, 32.7000
+Zukovka(Krasnoyarskiy Kray), 56.0833, 91.7000
+Zukovka(Moskovskaya Oblast), 55.7333, 37.2500
+Zukovka(Bryanskaya Oblast), 53.5333, 33.7333
+Zukovskaja, 47.6167, 42.4667
+Zukovskij, 55.5833, 38.1333
+Zukovskoje, 46.0833, 41.3500
+Zulanka, 54.3667, 80.6000
+Zulebino, 55.7000, 37.8500
+Zura, 57.6167, 53.4333
+Zurban, 54.2000, 127.9333
+Zutovo Vtoroje, 47.8167, 43.8500
+Zv'agino, 55.9833, 37.8000
+Zvannoje, 51.3833, 34.5500
+Zvenigorod, 55.7333, 36.8500
+Zvenigovo, 55.9667, 48.0333
+Zverevo, 48.0167, 40.1167
+Zverinogolovskoje, 54.4667, 64.8333
+Zvezdnyj, 56.8167, 106.4500
+Zyr'anka, 65.7500, 150.8500
+Zyr'anovskij, 57.7667, 61.7000
+Zyr'anskoje, 56.8333, 86.6333
+Šabanovo, 55.6333, 38.7167
+Šabel'sk, 46.8500, 38.4833
+Šablykino, 52.8500, 35.2000
+Šachovskaja, 56.0333, 35.4833
+Šachrovka, 58.5667, 52.2000
+Šacht'orsk, 49.1833, 142.1167
+Šachterskij, 64.7000, 177.6667
+Šachty, 47.7000, 40.2167
+Šachunja, 57.6667, 46.6167
+Šack, 54.0167, 41.7167
+Šadrina, 51.5500, 130.3667
+Šadrino, 55.8667, 91.1000
+Šadrinsk, 56.0833, 63.6333
+Šagonar, 51.5333, 92.8000
+Šaim, 60.3500, 64.2333
+Šajgino, 57.7667, 46.8500
+Šal'a, 57.2500, 58.7167
+Šal'skij, 61.8000, 35.9667
+Šalakuša, 62.2500, 40.2833
+Šaldez, 56.8667, 44.7667
+Šalgacova, 62.3167, 39.5833
+Šali(Chechnya), 43.1333, 45.9000
+Šali(Tatarstan), 55.6833, 49.6667
+Šalikovo, 55.5000, 36.2167
+Šalinskoje, 55.7167, 93.7667
+Šamary, 57.3500, 58.2333
+Šangaly, 61.1333, 43.3167
+Šapki, 59.6000, 31.2333
+Šapkino, 51.7000, 42.4000
+Šapkovo, 55.7833, 33.3333
+Šapsugskaja, 44.7500, 38.0833
+Šapša, 60.5667, 34.0167
+Šara-Togot, 53.0167, 106.7167
+Šaraldaj, 51.0167, 107.6333
+Šaran, 54.8167, 54.0000
+Šaranbaš-Kn'azevo, 54.9667, 54.1500
+Šaranga, 57.1833, 46.5667
+Šarapovo(Nizhegorodskaya Oblast), 55.2833, 44.7000
+Šarapovo(Moskovskaya Oblast), 55.1833, 37.2667
+Šarcino, 53.1500, 81.7500
+Šardonem', 63.9333, 44.6167
+Šargol'dzin, 52.3500, 114.7000
+Šarja, 58.4000, 45.5000
+Šarkan, 57.3000, 53.8833
+Šarlyk, 52.9167, 54.5833
+Šarnutovskij, 47.6667, 43.7667
+Šarpajevka, 48.5667, 40.9833
+Šarypovo, 55.5500, 89.2000
+Šatalovka, 51.1500, 38.2667
+Šatalovo, 54.3333, 32.4500
+Šatki, 55.1833, 44.1333
+Šatovo, 54.9333, 37.2333
+Šatrovo, 56.5167, 64.6333
+Šatura, 55.5667, 39.5333
+Šaturtorf, 55.5667, 39.4333
+Šcapino, 55.3167, 159.4167
+Šcapovo, 55.1500, 38.1833
+Šcedrovka, 49.5000, 40.2833
+Šceglovo, 60.0333, 30.7667
+Šceljajur, 65.3500, 53.3500
+Šcelkovo, 55.9167, 38.0000
+Šcemilovo, 55.8000, 38.0833
+Šcerbakovo(Omskaya Oblast), 56.0167, 73.4833
+Šcerbakovo(Chukotskiy), 65.2500, 160.5000
+Šcerbinka, 55.5167, 37.5833
+Šcigry, 51.8833, 36.9167
+Šcokino, 54.0167, 37.5167
+Šcolkovo, 55.9167, 38.0000
+Šcucje(Kurganskaya Oblast), 55.4500, 63.9833
+Šcucje(Voronezhkaya Oblast), 51.7500, 40.4833
+Šcucje Ozero, 56.4667, 56.6333
+Šcukino, 54.4667, 37.0167
+Šcurovo, 55.0500, 38.8167
+Šebalin, 47.3667, 43.6000
+Šebalino(Altay), 51.2833, 85.6667
+Šebalino(Volgogradskaya Oblast), 48.2667, 43.3500
+Šebekino, 50.4167, 36.9333
+Šeberta, 54.6667, 99.9000
+Šebunino, 46.4500, 141.8500
+Šechman', 52.5333, 40.4833
+Šedok, 44.2167, 40.8667
+Šegmas, 64.7167, 49.2333
+Šegovary, 62.3833, 42.9500
+Šejno, 53.3667, 43.2000
+Šeksna, 59.2167, 38.5000
+Šekšema, 58.3667, 45.1833
+Šelabolicha, 53.4167, 82.6167
+Šelajevo, 56.9333, 97.7000
+Šelanger, 56.2167, 48.2667
+Šelechov, 52.2167, 104.1333
+Šelemeti, 57.4500, 48.1167
+Šelichovo, 55.7000, 97.6833
+Šelkovka, 55.5333, 36.3667
+Šelkovskaja, 43.5000, 46.3667
+Šelopugino, 51.6500, 117.5500
+Šemacha, 56.2500, 59.2667
+Šemanicha, 57.3000, 45.4000
+Šemetovo, 54.4667, 38.5000
+Šemordan, 56.1833, 50.4333
+Šemurša, 54.8833, 47.5333
+Šemyšejka, 52.9000, 45.4000
+Šenkursk, 62.1333, 42.8833
+Šentala, 54.4500, 51.4833
+Šeragul, 54.4833, 100.9333
+Šerbakul', 54.6333, 72.4000
+Šeregeš, 52.9500, 88.0333
+Šeremetjevka, 55.3833, 51.5333
+Šeremetjevskij, 55.9833, 37.5000
+Šerlovaja Gora, 50.5667, 116.2500
+Šerstobitovo, 57.2667, 78.8667
+Šestakovo(Moskovskaya Oblast), 56.3500, 35.8167
+Šestakovo(Irkutskaya Oblast), 56.4833, 103.9833
+Ševelevskaja, 60.8667, 44.2000
+Ševelevskij Majdan, 54.4167, 42.2500
+Ševykan, 54.3333, 106.8167
+Šezim, 62.1167, 58.3500
+Šešurga, 57.4833, 47.5833
+Šiaškotan Island, 48.8167, 154.1000
+Šichany, 52.1167, 47.2167
+Šichtovo, 55.7167, 32.3000
+Šigali, 55.5500, 48.0333
+Šigony, 53.3833, 48.7000
+Šil'da, 51.7667, 59.7500
+Šila, 56.5500, 93.0333
+Šilka, 51.8500, 116.0333
+Šilovici, 55.4000, 32.5500
+Šilovka, 54.0500, 48.6667
+Šilovo(Smolenskaya Oblast), 55.0000, 33.7667
+Šilovo(Ryazanskaya Oblast), 54.3167, 40.8833
+Šimanovsk, 52.0000, 127.7000
+Šimorskoje, 55.3167, 42.0333
+Šimsk, 58.2167, 30.7167
+Šinkovo, 56.0500, 31.5167
+Šipicyno(Novosibirskaya Oblast), 56.0667, 77.3000
+Šipicyno(Arkhangel'skaya Oblast), 61.2833, 46.4667
+Šipilovo, 54.8167, 37.5333
+Šipunovo, 52.2167, 82.2833
+Šir'aj, 49.5667, 44.1167
+Šira, 54.4833, 89.9333
+Širega, 60.1667, 41.2500
+Širinguši, 53.8500, 42.7667
+Širokaja Pad', 50.2333, 142.1500
+Širokij, 49.7500, 129.5000
+Širokij Bujerak, 52.1167, 47.7667
+Širokovo, 55.4500, 99.3833
+Šitkino, 56.3833, 98.3500
+Šišakovo, 60.0333, 41.5000
+Šiševka, 58.8667, 38.8667
+Šiškejevo, 54.2000, 44.7500
+Šiškino, 52.3000, 113.5833
+Šišlovo, 54.2333, 38.5500
+Škin', 55.1833, 38.5000
+Škotovo, 43.3333, 132.3500
+Škunovka, 50.7500, 55.4500
+Škurinskaja, 46.5833, 39.3667
+Šl'uz-Mokr'aki, 59.2833, 88.8333
+Šmel'ovka, 54.7833, 49.1833
+Šn'ajevo, 52.5667, 46.1833
+Šojna, 67.8667, 44.1333
+Šokša, 58.4000, 42.4500
+Šolochovskij, 48.3000, 41.0500
+Šologoncy, 66.2167, 114.2333
+Šonguj, 68.7833, 33.0000
+Šovgenovskij, 45.0333, 40.2333
+Šozma, 61.9333, 40.2500
+Šoška, 62.7000, 50.6667
+Šubac, 60.3667, 38.2333
+Šucje, 51.7500, 40.4833
+Šugozero, 59.9167, 34.2000
+Šugurovo, 54.5167, 52.1000
+Šuja(Ivanovskaya Oblast), 56.8333, 41.3833
+Šuja(Kareliya), 61.9167, 34.2000
+Šujskoje, 59.3667, 40.9833
+Šul'gino, 54.5500, 37.5833
+Šum(Krasnoyarskiy Kray), 54.8500, 95.3000
+Šum(Leningradskaya Oblast), 59.8667, 31.7667
+Šum'aci, 53.8667, 32.4167
+Šumbut, 55.5500, 50.6833
+Šumerl'a, 55.5000, 46.4333
+Šumicha, 55.2333, 63.3167
+Šumilinskaja, 49.9667, 41.4333
+Šumskij, 54.8000, 99.1500
+Šumšu Island, 50.6667, 156.1333
+Šuran, 55.3667, 49.8333
+Šurinda, 55.2167, 113.3833
+Šurma, 56.9667, 50.3500
+Šuryškary, 65.9000, 65.3667
+Šustikovo, 55.2833, 35.9833
+Šušary, 59.8000, 30.3833
+Šušenskoje, 53.3167, 91.9667
+Švarcevskij, 54.1000, 37.9833
+Švaricha, 57.5500, 49.6167

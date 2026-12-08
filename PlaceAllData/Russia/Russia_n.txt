@@ -1,0 +1,524 @@
+N'andoma, 61.6667, 40.2000
+N'uchca, 63.4500, 46.4667
+N'ucpas, 60.8500, 51.3000
+N'uja, 60.5333, 116.2333
+N'uksenica, 60.4167, 44.2167
+N'urba, 63.2833, 118.3333
+N'uvcim, 61.3667, 50.7000
+Nabereznoje, 55.9500, 37.9667
+Nabereznyje Celny, 55.7000, 52.3167
+Nacalovo, 46.3333, 48.1833
+Nachabino, 55.8500, 37.1833
+Nachodka, 42.8000, 132.8667
+Nadezdinskoje, 48.3000, 133.1833
+Nadporozje, 60.4667, 34.2833
+Nadterecnaja, 43.6167, 45.3667
+Nadvoicy, 63.8667, 34.2500
+Nadym, 65.5833, 72.7000
+Nadyrovo, 54.8833, 52.4667
+Nagavskaja, 47.7833, 42.8333
+Nagibino, 55.7667, 72.7167
+Nagorje, 56.9167, 38.2667
+Nagornyj(Leningradskaya Oblast), 59.7167, 30.2667
+Nagornyj(Sakha/Yakutiya), 55.9667, 124.9500
+Nagorsk, 59.3000, 50.8000
+Nagorskoje, 56.9000, 38.1000
+Najstenjarvi, 62.2667, 32.6333
+Nal'cik, 43.4833, 43.6167
+Naminga, 56.5500, 118.6833
+Napalkovo, 70.0500, 73.7833
+Napas, 59.8833, 81.9667
+Narasun, 50.1000, 112.9667
+Narjan Mar, 67.6500, 53.0000
+Narma, 54.7667, 42.0167
+Narmušad', 54.6667, 41.1167
+Naro-Fominsk, 55.3833, 36.7167
+Naro-Osakovo, 55.5500, 36.5500
+Narovcat, 53.8667, 43.6833
+Nartkala, 43.5500, 43.8333
+Naruksovo, 54.6167, 44.5500
+Narva, 55.4167, 93.6500
+Narym, 58.9667, 81.5000
+Naryn, 50.2167, 96.4500
+Naryškino(Penzenskaya Oblast), 52.9667, 35.7333
+Naryškino(Moskovskaya Oblast), 52.4500, 43.6833
+Nasadkino, 56.4833, 37.3500
+Naskaftym, 52.9500, 45.6333
+Nastasjino, 54.4667, 38.2667
+Nasva, 56.5833, 30.1667
+Nataljevka, 47.1667, 38.4833
+Nataljin Jar, 51.7667, 50.5833
+Nataljino, 52.9333, 49.0333
+Natuchajevskaja, 44.9000, 37.5667
+Naugol'noje, 56.3667, 38.1833
+Naukan, 66.0167, -169.7167
+Naumovšcina, 58.3833, 28.3333
+Naunak, 59.0000, 80.2167
+Naurskaja, 43.6333, 45.3167
+Nauški, 50.4667, 106.1167
+Navašino, 55.5333, 42.2000
+Navesnoje, 52.2833, 37.9500
+Navl'a, 52.8500, 34.5000
+Navoloki, 57.4667, 41.9833
+Nazarjevo(Moskovskaya Oblast,Southwest), 55.3667, 36.4000
+Nazarjevo(Moskovskaya Oblast,Northwest), 55.9833, 37.2667
+Nazarovo, 56.0167, 90.4333
+Nazarovskij, 49.5500, 40.9333
+Nazija, 59.8333, 31.5833
+Nazimicha, 55.9833, 38.1333
+Nazimovo, 59.5000, 90.9667
+Nazina, 60.1167, 78.8667
+Nazran', 43.2167, 44.7667
+Nazyvajevsk, 55.5667, 71.3500
+Nebolci, 59.1333, 33.3000
+Nebyloje, 56.3667, 39.9833
+Necajevka, 53.2833, 44.4500
+Necajevo, 54.7000, 37.3833
+Nechajevskaja, 50.4167, 41.7333
+Nechajevskij, 50.4167, 41.7333
+Nedel'noje, 54.8333, 36.6500
+Nef'odovo, 58.8000, 72.5667
+Nefedjevo, 54.6500, 37.9333
+Neftegorsk, 44.3667, 39.7000
+Neftekumsk, 44.7500, 44.8000
+Neja, 58.3000, 43.9000
+Nekl'udovo, 56.4000, 43.9833
+Nekrasino, 56.3000, 36.5500
+Nekrasovka, 55.6833, 37.9333
+Nekrasovo(Saratovskaya Oblast), 51.1667, 45.3000
+Nekrasovo(Ryazanskaya Oblast), 54.5000, 38.9500
+Nekrasovskoje, 57.6833, 40.3667
+Nel'aty, 56.4833, 115.6833
+Nel'kan, 57.6667, 136.2167
+Nel'ma, 47.6500, 139.1500
+Nelidovo, 56.2167, 32.7667
+Nema, 57.5167, 50.5167
+Neman(Ragnit), 55.0333, 22.0333
+Nemcinovka, 55.7167, 37.3833
+Nemerici, 53.8500, 33.9833
+Nemirovo, 55.9000, 36.2000
+Nenaševo, 54.5667, 37.4667
+Nepecino, 55.2000, 38.6167
+Nercinsk, 51.9667, 116.5833
+Nercinskij Zavod, 51.3167, 119.6000
+Nerechta, 57.4667, 40.5667
+Nerevoznoje, 56.8833, 53.9000
+Nerl'(Ivanovskaya Oblast), 56.6667, 40.4000
+Nerl'(Tverskaya Oblast), 57.0500, 37.9833
+Neroj, 54.4667, 97.8167
+Nes', 66.6167, 44.6000
+Nesterkovo, 59.1667, 30.5500
+Nesterov(Ebenrode), 54.6333, 22.5667
+Nesterovka, 52.4333, 53.7000
+Nesterovo(Tverskaya Oblast), 56.7500, 36.5000
+Nesterovo(Ryazanskaya Oblast), 54.5167, 41.8167
+Nesterovo(Buryatiya), 52.3667, 107.8833
+Nestiary, 56.5667, 45.3500
+Nesvetaj, 47.4500, 39.6667
+Neval'cevo, 58.6333, 81.8833
+Nevanka, 56.5000, 98.9000
+Nevel', 56.0333, 29.9167
+Nevel'sk, 46.6667, 141.8833
+Never, 53.9667, 124.0833
+Neverkino, 52.7833, 46.7333
+Neverovo, 55.1167, 44.4000
+Nevezkino, 53.1167, 43.3167
+Nevinnomyssk, 44.6333, 41.9333
+Nevjansk, 57.5333, 60.2167
+Nevon, 58.1167, 102.8167
+Nevskoje, 58.1333, 30.4333
+Nezamajevskaja, 46.1500, 40.2667
+Nezlobnaja, 44.1333, 43.3833
+Neznanovo, 54.0333, 40.1000
+Neškan, 67.0500, -173.0167
+Nikel', 69.4000, 30.2000
+Nikiforovo, 55.8333, 38.0833
+Nikitovka, 50.3833, 38.4167
+Nikitskoje(Kaluzhskaya Oblast), 55.2167, 35.7667
+Nikitskoje(Moskovskaya Oblast), 55.3000, 38.4667
+Nikol Skoje, 52.0333, 55.7167
+Nikol'sk(Penzenskaya Oblast), 53.7500, 46.0833
+Nikol'sk(Vologodskaya Oblast), 59.5000, 45.4500
+Nikol'skij(Leningradskaya Oblast), 60.9167, 34.0000
+Nikol'skij(Tyumenskaya Oblast), 56.3000, 68.9667
+Nikol'skij Torzok, 59.8833, 38.7667
+Nikol'skoje(Moskovskaya Oblast,Ruza), 55.6167, 36.6833
+Nikol'skoje(Kaluzhskaya Oblast,Southwest), 54.3000, 35.8833
+Nikol'skoje(Tul'skaya Oblast), 54.0500, 37.1667
+Nikol'skoje(Moskovskaya Oblast,Northwest), 56.1500, 36.7167
+Nikol'skoje(Kaluzhskaya Oblast,Northeast), 54.5000, 36.8333
+Nikol'skoje(Moskovskaya Oblast,Mozhaysk), 55.2500, 36.0667
+Nikol'skoje(Moskovskaya Oblast,Istra), 55.8833, 36.4333
+Nikol'skoje(Leningradskaya Oblast), 59.6833, 30.7833
+Nikol'skoje(Moskovskaya Oblast,East), 55.7667, 37.9000
+Nikol'skoje(Tomskaya Oblast), 57.2000, 84.3500
+Nikol'skoje(Kamchatskaya Oblast), 55.2000, 166.0000
+Nikol'skoje(Astrakhankaya Oblast), 47.7667, 46.4000
+Nikol'skoje(Kaluzhskaya Oblast,Central), 54.4500, 36.4000
+Nikol'skoje(Penzenskaya Oblast), 52.6167, 43.8167
+Nikol'skoje(Kaluzhskaya Oblast,Northwest), 54.8500, 35.8833
+Nikol'skoje(Voronezhkaya Oblast), 50.5833, 41.1667
+Nikol'skoje(Orlovskaya Oblast), 52.6500, 36.0667
+Nikol'skoje(Smolenskaya Oblast), 55.4333, 35.0667
+Nikol'skoje(Vologodskaya Oblast,Kichmengsko-Gorodetsky), 59.3833, 44.6000
+Nikol'skoje(Vologodskaya Oblast,East), 59.5000, 42.5333
+Nikol'skoje-Na-Ceremšane, 54.0500, 49.2333
+Nikol'skoje-Ur'upino, 55.8000, 37.2167
+Nikolajevka(Ul'yanovskaya Oblast), 53.1333, 47.2000
+Nikolajevka(Saratovskaya Oblast,West), 52.1833, 48.0667
+Nikolajevka(Saratovskaya Oblast,East), 52.4667, 49.2333
+Nikolajevka(Astrakhankaya Oblast), 46.3500, 47.7333
+Nikolajevka(Yebreyskaya), 48.5667, 134.7833
+Nikolajevka(Irkutskaya Oblast), 55.7667, 98.1667
+Nikolajevka(Novosibirskaya Oblast), 54.9500, 75.7333
+Nikolajevka(Krasnoyarskiy Kray), 56.4833, 95.1000
+Nikolajevka(Rostovskaya Oblast), 47.3000, 38.8333
+Nikolajevo, 58.2667, 29.4833
+Nikolajevo-Kozlovskij, 47.2167, 38.3500
+Nikolajevsk-Na-Amure, 53.1333, 140.7333
+Nikolajevskaja, 47.6167, 41.4833
+Nikolajevskij, 50.0167, 45.4667
+Nikolajevskoje(Chitinskaya Oblast,Northeast), 52.3500, 117.0000
+Nikolajevskoje(Adygeya), 45.1333, 39.6000
+Nikolajevskoje(Chitinskaya Oblast,Southwest), 51.0667, 111.8000
+Nikolo-Ber'ozovka, 56.1333, 54.1500
+Nikolo-Berezovec, 58.6333, 42.2833
+Nikolo-Berjozovka(Neftekamsk), 56.1000, 54.2833
+Nikolo-Chovanskoje, 55.6000, 37.4500
+Nikolo-Kropotki, 56.7333, 37.9167
+Nikolo-L'vovsk, 43.9000, 131.3833
+Nikolo-Makarovo, 57.6333, 43.5667
+Nikologory, 56.1500, 41.9833
+Nikonorovka, 49.1167, 39.9833
+Nikonova Gora, 60.3667, 36.1167
+Nikonovskoje, 55.2833, 38.1667
+Nikul'skoje, 55.1667, 38.6833
+Nikulino(Smolenskaya Oblast), 55.2667, 33.7667
+Nikulino(Kostromskaya Oblast), 58.0833, 44.2333
+Nikulino(Tverskaya Oblast), 56.8000, 35.8333
+Nikulkino, 56.1167, 38.6333
+Nimancik, 52.1500, 133.7833
+Niny, 44.4833, 43.9500
+Nivnoje, 53.1833, 32.5833
+Nivskij, 67.2667, 32.3833
+Niza, 66.3333, 43.2667
+Nizhny Novgorod(Gor'kij), 56.3333, 44.0000
+Nizino, 59.8333, 29.8833
+Nizn'aja, 56.5667, 49.1167
+Nizn'aja Cvorovaja, 59.1833, 77.5167
+Nizn'aja Grajvoronka, 51.7833, 37.7500
+Nizn'aja Irga, 56.8500, 57.4333
+Nizn'aja Karelina, 57.9167, 107.7333
+Nizn'aja Omka, 55.4333, 74.9167
+Nizn'aja Omra, 62.7667, 55.7667
+Nizn'aja Ošma, 55.7333, 51.3000
+Nizn'aja Peša, 66.7167, 47.6000
+Nizn'aja Pojma, 56.1833, 97.2167
+Nizn'aja Pokrovka, 51.6667, 50.1167
+Nizn'aja Salda, 58.0833, 60.7167
+Nizn'aja Syzran', 53.0667, 48.5667
+Nizn'aja Tavda, 57.6667, 66.2000
+Nizn'aja Tojma, 62.4000, 44.1667
+Nizn'aja Tura, 58.6167, 59.8167
+Nizn'aja Vol'dza, 58.3167, 79.3333
+Nizn'aja Zaimka, 56.1500, 98.2333
+Nizn'aja Šachtama, 51.4000, 117.6667
+Nizn'eje Gir'unino, 51.2000, 116.9667
+Niznaja Dobrinka, 50.3000, 45.7000
+Niznaja Matrenka, 52.2667, 40.1000
+Nizne-Baranikovka, 49.0833, 39.8500
+Nizne-Mit'akin Pervyj, 48.6833, 40.0333
+Nizne-Nagol'naja, 49.0000, 39.9833
+Nizne-Podpol'nyj, 47.2000, 40.0167
+Nizneangarsk, 55.7833, 109.5500
+Niznebakanskij, 44.8667, 37.8667
+Niznedevick, 51.5500, 38.3333
+Niznegnutov, 48.0333, 42.3667
+Nizneilimsk, 57.1833, 103.2667
+Nizneje Al'kejevo, 54.7667, 50.0500
+Nizneje Kucukovo, 56.2167, 52.9500
+Nizneje M'ackovo, 55.5500, 37.9833
+Nizneje Romanovo, 59.7833, 69.5833
+Nizneje Sancelejevo, 53.6667, 49.4500
+Niznekamsk, 55.5333, 51.9667
+Niznekamskij, 55.5333, 51.9667
+Niznekundr'ucen-Skaja, 47.7500, 40.9500
+Niznelemskij, 64.0167, 56.2667
+Nizneoz'ornoje, 51.6167, 53.9333
+Niznetambovskoje, 50.9000, 138.2167
+Niznetroickij, 54.3333, 53.6833
+Nizneudinsk, 54.9000, 99.0500
+Niznij Baskuncak, 48.2167, 46.8333
+Niznij Casucej, 50.5167, 115.1333
+Niznij Cir, 48.3667, 43.0500
+Niznij Culym, 54.6167, 78.9333
+Niznij Ingaš, 56.2000, 96.5167
+Niznij Kisl'aj, 50.8333, 40.1833
+Niznij Kuranach, 58.8167, 125.5333
+Niznij Lomov, 53.5333, 43.6833
+Niznij Mamon, 50.1833, 40.5000
+Niznij Novgorod(Gor'kij), 56.3333, 44.0000
+Niznij Odec, 63.6667, 54.8667
+Niznij Odes, 63.6667, 54.8667
+Niznij Ol'šan, 50.7500, 38.9167
+Niznij Paramonov, 47.9500, 41.9167
+Niznij Serebr'akov, 47.9667, 41.0333
+Niznij Stan, 52.3000, 115.7333
+Niznij Tagil, 57.9167, 59.9500
+Niznij Takanyš, 55.9500, 51.0667
+Niznij Ufalej, 55.9167, 59.9833
+Niznij V'aloz'orskij, 66.7333, 35.1667
+Niznij Škaft, 53.6000, 45.6667
+Niznije Cerni, 47.6833, 43.4333
+Niznije Ceršely, 54.6667, 52.1333
+Niznije Ostrovcy, 55.5833, 38.0167
+Niznije Sergi, 56.6667, 59.3000
+Niznije Timers'any, 54.5667, 47.7500
+Niznije V'azovyje, 55.8167, 48.5333
+Noginsk, 55.8500, 38.4500
+Nogliki, 51.8000, 143.1667
+Nolinsk, 57.5500, 49.9500
+Nonburg, 65.5667, 50.5333
+Nordenšel'da Islands, 76.7500, 96.0000
+Nordenšel'da, Archipelag, 76.7500, 96.0000
+Nordvik, 74.0333, 111.5333
+Noril'sk, 69.3333, 88.1000
+Norsk, 52.3333, 129.9167
+Nosova, 59.5000, 63.2167
+Nosovaja(Nenetskiy), 68.2500, 54.5833
+Nosovaja(Nizhegorodskaya Oblast), 57.2500, 45.5833
+Nosovo(Pskovskaya Oblast), 57.1167, 27.8333
+Nosovo(Rostovskaya Oblast), 47.2667, 38.6667
+Nosovšcina, 62.9333, 37.0500
+Novaja(Moskovskaya Oblast,Southeast), 55.2167, 38.9000
+Novaja(Moskovskaya Oblast,Northeast), 55.8000, 38.0500
+Novaja Binaradka, 53.8000, 49.9333
+Novaja Cigla, 51.2167, 40.4667
+Novaja Derevn'a(Ryazanskaya Oblast), 54.0167, 38.8833
+Novaja Derevn'a(Irkutskaya Oblast), 57.2500, 103.1333
+Novaja Kalitva, 50.1000, 40.0167
+Novaja Kazmaska, 56.8167, 53.5167
+Novaja Kriuša, 50.2667, 41.2667
+Novaja L'al'a, 59.0500, 60.6000
+Novaja Ladoga, 60.0833, 32.2667
+Novaja Maluksa, 59.6500, 31.3500
+Novaja Malykla, 54.2167, 49.9500
+Novaja Mojgora, 54.4500, 38.5333
+Novaja Porubezka, 51.7500, 49.6667
+Novaja Ropša, 59.7500, 29.8833
+Novaja Sibir' Island, 75.0000, 149.0000
+Novaja Slobodka, 54.9333, 36.7833
+Novaja Uda, 54.1167, 103.5500
+Novaja Usman', 51.6167, 39.4000
+Novaja Zeml'a, 74.1167, 55.5500
+Novaja Zeml'a Islands, 74.1167, 55.5500
+Novgorod, 58.5167, 31.2833
+Novicicha, 52.2167, 81.4000
+Novikovo(Sakhalinskaya Oblast), 46.3833, 143.3333
+Novikovo(Tomskaya Oblast), 58.2500, 80.6500
+Novinka, 59.8167, 33.3333
+Novki, 56.3667, 41.1000
+Novl'anka, 55.8000, 41.7333
+Novlenskoje, 59.6167, 39.3333
+Novo Ceremšansk, 54.3500, 50.1667
+Novoaleksandrov-Skaja, 45.4833, 41.2667
+Novoaleksandrovka, 51.9333, 52.4333
+Novoaleksandrovo, 55.9833, 37.5500
+Novoaleksandrovsk, 45.4833, 41.2667
+Novoaltajsk, 53.4000, 83.9667
+Novoanninskij, 50.5333, 42.6833
+Novoarchangel'skoje, 55.9167, 37.5500
+Novoasbest, 57.7333, 60.7500
+Novobatajsk, 46.9000, 39.7833
+Novobelaja, 49.8167, 39.3000
+Novobessergenovka, 47.1833, 38.8500
+Novobogordskoje, 53.1833, 53.9333
+Novobogorodskoje, 53.1833, 53.9333
+Novobratcevskij, 55.8500, 37.3833
+Novoburejskij, 49.8167, 129.9000
+Novoceboksarsk, 56.1333, 47.5000
+Novocerkassk, 47.4167, 40.1000
+Novocernorecenskij, 56.2667, 91.1000
+Novocharitonovo, 55.5833, 38.5000
+Novochop'orsk, 51.1167, 41.6167
+Novochop'orskij, 51.1000, 41.5500
+Novociml'anskaja, 47.9833, 42.2833
+Novoderev'ankov-Skaja, 46.3167, 38.7500
+Novodevicje, 53.6167, 48.8667
+Novodoroninskoje, 51.1333, 112.1333
+Novodubovoje, 52.3167, 39.2167
+Novodugino, 55.6333, 34.3000
+Novodvinsk, 64.4333, 40.7833
+Novodzerelijevskaja, 45.7667, 38.6833
+Novofetinino, 56.2333, 39.2833
+Novogaritovo, 52.7833, 40.1167
+Novogorbovo, 55.7167, 36.4833
+Novogornyj, 55.6167, 60.7833
+Novogrigorjevskaja, 49.4333, 43.6167
+Novogrigorjevskoje, 44.4167, 43.8500
+Novogroznenskij, 43.2500, 46.2500
+Novoiljinsk, 51.7000, 108.6833
+Novoiljinskij, 57.9000, 55.5000
+Novoivanovskoje, 55.7167, 37.3667
+Novoizborsk, 57.8333, 27.9833
+Novojampol', 52.9167, 127.6333
+Novojamskoje, 52.2333, 34.4667
+Novoje(Moskovskaya Oblast), 55.6333, 38.9167
+Novoje(Tyumenskaya Oblast), 58.8833, 68.6667
+Novoje Alechnovo, 56.0333, 36.8167
+Novoje Koval'ovo, 59.9833, 30.5667
+Novoje Leušino, 56.8000, 40.5333
+Novoje Pavšino, 54.2500, 37.1167
+Novoje Zarecje, 57.7167, 34.3667
+Novojegorjevskoje, 51.7667, 80.8833
+Novojenisejsk, 58.2667, 92.4000
+Novokacalinsk, 45.1000, 132.0167
+Novokadinsk, 54.7667, 101.4000
+Novokamala, 55.9667, 94.9667
+Novokarasuk, 56.2667, 71.7667
+Novokaširovo, 54.9667, 52.5333
+Novokaširsk, 54.8500, 38.2500
+Novokijevskij, 50.4500, 43.1333
+Novokorsunskaja, 45.6333, 39.1500
+Novokrucininskij, 51.7667, 113.8000
+Novokujbyševsk, 53.1167, 49.9667
+Novokurovka, 48.8500, 134.3333
+Novokuzneck(Stalinsk), 53.7500, 87.1000
+Novol'vovsk, 53.9167, 38.7833
+Novolakskoje, 43.1167, 46.4833
+Novoleuškovskaja, 45.9833, 39.9667
+Novomalorossijskaja, 45.6333, 39.8833
+Novomansurkino, 53.8667, 51.8667
+Novomargaritovka, 46.9000, 38.8333
+Novomariinka, 55.4500, 96.0167
+Novomel'nikov, 43.9333, 45.1500
+Novomelovatka, 50.4500, 40.7667
+Novomelovoje, 51.3833, 38.2167
+Novomichajlovka, 55.2167, 81.9500
+Novomichajlovskij(Krasnoyarskiy Kray), 44.2500, 38.8500
+Novomichajlovskij(Bashkortostan), 53.9000, 54.1333
+Novomichajlovskoje(Krasnoyarskiy Kray), 44.2500, 38.8500
+Novomichajlovskoje(Moskovskaya Oblast), 55.4167, 37.1667
+Novominskaja, 46.3167, 38.9500
+Novomoskovsk(Stalinogorsk), 54.0833, 38.2167
+Novomyšastovskaja, 45.2000, 38.5833
+Novonagajevo, 55.9333, 54.2500
+Novonikol'skoje(Moskovskaya Oblast), 55.8333, 37.2500
+Novonikol'skoje(Volgogradskaya Oblast), 49.1500, 45.0000
+Novonikol'skoje(Tomskaya Oblast), 59.7667, 79.2000
+Novonikol'skoje(Leningradskaya Oblast), 59.4167, 33.2167
+Novonikolajevka, 46.9833, 39.6000
+Novonikolajevskij, 50.9667, 42.3667
+Novoorsk, 51.3833, 58.9667
+Novopavlovka, 51.2167, 109.2333
+Novopavlovskaja, 43.9667, 43.6333
+Novopavlovskoje, 50.9333, 111.5833
+Novopetrovo, 57.1833, 69.1667
+Novopetrovskoje, 55.9833, 36.4667
+Novopiscovo, 57.3167, 41.9000
+Novopodrezkovo, 55.9500, 37.3500
+Novopokrovka, 45.8667, 134.4667
+Novopokrovskoje, 51.5833, 43.6000
+Novopolevodino, 51.7667, 47.4833
+Novor'azsk, 53.7333, 40.1167
+Novorajcichinsk, 49.7833, 129.6333
+Novorepnoje, 51.1000, 48.4000
+Novorossijsk, 44.7500, 37.7500
+Novorudnyj, 51.5000, 58.1667
+Novorybnoje, 72.8333, 105.8333
+Novorzev, 57.0333, 29.3333
+Novos'olki(Nizhegorodskaya Oblast), 55.8000, 42.6833
+Novos'olki(Ryazanskaya Oblast), 54.8333, 39.7667
+Novos'olki(Leningradskaya Oblast), 59.7000, 30.2833
+Novos'olki(Tverskaya Oblast), 56.0167, 33.6167
+Novos'olovo(Krasnoyarskiy Kray), 56.0667, 107.7000
+Novos'olovo(Irkutskaya Oblast), 55.0667, 91.1167
+Novosaratovka, 59.8333, 30.5333
+Novosel'e, 54.1667, 76.8833
+Novoselenginsk, 51.1000, 106.6167
+Novoselickoje, 44.7500, 43.4333
+Novoselje, 59.8000, 30.0833
+Novoselovo, 55.0667, 91.1167
+Novosemejkino, 53.3833, 50.3667
+Novosergijevka(Leningradskaya Oblast), 59.9000, 30.5667
+Novosergijevka(Orenburgskaya Oblast), 52.1000, 53.6500
+Novoseslavino, 53.3500, 40.4333
+Novosibirsk, 55.0333, 82.9167
+Novosil', 52.9667, 37.0500
+Novosil'skoje, 51.9333, 38.5167
+Novosokol'niki, 56.3500, 30.1667
+Novospasovka, 47.7000, 39.0667
+Novospasskoje, 53.1333, 47.7500
+Novostrojevo(Trempen), 54.4500, 21.8333
+Novosysojevka, 44.2333, 133.3667
+Novosëlki(Moskovskaya Oblast,Southwest), 55.1333, 37.5500
+Novosëlki(Moskovskaya Oblast,Southeast), 54.8167, 38.9167
+Novosëlovo, 56.0667, 39.0667
+Novotavolzanka, 50.3667, 36.8333
+Novotitarovskaja, 45.2333, 39.0000
+Novotroick, 56.1833, 78.6833
+Novotroickoje(Novosibirskaya Oblast), 56.1833, 78.6833
+Novotroickoje(Kirovskaya Oblast), 58.4667, 47.1000
+Novotul'skij, 54.1667, 37.7167
+Novotulka(Saratovskaya Oblast), 50.8333, 47.5667
+Novotulka(Samarskaya Oblast), 52.6333, 48.7500
+Novoukolovo, 51.0333, 38.4167
+Novouljanovsk, 54.1333, 48.4000
+Novoural'sk, 51.2500, 57.2667
+Novouzensk, 50.4667, 48.1333
+Novov'atsk, 58.4833, 49.7333
+Novov'azniki, 56.2000, 42.1667
+Novovaršavka, 54.1833, 74.7000
+Novovoronezskij, 51.2667, 39.1833
+Novozacharkino, 52.1833, 48.4833
+Novozagorje, 55.6500, 38.6333
+Novozavidovskij, 56.5500, 36.4333
+Novozilovskaja, 64.8333, 51.3333
+Novozizevka, 50.8000, 49.1333
+Novozybkov, 52.5333, 31.9333
+Novošachtinsk, 47.7833, 39.9333
+Novošcerbinovskaja, 46.4667, 38.6333
+Novošešminsk, 55.0667, 51.2500
+Novy Torjal, 57.0000, 48.7333
+Novyj, 55.6500, 86.6500
+Novyj Bor, 66.7167, 52.2667
+Novyj Bujan, 53.6833, 50.0667
+Novyj Jegorlyk, 46.4000, 41.9000
+Novyj Karacaj, 43.8167, 41.9333
+Novyj Karamass, 56.1833, 48.9667
+Novyj Kiner, 56.4000, 49.7333
+Novyj Multan, 57.1500, 52.3167
+Novyj Nekouz, 57.9000, 38.0667
+Novyj Oskol, 50.7667, 37.8833
+Novyj Port, 67.6667, 72.8667
+Novyj Ropsk, 52.3000, 32.3167
+Novyj Stan, 56.3000, 37.0000
+Novyj Tap, 57.0667, 67.8167
+Novyj Tevriz, 59.0667, 78.1333
+Novyj Torjal, 57.0000, 48.7333
+Novyj Vas'ugan, 58.5667, 76.4833
+Novyje Ajbesi, 54.8167, 47.0333
+Novyje Burasy, 52.1333, 46.1000
+Novyje Gorki, 56.7000, 41.1000
+Novyje Maty, 55.2500, 54.0667
+Novyje Salty, 54.1000, 53.4333
+Novyje Z'atcy, 57.4500, 52.6000
+Nozaj-Jurt, 43.0833, 46.4000
+Nošul', 60.1500, 49.4667
+Nudol'-Šarino, 56.1000, 36.5167
+Numto, 63.6667, 71.3333
+Nun'amo, 65.6167, -170.6667
+Nunligran, 64.8000, -175.4000
+Nurlat, 54.4333, 50.7667
+Nurlaty, 55.6167, 48.3000
+Nutepel'men, 67.4333, -174.9333
+Nutepelmen, 65.5167, -178.5000
+Nušpoly, 56.6500, 37.7333
+Nyda, 66.6000, 72.9000
+Nylga(Udmurtiya), 56.7667, 52.3667
+Nylga(Amurskaya), 51.6333, 127.5833
+Nyrov, 60.7000, 56.6667
+Nytva, 57.9333, 55.3333
+Nyvrovo, 54.3167, 142.6000
+Nyš, 51.5167, 142.7667
+Nyša, 56.3833, 51.8500

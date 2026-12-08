@@ -1,0 +1,187 @@
+Ibresi, 55.3000, 47.0500
+Icera, 58.5333, 109.7833
+Idel', 64.1333, 34.2333
+Idrica, 56.3500, 28.8833
+Idrinskoje, 54.3500, 92.1167
+Igarka, 67.4667, 86.5833
+Igirma, 56.9833, 103.6167
+Iglino, 54.8333, 56.4333
+Iglovo, 55.7833, 36.6667
+Ignatjevcy, 57.5333, 51.6500
+Ignatovka, 53.9500, 47.6333
+Ignatovo, 56.1667, 37.5333
+Ignašino, 53.4667, 122.4000
+Igodovo, 58.0167, 42.3500
+Igra, 57.5500, 53.0667
+Igumnovo, 55.6167, 38.3000
+Igzej, 53.9833, 103.1667
+Ika, 59.3000, 106.2000
+Ikej, 54.2000, 100.0667
+Iki-Burul, 45.8167, 44.6500
+Ikon-Chal', 44.3000, 41.9167
+Ikr'anoje, 46.1000, 47.7500
+Ikša, 56.1667, 37.5167
+Il'inka, 54.0667, 38.2000
+Il'ka, 51.7167, 108.5333
+Il'kino, 55.2167, 41.6000
+Il'mino, 53.7833, 45.6667
+Il'pyrskij, 59.9333, 164.1667
+Il'skij, 44.8500, 38.5833
+Ilanskij, 56.2333, 96.0500
+Ilbenge, 62.8167, 124.4000
+Ilek, 51.5000, 53.3667
+Ilevskij Pogost, 60.6833, 43.7667
+Ileza, 60.7167, 43.9000
+Ilimsk, 56.7667, 103.8667
+Ilir, 55.2167, 100.6667
+Iljak, 60.1833, 77.9833
+Iljinka, 48.5333, 41.0833
+Iljino, 55.9500, 31.6667
+Iljinskij(Sakhalinskaya Oblast), 47.9667, 142.2000
+Iljinskij(Chitinskaya Oblast), 52.0833, 114.1667
+Iljinskij(Moskovskaya Oblast), 55.6167, 38.1000
+Iljinskij(Kareliya), 61.0333, 32.6833
+Iljinskij(Permskaya Oblast), 58.5833, 55.6833
+Iljinskij Pogost, 55.4667, 38.9000
+Iljinsko-Podomskoje, 61.1333, 47.9333
+Iljinsko-Zaborskoje, 57.2667, 44.3833
+Iljinskoje(Tverskaya Oblast,Kimrsky), 56.9667, 37.1833
+Iljinskoje(Orlovskaya Oblast), 53.2333, 35.4333
+Iljinskoje(Kostromskaya Oblast), 58.7833, 44.6000
+Iljinskoje(Yaroslavskaya Oblast), 57.3167, 38.5333
+Iljinskoje(Kaluzhskaya Oblast), 54.9833, 36.1833
+Iljinskoje(Tverskaya Oblast,Kalininsky), 56.5667, 35.9500
+Iljinskoje(Moskovskaya Oblast), 55.7667, 37.2500
+Iljinskoje(Udmurtiya), 56.4833, 52.8167
+Iljinskoje-Chovanskoje, 56.9667, 39.7667
+Ilovatka, 50.5167, 45.9167
+Ilovka, 50.7167, 38.6333
+Ilovl'a, 49.3000, 43.9833
+Ima, 55.2167, 115.9167
+Imeni Babuškina, 59.7500, 43.1167
+Imeni C'urupy, 55.5000, 38.6500
+Imeni Il-Go Okt'abr'a, 55.9000, 119.6000
+Imeni Kalinina, 51.8500, 52.7167
+Imeni Karla Libknechta, 51.6167, 35.4500
+Imeni Michajla Ivanovica Kalinina, 57.9833, 45.1167
+Imeni Poliny Osipenko, 52.4167, 136.4667
+Imeni Seredy, 46.8667, 40.0500
+Imeni Stepana Razina, 54.9000, 44.3000
+Imeni Tel'mana, 48.6000, 134.9833
+Imeni Vladimira Iljica Lenina, 53.6000, 46.9667
+Imeni Vorovskogo(Vladimirskaya Oblast), 55.7167, 41.1000
+Imeni Vorovskogo(Moskovskaya Oblast), 55.7167, 38.3333
+Imeni Zel'abova, 58.9500, 36.6000
+Impilachti, 61.6667, 31.0667
+In'a(Altayskiy Kray), 53.5167, 82.6667
+In'a(Altay), 50.8000, 86.6167
+In'a(Khabarovskiy Kray), 59.4000, 144.8000
+In'akino, 54.4333, 41.1167
+Inarigda, 63.2333, 107.4500
+Incoun, 66.3000, -170.2833
+Incy, 65.8000, 40.4333
+Indiga, 67.6833, 49.0000
+Indom, 64.6000, 55.3667
+Inguzet, 58.8333, 83.8667
+Innokentjevka, 49.7000, 136.9500
+Innokentjevskij, 48.6167, 140.1667
+Innolovo, 59.7833, 29.9833
+Inokovka, 52.5500, 42.5667
+Inozemcevo, 44.1000, 43.1000
+Insar, 53.8667, 44.3500
+Inta, 66.0333, 60.1333
+Inza, 53.8500, 46.3500
+Inzavino, 52.3167, 42.5000
+Inzer, 54.2333, 57.5667
+Iovlevo, 56.1667, 38.3333
+Ipat, 66.2167, 56.5500
+Ipatovo, 45.7167, 42.8833
+Irajol', 64.4500, 55.1333
+Irba, 58.1167, 99.0000
+Irbejskoje, 55.6500, 95.4667
+Irbit, 57.6833, 63.0500
+Irgakly, 44.3667, 44.7500
+Iriklinskij, 51.6500, 58.6333
+Irkinejevo, 58.5000, 96.8167
+Irklijevskaja, 45.8500, 39.6500
+Irkutsk, 52.2667, 104.3333
+Irkutsk, 52.2667, 104.3333
+Irtyš, 54.4833, 74.3667
+Is, 58.8000, 59.7167
+Is'angulovo, 52.2000, 56.6000
+Isakly, 54.1333, 51.5333
+Isakovka, 55.7500, 74.4000
+Isakovo(Kaluzhskaya Oblast), 54.6000, 37.0333
+Isakovo(Moskovskaya Oblast), 55.9833, 37.3833
+Isakovo(Smolenskaya Oblast), 55.1833, 34.6667
+Isakovo(Vologodskaya Oblast), 60.5000, 41.2167
+Isenbajevo, 56.0500, 53.4167
+Isetskoje, 56.4833, 65.3500
+Isil'kul', 54.9167, 71.2667
+Isinga, 52.9167, 112.0000
+Iske R'az'ap, 54.6000, 49.7000
+Iskitim, 54.6333, 83.3000
+Ismailovo, 55.5667, 54.6500
+Issa, 53.8667, 44.8500
+Istobensk, 58.4167, 48.8000
+Istobnoje(Belgorodskaya Oblast), 51.1333, 37.3500
+Istobnoje(Voronezhkaya Oblast), 51.2667, 38.6500
+Istra, 55.9167, 36.8667
+Itaka, 53.8833, 118.7000
+Itatka, 56.8167, 85.6167
+Itatskij, 56.0667, 89.0833
+Itlar', 56.8500, 39.2833
+Itum-Kale, 42.7167, 45.5833
+Iturup Island, 44.9000, 147.5000
+Iul'tin, 67.8333, -178.8000
+Ivacovo, 60.5333, 36.3667
+Ivan'kovo, 54.7333, 37.9500
+Ivan'kovskij, 56.6500, 40.0833
+Ivan-Ozero, 54.0667, 38.3333
+Ivancevo, 55.9667, 36.1167
+Ivancovo, 56.6500, 35.8333
+Ivangorod, 59.4000, 28.1667
+Ivanišci(Tverskaya Oblast), 56.6000, 35.2167
+Ivanišci(Vladimirskaya Oblast), 55.7667, 40.4333
+Ivankovcy, 49.1000, 134.4667
+Ivano-Šamševo, 46.8667, 39.9000
+Ivanovka(Saratovskaya Oblast), 51.9000, 43.7667
+Ivanovka(Orenburgskaya Oblast), 52.8500, 53.8000
+Ivanovka(Primorskiy Kray), 43.9667, 132.5000
+Ivanovka(Amurskaya), 50.3667, 128.0333
+Ivanovka(Tambovskaya Oblast), 52.2500, 41.5833
+Ivanovo(Ivanovo-Voznesensk), 57.0000, 40.9833
+Ivanovskaja(Krasnoyarskiy Kray), 45.2833, 38.4833
+Ivanovskaja(Permskaya Oblast), 60.8000, 55.8667
+Ivanovskoje(Moskovskaya Oblast,Istra), 55.8667, 36.9167
+Ivanovskoje(Kaluzhskaya Oblast), 54.9167, 36.8333
+Ivanovskoje(Moskovskaya Oblast,Stupino), 55.0833, 37.8333
+Ivanovskoje(Leningradskaya Oblast,Kingiseppsky), 59.2833, 28.8167
+Ivanovskoje(Kurskaya Oblast), 51.6167, 34.9500
+Ivanovskoje(Leningradskaya Oblast,Kirovsky), 59.7667, 30.7833
+Ivanovskoje(Moskovskaya Oblast,Dmitrov), 56.3833, 37.1167
+Ivantejevka(Saratovskaya Oblast), 52.2667, 49.1167
+Ivantejevka(Moskovskaya Oblast), 55.9667, 37.9167
+Ivantejevo, 57.8000, 33.1500
+Ivdel', 60.7000, 60.4000
+Ivn'a, 51.0667, 36.1333
+Ivolginsk, 51.7500, 107.2333
+Ivot, 53.7000, 34.2000
+Izberbaš, 42.5500, 47.8667
+Izd'oškovo, 55.1333, 33.6167
+Izevsk, 56.8500, 53.2333
+Izevskoje, 54.5667, 40.8833
+Izma, 65.0333, 53.9167
+Izmajlovo, 53.7167, 47.2333
+Izmalkovo, 52.6833, 37.9667
+Izmorskij, 56.1833, 86.6333
+Iznoski, 54.9833, 35.3167
+Izoplit, 56.6333, 36.2000
+Izumrud, 57.0833, 61.3833
+Izvestij CIK Islands, 75.9167, 82.5000
+Izvestkovyj, 48.9833, 131.5500
+Išcerskaja, 43.7167, 45.1333
+Išejevka, 54.4167, 48.2667
+Išim, 56.1500, 69.4500
+Išimbaj, 53.4667, 56.0333
+Iškejevo, 55.8500, 50.9333

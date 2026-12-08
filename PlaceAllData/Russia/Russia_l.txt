@@ -1,0 +1,268 @@
+L'achi, 55.3333, 41.9333
+L'achovskije Islands, 73.5000, 141.0000
+L'achovskije Ostrova, 73.5000, 141.0000
+L'adiny, 61.5500, 38.3333
+L'ady(Pskovskaya Oblast), 58.6333, 28.7833
+L'ady(Smolenskaya Oblast), 54.6000, 31.1667
+L'agušje, 54.4000, 77.9833
+L'alino, 54.4833, 39.1000
+L'ambir', 54.2833, 45.1167
+L'amca, 64.4500, 37.0667
+L'amen'ga, 59.8500, 44.5167
+L'angasovo, 58.5333, 49.5000
+L'apicev, 48.5000, 43.5333
+L'askel'a, 61.7500, 30.9833
+L'gov, 51.7167, 35.2833
+L'uban', 59.3500, 31.2167
+L'ubercy, 55.6833, 37.8833
+L'ubickoje, 51.7667, 49.3167
+L'ubim, 58.3667, 40.6833
+L'ubimovka, 51.5167, 35.6167
+L'ubino, 57.5000, 88.7833
+L'ubinskij, 55.1500, 72.7000
+L'ubnica, 57.9667, 32.7000
+L'ubochna, 53.5167, 34.3833
+L'ubostan', 51.3167, 35.7333
+L'ubucany, 55.2500, 37.5500
+L'ubytino, 58.8167, 33.3833
+L'udinovo, 53.8667, 34.4500
+L'udkovo, 54.6000, 34.7167
+L'uk, 56.9167, 52.8000
+L'va Tolstogo, 54.6167, 36.0500
+L'vovskij, 55.3167, 37.5167
+Labinsk, 44.6333, 40.7333
+Labytnangi, 66.6500, 66.3500
+Lac, 63.3000, 54.4667
+Lachdenpochja, 61.5167, 30.1333
+Lackoje, 58.0833, 38.1333
+Ladovskaja Balka, 45.6333, 41.4167
+Ladozskaja, 45.3167, 39.9000
+Ladozskoje Ozero, 60.1333, 31.0667
+Laduškin(Ludwigsort), 54.6000, 20.1833
+Ladva, 61.3500, 34.5667
+Ladva-Vetka, 61.3500, 34.4500
+Ladvozero, 65.0000, 29.8333
+Lagolovo, 59.7000, 30.0000
+Laiševo, 55.4000, 49.5333
+Lajkovo, 55.7000, 37.2167
+Lajtamak, 58.4167, 67.4167
+Lakedemonovka, 47.2000, 38.5500
+Lakinsk, 56.0167, 39.9500
+Lakinskij, 56.0167, 39.9500
+Lal'sk, 60.7333, 47.5667
+Lamskoje, 52.9500, 38.0333
+Landina, 59.2000, 67.0333
+Lapino, 54.9500, 37.8167
+Laplandija, 68.2667, 33.3167
+Lapominka, 64.8000, 40.4667
+Lapšanga, 57.4500, 45.0500
+Larjak, 61.2667, 80.2500
+Larjan, 59.5000, 33.7833
+Latjuga, 64.2667, 48.7667
+Latnaja, 51.7167, 38.9167
+Latonovo, 47.4833, 38.6333
+Laul'u, 45.7667, 135.2667
+Laut, 59.3000, 66.0333
+Lavela, 63.6333, 45.5167
+Lavrentija, 65.5833, -171.0000
+Laz, 57.1833, 49.2333
+Lazarev, 52.2167, 141.5333
+Lazarevo, 56.8167, 50.2500
+Lazarevskoje, 43.9167, 39.3333
+Lazo, 43.4167, 133.9167
+Lašino, 58.2667, 49.9833
+Lašma, 54.9333, 41.1500
+Lašmanka, 54.7333, 51.4667
+Leb'azje(Kirovskaya Oblast), 57.4167, 49.5333
+Leb'azje(Kurganskaya Oblast), 55.2667, 66.4833
+Lebed'an', 53.0167, 39.1500
+Lebedevka(Saratovskaya Oblast), 51.1000, 47.1500
+Lebedevka(Tyumenskaya Oblast), 56.8000, 66.9500
+Lebedi, 51.2833, 37.6333
+Lebedino, 55.2333, 49.8333
+Lechta, 60.8167, 48.4667
+Ledkovo, 67.2333, 50.5000
+Lemeškino, 51.0167, 44.4500
+Len'ki, 52.9500, 80.4333
+Lendery, 63.4333, 31.0500
+Leningradskaja, 46.3167, 39.4000
+Leninogorsk, 54.6000, 52.5000
+Leninsk(Kalmykiya), 46.1333, 43.7667
+Leninsk(Volgogradskaya Oblast), 48.7000, 45.1833
+Leninsk(Chelyabinskaya Oblast), 54.9167, 59.9000
+Leninsk-Kuzneckij, 54.6333, 86.1667
+Leninskaja Sloboda, 56.0833, 44.4667
+Leninskij(Tul'skaya Oblast), 54.3000, 37.4667
+Leninskij(Mariy-El), 56.5667, 45.9333
+Leninskij(Kalmykiya), 46.5167, 44.4667
+Leninskoje(Kirovskaya Oblast), 58.3167, 47.1000
+Leninskoje(Yebreyskaya), 47.9333, 132.6333
+Lensk, 61.0000, 114.8333
+Lenskoje, 58.1500, 63.1833
+Leonicha, 59.6167, 38.8500
+Leonidovo, 49.2833, 142.8333
+Leonovo, 55.4333, 38.7000
+Leontjevo, 58.9667, 36.6167
+Lepeški, 56.0833, 38.1167
+Lermontovka, 47.1667, 134.3333
+Lesken, 43.2667, 43.8000
+Lesnoj(Ryazanskaya Oblast), 54.1833, 40.4500
+Lesnoj(Tyumenskaya Oblast), 56.9500, 67.2500
+Lesnoj Gorodok, 55.6500, 37.2167
+Lesnoje, 58.2833, 35.5333
+Lesnoje Konobejevo, 54.0333, 41.9167
+Lesnoje Mat'unino, 53.4500, 47.4333
+Lesnyje Pol'any(Kirovskaya Oblast), 58.9667, 52.4333
+Lesnyje Pol'any(Moskovskaya Oblast), 55.9500, 37.8833
+Lesogorsk(Nizhegorodskaya Oblast), 55.1000, 43.9333
+Lesogorsk(Irkutskaya Oblast), 56.0500, 99.5500
+Lesogorsk(Sakhalinskaya Oblast), 49.4500, 142.1333
+Lesogorskij, 61.0333, 28.8833
+Lesopil'noje, 46.7333, 134.3333
+Lesosibirsk, 58.2667, 92.4833
+Lesozavodsk, 45.4667, 133.4500
+Lesozavodskij, 66.7333, 32.8167
+Lesunovo, 55.6667, 43.1167
+Letka, 59.6000, 49.3667
+Letn'aja Zolotica, 64.9500, 36.8333
+Letnerecenskij, 64.2833, 34.3833
+Letovo, 55.5667, 37.4000
+Lev Tolstoj, 53.2167, 39.4500
+Levaši, 42.4500, 47.3333
+Levdym, 60.4833, 66.3167
+Levicha, 57.6000, 59.9167
+Levino, 60.4833, 37.5000
+Levokumskoje, 44.8000, 44.6500
+Leza, 58.9333, 40.7500
+Lezn'ovo, 56.7667, 40.8833
+Lešukonskoje, 64.9000, 45.6667
+Lichoslavl', 57.1167, 35.4667
+Lichovskoj, 48.1167, 40.2000
+Lid', 59.6500, 35.0833
+Ligacovo, 55.9333, 37.2500
+Ligovo, 60.2167, 31.8000
+Likino, 55.6333, 37.1333
+Likino-Dulevo, 55.7167, 38.9667
+Liman, 45.7833, 47.2333
+Lin'ovo, 50.8833, 44.8500
+Linachamari, 69.6667, 31.3333
+Linda, 56.6167, 44.1167
+Lipeck, 52.6167, 39.5833
+Lipicy, 53.3667, 37.2833
+Lipin Bor, 60.2667, 37.9500
+Lipki, 53.9667, 37.7000
+Lipovcy, 44.1833, 131.7333
+Lipovka(Saratovskaya Oblast), 52.4333, 46.1833
+Lipovka(Voronezhkaya Oblast), 50.8667, 40.0333
+Lipovka(Volgogradskaya Oblast), 49.7667, 44.9333
+Lisavy, 56.5500, 38.5333
+Lisicy, 56.7833, 36.3500
+Lisij Nos, 60.0167, 30.0000
+Lisja, 57.2500, 54.3667
+Liski, 50.9333, 39.4833
+Lista, 47.7333, 45.9000
+Listv'anka, 51.8667, 104.8500
+Listv'anskij, 54.4500, 83.4833
+Litke, 53.9500, 140.2500
+Litovko, 49.2500, 135.1833
+Litvinovka, 48.4000, 40.8833
+Litvinovo, 59.5667, 38.0167
+Livadija, 42.8333, 132.6500
+Livenka(Voronezhkaya Oblast), 50.7333, 40.2333
+Livenka(Belgorodskaya Oblast), 50.4333, 38.3000
+Livny, 52.4167, 37.6167
+Lizinovka, 50.1333, 39.4667
+Ljalovo, 56.0500, 37.2333
+Loban, 65.7333, 45.4167
+Lobanovo, 53.0667, 38.2333
+Lobanovskije Vyselki, 54.3000, 38.9667
+Lobaski, 54.6333, 45.1500
+Lobn'a, 56.0167, 37.5000
+Lobskoje, 62.7500, 35.2667
+Lobva, 59.2000, 60.5000
+Lochino, 55.7000, 37.3167
+Lodejnoje Pole, 60.7333, 33.5000
+Lodejnoje Polje, 60.7333, 33.5000
+Log, 49.4833, 43.8667
+Logacovka, 52.3833, 52.3500
+Logduz, 60.0000, 44.6833
+Loginovo, 55.7000, 38.7333
+Logovskij, 48.4333, 43.3833
+Lojga, 61.0833, 44.6167
+Lojno, 59.7333, 52.6500
+Lokn'a, 56.8333, 30.1500
+Lokot'(Altayskiy Kray), 51.1833, 81.1833
+Lokot'(Bryanskaya Oblast), 52.5667, 34.5667
+Lom, 57.9000, 39.2000
+Lomonosov, 59.9167, 29.7667
+Lomovoje, 64.0167, 40.6667
+Lomy, 52.2833, 117.9833
+Loncakovo, 47.0833, 134.1667
+Londoko, 49.0333, 131.9833
+Longasy, 61.9667, 35.1500
+Loo, 43.7167, 39.6000
+Lopandino, 52.4667, 34.8167
+Lopanka, 46.4000, 40.9833
+Lopar'ovo, 58.3333, 42.6833
+Lopatin, 43.8833, 47.6833
+Lopatino(Sakhalinskaya Oblast), 48.4000, 142.2500
+Lopatino(Kaluzhskaya Oblast), 54.7500, 37.0000
+Lopatino(Penzenskaya Oblast), 52.6167, 45.7833
+Lopatinskij, 55.3500, 38.5667
+Lopatovo(Pskovskaya Oblast), 56.1333, 29.2000
+Lopotovo(Moskovskaya Oblast), 56.0667, 36.8167
+Lopt'uga, 63.2667, 47.9333
+Lopuchovka(Saratovskaya Oblast), 51.9833, 44.7000
+Lopuchovka(Volgogradskaya Oblast), 50.6167, 44.4833
+Lopšen'ga, 64.9667, 37.6833
+Lorino, 65.5000, -171.7167
+Los'mino, 55.0667, 34.4000
+Losevo, 50.6667, 40.0333
+Losino-Petrovskij, 55.8667, 38.2000
+Losinoborskaja, 58.4500, 89.4667
+Lotošino, 56.2333, 35.6333
+Louchi, 66.0667, 33.0000
+Lovcy, 55.0000, 39.2500
+Lovozero(Murmanskaya Oblast), 68.0000, 35.0000
+Lovozero(Kareliya), 65.0000, 29.8333
+Loznikovo(Chitinskaya Oblast), 51.3667, 117.0500
+Loznikovo(Omskaya Oblast), 56.9000, 73.9333
+Loznoje, 49.2833, 44.4333
+Lub'any, 56.0333, 51.4000
+Luch, 57.0167, 42.2500
+Luchovicy, 54.9833, 39.0500
+Ludoni, 58.2000, 29.3500
+Luga, 58.7333, 29.8667
+Luginino, 57.7167, 35.2833
+Lugovaja Subbota, 59.8667, 69.7500
+Lugovoj, 59.7333, 65.9167
+Lugovskij, 58.0333, 112.9000
+Lugovskoje, 50.6333, 46.4667
+Luk'anovo, 54.8667, 37.4167
+Lukacok, 53.0500, 132.2667
+Lukaškin Jar, 60.3333, 78.4000
+Lukašovka, 51.6333, 35.5833
+Lukino(Moskovskaya Oblast,Istra), 55.8333, 36.8167
+Lukino(Moskovskaya Oblast,Southwest), 55.4333, 37.0667
+Luknovo, 56.2000, 42.0500
+Lukojanov, 55.0333, 44.5000
+Lukovskaja, 50.5833, 41.8667
+Lukoškino, 55.3167, 37.2667
+Lumbovka, 67.7333, 40.5000
+Lunino(Penzenskaya Oblast), 53.5833, 45.2333
+Lunino(Tul'skaya Oblast), 54.1500, 38.4833
+Luza(Leningradskaya Oblast), 59.9667, 31.9333
+Luza(Kirovskaya Oblast), 60.6500, 47.1667
+Luza(Arkhangel'skaya Oblast), 62.7000, 37.1000
+Luzki, 54.8500, 37.6000
+Lyckovo, 57.9167, 32.4000
+Lykošino, 58.1167, 33.7167
+Lymbel'-Karamo, 60.2500, 83.5333
+Lymkoj, 59.5167, 70.3667
+Lynga, 57.2833, 53.0667
+Lys'va, 58.1167, 57.7833
+Lyskovo, 56.0667, 45.0333
+Lysogorka, 47.7000, 39.2000
+Lysyje Gory, 51.5333, 44.7667
+Lytkarino, 55.5833, 37.9000
+Línevo, 54.0833, 83.4000
