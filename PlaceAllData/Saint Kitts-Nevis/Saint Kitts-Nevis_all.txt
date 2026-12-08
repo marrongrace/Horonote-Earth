@@ -1,0 +1,7 @@
+Basseterre, 17.3000, -62.7167
+Charles Fort Leper Asylum, 17.3500, -62.8333
+Charlestown, 17.1333, -62.6167
+Newcastle, 17.2167, -62.5667
+Sandy Point, 17.3667, -62.8333
+Tebernacle, 17.3833, -64.7667
+Zion Hill, 17.1500, -62.5333
