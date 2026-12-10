@@ -1,0 +1,381 @@
+Rabon Crossroads(Kershaw), 34.3014, -80.7419
+Rabon Crossroads(Horry), 33.9761, -79.0978
+Rains, 34.0975, -79.3158
+Ramsey Grove, 33.4781, -79.2903
+Rantowles, 32.7828, -80.1489
+Ravenel, 32.7631, -80.2503
+Ravenwood, 34.0339, -80.9675
+Rayflin, 33.7539, -81.4253
+Red Bank, 33.9319, -81.2386
+Red Bank Landing, 32.9517, -79.9319
+Red Bluff, 34.6111, -79.5058
+Red Bluff Crossroads, 34.0500, -78.8833
+Red Bluff Landing, 32.8719, -81.4511
+Red Hill(Horry), 33.8206, -79.0192
+Red Hill(Lee), 34.1689, -80.4114
+Red Hill(Georgetown), 33.5733, -79.4286
+Red Oak Corner, 32.9639, -80.4467
+Red River, 34.9608, -80.9656
+Red Star, 34.0264, -81.4667
+Red Top, 32.8025, -80.1228
+Reevesville, 33.2056, -80.6481
+Register Crossroads, 34.2717, -80.0836
+Rehobeth, 33.9650, -79.2397
+Reidville, 34.8628, -82.1144
+Rembert, 34.0956, -80.5336
+Renfrew, 34.9797, -82.4606
+Renno, 34.4728, -81.7692
+Retreat, 34.6278, -83.0569
+Return, 34.6397, -82.9956
+Reynold, 33.3667, -81.3306
+Rhems, 33.5928, -79.4414
+Rheuark Landing, 33.7306, -79.0425
+Rhodes Crossroads(Colleton), 32.9586, -80.7100
+Rhodes Crossroads(Lee), 34.0056, -80.1739
+Ribault Park, 32.4500, -80.7333
+Rice Crossroads, 33.6622, -79.2450
+Rice Hope, 33.0903, -79.9331
+Ricetown, 32.5169, -80.9669
+Rich Hill Crossroads, 34.6561, -80.6528
+Richardson Landing, 33.3083, -79.9767
+Richburg, 34.7158, -81.0197
+Richland(Oconee), 34.6778, -83.0256
+Richland(Saluda), 33.9528, -81.6939
+Richland Memorial Hospital, 34.0278, -81.0333
+Richland Springs, 34.0000, -81.7667
+Richmond, 33.0753, -79.8789
+Richmond Hills, 34.8667, -82.3833
+Richtex, 34.1833, -81.1819
+Ridge Cut, 32.7500, -80.9333
+Ridge Road Crossroads, 34.0028, -81.4722
+Ridge Spring, 33.8453, -81.6619
+Ridgecrest, 33.6125, -81.7194
+Ridgeland, 32.4806, -80.9806
+Ridgeville, 33.0956, -80.3156
+Ridgeway, 34.3075, -80.9606
+Ridgewood(Charleston), 33.0000, -80.1000
+Ridgewood(Richland), 34.0500, -81.0333
+Riley, 33.6225, -80.7997
+Rimini, 33.6692, -80.5006
+Rion, 34.3069, -81.1253
+Ritter, 32.7833, -80.6333
+Rivelon, 33.4728, -80.8986
+River, 34.1167, -81.7333
+River Falls, 35.1239, -82.5419
+Riverdale(Beaufort), 32.3750, -80.8397
+Riverdale(Dillon), 34.4167, -79.3667
+Riverland, 32.7078, -79.9639
+Riverland Terrace, 32.7619, -79.9903
+Rivers Annex, 32.8000, -79.9500
+Riverside(Lancaster), 34.7711, -80.8411
+Riverside(Greenville), 34.8708, -82.4294
+Riverside Park, 33.8500, -80.9333
+Riverview, 35.0025, -80.9800
+Robat, 34.7972, -81.5033
+Robbins Neck, 34.4656, -79.8022
+Robertville, 32.5864, -81.1986
+Robinson, 34.4667, -80.2500
+Robinson Crossroad, 34.5206, -80.6453
+Rock Bluff, 33.6667, -79.8333
+Rock Hill(Fairfield), 34.2517, -81.2553
+Rock Hill(York), 34.9247, -81.0253
+Rockland, 32.6125, -80.2028
+Rockton, 34.3472, -81.0875
+Rockville, 32.6006, -80.1950
+Rocky Bluff Crossroads, 33.9794, -80.2981
+Rocky Bottom, 35.0458, -82.8025
+Rocky Fork, 34.8614, -83.0694
+Rocky River, 34.3000, -82.6667
+Roddey, 34.8708, -80.9369
+Rodgers, 33.5544, -80.2589
+Rodman, 34.7686, -81.0883
+Roebuck, 34.8794, -81.9664
+Rogers Crossroads(Darlington), 34.2658, -79.8881
+Rogers Crossroads(Georgetown), 33.6986, -79.3494
+Rome, 33.6478, -79.4386
+Ropers Crossroads, 33.6817, -81.9850
+Rosa Lees Crossroads, 34.3592, -80.0061
+Rose Hill(Georgetown), 33.5994, -79.4044
+Rose Hill(Beaufort), 32.6517, -80.7992
+Roseida, 32.4500, -80.7333
+Rosemont(Charlestown), 32.8333, -79.9667
+Rosemont(Georgetown), 33.3933, -79.2839
+Rosinville, 33.1833, -80.5833
+Rossville, 34.6033, -80.9928
+Rotalata, 33.7261, -81.8433
+Round O, 32.9369, -80.5411
+Rouse, 32.8853, -81.2756
+Rowell, 34.7939, -80.9208
+Rowesville, 33.3697, -80.8372
+Ruby, 34.7450, -80.1831
+Ruffin, 33.0044, -80.8158
+Runnymede, 32.8822, -80.0964
+Rushville, 34.0133, -82.1664
+Russell, 34.9000, -83.1500
+Russell Lake Landing, 33.0622, -80.4569
+Russellville, 33.3969, -79.9719
+Salak, 34.1581, -82.2072
+Salem(Oconee), 34.8897, -82.9767
+Salem(Florence), 33.8878, -79.5125
+Salem Crossroads(Fairfield), 34.4214, -81.2981
+Salem Crossroads(Horry), 33.9544, -79.1278
+Salkehatchie, 32.7061, -80.8133
+Salley, 33.5656, -81.3036
+Sallie Hill, 34.1519, -79.9083
+Salters, 33.5958, -79.8533
+Saluca, 34.2000, -82.1500
+Saluda, 34.0014, -81.7722
+Saluda Gardens, 33.9833, -81.0833
+Saluda Terrace, 33.9833, -81.0833
+Salvesbarg Landing, 32.4750, -80.8500
+Samaria, 33.9000, -81.5500
+Sampit, 33.3639, -79.4589
+Sampson Landing, 33.7981, -79.2567
+Sand Ridge, 33.8164, -79.0919
+Sanders Corner, 34.0028, -80.5408
+Sandridge, 33.2550, -80.3161
+Sandwood, 34.0333, -80.9667
+Sandy, 32.8150, -80.0836
+Sandy Flat, 34.9939, -82.3450
+Sandy Ford, 34.8606, -83.2467
+Sandy River, 34.6564, -81.3269
+Sandy Run(Orangeburg), 33.3228, -80.7158
+Sandy Run(Calhoun), 33.7997, -80.9642
+Sandy Springs, 34.5953, -82.7500
+Sans Souci, 34.8778, -82.4242
+Sans Souci Heights, 34.8667, -82.3833
+Sansbury Crossroads, 34.0606, -79.9233
+Santee, 33.4750, -80.4867
+Santee Circle, 33.2436, -79.9644
+Santuc, 34.6344, -81.5228
+Sapps Crossroads, 34.8089, -80.6314
+Saratt, 34.8958, -81.5403
+Sardinia, 33.8342, -80.0831
+Sardis, 34.0403, -79.9442
+Sarvis Crossroads, 34.0411, -78.9672
+Sato, 33.3167, -81.1500
+Savannah Bluff, 33.8500, -79.0500
+Saxon, 34.9611, -81.9675
+Saylors Crossing, 34.3989, -82.5061
+Scanlonville, 32.8117, -79.8978
+Schofield, 33.1325, -81.2000
+Schultz Hill, 33.4836, -81.9478
+Scotia, 32.6808, -81.2436
+Scott(Beaufort), 32.3464, -80.6233
+Scott(Marlboro), 34.5344, -79.6922
+Scottsville, 33.9567, -80.1669
+Scranton, 33.9175, -79.7442
+Sea Pines, 32.2167, -80.7500
+Seaboard Junction, 34.7000, -79.8833
+Seabrook(Beaufort), 32.5278, -80.7667
+Seabrook(Colleton), 32.5261, -80.4075
+Seabrook Landing, 32.2592, -80.7408
+Seaside, 32.7114, -79.9417
+Secessionville, 32.7056, -79.9394
+Sedalia, 34.6039, -81.7247
+Segars, 34.3839, -80.1319
+Seiglers Crossroads, 33.6447, -81.6572
+Seigling, 33.0442, -81.3153
+Seivern, 33.6500, -81.3667
+Self Memorial Hospital, 34.1756, -82.1567
+Sellers, 34.2836, -79.4731
+Selma, 34.4167, -79.3667
+Seloc, 33.8811, -80.0086
+Selvern, 33.7150, -81.4100
+Seneca, 34.6856, -82.9533
+Seven Prongs, 33.6656, -79.0792
+Sevenmile, 32.8656, -79.9981
+Shady Brook Hospital, 34.6561, -82.9633
+Shady Rest, 34.6167, -79.6833
+Shamokin, 34.3256, -80.6033
+Shannon Hill, 34.2514, -80.2042
+Shannontown, 33.9000, -80.3333
+Sharon, 34.9508, -81.3411
+Sharon Park, 34.9019, -82.4506
+Sharp, 34.1742, -80.9508
+Sharpes Hill, 33.8156, -81.1544
+Shaw, 33.9667, -80.4833
+Shaw Air Force Base, 33.9667, -80.4833
+Shaw Heights, 33.9844, -80.4828
+Sheldon, 32.6014, -80.7933
+Shell, 33.9022, -78.9136
+Shell Point, 32.4500, -80.7333
+Shelton, 34.4972, -81.4203
+Shepard, 34.3239, -80.5414
+Sheppard Crossroads, 33.9617, -82.0472
+Sheppard Park, 33.0167, -80.1833
+Sherwood Archer, 33.5667, -81.7333
+Sherwood Forest, 34.8322, -82.3539
+Shiloh(Lancaster), 34.7747, -80.7906
+Shiloh(Sumter), 33.9400, -80.0411
+Shiloh(Chesterfield), 34.6739, -80.0992
+Shiloh(Oconee), 34.6675, -82.8933
+Shipyard Plantations, 32.2167, -80.7500
+Shirley, 32.6600, -81.3164
+Shoals Junction, 34.3561, -82.3031
+Shoreswood, 34.9500, -81.9667
+Shulerville, 33.1872, -79.6322
+Sidney, 32.9994, -80.5686
+Sigsbee, 34.9867, -82.0089
+Silver, 33.6778, -80.3575
+Silverstreet, 34.2178, -81.7156
+Simmonsville(Georgetown), 33.4194, -79.1783
+Simmonsville(Berkeley), 33.2483, -79.6406
+Simpson, 34.3083, -81.0456
+Simpson Crossing, 33.2494, -79.9753
+Simpsonville, 34.7369, -82.2544
+Sims, 33.9547, -80.9572
+Sinclair Crossroads, 34.5272, -79.4650
+Singletary Forks, 33.3569, -79.6917
+Singleton, 33.6919, -80.7297
+Singleton Crossroads, 33.8356, -79.1956
+Six Mile, 34.8072, -82.8208
+Six Points, 33.5747, -81.7442
+Sixmile, 32.8511, -79.9789
+Sixty Six, 33.3056, -80.8264
+Skyland, 35.0428, -82.2667
+Skyview Terrace, 33.8500, -80.9333
+Slandsville, 32.9803, -80.2417
+Slansville, 33.0167, -80.1833
+Slater, 35.0317, -82.4953
+Slighs, 34.1983, -81.4506
+Smallwood, 34.2825, -80.9506
+Smith(York), 34.9333, -81.0167
+Smith(Berkeley), 33.0578, -79.7700
+Smith Ford, 34.9967, -81.4856
+Smith Mills, 33.7333, -79.4833
+Smithboro, 34.2703, -79.3036
+Smiths Turnout, 34.8211, -81.1156
+Smoaks, 33.0894, -80.8142
+Smyrna(Newberry), 34.2733, -81.7081
+Smyrna(York), 35.0425, -81.4064
+Snelling, 33.2397, -81.4561
+Sniders Crossroads, 32.8889, -80.8533
+Snoddy, 34.9364, -82.0739
+Snow Junction, 33.6689, -79.4717
+Snow Town, 33.5842, -79.5153
+Snowden, 32.8414, -79.8467
+Socastee, 33.6833, -78.9986
+Society Hill, 34.5125, -79.8511
+Sol Legare Island, 32.7833, -79.9333
+Solomons Crossroads, 32.7944, -81.3225
+South Bennettsville, 34.6167, -79.6833
+South Congaree, 33.9108, -81.1358
+South Forest Estates, 34.8167, -82.4000
+South Greenwood, 34.1644, -82.1369
+South Hartsville, 34.3833, -80.0833
+South Hills, 34.6875, -81.6072
+South Lynchburg, 34.0522, -80.0611
+South Mullins, 34.2000, -79.2500
+South Santee, 33.1733, -79.4178
+South Union, 34.5511, -83.0519
+South Windermere, 32.7758, -79.9803
+Southern, 35.0000, -81.9667
+Southern Shops, 35.0000, -81.9833
+Southside(Cherokee), 34.9500, -81.6833
+Southside(Florence), 34.2000, -79.7500
+Spanish Wells, 32.1917, -80.7786
+Spartanburg, 34.9494, -81.9322
+Speaks Mill, 32.7728, -81.1436
+Speigner, 33.9042, -81.7325
+Spiderweb, 33.4100, -81.8314
+Spring Branch, 34.2419, -79.3931
+Spring Gully, 33.3872, -79.4097
+Spring Hill(Horry), 33.9403, -79.0956
+Spring Hill(Richland), 34.1756, -81.2875
+Spring Hill(Lee), 34.1514, -80.4386
+Spring Mills, 34.5500, -80.5833
+Springdale(Aiken), 33.6069, -81.8539
+Springdale(Lancaster), 34.7000, -80.7833
+Springdale(Lexington), 33.9592, -81.1092
+Springdell, 34.8236, -80.8817
+Springfield, 33.4967, -81.2794
+Springmaid Beach, 33.6500, -78.9333
+Springs Park, 34.6061, -80.8822
+Springwood, 34.0333, -80.9833
+Squires, 34.3014, -79.2453
+St Andrews(Lexington), 33.8500, -80.9333
+St Andrews(Charleston), 32.7817, -79.9853
+St Charles, 34.0664, -80.2183
+St Eugene Hospital, 34.4214, -79.3664
+St Francis Hospital, 34.8400, -82.4211
+St George, 33.1858, -80.5758
+St Helena, 32.4000, -80.6000
+St Marys Hospital, 34.5256, -82.6614
+St Matthews, 33.6647, -80.7781
+St Paul, 33.5781, -80.3950
+St Paul Forks, 33.8892, -79.0364
+St Pauls(Georgetown), 33.5758, -79.1858
+St Pauls(Charleston), 32.7500, -80.2833
+St Phillips, 34.3014, -81.5106
+St Stephen, 33.4042, -79.9219
+Stafford, 32.6700, -81.1650
+Staley Crossroads, 33.6692, -80.9611
+Stallsville, 32.9964, -80.1822
+Stalvey, 33.6850, -78.9692
+Star Bluff Crossroads, 33.8561, -78.7578
+Stark Terrace, 34.0500, -81.0333
+Starr, 34.3769, -82.6958
+Startex, 34.9283, -82.0992
+State College, 33.5000, -80.8667
+State Park, 34.0906, -80.9664
+Stateburg, 33.9575, -80.5350
+Stave Landing, 34.1769, -79.1911
+Steamboat Landing, 32.6019, -80.2931
+Steedman, 33.9167, -81.4667
+Steel Creek Landing, 33.0950, -81.6119
+Steele Crossing, 34.9064, -81.0594
+Stephens Crossroads, 33.8844, -78.6878
+Stewart Crossroads, 34.8017, -80.5981
+Stiefeltown, 33.5522, -81.7958
+Stilton, 33.5364, -80.8386
+Stockman, 34.2167, -81.5333
+Stokes(Colleton), 32.9592, -80.7258
+Stokes(Hampton), 32.6417, -81.1706
+Stokes(Sumter), 33.7736, -80.3547
+Stokes Bluff Landing, 32.5572, -81.2828
+Stokes Bridge, 34.2167, -80.2500
+Stomp Springs, 34.4697, -81.7344
+Stone Lake, 34.8739, -82.3806
+Stone Park, 32.7800, -80.0167
+Stone Station, 34.8461, -81.9256
+Stoneboro, 34.5400, -80.7372
+Stoney Hill, 34.1672, -81.5750
+Stono, 32.7300, -79.9825
+Stono Station, 32.7608, -80.1061
+Stony Landing, 33.1931, -79.9694
+Stony Point, 34.2761, -82.1272
+Stover, 34.5508, -81.0192
+Strangeville, 33.5000, -80.8667
+Stratford Forest, 34.9364, -82.4550
+Strawberry(Berkeley), 33.0914, -80.0308
+Strawberry(Georgetown), 33.3300, -79.2544
+Strawberry Landing, 33.0919, -79.9444
+Strother, 34.3936, -81.3950
+Stuart Point, 32.5333, -80.7667
+Stuckey, 33.7333, -79.5167
+Suggs Crossroads, 34.2450, -80.0372
+Sullivan Crossroads, 33.9211, -82.1156
+Sullivans Island, 32.7631, -79.8369
+Summer Hill, 33.5058, -81.9547
+Summerland, 33.9000, -81.5500
+Summerton, 33.6081, -80.3514
+Summerville, 33.0183, -80.1758
+Summit, 33.9247, -81.4222
+Summit View, 34.8500, -82.4000
+Sumter, 33.9203, -80.3417
+Sumter Junction, 33.8353, -80.5661
+Sunny Brook, 33.6767, -81.8131
+Sunny Side, 33.5661, -79.0281
+Sunnyside, 34.9333, -82.2167
+Sunset, 34.9775, -82.7992
+Surfside Beach, 33.6058, -78.9733
+Suttons, 33.3939, -79.7439
+Swansea, 33.7381, -81.0981
+Sweden, 33.3789, -81.1353
+Sweetwater, 33.5856, -81.9408
+Switzer, 34.8050, -82.0283
+Switzerland, 32.4275, -81.0089
+Sycamore, 33.0356, -81.2222
+Sylvia Lane, 32.7892, -80.0481
+Syracuse, 34.2311, -79.9675

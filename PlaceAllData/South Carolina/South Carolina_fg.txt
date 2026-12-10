@@ -1,0 +1,228 @@
+Fair Play, 34.5111, -82.9856
+Fairfax, 32.9589, -81.2367
+Fairfield, 32.2167, -80.7500
+Fairfield Memorial Hospital, 34.3725, -81.0992
+Fairfield Terrace, 34.0500, -81.0333
+Fairforest, 34.9564, -82.0103
+Fairforest Finishing Plant, 34.9667, -82.0167
+Fairmont, 34.8992, -82.0581
+Fairmont Mills, 34.9286, -82.0600
+Fairs Crossroads, 34.2811, -82.4319
+Fairview(Beaufort), 32.5831, -80.7900
+Fairview(Greenville), 34.9467, -82.2697
+Fairview(Nerberry), 34.1367, -81.4686
+Fairview(Oconee), 34.7458, -82.9686
+Fairview Crossroads, 33.7586, -81.3664
+Fairview Heights, 34.9653, -81.9208
+Farewell Corner, 33.2228, -79.7475
+Farrell Crossroads, 33.2142, -80.8725
+Farrells Mill, 33.3386, -81.3517
+Farrels Crossroads, 33.2500, -80.8167
+Farrow Terrace, 34.0500, -81.0333
+Feasterville, 34.5022, -81.3606
+Fechtig, 32.7689, -80.9642
+Federal, 34.8500, -82.3833
+Felder, 33.4325, -80.8514
+Felderville, 33.4633, -80.5439
+Fendall, 34.1389, -79.6881
+Fennell Hill Landing, 32.9278, -81.4897
+Fenwick, 32.6514, -80.4517
+Fenwick Crossroads, 32.7206, -80.0825
+Fenwick Hills, 32.6500, -80.1333
+Ferguson Landing, 33.4306, -80.2811
+Ferndale, 32.9000, -80.0000
+Fersners, 33.5389, -80.7664
+Filbert, 35.0486, -81.2544
+Finger Infirmary, 34.1811, -79.3994
+Fingerville, 35.1339, -82.0067
+Finklea, 34.0981, -78.9786
+Finland, 33.3658, -81.0933
+Fisher Hill, 34.6761, -79.9314
+Five Forks(Anderson), 34.6328, -82.6706
+Five Forks(Dillon), 34.4792, -79.3214
+Five Forks(Greenville), 34.8047, -82.2297
+Five Forks(Marlboro), 34.5519, -79.5978
+Five Points(York), 35.0917, -81.0983
+Five Points(Oconee), 34.7244, -83.1250
+Five Points(Richland), 34.0000, -81.0000
+Flat Rock(Kershaw), 34.4703, -80.6342
+Flat Rock(Anderson), 34.4239, -82.6519
+Flat Shoals, 34.8578, -83.0153
+Fleet, 33.9589, -79.5267
+Fleming Crossroad, 34.6775, -80.7619
+Fletcher, 34.7142, -79.5956
+Flinns Crossroads, 34.3236, -80.0417
+Flint Hill, 34.4075, -80.9511
+Florence, 34.1953, -79.7628
+Florence West, 34.1833, -79.8000
+Floyd, 34.3708, -79.9039
+Floyd Dale, 34.3167, -79.3333
+Floydale, 34.3236, -79.3364
+Floyds, 34.1667, -79.0500
+Floyds Crossroads, 34.2144, -79.1078
+Folly Beach, 32.6550, -79.9406
+Folly Field, 32.2019, -80.6906
+Forbes Corner, 33.4811, -79.4275
+Forest(Dorchester), 33.1333, -80.4000
+Forest(Pickens), 35.0167, -82.7333
+Forest Acres, 34.0192, -80.9900
+Forest Beach, 32.2167, -80.7500
+Forest Lake, 34.0167, -80.9500
+Forest View, 34.8889, -82.3658
+Foreston, 33.6317, -80.0619
+Fork(Anderson), 34.5167, -82.8833
+Fork(Dillon), 34.2881, -79.2756
+Fork Hill Crossroads, 34.6642, -80.6206
+Fork Shoals, 34.6225, -82.3069
+Forney, 33.8353, -79.1742
+Forrest Hills, 34.3444, -79.4428
+Fort Bull, 32.8417, -80.0564
+Fort Corner, 33.0789, -79.6258
+Fort Fremont, 32.3083, -80.6381
+Fort Jackson, 34.0167, -81.0000
+Fort Lawn, 34.7019, -80.8950
+Fort Mill, 35.0072, -80.9453
+Fort Motte, 33.7389, -80.6928
+Fort Moultrie, 32.7589, -79.8581
+Fortner, 35.0667, -82.5167
+Foster Corner, 33.3206, -79.4250
+Foster Mill, 34.8558, -81.8278
+Fosters Crossroads, 34.7864, -80.8414
+Fountain Inn, 34.6889, -82.1958
+Four Holes, 33.2783, -80.4333
+Four Mile, 32.8000, -79.8667
+Fowler, 33.7025, -79.6969
+Foxtown, 33.7131, -81.5697
+Foxville, 33.8858, -80.5561
+Fraserville, 33.4428, -79.1314
+Fredonia, 33.9272, -81.4622
+Freedman, 32.5364, -80.2950
+Freemont, 33.9428, -78.7458
+Frieds Bay, 34.0308, -78.7714
+Friendfield(Georgetown), 33.3358, -79.2378
+Friendfield(Florence), 33.9817, -79.6731
+Friendship(Anderson), 34.4983, -82.3811
+Friendship(Greenwood), 34.0419, -81.9597
+Friendship(Marion), 34.0167, -79.4356
+Friendship(York), 34.9206, -80.9147
+Friendship(Oconee), 34.6283, -82.9169
+Fripp Island, 32.4000, -80.5833
+Fripp Landing, 32.3592, -80.8500
+Frogmore, 32.3967, -80.5764
+Frost, 34.0761, -81.0858
+Fruit Hill, 34.0000, -81.7667
+Fulton, 34.7781, -79.7919
+Fulton Crossroads, 33.7278, -80.5106
+Furman, 32.6814, -81.1883
+Gable, 33.8250, -80.1094
+Gaddys Crossroads, 34.3994, -79.2578
+Gadsden, 33.8456, -80.7661
+Gaffney, 35.0717, -81.6500
+Gaillard Crossroads, 34.0492, -80.4347
+Gaines Crossroads, 34.0639, -82.0867
+Galavon, 34.4972, -79.4522
+Galaxy, 33.9833, -80.9500
+Galivants Ferry, 34.0561, -79.2467
+Gandy, 34.4414, -79.8569
+Gantt, 34.8000, -82.4244
+Gap Creek, 35.1508, -82.4917
+Gapway, 34.1575, -79.2469
+Garden City Beach, 33.5736, -79.0028
+Gardens Corner, 32.6006, -80.7614
+Gardner Crossroads, 34.0428, -79.6581
+Garnett, 32.6061, -81.2456
+Gary, 34.3522, -81.7317
+Gaston, 33.8169, -81.1011
+Gaston Mill, 34.4511, -80.5797
+Gayle Mill, 34.7167, -81.2167
+Gaylords Crossroads, 34.7417, -82.1914
+Genoa, 34.4561, -79.6622
+Georgetown, 33.3767, -79.2947
+Georgieville, 33.4931, -79.0892
+Germantown, 33.1953, -79.4475
+Gettysville, 32.9017, -80.3642
+Gibbs Crossroads, 34.0264, -79.6006
+Gibson, 32.6989, -80.2589
+Gifford, 32.8594, -81.2392
+Gilbert, 33.9242, -81.3939
+Gilbert Crossroads, 33.7250, -79.1681
+Gillespie, 34.5667, -80.0500
+Gilliard, 33.5142, -79.2103
+Gillisonville, 32.5989, -80.9936
+Gilmania, 32.6117, -80.9108
+Givhans, 33.0114, -80.3378
+Glasgow Landing, 32.1353, -80.9911
+Glass Hill, 33.8500, -79.0500
+Glassy, 35.1231, -82.3133
+Glendale, 34.9447, -81.8378
+Glenn Springs, 34.8122, -81.8400
+Glenwood, 34.8317, -82.5814
+Gloverville(Aiken), 33.5258, -81.8303
+Gloverville(Colleton), 32.9000, -80.4936
+Gluck, 34.4519, -82.6669
+Glymphville, 34.3953, -81.4214
+Godsey, 34.1683, -81.9675
+Golden Grove, 34.7339, -82.4439
+Golightly, 34.8572, -81.8856
+Gooch Crossroad, 34.6931, -80.8039
+Gooches, 34.7000, -80.7833
+Good Hope(Saluda), 34.0353, -81.8908
+Good Hope(Georgetown), 33.6564, -79.3050
+Good Hope Landing, 32.1878, -80.9908
+Goodhope Landing, 32.9656, -80.4186
+Goodwins Crossroads, 34.5375, -81.9192
+Goose Creek, 32.9808, -80.0328
+Gordonville, 33.6867, -79.4456
+Goretown, 34.0267, -78.8214
+Goshen, 32.7328, -80.1933
+Goshen Hill, 34.5211, -81.5633
+Goucher, 34.9814, -81.6972
+Gourdin, 33.4833, -79.8961
+Govan, 33.2222, -81.1764
+Gowensville, 35.1833, -82.1833
+Grace, 34.7078, -80.8433
+Grahams Crossroads, 34.0194, -78.8089
+Grahamville(Horry), 33.8214, -78.9111
+Grahamville(Jasper), 32.4739, -80.9636
+Gramling, 35.0767, -82.1328
+Graniteville, 33.5636, -81.8081
+Granthams Crossroads, 34.4303, -80.1236
+Grassy Pond, 35.1369, -81.6725
+Gravel Hill, 33.4806, -80.9731
+Graves, 33.3933, -79.3692
+Gray Court, 34.6081, -82.1136
+Grays, 32.6736, -81.0206
+Grays Hill, 32.4933, -80.7425
+Grays Landing, 33.2722, -81.8342
+Great Branch, 33.5064, -80.9564
+Great Falls, 34.5750, -80.9022
+Greeleyville, 33.5808, -79.9892
+Green Bay(Berkeley), 33.0147, -79.7556
+Green Bay(Georgetown), 33.4442, -79.5194
+Green Hill, 34.4758, -80.1492
+Green Pond(Colleton), 32.7317, -80.6144
+Green Pond(Spartanburg), 34.8000, -82.0806
+Green Sea, 34.1261, -78.9758
+Greenbrier, 34.3667, -81.0833
+Greenview, 34.0500, -81.0333
+Greenville, 34.8525, -82.3942
+Greenville General Hospital, 34.8186, -82.4122
+Greenwood, 34.1953, -82.1619
+Greenwood Shores, 34.1822, -81.9322
+Greenwood Village, 34.1928, -82.1731
+Greer, 34.9386, -82.2272
+Greer Mill, 34.9333, -82.2167
+Gregg Camp, 34.1969, -79.6397
+Greggs Landing, 32.9283, -80.1542
+Grenadier, 34.0397, -81.1342
+Grendel Mills, 34.2000, -82.1500
+Grendel Village, 34.2022, -82.1550
+Gresham, 33.9300, -79.4114
+Grissett, 33.8486, -79.0219
+Groover Landing, 32.4853, -81.2186
+Grove Hall, 33.0453, -80.0778
+Grover, 33.1050, -80.5950
+Guess, 34.7667, -80.2333
+Guiton Crossing, 33.8564, -79.1475
+Gurley, 34.0025, -78.9875
+Guthriesville, 34.8981, -81.2081

@@ -1,0 +1,316 @@
+Abbeville, 34.1781, -82.3792
+Abbeville County Memorial Hospital, 34.1606, -82.3833
+Abingdon, 34.9922, -81.4997
+Abney Crossroads, 34.5086, -80.5142
+Adams Crossing, 34.6522, -82.8664
+Adams Landing, 33.5275, -80.4383
+Adams Run, 32.7206, -80.3483
+Adamsburg, 34.7911, -81.5431
+Adamsville Crossroads, 34.6881, -79.5958
+Adger, 34.4364, -81.1258
+Adrian, 33.9467, -79.0178
+Aiken, 33.5603, -81.7197
+Albemarle, 32.8000, -80.0000
+Alcolu, 33.7508, -80.2144
+Alcot, 34.2506, -80.1803
+Alexander Crossroads, 34.1969, -79.9306
+Algary, 34.3833, -82.3500
+Alice Mill, 34.8333, -82.6167
+Allen, 33.9211, -79.0408
+Allen Bennett Memorial Hospital, 34.9475, -82.2358
+Allendale, 33.0078, -81.3086
+Allentown, 33.6258, -79.3506
+Alliance, 34.3500, -81.1333
+Allsbrook, 34.0200, -78.9467
+Almeda, 32.8297, -81.0494
+Alston, 34.2433, -81.3169
+Alta Vista, 34.0333, -80.9833
+Alvin, 33.3489, -79.8164
+American Spinning, 34.8667, -82.3833
+Ampere, 34.2000, -82.1500
+Anderson, 34.5033, -82.6503
+Andrews, 33.4511, -79.5611
+Angelus, 34.5967, -80.3200
+Angle Siding, 32.4500, -80.7333
+Anne, 33.4728, -79.2539
+Annieville, 33.5447, -79.3300
+Ansel, 34.9333, -82.2167
+Antioch(Kershaw), 34.2397, -80.4689
+Antioch(Lancaster), 34.7025, -80.6769
+Antioch(Williamsburg), 33.4797, -79.5967
+Antreville, 34.3039, -82.5425
+Anvil Rock, 34.5731, -80.7169
+Appalachie, 34.9611, -82.2122
+Appleton, 33.0433, -81.3631
+Appleton Mills, 34.5167, -82.6500
+Aragon Mills, 34.7167, -81.2167
+Ararat, 32.9783, -80.0036
+Arborville, 34.2922, -82.3475
+Arcadia, 34.9581, -81.9908
+Arcadia Heights, 34.9561, -82.0000
+Arcadia Lakes, 34.0536, -80.9614
+Ard Crossroads, 33.7836, -79.4367
+Ardincaple, 34.0333, -81.0667
+Ariail, 34.8422, -82.6447
+Ariel Cross Roads, 34.0761, -79.3031
+Arkwright, 34.9239, -81.9331
+Arlington, 34.9333, -82.2167
+Armenia, 34.7683, -81.2931
+Arthurtown, 33.9614, -81.0003
+Asbury, 35.0667, -81.6333
+Ashepoo, 32.7400, -80.5506
+Ashepoo Crossing, 32.7575, -80.6192
+Ashepoo Siding, 32.6367, -80.5008
+Ashland, 34.3397, -80.1983
+Ashleigh, 33.3008, -81.3178
+Ashley Heights, 32.9325, -80.0544
+Ashley Junction, 32.8689, -79.9958
+Ashton, 33.0158, -80.9708
+Ashwood, 34.1089, -80.3167
+Atkins, 34.0378, -80.1156
+Atlantic Beach, 33.8025, -78.7167
+Attaway, 34.0000, -81.7667
+Auburn, 34.3753, -79.9761
+Averill, 33.0742, -81.5136
+Avondale, 32.7881, -79.9900
+Awendaw, 33.0375, -79.6133
+Aynor, 33.9997, -79.1997
+Babbtown, 34.6833, -82.1833
+Bachman Chapel, 34.2519, -81.5078
+Back Swamp, 34.2736, -79.7261
+Badham, 33.1956, -80.6114
+Baggette Crossroads, 33.6267, -80.1375
+Bailey Memorial Hospital, 34.4522, -81.8767
+Baileys Landing, 32.3458, -80.8875
+Baker Crossroads(Horry), 33.9936, -79.0567
+Baker Crossroads(Williamsburg), 33.8086, -79.8581
+Baker Hill, 32.3731, -81.1214
+Baker Hospital, 32.7772, -79.9428
+Bald Rock, 34.7167, -81.6167
+Baldock, 33.0792, -81.4236
+Baldwin Mills, 34.7167, -81.2167
+Ballentine, 34.1242, -81.2375
+Ballentine Landing, 34.1122, -81.2450
+Balltown, 33.5914, -81.7247
+Bamberg, 33.2969, -81.0350
+Bamberg County Memorial Hospital, 33.3075, -81.0283
+Baptist Hill, 32.7331, -80.2689
+Barfield Mill, 34.4839, -80.5300
+Barkersville, 32.7056, -80.9369
+Barksdale, 34.5694, -82.0875
+Barnes, 34.3000, -82.6667
+Barnes Station, 34.2592, -82.6808
+Barnhill, 33.7022, -79.3758
+Barnwell, 33.2447, -81.3589
+Barr, 33.9833, -81.2333
+Barr Crossing, 33.9394, -81.2931
+Barrell Landing, 32.2950, -80.9308
+Barrelville, 32.6861, -80.3511
+Barrineau Crossroads, 33.8719, -79.9092
+Bartell Crossroads, 33.7592, -79.5786
+Barton, 32.9222, -81.2867
+Bascomville, 34.6989, -80.9767
+Bashan, 32.5514, -80.9464
+Bass Crossroads, 34.3586, -79.4150
+Batesburg, 33.9078, -81.5475
+Batesville, 34.8506, -82.2308
+Bath, 33.5044, -81.8692
+Baton Rouge, 34.6969, -81.3442
+Battle Creek, 34.7481, -83.2903
+Baxter Forks, 33.9739, -79.0178
+Bay Springs, 34.6311, -80.1656
+Bay View, 34.0333, -80.9833
+Bayboro, 34.0094, -79.0225
+Bazen Crossroads, 33.9119, -79.5328
+Bear Swamp, 32.8333, -80.0833
+Beard, 33.8614, -80.0406
+Bears Bluff, 32.6447, -80.2539
+Beaufort, 32.4314, -80.6700
+Beaufort, 34.7000, -80.7833
+Beaufort County Landing, 32.3233, -80.6056
+Beaufort Station, 32.4667, -80.7000
+Beck Landing, 32.8044, -80.4189
+Beckhamville, 34.5903, -80.9200
+Beech Island, 33.4272, -81.8911
+Bel-Clear Heights, 33.5167, -81.9333
+Belcher Crossroads, 34.0453, -82.4253
+Beldoc, 33.0667, -81.4833
+Belin, 33.5178, -79.1439
+Bell Town, 34.6319, -80.8469
+Belle Isle Gardens, 33.3033, -79.2994
+Belle Mead, 34.8500, -82.3833
+Bellinger, 32.2833, -81.0667
+Bells, 33.0000, -80.8167
+Bells Crossroads(Colleton), 32.9789, -80.8517
+Bells Crossroads(Greenville), 34.7811, -82.2144
+Belmont(Greenville), 34.8500, -82.4000
+Belmont(Richland), 34.0658, -81.0139
+Belsep Crossroads, 33.6119, -80.3936
+Belton, 34.5228, -82.4944
+Belvedere(Aiken), 33.5308, -81.9450
+Belvedere(Richland), 34.0333, -80.9833
+Belvedere Estates, 32.9167, -80.0000
+Ben Avon, 34.9364, -81.8794
+Bendale, 34.0500, -81.0333
+Bennett, 32.8619, -80.0258
+Bennett Hospital, 34.9475, -82.2358
+Bennetts Point, 32.5608, -80.4547
+Bennettsville, 34.6172, -79.6850
+Berea, 34.8853, -82.4561
+Berkeley Hills, 32.9178, -80.0053
+Berlin, 33.6736, -81.3039
+Berry Hill, 32.7756, -80.1728
+Berrys Crossroads, 34.3189, -79.4914
+Berrys Landing, 32.4219, -81.2036
+Beth Eden, 34.3531, -81.6228
+Bethany, 35.1169, -81.3064
+Bethear, 33.6500, -81.3667
+Bethel, 33.4411, -79.4917
+Bethera, 33.2014, -79.7883
+Bethesda, 34.6411, -80.0478
+Bethune, 34.4147, -80.3489
+Beufordtown, 33.2839, -79.7436
+Beverly, 34.8061, -82.6683
+Biddle, 34.3667, -81.0833
+Bigcreek, 34.1833, -81.8667
+Bingham, 34.4350, -79.5433
+Birdstown Crossroads, 34.4628, -79.9936
+Birdtown, 34.6300, -80.4336
+Bishopville, 34.2181, -80.2486
+Blacks, 33.9164, -81.6769
+Blacksburg, 35.1211, -81.5161
+Blackstock, 34.5583, -81.1525
+Blackville, 33.3578, -81.2708
+Blair, 34.4214, -81.3964
+Blair Mills, 34.5167, -82.5000
+Blairville, 34.9500, -81.3333
+Blake, 32.6917, -80.7694
+Blakedale, 34.2247, -82.1942
+Blakely, 33.4944, -79.7569
+Blakley Crossroads, 34.5839, -80.8469
+Bleases Crossroads, 34.0586, -81.8131
+Blenheim, 34.5106, -79.6531
+Bloomingvale, 33.4500, -79.5833
+Bloomville, 33.6347, -80.1617
+Blossom, 34.0000, -79.5667
+Blountville, 32.6964, -80.8517
+Blue Brick, 34.2233, -79.5181
+Blue Heaven, 34.4147, -82.2681
+Blue Ridge, 35.0422, -82.3053
+Blue Town, 34.6167, -79.6833
+Bluehouse Corners, 32.7700, -80.6994
+Bluff Estates, 33.9833, -80.9500
+Bluffton, 32.2369, -80.8606
+Blythewood, 34.2142, -80.9742
+Bobcat Landing, 33.3369, -81.0200
+Boiling Springs(Spartanburg), 35.0464, -81.9819
+Boiling Springs(Barnwell), 33.1350, -81.4314
+Bolen Town, 33.4750, -81.0175
+Bolon Hall Landing, 32.4194, -80.8517
+Bon Air Terrace, 33.9414, -80.3794
+Bonds Crossroads, 34.4442, -81.7728
+Boney, 34.2456, -80.9639
+Bonham, 34.7767, -81.6467
+Bonneau, 33.3053, -79.9581
+Bonneau Beach, 33.3197, -80.0006
+Bonniview Estates, 33.5150, -81.7128
+Bookgreen, 33.5500, -79.0333
+Bookman, 34.1628, -81.1533
+Boones Creek, 34.9200, -82.9511
+Booth, 33.9503, -79.0600
+Bordeaux, 33.9264, -82.4208
+Borden, 34.0675, -80.4783
+Bostick, 33.9319, -79.4875
+Bostick Landing, 33.9336, -79.4764
+Bouknight, 33.7881, -81.8369
+Bounty Land, 34.7072, -82.9911
+Bowling Green, 35.1497, -81.2125
+Bowman, 33.3486, -80.6831
+Bowyer, 33.3061, -80.4206
+Boyd, 32.4453, -80.8964
+Boyd Hill, 34.9394, -81.0444
+Boyden Arbor, 34.0239, -80.9458
+Boykin(Kershaw), 34.1167, -80.5817
+Boykin(Marlboro), 34.7325, -79.6444
+Bradley, 34.0492, -82.2447
+Bradleyville, 33.5122, -81.9392
+Bram Landing, 32.1983, -80.7192
+Branchville, 33.2511, -80.8158
+Brand, 34.5167, -82.0000
+Brandon, 34.8500, -82.4333
+Brannon, 35.0500, -82.0833
+Branwood, 34.8667, -82.4167
+Brasstown, 34.7447, -83.2378
+Brazen Crossroads, 34.0000, -79.5667
+Breeden, 34.6531, -79.6594
+Breeze Hill, 33.5167, -81.8500
+Breezewood, 34.0714, -82.1467
+Brent, 34.0194, -80.3703
+Brentwood, 32.8564, -80.0114
+Brewerton, 34.4000, -82.2500
+Brewton, 32.6508, -80.8061
+Briarcliffe Acres, 33.6500, -78.9333
+Briars, 32.5811, -80.6994
+Brickhouse Crossroads, 34.4536, -81.7039
+Brighton, 32.6125, -81.2739
+Brighton Beach, 32.2153, -80.8486
+Brightsville, 34.7667, -79.6000
+Bristow, 34.4192, -79.6186
+Britton, 33.8503, -80.2903
+Britton Neck, 33.9128, -79.3406
+Britts, 33.9167, -82.3000
+Broadway, 33.7333, -80.4667
+Broadway Lake, 34.5167, -82.6500
+Brock, 34.6506, -83.0819
+Brockington, 33.7311, -79.8036
+Brocks Mill, 34.7572, -79.9953
+Brogden, 33.8119, -80.2625
+Bronson Crossroads, 34.4497, -79.3236
+Brook Forest, 34.8167, -82.4000
+Brook Green Park, 34.2000, -79.7500
+Brooklyn, 34.7000, -80.7833
+Brooksville, 33.9061, -78.6589
+Brown Bay, 33.9069, -79.0894
+Brownlee Crossroads, 34.2456, -82.5267
+Browns Crossroads, 34.3683, -81.5286
+Browns Hill, 33.3575, -81.8569
+Browns Landing, 33.0492, -81.5450
+Brownsville(Dorchester), 33.0286, -80.1983
+Brownsville(Marlboro), 34.3922, -79.5925
+Brownway, 33.7975, -79.1664
+Broxton, 33.0167, -80.9500
+Bruner, 33.9208, -80.8417
+Brunson, 32.9253, -81.1875
+Brunson Crossroads(Edgefield), 33.8319, -82.0536
+Brunson Crossroads(Williamsburg), 33.7433, -79.4747
+Brunsons Store, 33.8772, -80.2328
+Brushy Creek, 34.7500, -82.5167
+Bryan Landing, 32.1761, -80.8250
+Bryans Crossroads, 33.5811, -79.8217
+Buck Hall, 33.0531, -79.5600
+Buck Stand, 34.2739, -82.3767
+Buckingham Landing, 32.2300, -80.7994
+Bucklick, 34.4511, -80.9036
+Bucksport, 33.6647, -79.1028
+Bucksville, 33.7186, -79.0631
+Buffalo(McCormick), 33.9494, -82.3728
+Buffalo(Union), 34.7256, -81.6836
+Buford, 34.7444, -80.6169
+Bullock Creek, 34.8542, -81.4119
+Bunker Hill(Horry), 33.8336, -79.2194
+Bunker Hill(Dillon), 34.4506, -79.4197
+Burch Crossroads, 34.1453, -79.7286
+Burgan, 33.8500, -79.1947
+Burgess, 33.6064, -79.0558
+Burkett Landing, 33.9067, -79.6436
+Burnettown, 33.5153, -81.8492
+Burns Mill, 34.7658, -83.0281
+Burnt Church Crossroads, 32.8081, -80.4917
+Burr Hill, 32.9314, -80.5133
+Burton, 32.4356, -80.7242
+Bush River, 34.3217, -81.7608
+Butler Crossroads, 33.9436, -79.5636
+Byerly Hospital, 34.3758, -80.0667
+Bynum, 33.6667, -79.8333
+Byrd, 33.1689, -80.5172
+Byrds Crossroads, 33.9558, -79.8683

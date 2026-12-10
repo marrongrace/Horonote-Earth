@@ -1,0 +1,257 @@
+Taft, 33.5008, -79.7825
+Talatha, 33.3950, -81.7047
+Tamassee, 34.8803, -83.0197
+Tanglewood, 34.8500, -82.4333
+Tarboro, 32.5317, -81.1544
+Tatum, 34.6439, -79.5867
+Taxahaw, 34.6897, -80.5169
+Taylors, 34.9203, -82.2964
+Taylors Crossroads, 34.2661, -81.4981
+Tega Cay, 35.0242, -81.0281
+Temperance Hill, 34.2886, -79.3800
+Ten Mile, 32.8872, -79.7442
+Terrell Crossroad, 33.8450, -79.8781
+Terry Creek, 35.1303, -82.4497
+Testo, 33.7936, -81.2131
+Thayer, 32.8744, -80.6289
+The Dunes, 33.6500, -78.9333
+The Farms, 32.9167, -80.0000
+The Groves, 32.8025, -79.8844
+Thicketty, 35.0164, -81.7250
+Thomas Corner, 33.1606, -79.7150
+Thompson Corner, 33.1269, -79.5847
+Thor, 33.7106, -81.2589
+Thorn Hill, 34.4667, -80.6833
+Three Trees, 32.7300, -79.9319
+Thursa, 34.2544, -80.2875
+Tibwin, 33.0764, -79.5106
+Tigerville, 35.0683, -82.3686
+Tillman, 32.4633, -81.1075
+Timmonsville, 34.1347, -79.9400
+Tina, 33.6019, -80.6117
+Tirzah, 34.9961, -81.1436
+Tisdale, 33.4875, -79.6564
+Tobys Bluff, 32.9108, -80.9892
+Toddville, 33.7586, -79.0764
+Tokeena Crossroads, 34.6833, -82.9333
+Tomotley, 32.6317, -80.8153
+Tompkins, 33.9272, -79.2428
+Toney Creek, 34.5542, -82.4225
+Totness, 33.7425, -80.8003
+Toumey Hospital, 33.9236, -80.3425
+Townville, 34.5636, -82.8986
+Toxaway, 34.4961, -82.6297
+Traber, 34.7728, -82.7072
+Tradesville, 34.7686, -80.5472
+Tranquil Acres, 33.0167, -80.1833
+Travelers Rest, 34.9675, -82.4436
+Trenton, 33.7439, -81.8408
+Triangle, 34.5167, -82.5000
+Trinity, 34.2489, -81.7358
+Trio, 33.4858, -79.7178
+Troy, 33.9875, -82.2981
+Tuckertown, 34.5261, -81.4861
+Tugtown, 33.3144, -80.3350
+Turbeville, 33.8906, -80.0186
+Turkey, 33.5833, -79.6000
+Turkey Pond, 33.2394, -79.6378
+Turnbridge Landing, 32.1297, -81.0136
+Twelvemile, 33.8231, -79.2119
+Twin Lake Hill, 33.9833, -80.9500
+Tyger, 34.9364, -82.1792
+Tyler Crossroads, 33.6736, -79.2872
+Tylersville, 34.5811, -81.9211
+Ulmer, 33.0972, -81.2083
+Una(Darlington), 34.2700, -80.1347
+Una(Spartanburg), 34.9689, -81.9706
+Union(Lancaster), 34.7156, -80.6214
+Union(Newberry), 34.2683, -81.5322
+Union(Union), 34.7153, -81.6239
+Union Bleachery, 34.8667, -82.3833
+Union Crossroads(Clarendon), 33.8014, -79.9867
+Union Crossroads(Williamsburg), 33.6381, -79.4247
+Unity, 34.7975, -80.6992
+University, 34.0167, -81.0000
+Upper Topsaw Landing, 33.6247, -79.1614
+Utica, 34.6781, -82.9317
+Valencia Heights, 34.0000, -81.0000
+Valentine, 32.8233, -81.2578
+Valley Falls, 35.0158, -81.9750
+Van Wyck, 34.8583, -80.8461
+Vance, 33.4336, -80.4231
+Varnville, 32.8503, -81.0794
+Vaucluse, 33.6125, -81.8100
+Vaughans Crossroads, 34.2086, -80.1025
+Vaughanville, 34.2433, -81.9131
+Venters, 33.7844, -79.4492
+Verdery, 34.1092, -82.2494
+Victor Mills, 34.9275, -82.2164
+Waccamaw, 33.4833, -79.1167
+Wachesaw Landing, 33.5606, -79.0850
+Waddell Gardens, 32.4500, -80.7333
+Wade Heights, 34.1806, -82.1411
+Wadmalaw Island, 32.6708, -80.2347
+Wadsworth, 34.9469, -81.9961
+Wagener, 33.6522, -81.3614
+Walhalla, 34.7647, -83.0642
+Walker, 33.4128, -81.3014
+Wallace, 34.7200, -79.8417
+Walnut Grove, 34.7942, -81.9142
+Walterboro, 32.9050, -80.6669
+Wambaw Corner, 33.1953, -79.4633
+Wampee(Berkeley), 33.2431, -80.0317
+Wampee(Horry), 33.8603, -78.7344
+Wando, 32.9333, -79.8319
+Wando Woods, 32.8517, -80.0367
+Wappoola, 33.0978, -79.9903
+Ward, 33.8578, -81.7300
+Ware Place, 34.6278, -82.3911
+Ware Shoals, 34.3983, -82.2469
+Warren Crossroads(Charleston), 32.8203, -80.2733
+Warren Crossroads(Kershaw), 34.3333, -80.7872
+Warrenville, 33.5508, -81.8042
+Warsaw, 33.5083, -79.5506
+Washington, 33.2692, -79.6692
+Washington Heights, 34.9383, -81.9414
+Wateree, 33.8069, -80.6375
+Waterloo, 34.3514, -82.0594
+Watkins Store, 33.4167, -81.6833
+Watsonia, 33.8500, -81.6167
+Watts, 34.1383, -82.4900
+Watts Mills, 34.5167, -82.0000
+Wattsville, 34.5231, -81.9950
+Waverly Mills, 33.4731, -79.1483
+Waylyn, 32.8561, -79.9953
+Weddell, 34.0869, -80.9333
+Wedgefield, 33.8925, -80.5183
+Weeks, 33.0467, -80.6267
+Weeks Landing, 33.6900, -80.6000
+Welcome(Greenville), 34.8264, -82.4392
+Welcome(Anderson), 34.5811, -82.7211
+Wellford, 34.9508, -82.1061
+Wells, 33.3714, -80.4808
+Wells Crossroads, 34.0678, -80.1628
+Wertz Crossroads, 33.6400, -80.7889
+Wesleyan, 34.7167, -82.7833
+West Anderson, 34.5019, -82.6883
+West Andrews, 33.4528, -79.5806
+West Columbia, 33.9933, -81.0742
+West Florence, 34.2000, -79.7500
+West Gantt, 34.7856, -82.4125
+West Greenville, 34.8431, -82.4297
+West Hartsville, 34.3656, -80.1092
+West Marion, 34.1892, -79.4233
+West Pelzer, 34.6447, -82.4703
+West Springs, 34.7708, -81.7819
+West Store Crossroads, 33.7558, -82.0522
+West Union, 34.7597, -83.0431
+West View, 34.9250, -81.9933
+Westcliff, 35.0333, -82.5000
+Westminster, 34.6647, -83.0967
+Weston, 33.8728, -80.8169
+Westover Acres, 33.9833, -81.0833
+Westville(Greenville), 34.8506, -82.4456
+Westville(Kershaw), 34.4567, -80.5992
+Wexford, 34.7781, -80.1617
+Whaley, 33.4408, -81.2986
+Wheeland, 34.1569, -81.4392
+Whetsell, 33.3336, -80.5903
+Whetstone, 34.8411, -83.1911
+Whipper-Barnoy, 32.8622, -79.9872
+White Bluff, 34.5500, -80.5833
+White Bluff Corssroads, 34.6600, -80.5600
+White Horse, 34.8147, -82.4400
+White Horse Heights, 34.8608, -82.4592
+White Oak(Horry), 33.8703, -79.0667
+White Oak(Fairfield), 34.4742, -81.1167
+White Plains(Anderson), 34.6731, -82.5328
+White Plains(Cherokee), 34.9936, -81.7372
+White Plains Crossroad, 34.3250, -81.9203
+White Point Landing, 32.6369, -80.2772
+White Pond(Aiken), 33.4264, -81.4742
+White Pond(Horry), 34.0933, -78.9264
+White Rock, 34.1450, -81.2758
+White Stone, 34.9028, -81.8172
+Whitehall(Lexington), 34.0561, -81.1472
+Whitehall(Colleton), 32.7217, -80.6906
+Whitehall(Greenwood), 34.0819, -82.2111
+Whitehall Terrace, 32.8000, -79.8667
+Whites Crossroads, 34.1600, -80.0192
+Whites Pond Crossroad, 33.9825, -80.3289
+Whitesville, 33.1472, -80.0617
+Whitetown, 33.8581, -82.2094
+Whitmire, 34.5028, -81.6117
+Whitney, 34.9842, -81.9267
+Whitney Heights, 34.9778, -81.9250
+Wiggins, 32.6044, -80.5439
+Wilder, 33.3000, -79.9667
+Wiles Crossroads, 33.7097, -80.6669
+Wilkes Crossroads, 34.2058, -80.0392
+Wilkins, 32.4847, -80.6008
+Wilkinsville, 34.9717, -81.5331
+Wilksburg, 34.7450, -81.3861
+Williams, 33.0344, -80.8428
+Williams Estate, 34.7000, -80.7833
+Williams Hill, 33.7239, -79.3153
+Williamsburg, 33.4667, -79.6500
+Williamston, 34.6183, -82.4781
+Willington, 33.9719, -82.4669
+Williston, 33.4025, -81.4203
+Willow Creek Siding, 34.0911, -79.6475
+Willow Springs Park, 33.5214, -81.9139
+Willtown Bluff, 32.6792, -80.4133
+Wilson, 33.6631, -80.1186
+Wilson Crossroads, 34.2228, -79.8967
+Wilson Landing, 33.8336, -79.0031
+Wilsons Cross Roads, 34.3000, -79.8833
+Wilsons Landing, 33.4483, -80.1619
+Windhams Crossroads, 34.2006, -80.0339
+Windom Corner, 33.1339, -79.7125
+Windsor, 33.4817, -81.5139
+Windsor Estates, 34.0333, -80.9833
+Windsor Lake Park, 34.0333, -80.9667
+Windsor Park, 34.7000, -79.8833
+Windy Hill, 34.2000, -79.7500
+Windy Hill Beach, 33.8167, -78.6667
+Wineberg Crossroads, 34.2825, -79.9769
+Winnsboro, 34.3806, -81.0867
+Winnsboro Mills, 34.3617, -81.0856
+Winona, 34.2072, -79.6033
+Winterseat, 33.9794, -82.2019
+Winthrop College, 34.9333, -81.0167
+Wisacky, 34.1481, -80.1936
+Witherbee, 33.1617, -79.8300
+Wolfton, 33.5883, -80.9819
+Woodburn Hills, 34.9500, -81.8500
+Woodbury, 33.7628, -79.2469
+Woodfield, 34.0333, -80.9667
+Woodfields, 34.7897, -82.3864
+Woodford, 33.6672, -81.1094
+Woodland, 33.0378, -79.9067
+Woodland Hills, 34.0347, -81.1272
+Woodland Landing, 33.0456, -79.9158
+Woodlawn, 33.6258, -82.1322
+Woodrow, 34.0947, -80.3781
+Woodruff, 34.7394, -82.0372
+Woods Chapel, 34.9333, -82.1833
+Woods Crossroads, 32.9850, -81.3478
+Woodside, 34.8539, -82.4331
+Woodstock, 32.9631, -80.0889
+Woodville(Charleston), 32.9311, -79.7292
+Woodville(Greenville), 34.6500, -82.3889
+Woodward, 34.5272, -81.1717
+Workman, 33.7342, -79.9678
+Worthams Ferry, 33.9236, -78.6708
+Yarborough Crossroads, 34.2442, -80.0214
+Yauhannah, 33.6319, -79.1886
+Yeamans Hall, 32.9167, -80.0000
+Yellow House Landing, 32.9083, -79.9250
+Yemassee, 32.6900, -80.8508
+Yenome, 33.1833, -81.3469
+Yonges Island, 32.6933, -80.2308
+Yorba Village, 32.6000, -80.8000
+York, 34.9942, -81.2422
+Youngs, 34.6706, -82.0808
+Zemp, 34.2706, -80.3269
+Zion, 34.2597, -79.3181
+Zion Hill, 34.9833, -81.8656

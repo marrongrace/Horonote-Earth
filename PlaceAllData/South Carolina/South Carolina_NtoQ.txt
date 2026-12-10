@@ -1,0 +1,296 @@
+Naval Base, 32.8500, -79.9167
+Naval Hospital, 32.4500, -80.7333
+Ned Swamp, 33.8717, -79.1314
+Neeses, 33.5317, -81.1233
+Neighbors Crossroads, 34.4581, -81.8067
+Nesmith, 33.6589, -79.5136
+Nevadum, 32.4586, -80.8894
+Nevadun, 32.4833, -80.9833
+Nevitt Forest, 34.5167, -82.6500
+New Cut, 34.7786, -80.6733
+New Cut Landing, 32.7058, -80.1781
+New Easley Highway, 34.8500, -82.4333
+New Ellenton, 33.4214, -81.6858
+New Holland, 33.6942, -81.4908
+New Holland Crossroads, 33.7008, -81.4806
+New Hope(Georgetown), 33.3506, -79.4711
+New Hope(Florence), 34.0175, -79.7511
+New Landing, 32.5128, -81.2306
+New Light, 34.5892, -82.8031
+New Market(Darlington), 34.4014, -80.1425
+New Market(Greenwood), 34.1628, -82.1347
+New Prospect, 35.1322, -82.0442
+New Town, 34.4167, -79.3667
+New Zion, 33.8442, -80.0294
+Newberry, 34.2744, -81.6189
+Newberry County Memorial Hospital, 34.2889, -81.6064
+Newland, 33.2042, -79.6164
+Newport, 34.9897, -81.1011
+Newry, 34.7250, -82.9100
+Newtonville, 34.7083, -79.6383
+Neyles, 32.8250, -80.5586
+Nichols, 34.2336, -79.1489
+Nicholson Village, 33.5544, -81.6544
+Nicholtown, 34.8403, -82.3714
+Nimmons, 34.9833, -82.8000
+Nine Times, 34.9150, -82.8442
+Ninety Six, 34.1750, -82.0242
+Nixons Crossroads, 33.8575, -78.6606
+Nixonville, 33.8344, -78.8856
+Nixville, 32.7428, -81.1522
+Noisette Creek, 32.8667, -79.9333
+Norman Landing, 32.9844, -80.4086
+Norris, 34.7600, -82.7539
+North, 33.6156, -81.1022
+North Anderson, 34.5167, -82.6500
+North Augusta, 33.5017, -81.9653
+North Charleston, 32.8544, -79.9750
+North Conway, 33.8528, -79.0508
+North Forest Beach, 32.2167, -80.7500
+North Hartsville, 34.3936, -80.0697
+North Litchfield Beach, 33.4333, -79.1167
+North Mullins, 34.2169, -79.2575
+North Myrtle Beach, 33.8167, -78.6667
+North Pacolet, 35.1656, -82.0850
+North Santee, 33.2300, -79.3769
+North Summerville, 33.0167, -80.1833
+North Winyah Heights, 33.3667, -79.2833
+Northbridge, 32.8000, -80.0000
+Northgate(Florence), 34.2000, -79.7500
+Northgate(Greenville), 34.8797, -82.3839
+Norway, 33.4517, -81.1256
+Norwood Crossroad, 33.9678, -79.9417
+O'Neal, 35.0072, -82.2811
+Oak Corner, 33.1689, -79.7083
+Oak Dale, 33.8500, -80.0333
+Oak Grove(Aiken), 33.7489, -81.5244
+Oak Grove(Dillon), 34.3514, -79.5428
+Oak Grove(Florence), 34.1408, -79.5697
+Oak Grove(Calhoun), 33.7781, -80.9669
+Oak Grove(Georgetown), 33.3858, -79.4608
+Oak Hill, 33.4167, -81.6833
+Oak Ridge(Lancaster), 34.6000, -80.6667
+Oak Ridge(Williamsburg), 33.4208, -79.6444
+Oakey Bay, 33.8436, -79.1333
+Oakgrove, 32.6267, -80.2131
+Oakhurst, 34.5500, -80.5833
+Oakland(Charleston), 32.7853, -80.0353
+Oakland(Beaufort), 32.4500, -80.7333
+Oakland Crossroads, 34.5389, -79.3664
+Oakland Mill, 34.2833, -81.6167
+Oakley, 33.1239, -80.0192
+Oakvale, 34.7000, -82.4500
+Oakway, 34.6011, -83.0258
+Oakwood, 33.5164, -81.5864
+Oatland, 33.4950, -79.3475
+Oats, 34.2533, -80.0778
+Ocean Drive, 33.8183, -78.6736
+Ocean Drive Beach, 33.8167, -78.6667
+Ocean Forest, 33.7297, -78.8383
+Oceanview, 32.7178, -79.9339
+Oceda, 33.3514, -79.6372
+Ogden, 34.8625, -81.0947
+Okatie, 32.3519, -80.9783
+Olanta, 33.9353, -79.9328
+Olar, 33.1803, -81.1856
+Old Cordesville, 33.1775, -79.9169
+Old House, 32.4594, -80.8967
+Old Joe, 33.0556, -79.8081
+Old Madison, 34.6125, -83.1964
+Old Morrisville, 33.5983, -79.5075
+Old Pickens, 34.7861, -82.8889
+Old Point Station, 34.9597, -81.0489
+Old Town, 32.8044, -79.9847
+Olga, 35.0333, -82.5000
+Olin, 33.4250, -79.4653
+Oliver Crossroads, 34.3844, -79.2639
+Olympia, 33.9764, -81.0300
+Opossum Point Landing, 32.1769, -80.7731
+Ora, 34.5817, -81.9958
+Orangeburg, 33.4917, -80.8558
+Orrs, 34.7169, -81.1236
+Orrville, 34.5167, -82.6500
+Orum, 34.0000, -79.5667
+Osborn, 32.7556, -80.3464
+Osceola, 34.8500, -80.8500
+Oswego, 34.0072, -80.2878
+Otranto, 32.9650, -80.0444
+Outland, 33.7267, -79.3728
+Overbrook, 34.8597, -82.3781
+Owdoms, 33.9844, -81.8797
+Owens, 33.6933, -79.3853
+Owens Crossroad, 33.1567, -81.4011
+Owings, 34.6308, -82.1336
+Oyster Point, 32.7219, -79.9286
+Pacolet, 34.8989, -81.7619
+Pacolet Mills, 34.9225, -81.7428
+Pacolet Park, 34.9206, -81.7422
+Padgett Landing, 32.8453, -80.3997
+Padgetts, 33.0717, -80.8864
+Pageland, 34.7731, -80.3919
+Paint Hill, 34.2367, -80.5608
+Palmer Subdivision, 34.5167, -82.6500
+Palmerville, 33.2539, -79.6478
+Palmetto, 34.2519, -79.8275
+Palmetto Bluff, 32.2078, -80.8844
+Palmetto Fort, 32.8000, -79.8667
+Palmetto Plaza, 33.9167, -80.3500
+Pamplico, 33.9958, -79.5703
+Panola(Greenwood), 34.2000, -82.1500
+Panola(Clarendon), 33.6561, -80.4117
+Panola Village, 34.1697, -82.1492
+Paramount Park, 34.8167, -82.4000
+Paris, 34.8939, -82.3625
+Park Hills, 34.9350, -81.9500
+Park Place, 34.8694, -82.4089
+Parker Crossroads, 34.1761, -79.6161
+Parkers Ferry, 32.7600, -80.3964
+Parkers Ferry Landing, 32.8592, -80.4039
+Parkersville, 33.4539, -79.1233
+Parkhill, 33.7619, -81.8958
+Parks Mill, 33.8531, -82.2264
+Parksville, 33.7861, -82.2197
+Parler, 33.4933, -80.5106
+Parlersville, 33.5117, -80.5067
+Parr, 34.2658, -81.3328
+Parris Island, 32.3333, -80.6833
+Parrot Point, 32.7286, -79.9114
+Patrick, 34.5744, -80.0461
+Patterson Mill, 33.1783, -81.4792
+Pauline, 34.8331, -81.8725
+Pawleys Island, 33.4331, -79.1217
+Paxville, 33.7386, -80.3575
+Peach Valley, 34.9667, -81.9500
+Peachtree Landing, 33.6944, -79.0486
+Peak, 34.2406, -81.3236
+Pecan Terrace, 34.8167, -82.4000
+Pecan Way Terrace, 33.5000, -80.8667
+Pee Dee Crossroads, 33.8383, -79.2228
+Peedee, 34.2058, -79.5392
+Pelham, 34.8569, -82.2242
+Pelion, 33.7631, -81.2450
+Pelzer, 34.6422, -82.4561
+Pendleton, 34.6517, -82.7839
+Peniel Crossroads, 34.0886, -79.8564
+Percival Crossroads, 34.6667, -83.1000
+Perkins Crossroads, 34.1047, -79.8197
+Perrot, 34.0342, -79.5992
+Perry, 33.6267, -81.3117
+Peters Ferry Landing, 33.9369, -79.3178
+Petersfield, 33.6794, -79.2306
+Philip, 32.8875, -79.8142
+Philson Crossroads, 34.5469, -81.8111
+Phinney, 34.7278, -83.0025
+Phoenix, 34.0772, -82.1111
+Pickens, 34.8833, -82.7075
+Pickens Hospital, 34.8200, -82.4117
+Pickens Mill, 34.8833, -82.7000
+Pickensville, 34.8119, -82.6017
+Picket Post, 34.8286, -83.0492
+Piedmont, 34.7022, -82.4647
+Piedmont Park, 34.9086, -82.3647
+Piercetown, 34.6567, -82.5928
+Pierpont, 32.8294, -80.0425
+Pimlico, 33.2000, -80.0167
+Pinckney Colony, 32.3172, -80.8981
+Pinckney Crossroad, 33.9933, -80.4947
+Pinckney Landing, 32.3422, -80.8394
+Pinckneyville, 34.8428, -81.4686
+Pine Grove, 33.0433, -79.9886
+Pine Hill Landing, 32.8353, -80.3997
+Pine House Crossroads, 33.7353, -81.8558
+Pine Island, 33.7364, -78.9261
+Pine Landing, 32.6028, -80.3875
+Pine Ridge, 34.3950, -80.1631
+Pinecrest, 32.8017, -80.0172
+Pinehaven Hospital, 32.7825, -79.9511
+Pinehurst(Dorchester), 33.0167, -80.1833
+Pinehurst(Greenwood), 34.2000, -82.1500
+Pinehurst-Sheppard Park, 33.0167, -80.1833
+Pineland(Jasper), 32.6000, -81.1597
+Pineland(Charleston), 33.0433, -79.5875
+Pineridge, 33.9103, -81.1047
+Pineville, 33.4281, -80.0294
+Pinewood(Richland), 33.8858, -80.8572
+Pinewood(Sumter), 33.7403, -80.4636
+Piney Grove, 35.0167, -81.8000
+Pinopolis, 33.2333, -80.0333
+Pisgah, 34.1428, -80.4858
+Pitch Landing(Berkeley), 33.2467, -79.5781
+Pitch Landing(Horry), 33.8339, -79.2522
+Pitmon Crossroad, 34.5822, -80.7822
+Pittman Corner, 34.3622, -79.2939
+Pittsburg, 33.9867, -82.0033
+Plains, 34.6500, -80.3833
+Plantersville, 33.5553, -79.2156
+Platt Spring, 33.6256, -78.9656
+Playcards, 34.0544, -79.0061
+Pleasant Grove, 33.4883, -79.4878
+Pleasant Hill(Georgetown), 33.6811, -79.3683
+Pleasant Hill(Lancaster), 34.6197, -80.6850
+Pleasant Hill Landing, 33.2450, -79.5211
+Pleasant Lane, 33.9158, -81.9906
+Pleasant Plain, 34.6161, -80.5681
+Pleasant Valley(Greenville), 34.8167, -82.4000
+Pleasant Valley(Lancaster), 35.0017, -80.8558
+Plum Branch, 33.8486, -82.2600
+Plumfield Landing, 34.5011, -79.8250
+Pocalla Springs, 33.8717, -80.3544
+Pocataligo, 32.6369, -80.8636
+Poe, 34.8667, -82.3833
+Polecat Landing, 34.0844, -79.2492
+Polk Village, 32.4500, -80.7333
+Polly Landing, 33.5092, -80.4272
+Polson Crossroads, 34.2956, -80.0225
+Pomaria, 34.2683, -81.4200
+Ponpon, 32.7617, -80.4350
+Pontiac, 34.1283, -80.8550
+Poovey Estate, 34.7000, -80.7833
+Pope Crossroads, 33.7017, -79.3039
+Poplar Forks, 33.9331, -79.0342
+Poplar Hill(Williamsburg), 33.7267, -79.4494
+Poplar Hill(Horry), 33.9925, -79.0992
+Poplar Springs(Laurens), 34.4428, -82.2133
+Poplar Springs(Spartanburg), 34.8658, -82.0528
+Poppenheim Crossing, 32.9683, -80.0019
+Porcher Bluff, 32.8583, -79.7642
+Port Hill, 33.7161, -79.2925
+Port Hill Landing, 33.7175, -79.2875
+Port Royal, 32.3789, -80.6928
+Port Royal Plantation, 32.2167, -80.7500
+Possum Corner, 32.6842, -80.9761
+Post Foot Landing, 33.5097, -79.3011
+Poston, 33.8736, -79.4264
+Poston Crossroads, 33.9044, -79.5481
+Poverty Hill, 33.5631, -82.0117
+Powdersville, 34.7917, -82.4931
+Pregnall, 33.1561, -80.4647
+Price Crossroads, 34.1678, -79.6881
+Price Landing, 33.2744, -79.5814
+Prices Landing, 32.9772, -80.4181
+Priceville, 33.9986, -81.4094
+Primus, 34.6811, -80.6392
+Princeton, 34.5008, -82.2894
+Princeville, 34.0806, -78.9378
+Pringle Bend, 32.8478, -80.5881
+Pringletown, 33.1436, -80.3061
+Pritchard, 32.2439, -81.0019
+Pritchardville, 32.2378, -80.9644
+Privateer, 33.8331, -80.4144
+Privetts, 33.9689, -79.0028
+Promised Land, 34.1283, -82.2397
+Prospect Crossroads, 33.8311, -79.5550
+Prosperity, 34.2092, -81.5333
+Providence, 34.0164, -81.2603
+Providence Hospital, 34.0136, -81.0131
+Pryor Hospital, 34.7089, -81.2117
+Pumpkintown, 35.0028, -82.6531
+Puncheon Creek, 33.4431, -79.5108
+Purrysburg, 32.2972, -81.1194
+Purrysburg Landing, 32.3039, -81.1222
+Quarantine, 33.2294, -79.2044
+Quick Crossroads, 34.7169, -79.7400
+Quinby, 34.2333, -79.7333
+Quinby Estates, 34.2000, -79.7500
+Quinby Forest, 34.2000, -79.7500
+Quinns Crossroad, 33.9892, -80.3453

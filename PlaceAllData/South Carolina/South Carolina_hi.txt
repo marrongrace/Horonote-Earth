@@ -1,0 +1,163 @@
+Hadden Crossroads, 34.9350, -82.0033
+Hadden Heights, 34.9358, -82.0172
+Haddock, 33.4819, -80.8969
+Hagan, 33.0572, -79.9092
+Hagan Landing, 33.0608, -79.9161
+Hagood, 34.0569, -80.5719
+Hagoods Mill, 33.2133, -81.3147
+Hale, 34.8269, -82.5392
+Halleytown, 33.6583, -80.2669
+Halls Mill, 32.9097, -81.1658
+Halsellville, 34.7167, -81.2167
+Hamburg, 33.4797, -81.9581
+Hamer, 34.4778, -79.3311
+Hammetts Crossroads, 34.1492, -80.3097
+Hammond(Anderson), 34.5544, -82.6006
+Hammond(Horry), 33.9050, -78.8536
+Hammond(Kershaw), 34.1394, -80.5844
+Hammond Crossroads, 33.7144, -80.8722
+Hampton, 32.8708, -81.1097
+Hampton General Hospital, 32.8544, -81.0892
+Hampton Heights, 34.8997, -82.3469
+Hampton Park Terrace, 32.8000, -79.9500
+Hanahan, 32.9183, -80.0222
+Hancock, 34.9081, -80.8108
+Hand, 33.8558, -78.8075
+Hand B Junction, 33.0567, -80.9331
+Hankinson, 33.3306, -81.8328
+Hannah, 33.8831, -79.5806
+Hardeeville, 32.2869, -81.0808
+Hardy, 33.5167, -81.9333
+Harleyville, 33.2144, -80.4481
+Harmony(Edgefield), 33.8003, -81.8408
+Harmony(York), 34.8400, -80.9558
+Harper Crossroads, 33.4672, -79.5661
+Harris, 34.2200, -82.2031
+Harris Springs, 34.3317, -82.0267
+Harristown, 33.3561, -79.8861
+Harts Bluff, 32.9267, -80.3978
+Hartsville, 34.3739, -80.0736
+Harveytown, 34.9556, -82.1444
+Harvin, 33.7669, -80.2286
+Haskell Heights, 34.0500, -81.0333
+Hattieville, 33.1122, -81.6114
+Hayes Crossroads, 33.0700, -81.2753
+Hayne Station, 34.9631, -81.9611
+Hazel Farm, 32.4083, -80.6608
+Hazelwood Acres, 33.9833, -80.9500
+Healing Springs, 33.3939, -81.2736
+Heath Springs, 34.5931, -80.6756
+Heathwood Park, 33.5244, -81.8883
+Hebron, 33.7833, -79.7833
+Hebron Crossroads, 33.8164, -79.8872
+Heineman, 33.5525, -79.9336
+Helena, 34.2828, -81.6411
+Hemingway, 33.7536, -79.4478
+Hemlock, 34.7167, -81.2167
+Hendersonville, 32.7906, -80.7256
+Hendricks, 34.9289, -82.5917
+Hendricks Corner, 33.8214, -79.1831
+Henry, 33.6853, -79.4978
+Heriots Crossroads, 34.2167, -80.2500
+Hermitage Mill, 34.2422, -80.5892
+Hester, 34.0703, -82.5872
+Hibernia, 33.8858, -81.5856
+Hicklin Crossing, 34.7908, -81.0483
+Hickory Bluff, 32.2222, -80.7569
+Hickory Grove(York), 34.9831, -81.4167
+Hickory Grove(Saluda), 34.0883, -81.7344
+Hickory Grove(Harry), 33.8500, -79.0500
+Hickory Hill(Charleston), 32.7547, -80.1006
+Hickory Hill(Colleton), 32.6658, -80.6308
+Hickory Tavern, 34.5211, -82.1889
+Hicks Store, 34.6331, -83.0144
+Higgins, 34.1272, -81.7481
+High Hill Crossroads, 34.3439, -79.2175
+High Point(Anderson), 34.4936, -82.4583
+High Point(Chesterfield), 34.7514, -80.4369
+Highland, 35.0875, -82.3211
+Highland Park(Orangeburg), 33.4256, -80.8811
+Highland Park(Berkeley), 32.9175, -80.0186
+Highway Four Forty One, 33.9167, -80.3500
+Hilda, 33.2733, -81.2472
+Hillcrest(Spartanburg), 34.9667, -81.8947
+Hillcrest(Sumter), 34.0350, -80.4647
+Hillcrest Acres, 34.5167, -82.5000
+Hillcrest Heights, 34.6167, -82.4833
+Hillcrest Hospital, 34.7203, -82.2486
+Hillside, 34.2567, -79.7861
+Hilton, 34.1369, -81.3064
+Hilton Head, 32.2167, -80.7500
+Hilton Head Island, 32.2161, -80.7528
+Hobbs Crossroads, 34.0097, -79.9531
+Hobbyville, 34.6967, -81.9317
+Hobcaw Point, 32.8200, -79.8942
+Hodges, 34.2875, -82.2444
+Hoffmeyer Crossing, 34.2069, -79.8383
+Hogeye Crossroads, 33.8167, -79.8233
+Holland Store, 34.3917, -82.8081
+Hollands Store, 34.3833, -82.7000
+Hollman Crossroads, 34.0958, -79.8933
+Hollow Creek(Aiken), 33.4072, -81.7886
+Hollow Creek(Lexington), 34.0053, -81.4106
+Holly Hill, 33.3225, -80.4139
+Holly Ridge, 33.0469, -80.4397
+Holly Springs(Oconee), 34.7078, -83.1953
+Holly Springs(Spartanburg), 35.0042, -82.1764
+Hollywood(Saluda), 34.0000, -81.7667
+Hollywood(Charleston), 32.7342, -80.2419
+Hollywood Hills, 34.0500, -81.0333
+Holmesville, 34.3500, -79.1667
+Holtson Crossroads, 33.9000, -81.5500
+Homeland Park, 34.4706, -82.6708
+Homewood, 33.8839, -79.0486
+Honea Path, 34.4464, -82.3917
+Honey Hill, 33.1903, -79.5758
+Hoodtown, 34.9003, -81.4022
+Hopewell(Williamsburg), 33.6739, -79.4161
+Hopewell(York), 34.9267, -81.4414
+Hopkins, 33.9042, -80.8772
+Horatio, 34.0211, -80.5661
+Horeb, 34.3667, -81.0833
+Hornsboro, 34.7978, -80.2889
+Horrel Hill, 33.9517, -80.8428
+Horry, 33.9369, -79.1344
+Horse Landing, 32.2383, -80.7822
+Horsegall, 32.8500, -81.0833
+Howard, 34.1122, -78.8761
+Howards Crossroads, 34.2917, -79.7747
+Howe, 34.1339, -79.7583
+Howells, 33.9764, -78.9983
+Hoyt Heights, 33.9167, -80.3500
+Hudsons Mill, 32.9239, -80.8053
+Huets Crossroads, 33.7728, -81.8872
+Huger, 33.0964, -79.8036
+Huggins Crossroads, 33.6942, -79.3450
+Hughes, 33.1364, -81.0164
+Hughes Landing, 33.8894, -79.2622
+Hulls Island, 34.0264, -78.7892
+Humbert Woods, 32.7433, -80.1169
+Hunley Park, 32.8667, -80.0500
+Hunts Crossroads, 34.4319, -80.0475
+Hunts Mill, 34.6608, -80.0211
+Hyman, 33.9956, -79.5964
+Independents, 33.9444, -80.9039
+India Hook, 35.0072, -81.0219
+Indian, 33.7500, -79.5833
+Indiantown, 33.7250, -79.5597
+Industrial, 34.9333, -81.0167
+Ingleside, 35.1833, -82.1833
+Ingram Beach, 33.8131, -78.6867
+Inman, 35.0469, -82.0903
+Inman Mills, 35.0414, -82.1044
+Irmo, 34.0858, -81.1833
+Iron Crossroads, 32.8728, -80.4889
+Irvines Landing, 34.2361, -82.0106
+Irwin, 34.7000, -80.8167
+Iseman Crossroads, 34.2686, -79.9531
+Island of Palms, 32.7900, -79.7844
+Island View Landing, 35.0253, -81.0433
+Islandton, 32.9089, -80.9356
+Isle of Palms, 32.7833, -79.8000
+Italy, 33.4483, -79.5411
+Iva, 34.3064, -82.6639

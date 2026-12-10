@@ -1,0 +1,167 @@
+Dacusville, 34.9353, -82.5589
+Daisy, 33.9953, -78.8675
+Dale, 32.5564, -80.6900
+Dalewood, 34.3000, -82.6667
+Dalzell, 34.0167, -80.4303
+Danwood, 34.0833, -79.7667
+Darlington, 34.2997, -79.8764
+Darraugh, 34.2219, -82.3303
+Daufuskie Island, 32.1042, -80.8856
+Davidson, 32.7247, -80.9008
+Davis Crossroads, 33.5686, -80.3331
+Davis Hill, 32.9178, -80.5428
+Davis Landing, 34.0272, -79.3078
+Davis Station, 33.6025, -80.2647
+Davistown, 34.0228, -79.5314
+Dawkins, 34.3556, -81.3683
+Deadfall Crossroads, 34.2058, -81.7031
+Deans, 34.4019, -82.6878
+Deas Mill, 34.8725, -81.0719
+Deer Park, 32.9711, -80.0667
+Deerfield, 32.3822, -81.0967
+DeKalb, 34.3772, -80.5961
+Delemar Crossroads, 32.8461, -80.2844
+Dellwood, 34.8781, -82.3614
+Delmar, 34.0200, -81.5225
+DeLoach, 32.6597, -81.1792
+Delphia, 34.9408, -81.2300
+Delta, 34.5397, -81.5614
+Denmark, 33.3225, -81.1425
+Denny, 34.0653, -81.7144
+Denny Corner, 33.3033, -79.2347
+Denny Terrace, 34.0653, -81.0636
+Dentsville, 34.0639, -80.9583
+Denver, 34.5753, -82.7367
+Deweys Hill, 32.8928, -79.9778
+Dillard Crossroads, 34.8206, -82.0981
+Dillon, 34.4164, -79.3714
+Dinber, 34.7936, -81.2069
+Dinkins, 33.9522, -80.3869
+Dinkins Mill, 34.0406, -80.5347
+Dixiana, 33.9192, -81.0594
+Dixie, 34.7000, -80.7833
+Dixie Crossing, 33.9281, -80.5558
+Dixon Crossroads, 34.6092, -83.1472
+Dodd Hill, 35.0158, -82.0214
+Doddville, 35.0500, -82.0833
+Dog Bluff, 33.9525, -79.2247
+Dog Bluff Landing, 33.9661, -79.3364
+Donalds, 34.3769, -82.3475
+Doneraile, 34.3167, -79.8833
+Dongola, 33.7572, -79.1872
+Dorange, 33.2225, -80.7069
+Dorchester(Charlston), 32.8494, -79.9883
+Dorchester(Dorchester), 33.1397, -80.3944
+Dorchester Estates, 33.0167, -80.1833
+Dorchester-Waylyn, 32.8667, -79.9833
+Dosheno, 34.4778, -82.4519
+Douglas, 34.6647, -80.8097
+Douglass, 34.4586, -81.2489
+Dovesville, 34.4022, -79.8953
+Downs Siding, 34.2447, -82.2206
+Doyle, 33.9619, -79.1519
+Drake, 34.4725, -79.6672
+Drawd, 32.8478, -80.6250
+Drayton(Charleston), 32.8458, -80.0569
+Drayton(Spartanburg), 34.9678, -81.9067
+Draytonville, 35.0494, -81.5939
+Drexel Lake Hills, 34.0333, -80.9667
+Drigger Crossroad, 32.9289, -80.5803
+Driggerstown, 33.0303, -80.0914
+Dry Branch, 33.4333, -81.7183
+DuBose, 34.0533, -80.3461
+DuBose Crossroads, 34.0786, -80.3172
+Dubose Crossroads, 34.2567, -79.9825
+DuBose Park, 34.2478, -80.5833
+Dudley, 34.7808, -80.4978
+Due West, 34.3333, -82.3881
+Duew, 34.3333, -82.3833
+Duford, 34.1911, -79.0642
+Dukes, 32.8975, -81.2381
+Dunbar, 33.5297, -79.3550
+Dunbar, 34.5336, -79.5614
+Dunbar Landing, 33.5356, -79.3503
+Duncan, 34.9378, -82.1453
+Duncan Township, 34.5631, -82.2678
+Dunean, 34.8247, -82.4194
+Dunes, 33.6500, -78.9333
+Dunkins Mill, 34.1000, -80.5333
+Dunlape Crossroads, 34.0650, -80.1353
+Dupont, 32.8000, -80.0000
+Dupont Station, 32.7881, -80.0211
+Durant, 33.8297, -80.1544
+Dusty Bend, 34.2500, -80.6000
+Dutch Fork, 34.0667, -81.1333
+Dutchman, 34.8333, -81.8667
+Dwight Crossroads, 34.7442, -80.6261
+Dyson, 34.1617, -81.9325
+Eadytown, 33.4122, -80.1472
+Earle, 33.4647, -79.6364
+Earle Homes, 34.5167, -82.6500
+Earles, 33.4500, -79.5833
+Earles Grove, 34.5667, -82.9919
+Earlwood Park, 34.3289, -79.8917
+Early Branch, 32.7456, -80.9281
+Earlys Crossroads, 34.3003, -79.9742
+Easley, 34.8297, -82.6017
+East Gaffney, 35.0800, -81.6331
+East Gantt, 34.7681, -82.3847
+East Greer, 34.9333, -82.2167
+East Hartsville, 34.3833, -80.0833
+East Hopewell, 35.0667, -81.4333
+East Spartanburg, 34.9325, -81.8917
+East View, 34.6397, -82.4372
+Eastatoe, 34.9833, -82.8000
+Eastmont, 33.9833, -80.9500
+Eastover, 33.8767, -80.6931
+Eau Claire, 34.0344, -81.0453
+Ebenezer(Oconee), 34.7800, -83.0006
+Ebenezer(York), 34.9569, -81.0467
+Ebenezer(Florence), 34.1758, -79.8517
+Eden, 34.6167, -82.1167
+Edgefield, 33.7894, -81.9297
+Edgefield County Hospital, 33.7786, -81.9303
+Edgemoor, 34.8056, -81.0117
+Edgewater Park, 32.7717, -80.0017
+Edgewood, 34.0333, -80.9833
+Edisto Beach, 32.4792, -80.3350
+Edisto Club, 33.4028, -81.1564
+Edisto Island, 32.5600, -80.2800
+Edmund, 33.8614, -81.2003
+Edwards, 33.5642, -79.9550
+Effingham, 34.0578, -79.7533
+Ehrhardt, 33.0967, -81.0144
+Eison Crossroads, 34.4686, -81.6364
+Ekom, 34.4314, -82.1408
+Elgin(Kershaw), 34.1708, -80.7944
+Elgin(Lancaster), 34.6728, -80.7192
+Elim, 34.0475, -79.7981
+Elko, 33.3803, -81.3797
+Ellerbees Mill, 34.0678, -80.5319
+Elliott, 34.1069, -80.1639
+Elloree, 33.5308, -80.5722
+Ellwood, 33.1108, -79.9364
+Elmwood Park, 33.5042, -81.7033
+Elsie, 33.9319, -81.3342
+Embree, 33.2578, -80.8922
+Emory, 33.9872, -81.7036
+Engleside, 35.1447, -82.1683
+English Crossroads, 34.1156, -80.2225
+Enola, 35.0153, -81.8678
+Enoree, 34.6564, -81.9653
+Enos, 33.7972, -81.0464
+Enterprise Landing, 33.6689, -79.0608
+Epworth, 34.0886, -82.0422
+Equinox Mill, 34.5167, -82.6500
+Erwin, 34.6917, -80.8153
+Estill, 32.7547, -81.2422
+Ethon Crossroads, 33.9311, -81.3131
+Eulala, 34.0000, -81.7667
+Eulonia, 33.9864, -79.3836
+Eureka, 33.6939, -81.7672
+Eutaw Springs, 33.4067, -80.3011
+Eutawville, 33.3944, -80.3475
+Evans, 34.6697, -81.1908
+Evans Mill, 34.7267, -80.3503
+Evergreen, 34.0683, -79.6792
+Evergreen Hills, 34.5194, -82.6864

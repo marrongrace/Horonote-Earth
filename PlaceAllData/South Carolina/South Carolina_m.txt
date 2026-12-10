@@ -1,0 +1,186 @@
+MacArthurs Junction, 34.4219, -82.2817
+Macbeth, 33.2681, -79.9733
+Macedon, 33.8172, -81.2139
+Macedonia(Newberry), 34.1056, -81.4422
+Macedonia(Cherokee), 35.0706, -81.7606
+Maddens, 34.4594, -82.0536
+Madison(Aiken), 33.5564, -81.8108
+Madison(Oconee), 34.6322, -83.2081
+Mallory, 34.3883, -79.5133
+Malta, 33.8769, -80.5842
+Mangums, 34.7667, -80.3833
+Manning, 33.6950, -80.2111
+Manning Crossroads, 34.4733, -79.4606
+Manville, 34.1539, -80.3036
+Maple, 34.9294, -82.2369
+Maple Crossroads, 33.9133, -79.0144
+Marietta, 35.0208, -82.5017
+Marine Corps Air Station, 32.4500, -80.7333
+Marion, 34.1781, -79.4008
+Marion Memorial Hospital, 34.1917, -79.3975
+Marlboro, 34.5367, -79.7328
+Mars Bluff, 34.2053, -79.6556
+Martin, 33.0689, -81.4767
+Martin Corner, 33.4094, -79.7072
+Martin Crossroads, 34.6292, -82.0306
+Martins Crossroads, 33.6997, -79.9575
+Martins Hospital, 34.2072, -79.2542
+Martins Landing(Charleston), 32.8433, -80.3944
+Martins Landing(Hampton), 32.6506, -81.3931
+Martins Point Landing, 32.8958, -79.8389
+Mary, 33.8733, -79.1053
+Mary Louise, 35.0908, -81.8461
+Marysville, 33.4275, -79.1514
+Maryville(Charleston), 32.7922, -79.9953
+Maryville(Spartanburg), 34.9164, -81.7569
+Maryville(Georgetown), 33.3425, -79.2969
+Mas Old Field Landing, 33.0542, -80.4497
+Masons Cross Road, 34.5572, -82.7753
+Mathews Heights, 34.1444, -82.1342
+Mathews Village, 34.1656, -82.1492
+Mathis Corner, 34.0944, -79.6972
+Mauldin, 34.7786, -82.3103
+Mauldins Mill, 32.8667, -81.1167
+May, 34.3500, -79.1667
+May Hilltop, 34.3172, -79.2200
+Maybinton, 34.4522, -81.4758
+Mayesville, 33.9875, -80.2083
+Mayfair, 34.8833, -82.3500
+Mayo, 35.0839, -81.8600
+Mayo Mills, 35.0833, -81.8667
+Mayson Crossroads, 33.9364, -82.1219
+Maysville, 34.8108, -80.1669
+McBee, 34.4689, -80.2561
+McBeth, 33.3000, -79.9667
+McCaskill, 34.1233, -80.7039
+McClellanville, 33.0881, -79.4614
+McColl, 34.6686, -79.5456
+McConnells, 34.8686, -81.2278
+McCormick, 33.9133, -82.2936
+McCormick Crossroads, 34.4953, -79.4794
+McCutchens Crossroads, 34.1458, -80.2350
+McKelvey Crossroads, 34.6078, -82.3692
+McKennon, 34.5467, -80.1281
+McKenzie Crossroads, 33.9131, -79.9086
+McKeown, 34.6175, -81.1825
+McLaughlin Crossroads, 34.2231, -80.0583
+McPhersonville, 32.6917, -80.9194
+McQueen Crossroads, 34.0739, -79.1439
+Meadow Brook, 34.2608, -79.7769
+Meadows, 34.7167, -81.6167
+Mean Crossroads, 34.8081, -81.7322
+Mechanicsville(Darlington), 34.3447, -79.7575
+Mechanicsville(Lee), 34.2167, -80.2500
+Meeks, 34.2019, -79.7119
+Meggett, 32.7178, -80.2392
+Melrose(Aiken), 33.4167, -81.6833
+Melrose(Charleston), 32.7922, -80.0469
+Mepkin, 33.1147, -79.9525
+Merchant, 34.0000, -81.7667
+Meriwether, 33.6528, -82.1597
+Mexico, 34.9378, -81.0050
+Middendorf, 34.5217, -80.1631
+Midland Center, 34.0931, -80.9758
+Midland Park, 32.9206, -80.0408
+Midland Valley, 33.5514, -81.8211
+Midway(Lancaster), 34.6156, -80.5214
+Midway(Bamberg), 33.2833, -80.9783
+Midway(Calhoun), 33.5144, -80.6350
+Midway Crossroads(Georgetown), 33.7014, -79.3286
+Midway Crossroads(Lancaster), 34.6206, -80.5017
+Midway Crossroads(Williamsburg), 33.7669, -79.5483
+Midway Village, 33.6500, -78.9333
+Miley, 32.9478, -81.0319
+Milford, 33.7469, -80.5333
+Milford Springs, 34.2000, -82.1500
+Mill Branch, 34.0647, -79.5514
+Mill Stone Landing, 32.2861, -81.1194
+Mill Village, 34.6167, -79.6833
+Miller Crossing, 34.9794, -81.0839
+Miller Crossroads, 33.7086, -79.3150
+Miller Hill, 32.7186, -80.0217
+Millers Crossroads, 33.7442, -82.1011
+Millers Ford, 32.9136, -80.7150
+Millers Mill, 34.2169, -82.3064
+Millett, 33.0811, -81.5358
+Millford, 33.7333, -80.4667
+Millwood, 33.5992, -79.7444
+Millwood Gardens, 33.9128, -80.3792
+Milton, 34.3522, -81.8900
+Mineral Springs Park, 34.3269, -79.8836
+Minton Mill, 34.5058, -80.4094
+Minturn, 34.5169, -79.4725
+Mitchellville, 32.4617, -80.9922
+Mitford, 34.5272, -80.9556
+Mixville, 33.5419, -81.8164
+Modoc, 33.7333, -82.2058
+Monaghan, 34.8656, -82.4292
+Monarch Mills, 34.7183, -81.5967
+Moncks Corner, 33.1958, -80.0133
+Monetta, 33.8500, -81.6097
+Monroe Crossroads, 34.5450, -79.6553
+Mont Clare, 34.3967, -79.8214
+Montague, 34.9161, -82.4414
+Montgomery, 34.1336, -81.1344
+Monticello, 34.3525, -81.2986
+Montmorenci, 33.5278, -81.6367
+Montrose, 34.6356, -79.8731
+Moody Cove, 34.9322, -83.0708
+Moonville, 34.7169, -82.3878
+Moore, 34.8333, -81.9922
+Moore Crossroads, 33.8506, -79.8400
+Moorefield, 33.2886, -80.1689
+Moores Corner, 33.1000, -79.4692
+Moores Crossroads(Allendale), 32.9789, -81.3258
+Moores Crossroads(Williamsburg), 33.7833, -79.7833
+Moores Landing, 32.9397, -79.6575
+Moreland, 33.0092, -79.8953
+Moreland Landing, 33.0094, -79.9000
+Morgan(Cherokee), 35.1167, -81.7833
+Morgan(Jasper), 32.3036, -81.0825
+Morgana, 33.6069, -82.0544
+Morningside, 34.8844, -82.3417
+Morrell, 34.1333, -79.9500
+Morris Acres, 32.6500, -80.1333
+Morrisville, 33.6069, -79.5389
+Moselle, 32.9658, -81.0128
+Moss, 33.7833, -81.9333
+Motbridge, 34.0667, -80.0833
+Mount Beulah, 33.4433, -81.5364
+Mount Carmel, 34.0072, -82.5072
+Mount Croghan, 34.7697, -80.2281
+Mount Gallagher, 34.3953, -82.1883
+Mount Holly, 33.0342, -80.0347
+Mount Olive(Horry), 34.2333, -79.1500
+Mount Olive(Laurens), 34.3800, -82.1536
+Mount Pisgah, 34.5581, -80.4453
+Mount Pleasant, 32.7939, -79.8628
+Mount Rena, 33.5181, -79.1297
+Mount Tabor, 33.6178, -79.1950
+Mount View, 35.0311, -82.3564
+Mount Willing, 34.0000, -81.7667
+Mount Zion(Florence), 33.9511, -79.5536
+Mount Zion(Kershaw), 34.2667, -80.5333
+Mountain Brook, 33.9833, -80.9500
+Mountain Lake Colony, 35.0725, -82.6231
+Mountain Rest, 34.8500, -83.1167
+Mountain View, 35.0872, -81.9294
+Mountville, 34.3628, -81.9678
+Mouzon, 33.7344, -79.9269
+Moyd, 33.3411, -79.3694
+Mudlick, 34.2694, -81.8697
+Mulberry Landing, 33.5842, -79.1025
+Muldrow Mill, 34.1997, -79.8847
+Mullins, 34.2056, -79.2547
+Mullins Hospital, 34.1989, -79.2539
+Munster, 34.0533, -81.0661
+Murad, 32.4958, -80.8703
+Murray, 33.9533, -81.4169
+Murray Hospital, 32.7944, -79.9625
+Murray Landing, 32.8339, -79.9875
+Murraysville, 33.1811, -80.1017
+Murrells Inlet, 33.5508, -79.0417
+Myers, 32.8167, -79.9506
+Myrtle Beach, 33.6889, -78.8869
+Myrtle Island, 32.2117, -80.8650
+Myrtle Ridge, 33.6883, -78.9144

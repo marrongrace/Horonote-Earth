@@ -1,0 +1,238 @@
+Jackson(Aiken), 33.3253, -81.7881
+Jackson(Georgetown), 33.4992, -79.1992
+Jacksonboro, 32.7700, -80.4547
+Jacksonham, 34.9333, -80.7500
+Jacksonville, 33.5028, -81.8431
+Jalapa, 34.3444, -81.6856
+Jaluco, 33.7778, -78.9767
+James Crossroads, 33.6314, -80.2164
+James Island, 32.7333, -79.9500
+Jamestown(Florence), 34.2283, -79.6044
+Jamestown(Horry), 33.8289, -79.0725
+Jamestown(Berkeley), 33.2858, -79.6928
+Jamison, 33.5819, -80.8181
+Jason, 34.6644, -83.0789
+Jasper, 32.3428, -80.9494
+Jedburg, 33.0556, -80.2386
+Jefferson, 34.6500, -80.3892
+Jenkinsville, 34.2672, -81.2886
+Jennings, 34.2403, -81.1556
+Jennys, 32.9500, -81.2333
+Jericho, 32.7589, -80.3167
+Jernigan Crossroads, 34.2050, -79.9475
+Jernigans Crossroads, 34.1133, -78.9022
+Joanna, 34.4147, -81.8114
+Jocassee, 34.9708, -82.9375
+Johns, 34.8333, -81.6833
+Johns Island, 32.7922, -80.1083
+Johns Mill, 34.6258, -83.1078
+Johnson City, 34.9653, -81.9892
+Johnson Corner, 33.4667, -79.3647
+Johnson Crossroads(Aiken), 33.3911, -81.6847
+Johnson Crossroads(Edgefield), 33.7717, -82.0522
+Johnson Crossroads(Florence), 34.0347, -79.8225
+Johnson Hospital, 33.7497, -79.4481
+Johnsons Landing, 32.9967, -81.4908
+Johnsonville, 33.8178, -79.4494
+Johnston, 33.8319, -81.8011
+Johnstown, 33.4928, -81.8764
+Jones Crossroads(Aiken), 33.7650, -81.5444
+Jones Crossroads(Florence), 34.0711, -79.8658
+Jones Crossroads(Horry), 33.9747, -79.1806
+Jones Crossroads(Saluda), 33.9681, -81.6536
+Jones Crossroads(Lancaster), 34.6508, -80.7664
+Jonestown, 33.9464, -79.2411
+Jonesville(Colleton), 32.7361, -80.8161
+Jonesville(Union), 34.8358, -81.6811
+Jordan(Greenville), 35.0431, -82.2525
+Jordan(Clarendon), 33.6058, -80.2092
+Jordan Mill, 34.4069, -80.5078
+Jordania, 34.6833, -82.9333
+Jordanville, 33.8992, -79.2372
+Joshua, 32.8539, -80.0144
+Judson, 34.8500, -82.4333
+Juniper Bay, 33.8711, -79.1697
+Kathwood(Aiken), 33.3442, -81.8444
+Kathwood(Lexington), 33.9833, -81.0833
+Kellehan Crossroads, 33.5906, -79.6794
+Kelly, 34.8122, -81.5972
+Kellytown(Darlington), 34.3531, -80.1397
+Kellytown(Kershaw), 34.2478, -80.7342
+Kelsey Cove Landing, 32.9564, -80.4064
+Kelton, 34.8333, -81.5797
+Kemper, 34.3281, -79.1997
+Kennedy Crossroads, 34.0792, -79.5858
+Kennedy Mill, 34.8536, -81.7681
+Kensington(Georgetown), 33.3667, -79.2833
+Kensington(Berkeley), 33.1303, -79.8403
+Kent, 33.4289, -79.4825
+Keowee(Oconee), 34.6953, -82.8786
+Keowee(Abbeville), 34.3869, -82.4256
+Kershaw, 34.5517, -80.5839
+Ketchuptown, 34.1019, -79.1556
+Key, 34.5167, -79.6500
+Keys Field, 33.7433, -79.0681
+Kibler, 34.2317, -81.4494
+Kiffs Crossroads, 34.1786, -80.1436
+Kilgore, 34.6928, -81.9956
+Killgo, 34.2500, -80.6000
+Killian, 34.1381, -80.9464
+Kimberly, 34.6625, -79.9589
+Kinards, 34.3803, -81.7775
+King Circle, 34.7000, -80.7833
+King Creek Landing, 32.9208, -81.4828
+Kings Creek, 35.0739, -81.4369
+Kingsburg, 33.8803, -79.4522
+Kingstree, 33.6675, -79.8308
+Kingville, 33.8056, -80.6978
+Kirkland, 34.2961, -80.6114
+Kirkley Mill, 34.4978, -80.5125
+Kirksey, 34.0311, -82.0417
+Kirkwood, 34.2500, -80.6000
+Kitchings Mill, 33.5783, -81.4775
+Kittredge, 33.0694, -79.9764
+Kline, 33.1258, -81.3428
+Klondike, 33.6908, -79.1181
+Kneece, 33.8717, -81.5114
+Knightsville, 33.0114, -80.2381
+Knotty Branch, 33.9208, -79.1583
+Knox, 34.7217, -81.0811
+Konig, 33.7117, -78.9219
+Koonce, 34.1367, -79.2922
+Kress, 32.6433, -80.8844
+La France, 34.6119, -82.7653
+Ladson, 32.9856, -80.1100
+Lake City, 33.8708, -79.7556
+Lake Forest, 34.8708, -82.3417
+Lake Lanier, 35.1833, -82.1833
+Lake Murray Shores, 34.0747, -81.4844
+Lake Shores, 34.2758, -82.0617
+Lake Swamp, 34.2167, -80.0000
+Lake Taro, 34.7672, -82.2842
+Lake View, 34.3456, -79.1658
+Lakemont, 35.0647, -82.6297
+Lakeside, 34.7769, -82.4297
+Lakewood(Horry), 33.6269, -78.9633
+Lakewood(York), 35.0208, -81.0450
+Lamar, 34.1686, -80.0628
+Lambert, 33.3258, -79.5725
+Lambrick, 33.3061, -80.7347
+Lambs, 32.8864, -80.0681
+Lancaster, 34.7203, -80.7711
+Lando, 34.7761, -81.0103
+Landrum, 35.1750, -82.1894
+Lands End, 32.4000, -80.5833
+Landsford, 34.7744, -80.9214
+Lane, 33.5214, -79.8789
+Lanes Creek, 33.4994, -79.3633
+Lanford, 34.6333, -81.9750
+Langfords Crossroads, 34.2081, -80.9078
+Langley, 33.5178, -81.8442
+Lathem, 34.8333, -82.6167
+Latimer, 34.1319, -82.5928
+Latta, 34.3369, -79.4314
+Laughlin, 34.1958, -79.4758
+Laurel Bay, 32.4500, -80.7833
+Laurel Hill, 32.7217, -80.2867
+Laurel Hill Plantation, 33.0539, -79.5486
+Laurens, 34.4989, -82.0144
+Lawson, 34.9775, -81.9114
+Lawton, 32.1433, -80.7886
+Lawtonville Crossroads, 32.7544, -81.2708
+Leawood, 34.8917, -82.4033
+Lebanon(Anderson), 34.6181, -82.6914
+Lebanon(Fairfield), 34.4114, -81.2050
+Lee Crossroads, 33.8714, -79.6664
+Leeds, 34.6294, -81.3964
+Lees, 33.3483, -81.2119
+Lees Crossroads(Darlington), 34.3000, -80.0858
+Lees Crossroads(Chesterfield), 34.7264, -80.1883
+Leesburg, 34.0164, -80.7056
+Leesville, 33.9164, -81.5136
+Legareville, 32.6547, -80.0531
+Lena, 32.7533, -81.2153
+Leo, 33.8333, -79.6153
+Lesslie, 34.8906, -80.9567
+Lester, 34.6792, -79.6511
+Level Land, 34.3275, -82.4758
+Levy, 32.2028, -81.0292
+Lewis, 34.7167, -81.2167
+Lewis Crossroads, 34.3289, -79.9689
+Lewis Turnoul, 34.7786, -81.1336
+Lexington, 33.9814, -81.2364
+Liberty, 34.7878, -82.6925
+Liberty Hill(Charleston), 32.9000, -80.0000
+Liberty Hill(Kershaw), 34.4781, -80.8019
+Liberty Hill(McCormick), 33.9186, -82.1739
+Lickville, 34.6178, -82.3347
+Lighthouse Landing, 32.1819, -80.7392
+Lima, 35.0892, -82.4475
+Limehouse, 32.2125, -81.0708
+Limehouse Station, 32.7714, -80.0803
+Limerick, 33.1358, -79.8153
+Limestone, 33.9033, -82.0339
+Limp, 33.9881, -81.8525
+Lincoln Shire, 34.0500, -81.0333
+Lincolnville, 33.0067, -80.1556
+Lingles Crossroads, 34.7564, -80.6294
+Lions Beach, 33.2000, -80.0167
+Litchfield Beach, 33.4333, -79.1167
+Little Africa, 35.1672, -82.0269
+Little Camden, 34.0000, -81.0500
+Little Edisto, 32.5997, -80.3447
+Little Hell Landing, 33.0611, -81.5636
+Little Mountain, 34.1961, -81.4125
+Little River, 33.8731, -78.6144
+Little Rock, 34.4764, -79.4033
+Little Texas, 34.9678, -82.3992
+Little Town, 33.9592, -78.7375
+Little Vista Heights, 34.9400, -81.9133
+Littleton, 34.1789, -81.1758
+Live Oak, 34.0556, -78.9389
+Livingston, 33.5533, -81.1189
+Lobeco, 32.5525, -80.7436
+Lockhart, 34.7864, -81.4622
+Lockhart Junction, 34.8189, -81.6522
+Lockhart Olk Field, 34.4233, -80.5347
+Locust Hill, 35.0178, -82.3839
+Locust Tree Landing, 33.9578, -79.3325
+Lodge, 33.0678, -80.9539
+Lodge Hall, 33.3328, -79.4747
+Log Jam Landing, 33.5203, -80.3025
+Lone Oak, 34.9922, -81.9800
+Lone Star, 33.6253, -80.5897
+Long Bay Estates, 33.6500, -78.9333
+Long Bottom Ford, 34.8994, -83.1858
+Long Branch(Barnwell), 33.3219, -81.3881
+Long Branch(Laurens), 34.5136, -81.8956
+Long Creek Landing, 32.9353, -80.4031
+Long Point, 34.0244, -78.8806
+Long Ridge, 33.2000, -80.0167
+Longcreek, 34.7733, -83.2592
+Longs, 33.9383, -78.7333
+Longshore, 34.2742, -81.7464
+Longtown, 34.3475, -80.8375
+Longwood, 32.3225, -80.6100
+Longwood Landing, 33.6058, -79.0856
+Lopers Crossroads, 32.9333, -81.2675
+Loris, 34.0561, -78.8906
+Lota, 34.2525, -82.0453
+Lotts Crossroads, 33.0408, -80.2494
+Lower Topsaw Landing, 33.6081, -79.1517
+Lowndes Landing, 32.8683, -80.4039
+Lowndesville, 34.2125, -82.6497
+Lowrys, 34.8039, -81.2394
+Lucknow, 34.2925, -80.3378
+Lugoff, 34.2272, -80.6894
+Lundy Crossroads, 33.8842, -79.1786
+Lunn, 34.3414, -79.9706
+Luray, 32.8136, -81.2400
+Lydia, 34.2889, -80.1125
+Lydia Mills, 34.4586, -81.9019
+Lykes, 33.9386, -80.9031
+Lykesland, 33.9000, -80.8833
+Lyman, 34.9481, -82.1275
+Lynchburg, 34.0600, -80.0717
+Lynches Mill, 34.0258, -79.8128
+Lyndhurst, 33.2500, -81.3667
+Lynwood, 33.5075, -81.8606

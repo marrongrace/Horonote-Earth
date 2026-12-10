@@ -1,0 +1,256 @@
+Cades, 33.7864, -79.7828
+Caesars Head, 35.1056, -82.6236
+Caines, 33.3050, -79.2133
+Cainhoy, 32.9292, -79.8314
+Caldwell, 33.0417, -80.9039
+Caldwell Crossroad, 34.5736, -80.9722
+Calhoun, 34.6925, -82.8317
+Calhoun Falls, 34.0922, -82.5958
+Calhoun Mill, 34.0328, -82.4711
+Callison, 34.0144, -82.1258
+Calvert, 34.9442, -82.0061
+Cambridge, 34.0775, -81.9586
+Camden, 34.2464, -80.6072
+Cameron, 33.5575, -80.7147
+Camp Branch(Florence), 33.9083, -79.8181
+Camp Branch(Hampton), 32.8103, -81.0233
+Camp Cox, 35.0336, -80.8900
+Camp Creek, 34.7608, -80.6958
+Camp Croft, 34.9106, -81.8531
+Camp Gravatt, 33.7381, -81.5853
+Camp Ground, 34.1833, -81.0667
+Camp Long, 33.6781, -81.6197
+Camp Oak, 34.8581, -83.0342
+Camp Rawl, 33.6547, -81.4811
+Camp Saint Christopher, 32.5656, -80.1819
+Campbell, 34.5108, -82.5581
+Campbell Crossroads, 34.6419, -80.1711
+Campfield, 33.3667, -79.2833
+Campobello, 35.1156, -82.1503
+Campton, 35.0286, -82.0642
+Canaan(Orangeburg), 33.3286, -80.9411
+Canaan(Dorchester), 32.9656, -80.2944
+Canaan(Spartanburg), 34.8931, -81.9322
+Canady Crossroads, 33.0558, -80.6203
+Canady Landing, 32.8153, -80.4050
+Canadys, 33.0558, -80.6203
+Cane Savannah, 33.9017, -80.4506
+Cannons Camp Ground, 35.0094, -81.8611
+Canon Hill, 33.7861, -79.1931
+Cantey, 34.3444, -80.6786
+Capehart, 32.4667, -80.8000
+Capitol, 34.0167, -81.0000
+Capitol View, 33.9833, -80.9500
+Capwells Crossroads, 32.7792, -80.2686
+Carem, 34.6983, -81.5681
+Carlisle, 34.5928, -81.4628
+Carlisle, 35.0569, -81.9378
+Carmel, 34.6000, -80.6667
+Carmichael Crossroads, 34.4636, -79.2878
+Carnes Crossroad, 33.0633, -80.0933
+Carolina Mills, 34.4167, -79.3667
+Caromi Village, 33.0000, -80.1000
+Carris, 33.5122, -79.8294
+Carter Landing, 34.1458, -79.5439
+Carters Crossroads(Darlington), 34.1400, -80.1139
+Carters Crossroads(Georgetown), 33.6553, -79.3169
+Cartersville, 34.0861, -80.0289
+Cartwheel Landing, 34.1000, -79.2406
+Carver Heights, 34.0333, -80.9833
+Carvers Bay, 33.7333, -79.4833
+Cash, 34.6183, -79.8775
+Cashion Crossroads, 35.0897, -81.5081
+Cashville, 34.8072, -82.1300
+Caskey, 34.7447, -80.8372
+Cassatt, 34.3644, -80.4361
+Catarrh, 34.5656, -80.3675
+Catawba, 34.8528, -80.9114
+Catchall, 34.0094, -80.4906
+Cateechee, 34.7706, -82.7739
+Catfish Landing, 33.9669, -79.4819
+Causey, 34.2633, -79.0983
+Cauthens Crossroads, 34.6200, -80.7697
+Cayce, 33.9656, -81.0742
+Cedar Creek(Williamsburg), 33.3586, -79.6558
+Cedar Creek(Richland), 34.1844, -81.1319
+Cedar Creek Landing, 33.0528, -79.8819
+Cedar Grove, 33.8361, -79.1244
+Cedar Rock, 34.8739, -82.6403
+Cedar Springs(Charleston), 32.6500, -80.1333
+Cedar Springs(Abbeville), 34.0808, -82.3019
+Cedar Swamp, 33.6567, -79.6675
+Cedar Terrace, 33.9833, -80.9500
+Celriver, 34.9333, -81.0167
+Cementon, 33.3333, -80.4167
+Centenary, 34.0308, -79.3558
+Center Crossroads, 33.6933, -79.3172
+Centerville(Charleston), 32.7339, -79.9689
+Centerville(Dillon), 34.4114, -79.4925
+Centerville(Dorchester), 32.9956, -80.1706
+Central, 34.7242, -82.7814
+Central Crossroads, 33.8878, -79.9131
+Central Pacolet, 34.9133, -81.7486
+Central-Shiloh, 34.2600, -82.3439
+Challedon, 34.0647, -81.1578
+Chandler, 32.9044, -79.7358
+Chandlers, 33.6800, -79.4889
+Chapin, 34.1658, -81.3500
+Chapmans Crossroads, 34.1194, -81.7989
+Chappells, 34.1797, -81.8669
+Charity, 33.0058, -79.8500
+Charleston, 32.7764, -79.9311
+Charleston Base, 32.9000, -80.0667
+Charleston Crossroads, 34.0811, -82.4839
+Charleston Heights, 32.8569, -79.9708
+Charleston Yard, 32.8500, -79.9167
+Chauga Heights, 34.6750, -83.1419
+Chavistown, 34.6947, -79.7681
+Cheddar, 34.5781, -82.4964
+Cheohee, 34.9022, -83.0478
+Cheraw, 34.6975, -79.8836
+Cherokee, 34.9333, -81.9333
+Cherokee Falls, 35.0647, -81.5425
+Cherokee Forest, 34.8972, -82.3303
+Cherokee Memorial Hospital, 35.0878, -81.6361
+Cherokee Springs, 35.0497, -81.8911
+Cherry Grove Beach, 33.8333, -78.6500
+Cherry Hill(Williamsburg), 33.4181, -79.6022
+Cherry Hill(Berkeley), 33.2286, -79.9433
+Cherry Point Landing, 32.3261, -80.9172
+Cherry Road, 34.9333, -81.0167
+Cherrys Crossing, 34.6550, -82.8353
+Chesnee, 35.1483, -81.8611
+Chester, 34.7047, -81.2144
+Chester County Hospital, 34.6842, -81.1831
+Chesterfield, 34.7358, -80.0883
+Chestnut Crossroads, 33.9239, -78.7631
+Chestnut Hills, 34.8167, -82.4000
+Chestnut Springs, 35.1742, -82.4033
+Chick Springs, 34.9269, -82.2808
+Chickasaw Point, 34.5167, -82.9833
+Chicora, 33.2669, -80.1097
+Chicora Place, 32.8667, -79.9833
+Childsbury, 33.0969, -79.9342
+Chinners, 33.9806, -79.1456
+Chinquapin Falls, 33.8253, -81.5225
+Chisolm, 32.5375, -80.6028
+Choppee, 33.5711, -79.3831
+Citadel, 32.8000, -79.9500
+City View, 34.8614, -82.4317
+Clambank, 33.3350, -79.1947
+Claremont, 33.9736, -80.5597
+Clarks Crossroads, 33.7958, -79.8178
+Clarks Hill, 33.6708, -82.1731
+Clatworthy Crossroads, 34.0589, -82.3742
+Claussen, 34.1308, -79.6311
+Clayton, 34.4878, -81.4192
+Clear Pond, 33.1881, -81.0292
+Clearmont, 34.6692, -83.0606
+Clearspring, 34.7167, -82.3000
+Clearwater, 33.4967, -81.8922
+Cleland Crossroads, 32.9389, -81.1181
+Clemson, 34.6833, -82.8375
+Clemson University, 34.6833, -82.8000
+Cleora, 33.8414, -82.0500
+Clevedale, 34.9300, -82.0406
+Cleveland, 35.0722, -82.5275
+Clifton, 34.9794, -81.8181
+Clifton Station, 34.9969, -81.8194
+Climax, 34.0661, -81.4586
+Clinton, 34.4725, -81.8808
+Clio, 34.5794, -79.5467
+Clover, 35.1111, -81.2267
+Clubhouse Crossroads(Dorchester), 32.8978, -80.3228
+Clubhouse Crossroads(Lexington), 33.9600, -81.4022
+Clyburn, 34.4186, -80.5994
+Clyde, 34.3853, -80.1847
+Coachmans Corners, 32.9678, -80.3019
+Coats Crossroad, 34.5083, -80.6367
+Cochrantown, 33.8500, -79.0500
+Cohen Hill, 32.8564, -80.0431
+Cohens Bluff Landing, 32.8414, -81.4267
+Cokesbury, 34.2892, -82.2081
+Cold Point, 34.4217, -82.0461
+Colemans Crossroads, 34.1053, -81.7744
+Coles Crossing, 34.1664, -79.7639
+College Acres, 33.4958, -81.6953
+Colleton, 33.0397, -80.8825
+Colliers, 33.7086, -82.0778
+Collins, 34.8000, -81.0167
+Collins Creek, 33.1572, -79.4108
+Colonel Creek Landing, 34.3689, -80.7972
+Columbia, 34.0006, -81.0350
+Comingtee, 33.0794, -79.9172
+Conch Creek, 33.6656, -79.2019
+Concord(Anderson), 34.5544, -82.6464
+Concord(York), 35.0500, -81.0647
+Concord Crossroads, 32.9919, -81.4222
+Coneross, 34.6667, -83.1000
+Conestee, 34.7681, -82.3500
+Congaree, 33.9044, -80.7953
+Converse, 34.9919, -81.8350
+Converse Heights, 34.9500, -81.9128
+Conway, 33.8358, -79.0481
+Cook, 33.6422, -79.4844
+Cook Corner, 33.4197, -79.6272
+Cook Landing, 32.1950, -81.0006
+Cooke Crossroads(Dorchester), 32.9481, -80.2058
+Cooks Crossroads(Laurens), 34.7242, -82.1656
+Cool Branch, 34.5492, -81.3797
+Cool Spring, 33.9750, -79.1372
+Cooley Springs, 35.1411, -81.9486
+Cooper(P O), 33.7344, -79.6036
+Cooper River Landing, 32.1336, -80.8692
+Coosaw, 32.5450, -80.7736
+Coosawhatchie, 32.5886, -80.9275
+Cope, 33.3778, -81.0072
+Copp Landing, 32.3061, -80.8444
+Cordesville, 33.1319, -79.8836
+Cordova, 33.4353, -80.9211
+Corinth, 34.7122, -82.8961
+Cornwell, 34.6072, -81.1794
+Coronaco, 34.2597, -82.0944
+Cote Bas Landing, 33.0147, -79.9242
+Cottageville, 32.9367, -80.4811
+Cotton Valley, 34.4783, -79.2847
+Couchton, 33.5614, -81.6222
+Couchtown, 33.5667, -81.7333
+Country Club Estates, 34.9333, -81.0167
+County Memorial Hospital, 35.0878, -81.6361
+Courtenay, 34.7131, -82.9197
+Cow Head Landing, 33.5753, -79.4092
+Coward, 33.9731, -79.7472
+Cowden, 33.2867, -81.7964
+Cowpens, 35.0167, -81.8042
+Cox, 34.2833, -81.6167
+Crafts-Farrow State Hospital, 34.0789, -80.9814
+Crane Forest, 34.0500, -81.0333
+Crayton Manor Apartments, 34.5167, -82.6500
+Craytonville, 34.4361, -82.4831
+Crescent, 34.7708, -82.1114
+Crescent Beach, 33.8075, -78.7011
+Creston, 33.5972, -80.6478
+Crestview, 34.2000, -79.7500
+Cribb Crossroads, 33.6444, -79.2850
+Crocketts Crossroad, 34.6919, -80.7878
+Crocketville, 32.9164, -81.0775
+Croft, 33.6222, -81.7011
+Cromer Crossroads, 34.4228, -81.6556
+Crooks Crossroads, 33.7783, -79.4106
+Crosland Park, 33.5817, -81.7011
+Cross, 33.3272, -80.1486
+Cross Anchor, 34.6428, -81.8581
+Cross Hill, 34.3047, -81.9831
+Cross Keys, 34.6319, -81.7769
+Cross Plains, 35.0983, -82.4211
+Cross Roads, 34.5975, -82.9764
+Crosswell, 34.8494, -82.4942
+Crouch, 34.0000, -81.7667
+Crowburg, 34.7850, -80.4461
+Cumberland, 33.3625, -79.4350
+Cummings, 32.7869, -80.9906
+Cunningham, 34.9964, -82.0589
+Cusac Crossroads, 34.0172, -79.8464
+Cypress Crossroads, 34.2167, -80.1350
+Cypress Fork, 33.7500, -80.2167
+Cypress Fork Crossroads, 33.7469, -80.0747
