@@ -1,0 +1,241 @@
+Nahant, 44.1767, -103.7550
+Nahon, 45.3856, -98.4061
+Nance, 44.5833, -98.6833
+Naomi, 43.3306, -96.9242
+Napa Junction, 42.9411, -97.4533
+Naples, 44.7717, -97.5114
+Navan, 45.8667, -101.3833
+Nemo, 44.1942, -103.5044
+New Effington, 45.8564, -96.9200
+New Elm Springs Colony, 43.4889, -97.8286
+New Holland, 43.4272, -98.6089
+New Hope, 45.2833, -98.6667
+New Underwood(Underwood Station), 44.0933, -102.8358
+New Witten, 43.4333, -100.0833
+Newark, 45.9294, -97.7911
+Newell, 44.7147, -103.4203
+Newport, 45.6333, -97.9167
+Nihart, 43.6564, -103.5906
+Nisland, 44.6731, -103.5531
+Nora, 42.9392, -96.7067
+Norbeck, 45.1842, -99.2122
+Nordland, 45.8333, -97.5167
+Norris, 43.4733, -101.1958
+North Bryant, 45.5500, -99.2667
+North Detroit, 45.8000, -98.0333
+North Eagle Butte, 45.0000, -101.2167
+North Riverside, 45.2000, -100.2167
+North Shore, 44.9486, -97.2064
+North Sioux City, 42.5272, -96.4828
+Northville, 45.1556, -98.5789
+Norton Acres, 43.5167, -96.7000
+Norway Center, 43.1272, -96.6281
+Novak, 44.2164, -103.5514
+Nowlin, 44.0497, -101.3022
+Nunda, 44.1622, -97.0186
+Nutley, 45.5500, -97.4333
+O'Neil, 45.1167, -99.3833
+Oacoma, 43.7961, -99.3953
+Oak Gulch, 45.1833, -97.9333
+Oak Hollow, 43.2167, -98.0333
+Oak Lake, 44.5000, -96.5833
+Oakwood, 44.4167, -96.9333
+Odessa, 45.3833, -99.6500
+Oelrichs, 43.1789, -103.2303
+Oglala, 43.1886, -102.7392
+Ohio, 44.3167, -98.9833
+Okaton, 43.8861, -100.8914
+Okobojo, 44.6492, -100.3953
+Okreek, 43.3622, -100.3858
+Ola, 43.6008, -99.2103
+Oldham, 44.2275, -97.3075
+Olean, 45.1333, -98.0333
+Olivet, 43.2408, -97.6750
+Olsonville, 43.1278, -100.6086
+Onaka, 45.1928, -99.4658
+One Road, 45.5500, -97.1333
+Oneida, 44.0667, -98.0333
+Oneota, 45.7167, -98.5333
+Onida, 44.7081, -100.0594
+Ontario, 44.7667, -99.2333
+Opal, 44.8925, -102.4881
+Opdahl, 44.6667, -97.3167
+Oral, 43.4050, -103.2686
+Ordway, 45.5786, -98.4117
+Oreville, 43.8675, -103.6225
+Orient, 44.9003, -99.0889
+Orland, 43.8917, -97.1889
+Ortley, 45.3322, -97.1953
+Orton, 44.7103, -100.8417
+Osceola, 44.4675, -97.8383
+Oslo, 44.2500, -96.9333
+Ottumwa, 44.2336, -101.3467
+Owanka, 44.0222, -102.5869
+Owattonna, 44.9500, -100.0000
+Oxford, 44.7500, -97.2167
+Pahapesto, 43.6333, -100.1667
+Palatine, 43.8000, -98.3833
+Palisade, 43.7167, -96.4667
+Palmyra, 45.9000, -98.6667
+Parade, 45.0239, -101.1042
+Park, 44.8500, -98.9833
+Parker, 43.3975, -97.1361
+Parkston, 43.3989, -97.9833
+Parmelee, 43.3231, -101.0261
+Parnell, 44.2333, -96.5833
+Patricia, 43.2872, -101.5117
+Patten, 43.9000, -98.7333
+Pearl Creek, 44.2333, -98.0333
+Pearl Creek Colony, 44.3286, -97.9133
+Pearsons Corner, 43.1694, -97.3181
+Pedro, 44.4200, -102.1186
+Peever, 45.5431, -96.9544
+Pelican, 44.8500, -97.1833
+Pembrook, 45.5500, -98.8167
+Peninsula Park, 43.9458, -97.0089
+Perkins, 42.8656, -98.0100
+Philip, 44.0394, -101.6647
+Philip Junction, 43.9658, -101.6608
+Phipps, 45.0167, -97.4333
+Pickerel, 45.4667, -97.3833
+Pickstown, 43.0672, -98.5317
+Piedmont, 44.2317, -103.3886
+Pierpont, 45.4956, -97.8308
+Pierre, 44.3683, -100.3506
+Pine Creek, 43.5167, -100.8667
+Pine Ridge, 43.0256, -102.5558
+Pine Ridge Indian Reservation, 43.0167, -102.5500
+Plain Center, 43.1333, -98.4000
+Plainfield, 43.7167, -98.8500
+Plainview(Meade), 43.0167, -102.5500
+Plainview(Miner), 44.6022, -102.1611
+Plainview Colony, 45.5817, -99.0061
+Plana, 45.5192, -98.3089
+Plankinton, 43.7156, -98.4847
+Plano, 43.8000, -97.9000
+Plateau, 45.5167, -102.8833
+Plato, 44.8500, -98.7667
+Platte, 43.3869, -98.8442
+Platte Colony, 43.4697, -99.1256
+Pleasant Grove, 43.5333, -98.9667
+Pleasant Lake, 43.6333, -98.5000
+Pleasant Ridge, 45.5167, -101.4000
+Pluma, 44.3586, -103.7378
+Plummer, 43.8833, -98.8500
+Pollock, 45.9014, -100.2881
+Polo, 44.7794, -99.1092
+Porcupine, 43.2397, -102.3306
+Portage, 45.9000, -98.0667
+Portland, 44.9333, -96.7000
+Potato Creek, 43.5344, -101.9897
+Powell(Edmunds), 45.2886, -99.0306
+Powell(Haakon), 44.0442, -101.4903
+Prairie, 43.0333, -96.7500
+Prairie City, 45.5297, -102.8039
+Prairie View, 45.8667, -101.5167
+Prairie Village, 44.0061, -97.1672
+Presho, 43.9097, -100.0583
+Preston(Brookings), 44.5000, -96.9500
+Preston(Lawrence), 44.3578, -103.8872
+Pringle, 43.6086, -103.5933
+Progressive, 43.4500, -100.1667
+Promise, 45.3328, -100.6033
+Prospect, 43.6833, -101.0833
+Prosper, 43.6333, -98.0167
+Provo, 43.1911, -103.8244
+Pukwana, 43.7781, -99.1811
+Pulaski, 45.1167, -99.1333
+Pumpkin Center, 43.5433, -97.0883
+Pure Water, 43.4500, -100.6167
+Putney, 45.5603, -98.1750
+Quinn, 43.9881, -102.1258
+Raber, 44.3000, -99.8500
+Racine, 45.3667, -97.4167
+Rainbow, 45.5167, -102.4000
+Rainy Creek, 44.3000, -102.1833
+Ralph, 45.7767, -103.0656
+Rames, 43.0333, -99.8167
+Ramona, 44.1194, -97.2161
+Ramsey, 43.8000, -97.1833
+Randolph, 45.2428, -98.2094
+Rapid City, 44.0806, -103.2306
+Raritan, 45.4500, -97.5500
+Rauville, 44.9797, -97.1056
+Ravenna, 43.9000, -97.9000
+Ravinia, 43.1367, -98.4264
+Raymond, 44.9125, -97.9386
+Red Elm, 45.0553, -101.7836
+Red Fish, 43.8000, -101.0000
+Red Iron Lake, 45.6833, -97.2833
+Red Lake, 43.7167, -99.1833
+Red Rock, 43.6333, -96.4667
+Red Scaffold, 44.7669, -101.8433
+Red Shirt, 43.6675, -102.8983
+Redfern, 44.0025, -103.6444
+Redfield, 44.8758, -98.5183
+Redfield State Hospital, 44.8881, -98.5244
+Redig, 45.2711, -103.5478
+Redowl, 44.6978, -102.5528
+Redstone, 44.1500, -97.7833
+Ree, 42.9333, -98.2833
+Ree Heights, 44.5186, -99.1997
+Reliance, 43.8789, -99.6028
+Renel Heights, 44.1667, -103.1000
+Renner, 43.6456, -96.7281
+Renner Corner, 43.6453, -96.7111
+Reno, 43.9147, -103.6169
+Reva, 45.5453, -103.0839
+Revillo, 45.0167, -96.5708
+Rex, 43.8833, -99.7000
+Rhoades, 43.2167, -99.3333
+Rhoda, 43.3000, -98.7500
+Rich Valley, 44.0333, -100.4167
+Richfield, 44.8333, -98.0333
+Richland, 42.7594, -96.6525
+Richmond, 45.5228, -98.6186
+Ridgeland, 45.5167, -100.6000
+Ridgeview, 45.0850, -100.8000
+Ring Thunder, 43.4333, -100.8667
+Riverside, 43.7228, -97.9481
+Riverside Colony, 44.4864, -98.1389
+Riverview, 44.1500, -96.7167
+Robins, 43.2667, -103.1833
+Rochford, 44.1244, -103.7192
+Rock Creek, 43.8833, -97.6667
+Rockdale, 44.4167, -99.1000
+Rockerville, 43.9581, -103.3581
+Rockford, 45.7000, -102.3833
+Rockham, 44.9039, -98.8244
+Rockport, 43.6500, -97.7833
+Rockport Colony, 43.5819, -97.8386
+Rocky Ford(Fall River), 43.2864, -103.5978
+Rocky Ford(Mellette), 43.7667, -101.1333
+Rockyford, 43.4972, -102.5017
+Rolling Green, 45.7833, -101.9000
+Roscoe, 45.4486, -99.3383
+Rose, 43.8000, -99.9167
+Rose Hill, 44.3167, -98.7500
+Rosebud, 43.2328, -100.8531
+Rosebud Indian Reservation, 43.2333, -100.8500
+Rosedale Colony, 43.7167, -98.0333
+Rosefield, 43.3833, -97.3333
+Roseland, 43.6333, -99.6667
+Rosette, 45.5500, -99.0500
+Rosholt, 45.8667, -96.7311
+Roslyn, 45.4953, -97.4906
+Roswell, 44.0072, -97.6956
+Roubaix, 44.2758, -103.6658
+Rouse, 42.9333, -98.1667
+Rousseau, 44.3164, -100.0711
+Rowe, 44.1500, -100.3167
+Rowena, 43.5203, -96.5556
+Roy, 45.0167, -99.7667
+Rudebusch Corner, 45.4283, -97.1542
+Rudolph, 45.3481, -98.5358
+Rumford, 43.1267, -103.6975
+Rumpus Ridge, 43.5806, -97.1883
+Running Bird, 43.6000, -101.0000
+Running Water, 42.8000, -98.0167
+Rusk, 45.2833, -97.5500
+Ruskin Park, 44.0056, -98.0961
+Rutland, 44.0894, -96.9669

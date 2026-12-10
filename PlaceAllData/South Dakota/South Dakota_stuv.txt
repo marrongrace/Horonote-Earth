@@ -1,0 +1,212 @@
+Salem, 43.7242, -97.3886
+Sanator, 43.6967, -103.6053
+Sand Creek, 44.3333, -98.6333
+Sangamon, 45.5500, -99.4000
+Sanner, 45.0167, -100.1167
+Sansarc, 44.5067, -101.0344
+Saratoga, 45.1167, -99.2667
+Savo, 45.9000, -98.4167
+Savoy, 44.3525, -103.9308
+Scandinavia, 44.5833, -96.5333
+Scenic, 43.7797, -102.5544
+Schaeferville, 44.1214, -103.2950
+Schmidt Landing, 45.3797, -96.5606
+Schriever, 43.1167, -98.9667
+Scotch Cap, 45.5167, -102.6500
+Scotland, 43.1497, -97.7172
+Scovil, 43.9500, -100.8833
+Seim, 45.7667, -102.2500
+Selby, 45.5064, -100.0317
+Seneca, 45.0617, -99.5117
+Sevenmile Corner, 43.8358, -101.6600
+Shadehill, 45.7656, -102.1789
+Shady Beach, 45.4036, -96.6317
+Sharon, 43.3000, -97.8167
+Sharps Corner, 43.3897, -102.3981
+Sheffield, 44.4131, -98.0736
+Shelby(Buffalo), 43.9481, -99.1869
+Shelby(Brown), 45.7000, -98.1833
+Sheridan, 44.8500, -97.0667
+Sherman, 43.7592, -96.4758
+Shindler, 43.4750, -96.6483
+Shyne, 44.1000, -102.4333
+Sidney, 45.7000, -102.7667
+Signal, 43.2833, -98.8667
+Silver City, 44.0844, -103.5633
+Silver Creek, 44.0667, -98.1500
+Silverlake, 43.4667, -97.4667
+Sinai, 44.2444, -97.0406
+Sioux, 43.7667, -100.2833
+Sioux Falls, 43.5500, -96.7000
+Sioux Falls Junction, 43.9792, -96.6892
+Sioux Sanitorium, 44.0767, -103.2711
+Sioux Valley, 42.8667, -96.6167
+Sioux Valley Hospital, 43.5356, -96.7425
+Sisseton, 45.6647, -97.0494
+Sisseton Indian Reservation, 45.6667, -97.0500
+Sitka, 45.5169, -100.1858
+Skyway, 44.1667, -103.1000
+Slim Butte, 43.0761, -102.8203
+Smith, 43.7167, -99.0833
+Smiths Park, 43.9350, -96.9967
+Smithwick, 43.3014, -103.2178
+Snake Creek, 45.5847, -100.5856
+So Dak Park, 45.4167, -96.8667
+Soldier Creek, 43.3236, -100.8878
+Sommerville, 45.7747, -102.1747
+Sorum, 45.4497, -102.9289
+South Creek, 44.0500, -100.9833
+South Dakota Park, 45.4175, -96.7006
+South Detroit, 45.7167, -98.0333
+South Forest City, 44.9500, -100.3500
+South Riverside, 45.1167, -100.2500
+South Shore, 45.1058, -96.9283
+Spain, 45.7031, -97.7856
+Spearfish, 44.4908, -103.8589
+Spencer, 43.7275, -97.5928
+Spink, 42.8519, -96.7467
+Spink Colony, 44.7467, -98.2917
+Spirit Lake, 44.5000, -97.5833
+Spirit Mound, 42.8667, -96.9500
+Split Rock, 43.5333, -96.5833
+Spokane, 43.8414, -103.3794
+Spottswood, 44.6522, -98.5053
+Spring Creek(Todd), 43.1175, -101.0222
+Spring Creek(Moody), 44.1500, -96.5833
+Spring Creek Colony, 45.9092, -98.8783
+Spring Grove, 45.4631, -97.0497
+Spring Hill, 44.4167, -99.2333
+Spring Valley, 43.2833, -97.0833
+Spring Valley Colony, 44.0406, -98.8867
+Springfield, 42.8542, -97.8969
+St Ann Hospital, 44.9111, -97.1208
+St Charles, 43.0869, -99.0950
+St Francis, 43.1444, -100.9047
+St Johns Hospital, 44.3619, -98.2111
+St Joseph Hospital, 43.7139, -98.0083
+St Lawrence, 44.5178, -98.9375
+St Lukes Hospital, 45.4617, -98.4789
+St Onge, 44.5467, -103.7206
+Stamford, 43.8950, -101.0886
+Standing Rock Indian Reservation, 45.7667, -101.0833
+Stanley Corner, 43.5433, -97.3875
+Star, 43.0500, -97.0833
+Star Prairie, 43.2167, -100.0833
+Starr, 43.4667, -98.0500
+Stena, 45.8000, -97.9000
+Stephan, 44.2481, -99.4528
+Sterling, 44.4167, -96.8167
+Stewart, 43.1167, -99.7167
+Stickney, 43.5892, -98.4369
+Stockholm, 45.0997, -96.8017
+Stone Bridge, 44.6022, -97.0594
+Stoneville, 44.7336, -102.6542
+Stony Butte, 44.0667, -100.3000
+Storla, 43.8636, -98.3511
+Strandburg, 45.0442, -96.7603
+Stratford, 45.3164, -98.3044
+Stratosphere Bowl, 43.9767, -103.3453
+Strool, 45.5006, -102.8044
+Sturgis, 44.4097, -103.5086
+Sully, 43.3833, -99.6000
+Sulphur, 44.8767, -102.9131
+Summit, 45.3044, -97.0361
+Sumner, 45.0167, -98.1667
+Sun Prairie, 43.8000, -97.4500
+Sunnyside, 44.2167, -102.3000
+Sunnyview, 44.3447, -96.7850
+Surprise Valley, 43.4833, -101.0167
+Susquehanna, 43.3833, -98.0667
+Sverdrup, 43.7167, -96.7000
+Swan Lake, 43.2167, -97.1000
+Sweet, 43.2167, -97.5833
+Swett, 43.1719, -101.9511
+Sylvia, 43.7333, -100.0333
+Table Mountain, 45.8833, -103.6167
+Tabor, 42.9486, -97.6586
+Tacoma Park, 45.5431, -98.2467
+Tamworth, 45.0167, -99.1500
+Taopi, 43.8000, -96.9667
+Tea, 43.4464, -96.8356
+Terraville, 44.3622, -103.7642
+Terry, 44.3336, -103.8164
+Teton, 44.2869, -100.5075
+Tetonka, 45.1167, -98.3000
+Thatcher, 45.0219, -100.9272
+Theresa, 44.4167, -98.2833
+Thomas, 44.7608, -97.2092
+Thorp, 45.0167, -97.6833
+Three Rivers, 44.9500, -98.5167
+Thunder Butte, 45.2167, -101.6667
+Thunder Hawk, 45.9383, -101.9744
+Tigerville, 43.9767, -103.6394
+Tilford, 44.3003, -103.4294
+Timber Lake, 45.4333, -101.0833
+Tinton, 44.3806, -104.0481
+Tobin, 43.5500, -98.1500
+Tolstoy, 45.2081, -99.6139
+Tomahawk, 44.2119, -103.5281
+Toronto, 44.5731, -96.6422
+Torrey Lake, 43.5500, -98.8333
+Tracy, 44.0667, -100.1833
+Trail, 45.9167, -102.2667
+Trail City, 45.4725, -100.7250
+Trent, 43.9064, -96.6536
+Trenton, 44.2500, -96.7000
+Tripp, 43.2256, -97.9656
+Trojan, 44.3422, -103.8375
+Troy, 45.0375, -96.8650
+Truro, 43.5333, -98.5000
+Tschetter Colony, 43.3667, -97.6833
+Tulare, 44.7381, -98.5094
+Tunerville, 44.8903, -96.6808
+Turkey Ridge, 43.2436, -97.2792
+Turkey Valley, 43.1167, -97.2167
+Turner, 43.2167, -96.9833
+Turton, 45.0497, -98.0953
+Tuthill, 43.1558, -101.4933
+Twin, 45.8833, -103.0000
+Twin Brooks, 45.2058, -96.7792
+Twin Butte, 45.5167, -101.9333
+Twin Lake, 43.9833, -98.2667
+Tyndall, 42.9933, -97.8625
+Union Center, 44.5608, -102.6689
+Unityville, 43.8014, -97.4522
+University, 44.3167, -96.7833
+Upper Red Owl, 44.7333, -102.6500
+Usta, 45.2203, -102.1625
+Utica, 42.9811, -97.4961
+Vail, 45.6000, -102.7667
+Vale, 44.6203, -103.4017
+Valley Springs, 43.5825, -96.4675
+Valleyview, 42.9672, -97.2786
+Van Metre, 44.1594, -100.7933
+Van Order, 44.4167, -99.3500
+Vayland, 44.4936, -98.7986
+Veblen, 45.8631, -97.2872
+Vedin Corner, 43.0825, -97.3986
+Verdon, 45.2439, -98.0972
+Vermillion, 42.7794, -96.9289
+Vermont, 45.2833, -99.2667
+Vessey, 45.8833, -103.1333
+Vestal Springs, 43.8286, -103.6858
+Vetal, 43.2144, -101.3764
+Viborg, 43.1703, -97.0811
+Vickers, 45.4333, -102.5167
+Victor, 45.8689, -96.8325
+Victoria, 44.3950, -103.9072
+Vienna, 44.7031, -97.5011
+Viewfield, 44.2119, -102.8292
+Viking, 45.8833, -102.7500
+Vilas, 44.0106, -97.5969
+Villa Ranchaero, 44.1333, -103.0667
+Villa Trailer Court, 44.1667, -103.1000
+Viola, 43.9833, -98.5000
+Virgil, 44.2908, -98.4239
+Virginia(Union), 43.0000, -96.5333
+Virginia(Dewey), 45.2425, -100.5675
+Vivian, 43.9269, -100.2917
+Volga, 44.3236, -96.9261
+Volin, 42.9572, -97.1800
+Volunteer, 44.5119, -103.1325
+Vrooman, 45.0833, -102.7667

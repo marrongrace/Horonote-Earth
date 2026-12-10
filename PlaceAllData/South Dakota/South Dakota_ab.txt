@@ -1,0 +1,177 @@
+Aberdeen, 45.4647, -98.4861
+Academy, 43.4564, -99.0794
+Ada, 45.3500, -102.4000
+Adrian, 45.5500, -99.1833
+Agar, 44.8383, -100.0742
+Agency, 45.5167, -97.0333
+Ahnberg, 44.3042, -97.0567
+Ajax, 43.8975, -103.1814
+Akaska, 45.3325, -100.1203
+Alban, 45.2000, -96.5333
+Albee, 45.0522, -96.5531
+Albion, 42.9500, -97.9333
+Alcester, 43.0214, -96.6306
+Alden, 44.6833, -99.1000
+Alexandria, 43.6536, -97.7825
+Allen, 43.2808, -101.9239
+Alliance, 43.9000, -96.4833
+Allison, 45.8167, -98.6667
+Allison Crossing, 45.1989, -101.9169
+Alpena, 44.1814, -98.3653
+Alpha, 44.5833, -98.9833
+Alsen, 42.9611, -96.8053
+Alsville, 44.5867, -97.1278
+Altamont, 44.8397, -96.6892
+Alto(Hughes), 44.3300, -100.1269
+Alto(Roberts), 45.4333, -97.1667
+Alton, 44.3167, -96.5833
+Altoona, 44.5833, -98.4000
+America, 43.5500, -99.1833
+Ames, 44.2692, -99.0844
+Amherst, 45.7381, -97.9208
+Anderson, 45.6833, -102.2667
+Andover, 45.4103, -97.9022
+Anina, 43.9833, -98.6333
+Annin, 43.9833, -100.0667
+Antelope, 43.3031, -100.6289
+Antelope Valley, 44.9333, -96.4833
+Appleby, 44.8169, -97.0503
+Applegate, 44.1333, -100.0833
+Appomattox, 45.1333, -100.1167
+Arcade, 44.9333, -99.0167
+Ardmore, 43.0194, -103.6558
+Arena, 45.2000, -99.8667
+Argentine, 43.4333, -103.9833
+Argo, 44.5000, -96.7000
+Argonne, 44.0733, -97.6383
+Argyle, 43.5350, -103.6475
+Arlington, 44.3644, -97.1328
+Arlington Beach, 44.5339, -97.0975
+Armour, 43.3186, -98.3464
+Arpan, 44.7883, -103.6486
+Artas, 45.8881, -99.8061
+Artesian, 44.0092, -97.9206
+Artichoke, 44.9333, -100.1000
+Ashton, 44.9950, -98.4975
+Astoria, 44.5583, -96.5469
+Athboy, 45.5742, -101.9222
+Athol, 45.0089, -98.5961
+Aurora, 44.2842, -96.6853
+Aurora Center, 43.5269, -98.5894
+Avance, 44.9183, -102.2472
+Avon, 43.0050, -98.0594
+Avon Springs, 44.9333, -99.7500
+Badger, 44.4853, -97.2044
+Badnation, 43.6517, -100.3694
+Badus, 44.1500, -97.1833
+Bailey, 43.8000, -99.6833
+Baltic, 43.7614, -96.7400
+Bancroft, 44.4881, -97.7497
+Bangor, 44.3333, -97.0500
+Barnard, 45.7325, -98.4961
+Batesland, 43.1294, -102.1017
+Bath, 45.4683, -98.3233
+Bath Corner, 45.4592, -98.3292
+Battle Mountain National Sanitarium, 43.4375, -103.4758
+Bear Butte, 44.4744, -103.3069
+Bear Creek, 45.0622, -101.4456
+Beardsley, 43.2983, -97.9819
+Beaver, 43.8833, -97.7833
+Beaver Creek, 43.0500, -100.1667
+Beaver Crossing, 44.3828, -104.0033
+Beck, 45.1667, -102.6500
+Becker, 45.5500, -96.8333
+Beebe, 45.4481, -99.1950
+Belford, 43.8833, -98.3667
+Belle, 45.5500, -98.9000
+Belle Fourche, 44.6714, -103.8517
+Belle Plaine, 44.8500, -98.1500
+Belle Prairie, 44.2333, -97.9167
+Belleview, 44.1500, -97.4333
+Belvidere, 43.8319, -101.2711
+Bemis, 44.8350, -96.8481
+Benchmark, 44.2253, -103.5778
+Benclare, 43.5056, -96.4786
+Bend, 44.2278, -103.0097
+Benedict, 44.0667, -97.9000
+Bennett Clarkson Hospital, 44.0778, -103.2519
+Beotia, 45.1833, -98.2000
+Beresford, 43.0806, -96.7733
+Berne, 43.8175, -103.6383
+Bethel, 42.9500, -97.1000
+Bethlehem, 44.2833, -103.5167
+Betts, 43.7064, -98.1458
+Big Bend, 44.0656, -103.4142
+Big Buffalo, 43.8667, -102.0167
+Big Sioux, 42.5333, -96.5000
+Big Springs, 42.9381, -96.6072
+Big Stone City, 45.2917, -96.4625
+Bijou Hills, 43.5181, -99.1494
+Billsburg, 44.4006, -101.6797
+Bison, 45.5203, -102.4608
+Bixby, 45.1483, -102.5614
+Black, 43.3833, -99.9500
+Black Dog, 43.7000, -99.5667
+Black Horse, 45.7158, -101.3803
+Blackhawk, 44.1511, -103.3075
+Blackpipe, 43.3439, -101.2742
+Blacktail, 44.3700, -103.7597
+Blendon, 43.8000, -98.2667
+Blinsmon, 43.9000, -96.5833
+Blom, 44.5833, -96.7000
+Bloomfield, 44.6325, -98.0986
+Blooming Valley, 45.2500, -97.1667
+Bloomingdale, 42.9244, -96.9564
+Blue Bell, 43.7167, -103.4819
+Blumengard Colony, 45.1667, -99.1167
+Blunt, 44.5122, -99.9917
+Bon Homme, 42.8833, -97.7667
+Bon Homme Colony, 42.8667, -97.5333
+Boneita Springs, 44.4450, -102.5619
+Bonesteel, 43.0764, -98.9442
+Bonilla, 44.5828, -98.4989
+Booge, 43.6458, -96.4597
+Bossko, 45.7667, -97.1667
+Bovee, 43.3233, -98.7686
+Bovine, 44.1333, -100.8667
+Bowdle, 45.4531, -99.6536
+Box Elder, 44.1125, -103.0678
+Bradley, 45.0906, -97.6433
+Brainard, 45.7333, -98.4000
+Bramhall, 44.5000, -99.3667
+Brandon, 43.5947, -96.5717
+Brandon Terrace, 43.5833, -96.5667
+Brandt, 44.6636, -96.6239
+Brantford, 44.7667, -97.3833
+Brentford, 45.1603, -98.3225
+Bretton, 44.5167, -99.8500
+Bridger, 44.5458, -101.9108
+Bridgewater, 43.5517, -97.5072
+Bristol, 45.3447, -97.7481
+Britton, 45.7917, -97.7506
+Broadland, 44.4925, -98.3489
+Brookfield, 43.8167, -97.3333
+Brookings, 44.3114, -96.7981
+Brooklyn, 43.1167, -96.8667
+Brothersfield, 43.4667, -97.1000
+Brownsville, 44.2753, -103.6939
+Bruce, 44.4381, -96.8897
+Brunson, 43.4667, -99.8000
+Bryan, 43.1333, -98.2833
+Bryant, 44.5906, -97.4669
+Buffalo, 45.5842, -103.5456
+Buffalo Gap, 43.4917, -103.3125
+Buffalo Trading Post, 43.7833, -96.9333
+Bull Creek, 43.4667, -99.5833
+Bullhead, 45.7656, -101.0803
+Bunker, 44.2386, -101.1014
+Burbank, 42.7453, -96.8289
+Burdette, 44.7050, -98.8000
+Burdick, 45.7833, -102.3833
+Burdock, 43.4531, -103.9928
+Burk, 43.8000, -96.8333
+Burke, 43.1825, -99.2917
+Burkmere, 45.0486, -99.3114
+Burr Oak, 44.2333, -98.6333
+Bushnell, 44.3286, -96.6422
+Butler, 45.2589, -97.7119

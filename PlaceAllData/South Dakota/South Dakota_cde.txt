@@ -1,0 +1,223 @@
+Cactus Flats, 43.8356, -101.8939
+Cadillac, 45.8667, -101.0167
+Cambria, 45.5500, -98.2833
+Camp Crook, 45.5503, -103.9742
+Campbell, 44.6833, -99.2667
+Canadaville, 43.9231, -103.5236
+Canistota, 43.5978, -97.2903
+Canning, 44.3964, -100.0317
+Canova, 43.8811, -97.5042
+Canton, 43.3008, -96.5925
+Canton-Inwood Hospital, 43.3042, -96.5567
+Canyon City, 44.0850, -103.6053
+Capa, 44.1089, -100.9778
+Capital, 43.2167, -97.7000
+Capitola, 44.7500, -98.0333
+Caputa, 43.9939, -102.9817
+Carl, 45.8000, -98.8000
+Carlisle, 45.6500, -98.6667
+Carlock, 43.0819, -99.4344
+Carlton, 44.7667, -98.8833
+Carlyle, 44.2500, -98.4000
+Carpenter, 44.6375, -97.9164
+Carr, 45.1167, -99.7667
+Carroll, 43.4667, -98.7667
+Carter, 43.3872, -100.2022
+Carthage, 44.1711, -97.7161
+Cascade Springs, 43.3333, -103.5500
+Cash, 45.6000, -102.6500
+Castalia, 43.3833, -99.0000
+Castle Rock, 44.9644, -103.4239
+Castlewood, 44.7228, -97.0297
+Cattron, 44.9500, -100.2500
+Cavour, 44.3700, -98.0375
+Cedar, 44.3500, -99.2333
+Cedar Butte, 43.5769, -101.0181
+Cedar Canyon, 45.0236, -102.6900
+Cedar Grove Colony, 43.5303, -98.8075
+Cedar Lake, 43.0667, -101.3000
+Center(McCook), 43.7333, -97.3833
+Center(Aurora), 43.5500, -98.6167
+Center Point, 43.1667, -97.2333
+Centerville, 43.1194, -96.9611
+Central City, 44.3658, -103.7719
+Central Point, 45.2833, -97.3000
+Chamberlain, 43.8108, -99.3303
+Chance, 45.4100, -102.2808
+Chancellor, 43.3722, -96.9867
+Chase, 44.9411, -101.6281
+Chaudoin, 45.2500, -102.4000
+Chautauqua, 43.9803, -97.0597
+Chelsea, 45.1686, -98.7392
+Cherry Creek, 44.6056, -101.4994
+Chery, 44.1500, -98.6333
+Chester, 43.8950, -96.9261
+Cheyenne, 44.3833, -102.1833
+Cheyenne Crossing, 44.2961, -103.8689
+Cheyenne River Indian Reservation, 45.0000, -101.2167
+Childstown, 43.3000, -97.3333
+Choteau Creek, 43.1500, -98.1667
+Civil Bend, 42.6167, -96.6500
+Claire City, 45.8572, -97.1033
+Clare, 44.0667, -96.7000
+Claremont, 45.6719, -98.0153
+Clark, 44.8778, -97.7328
+Clark Colony, 44.7894, -97.9800
+Clarno, 43.9000, -97.3000
+Clayton, 43.4436, -97.6575
+Clear Lake, 44.7458, -96.6806
+Clearfield, 43.1683, -100.0278
+Clearwater, 43.9833, -97.4333
+Clinton, 43.9833, -97.7833
+Cloverleaf Colony, 44.1825, -97.5367
+Cloyd Valley, 45.3667, -99.5167
+Clyde, 44.3333, -98.2833
+Coal Springs, 45.4417, -102.1072
+Cody, 43.6333, -100.5333
+Colfax Corner, 43.0111, -97.0219
+Collins, 44.5833, -97.6667
+Colman, 43.9825, -96.8142
+Colome, 43.2606, -99.7147
+Colton, 43.7861, -96.9272
+Columbia, 45.6131, -98.3122
+Commerce, 43.5167, -96.7000
+Como, 44.2500, -99.2167
+Conata, 43.7286, -102.1883
+Concord, 44.0667, -97.3000
+Conde, 45.1572, -98.0972
+Condon, 43.5500, -99.7000
+Cooper, 43.8000, -98.6167
+Corn Creek, 43.5167, -101.1667
+Cornwall, 44.6667, -98.2833
+Corona, 45.3339, -96.7628
+Corsica, 43.4253, -98.4069
+Corson, 43.6164, -96.5714
+Cortlandt, 45.4500, -98.7667
+Cottonwood, 43.9669, -101.9056
+Cottonwood Lake, 45.4667, -99.5167
+Cottonwood Valley, 43.6000, -100.9000
+Council House, 44.0778, -99.5886
+Crandall, 45.1553, -97.9553
+Crandon, 44.7747, -98.4578
+Craven, 45.4422, -98.9247
+Craven Corner, 45.4478, -98.9256
+Crazy Horse, 43.7667, -103.6000
+Creighton, 44.2550, -102.2075
+Cresbard, 45.1700, -98.9481
+Creston, 43.9106, -102.6983
+Crocker, 45.1053, -97.7844
+Crook City, 44.4414, -103.6331
+Crooked Creek, 43.9500, -102.3833
+Crooks, 43.6647, -96.8106
+Cross Plains, 43.4500, -97.9500
+Crow, 44.0667, -98.8667
+Crow Creek Indian Reservation, 44.0500, -99.4333
+Crow Lake, 43.9575, -98.7386
+Crystal Lake, 43.6333, -98.6333
+Cunningham, 45.0333, -99.8667
+Curlew, 43.5500, -100.1833
+Custer, 43.7667, -103.5983
+Custer State Hospital, 43.7042, -103.5981
+Cuthbert, 43.9678, -98.2236
+Dahlberg, 45.8558, -97.1850
+Dale, 44.1500, -98.5167
+Dalesburg, 42.9769, -96.9039
+Dallas, 43.2361, -99.5167
+Dalzell, 44.3436, -102.3961
+Daneville, 43.1333, -97.1000
+Danforth, 44.2542, -98.8831
+Dante, 43.0386, -98.1839
+Date, 45.3672, -102.6792
+Davis, 43.2575, -96.9953
+Day, 44.8500, -97.6667
+De Grey, 44.2858, -99.9175
+De Smet, 44.3875, -97.5500
+De Witt, 45.7833, -102.1167
+Deadwood, 44.3767, -103.7292
+Dearborn, 44.3333, -98.4000
+Deerfield, 44.0172, -103.8336
+Delaney, 45.6000, -101.9167
+Delapre, 43.4667, -96.8167
+Delaware, 43.2167, -96.8667
+Dell Rapids, 43.8261, -96.7058
+Delmont, 43.2675, -98.1619
+Dempster, 44.6319, -96.9514
+Denby, 43.0608, -102.3372
+Dennis, 43.2614, -103.8664
+Denver, 44.3833, -97.2000
+Devoe, 45.0917, -98.8783
+Dewey, 43.5308, -104.0406
+Dexter, 45.1000, -97.2833
+Dezera, 43.1653, -98.5014
+Diamond, 45.7372, -96.6911
+Diana, 43.9833, -97.9000
+Dickens, 43.1167, -99.4833
+Dimock, 43.4742, -97.9853
+Dixon, 43.3833, -99.4728
+Dog Ear, 43.2167, -99.9500
+Doland, 44.8958, -98.1003
+Dolton, 43.4908, -97.3853
+Dorman, 43.9833, -99.8333
+Douglas, 44.6833, -99.4833
+Draper, 43.9261, -100.5400
+Dry Wood Lake, 45.6000, -97.1167
+Dryden, 43.1667, -103.3000
+Dudley, 43.3114, -103.8178
+Duell, 45.3500, -102.6500
+Dumarce, 45.7833, -97.4000
+Dumont, 44.2386, -103.7983
+Dunkel, 43.8667, -100.5167
+Dupree, 45.0475, -101.6006
+Duxbury, 45.2411, -98.4947
+Eagle, 43.5719, -99.0906
+Eagle Butte, 45.0025, -101.2331
+Eakin, 44.6156, -100.0328
+Earling, 43.8833, -99.9500
+East Choteau, 43.2333, -98.1667
+East Hanson, 45.3667, -98.0333
+East Rondell, 45.2833, -98.2833
+East Sioux Falls, 43.5269, -96.6083
+Easter, 45.6167, -96.9167
+Eden, 45.6167, -97.4194
+Edens, 43.3000, -99.4667
+Edgemont, 43.3011, -103.8250
+Edgerton, 43.7167, -97.6667
+Edison, 43.7167, -96.5833
+Edna, 43.7333, -99.9167
+Egan, 43.9992, -96.6486
+Egeland, 45.1833, -97.3000
+Elbon, 44.2808, -101.6881
+Elida, 44.9500, -99.8833
+Elk Point, 42.6833, -96.6833
+Elkton, 44.2361, -96.4808
+Elliott, 43.9000, -98.2667
+Ellis, 43.5625, -96.8303
+Ellis Corner, 43.6017, -96.8306
+Elliston, 43.2167, -99.5833
+Ellisville, 44.9500, -99.5000
+Ellston, 43.0333, -99.1333
+Ellsworth, 44.1667, -103.1000
+Ellsworth Air Force Base, 44.1667, -103.1000
+Elm Springs, 44.3133, -102.5272
+Elm Springs Colony, 43.5500, -97.9833
+Elmira, 44.9333, -97.0667
+Elmore, 44.3156, -103.8869
+Elrod, 44.8864, -97.5733
+Elroy, 45.1167, -99.5000
+Elvira, 44.0500, -98.9833
+Emanuel, 43.1167, -97.9333
+Emerson, 45.2000, -99.0167
+Emery, 43.6017, -97.6222
+Emmet, 42.9828, -96.7458
+Empire, 44.6167, -103.4000
+Englewood(Lawrence), 44.2969, -103.7842
+Englewood(Perkins), 45.2667, -102.1167
+Enning, 44.5756, -102.5628
+Epiphany, 43.8492, -97.6614
+Erskine, 43.4331, -103.5644
+Erwin, 44.4875, -97.4447
+Esmond, 44.2622, -97.7711
+Estelline, 44.5747, -96.9019
+Ethan, 43.5478, -97.9878
+Eureka, 45.7694, -99.6192
+Exline, 44.8500, -98.6500

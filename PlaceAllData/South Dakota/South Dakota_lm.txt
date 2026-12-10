@@ -1,0 +1,184 @@
+La Belle, 45.8833, -97.4167
+La Plant, 45.1447, -100.6511
+La Prairie, 45.2167, -98.3667
+La Roche, 43.4667, -99.1167
+La Valley, 43.3833, -96.7500
+LaBolt, 45.0508, -96.6764
+Lacy, 44.4956, -100.7008
+LaDelle, 44.6753, -98.1186
+Ladner, 45.8272, -103.7275
+Lafayette, 43.9833, -99.5833
+Lafoon, 45.0333, -99.0167
+Lake Andes, 43.1564, -98.5411
+Lake Byron, 44.5833, -98.1667
+Lake Campbell, 44.3167, -96.7833
+Lake City, 45.7253, -97.4142
+Lake Creek, 44.0333, -102.0667
+Lake Flat, 44.0333, -102.3000
+Lake George, 43.4667, -99.0000
+Lake Hendricks, 44.4833, -96.4833
+Lake Hill, 44.0333, -102.1833
+Lake Norden, 44.5806, -97.2089
+Lake Preston, 44.3636, -97.3769
+Lake Sinai, 44.2500, -97.0667
+Lake View, 43.9833, -97.0667
+Lakeside, 44.1833, -102.5833
+Laketon, 44.5000, -97.0667
+Lakeview, 43.1036, -100.7478
+Lamro, 43.3833, -99.8333
+Landing Creek, 43.2833, -98.6167
+Lane, 44.0697, -98.4247
+Langford, 45.6025, -97.8300
+Lansing, 45.8000, -98.1500
+Lantry, 45.0144, -101.4311
+Le Roy, 44.0667, -97.0667
+Le Sueur, 44.5000, -97.7667
+Lead, 44.3522, -103.7647
+Lebanon, 45.0697, -99.7694
+Lee, 45.4500, -96.9000
+Lees Corner, 44.0775, -99.3250
+Lemmon, 45.9408, -102.1589
+Lennox, 43.3542, -96.8917
+Leola, 45.7228, -98.9406
+Lesterville, 43.0394, -97.5953
+Letcher, 43.8972, -98.1383
+Lien, 45.8833, -96.9167
+Lily, 45.1814, -97.6831
+Limestone, 43.1667, -103.1833
+Linden Beach, 45.4047, -96.6483
+Linn, 44.8500, -98.8833
+Lisbon, 43.6333, -98.1500
+Little Buffalo, 43.8667, -101.8500
+Little Eagle, 45.6758, -100.8039
+Little Oak, 45.5167, -101.1667
+Littleburg, 43.0450, -100.4517
+Lockwood, 45.3667, -96.5667
+Lodgepole, 45.8047, -102.6603
+Lodi(Clay), 42.9825, -96.9836
+Lodi(Spink), 44.8500, -98.4000
+Lone Rock, 43.8833, -96.4833
+Lone Tree, 43.9789, -96.7289
+Long Hollow, 45.6833, -97.1667
+Long Lake, 45.8567, -99.2047
+Long Lake Colony, 45.6067, -98.8192
+Longvalley, 43.4667, -101.5000
+Loomer, 43.0333, -103.1333
+Loomis, 43.7939, -98.1042
+Lowe, 44.9333, -96.5833
+Lower Brule, 44.0789, -99.5811
+Lower Brule Indian Reservation, 44.0833, -99.5833
+Lowry, 45.3161, -99.9822
+Loyalton, 45.2864, -99.2792
+Lucas, 43.2897, -99.2161
+Lucerne, 44.2392, -101.5258
+Ludlow, 45.8344, -103.3761
+Lund, 43.9833, -100.1833
+Lura, 45.1833, -97.1167
+Lyman, 43.8811, -99.7392
+Lyon, 43.8833, -98.9833
+Lyons, 43.7231, -96.8675
+Lyonville, 43.8778, -98.9703
+Macs Corner, 44.2519, -99.4411
+Madison, 44.0061, -97.1136
+Madra, 45.9300, -99.7161
+Madsen Beach, 45.4603, -96.7394
+Mahto, 45.7586, -100.6758
+Maitland, 44.3975, -103.8011
+Maltby, 45.4333, -102.7500
+Manchester, 44.3692, -97.7203
+Manderson, 43.2353, -102.4703
+Mansfield, 45.2431, -98.5625
+Maple Leaf, 45.9247, -100.8903
+Mapleton, 43.6333, -96.7000
+Marcus, 44.6581, -102.2728
+Marcy Colony, 43.4000, -97.9833
+Marietta, 43.3919, -103.9189
+Marindahl, 43.0333, -97.2167
+Marion, 43.4231, -97.2603
+Marksville, 45.0694, -100.3769
+Marlar, 44.1500, -98.8667
+Marlow, 45.9208, -97.3853
+Marshfield, 45.6000, -102.4500
+Martin, 43.1725, -101.7322
+Marty, 42.9925, -98.4247
+Marvin, 45.2614, -96.9122
+Mathews, 44.2500, -97.5667
+Mattison, 44.3000, -101.3333
+Maurice, 44.3978, -103.8972
+Maurine, 45.0231, -102.5931
+Mawl Springs, 44.0872, -102.8000
+Maxwell Colony, 43.1822, -97.6342
+Maydell, 45.0167, -97.5500
+Mayfield, 43.0825, -97.3183
+Mazeppa, 45.2000, -96.9667
+McClure, 44.1500, -100.1833
+McCook Lake, 42.6000, -96.5667
+McGee, 44.0381, -103.3836
+McIntosh, 45.9214, -101.3492
+McKennan Hospital, 43.5342, -96.7147
+McKinley, 45.7833, -97.2833
+McLaughlin, 45.8144, -100.8100
+McNeely, 43.2000, -99.8333
+Meadow, 45.5292, -102.2158
+Meckling, 42.8425, -97.0692
+Medary, 44.2097, -96.7864
+Media, 44.0667, -98.6333
+Mellette, 45.1544, -98.4972
+Melrose, 45.2833, -96.6667
+Menno, 43.2397, -97.5775
+Mercier, 45.4667, -98.6667
+Merritt, 44.1408, -103.5681
+Merton, 44.7667, -97.6500
+Metzgerville, 43.5419, -98.2622
+Middleton, 43.3000, -96.9833
+Midland, 44.0717, -101.1550
+Midway(Yankton), 43.1258, -97.3989
+Midway(Minnehaha), 43.7033, -96.7111
+Midway(Union), 42.8664, -96.7861
+Milbank, 45.2192, -96.6353
+Milesville, 44.4581, -101.6789
+Milford, 44.5833, -98.0333
+Millard, 45.1494, -99.1944
+Millboro, 43.0731, -99.9686
+Miller, 44.5183, -98.9881
+Miller Dale Colony, 44.4000, -99.1125
+Milltown, 43.4236, -97.8014
+Mina, 45.4333, -98.7583
+Miner, 44.0667, -97.7833
+Minnekahta, 43.4306, -103.6878
+Minnesota, 45.8833, -97.0333
+Miranda, 44.9719, -98.9639
+Miscol, 45.6769, -101.1619
+Mission, 43.3058, -100.6578
+Mission Hill, 42.9233, -97.2786
+Mission Ridge, 44.6742, -100.7697
+Mitchell, 43.7094, -98.0294
+Mobridge, 45.5372, -100.4275
+Modena, 45.5500, -99.6500
+Moe, 43.1561, -96.6086
+Moenville, 44.4750, -101.2564
+Molan, 43.2167, -97.4500
+Mondamin, 44.2667, -99.0833
+Monroe, 43.4864, -97.2147
+Montpelier, 45.3833, -99.2667
+Montrose, 43.6986, -97.1833
+Moreau(Dewey), 45.3558, -100.3975
+Moreau(Perkins), 45.2167, -102.2833
+Morgan, 43.9500, -101.0000
+Moritz, 44.8339, -96.5608
+Morningside, 43.5667, -99.5833
+Morningside, 44.3658, -98.1881
+Morristown, 45.9386, -101.7228
+Morton, 45.2833, -97.4333
+Mosher, 43.4683, -100.2978
+Mound City, 45.7253, -100.0681
+Mount Pleasant, 44.9333, -97.6667
+Mount Vernon, 43.7106, -98.2600
+Mud Butte, 45.0047, -102.8772
+Mullen, 43.7667, -100.7500
+Murdo, 43.8883, -100.7125
+Murphy, 44.0444, -103.1267
+Mussman, 43.9500, -100.4167
+Myersville, 44.1033, -103.7386
+Myron, 45.1167, -99.0167
+Mystic, 44.0769, -103.6411

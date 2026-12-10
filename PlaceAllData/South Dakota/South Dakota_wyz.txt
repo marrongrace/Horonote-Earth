@@ -1,0 +1,98 @@
+Wachter, 45.9000, -98.7833
+Wacker, 45.9000, -99.0333
+Wagner, 43.0797, -98.2928
+Wahehe, 42.9667, -98.4000
+Wakonda, 43.0083, -97.1064
+Wakpala, 45.6572, -100.5347
+Waldro, 43.8000, -98.9667
+Walker, 45.9103, -101.0900
+Wall, 43.9925, -102.2411
+Wall Lake, 43.5500, -96.9500
+Wallace, 45.0861, -97.4756
+Walnut Grove, 43.4667, -98.4167
+Walshtown, 43.0333, -97.3333
+Wanblee, 43.5694, -101.6600
+War Creek, 44.1333, -100.5000
+Warbonnet, 43.9992, -103.1328
+Ward, 44.1547, -96.4600
+Warner, 45.3258, -98.4950
+Wasta, 44.0686, -102.4453
+Watauga, 45.9228, -101.5425
+Watertown, 44.8994, -97.1147
+Waubay, 45.3319, -97.3047
+Waverly, 44.9986, -96.9714
+Weaver, 43.3000, -99.9500
+Weber, 45.8833, -98.9000
+Webster, 45.3322, -97.5197
+Webster Grove, 43.5167, -96.7000
+Wecota, 45.1725, -99.1172
+Wellington, 43.5500, -97.0833
+Wendte, 44.2444, -100.6647
+Wentworth, 43.9972, -96.9639
+Wesley, 45.1167, -98.7667
+Wessington, 44.4542, -98.6967
+Wessington Springs, 44.0792, -98.5692
+West Britton, 45.7922, -97.8375
+West Fork, 44.4458, -101.5481
+West Hanson, 45.3667, -98.1667
+West Point, 43.9000, -99.2333
+West Rondell, 45.2833, -98.4000
+Westerville, 42.7667, -96.9167
+Weston, 45.7167, -97.9167
+Westover, 43.7478, -100.6658
+Westport, 45.6489, -98.4967
+Westreville, 42.9242, -97.0231
+Weta, 43.7744, -101.7164
+Wetonka, 45.6253, -98.7675
+Wewela, 43.0106, -99.7806
+Wheatland, 45.1833, -97.4333
+Wheaton, 44.7833, -98.7500
+Whetstone, 43.2167, -98.9833
+White, 44.4347, -96.6494
+White Butte, 45.9406, -102.3619
+White Hill, 45.6000, -102.8833
+White Lake, 43.7303, -98.7133
+White Owl, 44.5922, -102.4303
+White River, 43.5681, -100.7450
+White Rock, 45.9167, -96.5714
+White Swan, 43.0833, -98.5167
+Whitehorse, 45.2706, -100.8861
+Whiteside, 44.5000, -98.6667
+Whitewood, 44.4611, -103.6381
+Whitney, 45.5667, -102.0500
+Whitten, 43.4372, -100.0836
+Wicksville, 44.0961, -102.5881
+Wilbur, 43.6167, -98.8333
+William Hamilton, 44.5833, -99.3667
+Williams Creek, 43.8167, -100.4000
+Willow, 45.7333, -98.8000
+Willow Creek, 43.1167, -99.9500
+Willow Lake, 44.6275, -97.6367
+Wilmot, 45.4086, -96.8575
+Winfred, 43.9972, -97.3619
+Winner, 43.3767, -99.8586
+Winship, 45.9228, -98.5183
+Winsor, 44.4167, -97.0667
+Wismer, 45.7833, -97.4500
+Witten, 43.4333, -100.0833
+Wittenberg, 43.3167, -97.7000
+Wolf Creek, 43.3475, -97.6233
+Wolf Creek Colony, 43.2500, -97.6833
+Wolsey, 44.4078, -98.4744
+Wood, 43.4969, -100.4769
+Woodland, 45.0333, -97.8000
+Woodville, 44.2911, -103.7547
+Woonsocket, 44.0536, -98.2753
+Worthen, 43.5500, -97.9167
+Worthing, 43.3292, -96.7625
+Wortman, 43.1333, -100.0667
+Wounded Knee, 43.1406, -102.3653
+Wright, 43.2167, -100.1667
+Wyandotte, 45.2667, -102.8333
+Yale, 44.4339, -97.9897
+Yankton, 42.8711, -97.3969
+Yankton Indian Reservation, 43.1333, -98.4333
+Yellowhorse Ford, 45.2803, -100.7967
+Zell, 44.8969, -98.7281
+Zeona, 45.1933, -102.9119
+Zickrick, 43.7833, -100.5167
