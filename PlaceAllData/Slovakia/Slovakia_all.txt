@@ -1,0 +1,121 @@
+Banská Bystrica, 48.7333, 19.1167
+Banská Štiavnica, 48.4667, 18.9333
+Bardejov, 49.3000, 21.2667
+Bratislava, 48.1500, 17.1167
+Brezno, 48.8333, 19.6500
+Bytca, 49.2333, 18.6000
+Bánovce nad Bebravou, 48.7167, 18.2333
+Cadca, 49.4333, 18.8000
+Cana, 48.6167, 21.3000
+Cierna nad Tisou, 48.4167, 22.0833
+Cierny Balog, 48.7500, 19.6667
+Detva, 48.5167, 19.4667
+Dobšiná, 48.8167, 20.3833
+Dolný Kubín, 49.2000, 19.2833
+Drienov, 48.8833, 21.2833
+Dubnica nad Váhom, 48.9667, 18.1500
+Dunajská Streda, 48.0167, 17.5833
+Fil'akovo, 48.2833, 19.8500
+Galanta, 48.2000, 17.7167
+Giraltovce, 49.1167, 21.5167
+Handlová, 48.7333, 18.7667
+Hanušovce nad Topl'ou, 49.0333, 21.5000
+Hlohovec, 48.4167, 17.7833
+Holíc, 48.8167, 17.1667
+Hrinová, 48.6000, 19.5167
+Humenné, 48.9333, 21.9167
+Jablonica, 48.6167, 17.4167
+Jelšava, 48.6500, 20.2333
+Jur, 48.2500, 17.2167
+Kaschau > Košice, 48.7167, 21.2500
+Kassa > Košice, 48.7167, 21.2500
+Kezmarok, 49.1333, 20.4167
+Kokava nad Rimavicou, 48.5667, 19.8333
+Kolárovo, 47.8667, 18.0333
+Komárno, 47.7500, 18.1500
+Košice, 48.7167, 21.2500
+Kremnica, 48.7167, 18.9000
+Krompachy, 48.9333, 20.8667
+Kúty, 48.6667, 17.0500
+Levice, 48.2167, 18.6167
+Levoca, 49.0333, 20.6000
+Lipany, 49.1667, 20.9667
+Liptovská Teplicka, 48.9833, 20.1000
+Liptovský Mikuláš, 49.1000, 19.6167
+Lucenec, 48.3333, 19.6667
+Lysá pod Makytou, 49.2000, 18.2167
+Makov, 49.3833, 18.5000
+Malacky, 48.4500, 17.0000
+Margecany, 48.9000, 21.0167
+Martin, 49.0833, 18.9167
+Medzilaborce, 49.2667, 21.9167
+Michalovce, 48.7500, 21.9167
+Modra, 48.3500, 17.2833
+Murán, 48.7667, 20.0333
+Myjava, 48.7500, 17.5667
+Neusohl > Banská Bystrica, 48.7333, 19.1167
+Nitra, 48.3333, 18.0833
+Nová Bana, 48.4333, 18.6500
+Nováky, 48.7167, 18.5667
+Nové Mesto nad Váhom, 48.7667, 17.8167
+Nové Zámky, 47.9833, 18.1833
+Námestovo, 49.4167, 19.5000
+Partizánske, 48.6500, 18.3833
+Pezinok, 48.3000, 17.2833
+Piešt'any, 48.6000, 17.8333
+Poprad, 49.0500, 20.3000
+Povazská Bystrica, 49.1333, 18.4500
+Pozsony > Bratislava, 48.1500, 17.1167
+Pressburg > Bratislava, 48.1500, 17.1167
+Prešov, 49.0000, 21.2500
+Prievidza, 48.7833, 18.6167
+Púchov, 49.1333, 18.3333
+Radvan nad Laborcom, 49.1167, 21.9333
+Rimavská Sobota, 48.3833, 20.0333
+Roznava, 48.6667, 20.5333
+Rusovce, 48.0667, 17.1667
+Ruzomberok, 49.1000, 19.3000
+Sabinov, 49.1000, 21.1000
+Secovce, 48.7167, 21.6667
+Secovská Polianka, 48.7833, 21.7000
+Sena, 48.5667, 21.2500
+Senec, 48.2333, 17.4000
+Senica, 48.6833, 17.3667
+Sered', 48.2833, 17.7333
+Skalica, 48.8500, 17.2333
+Snina, 48.9833, 22.1167
+Sobrance, 48.7500, 22.1833
+Sol', 48.9333, 21.6000
+Spišská Nová Ves, 48.9500, 20.5667
+Streda nad Bodrogem, 48.3833, 21.7667
+Stropkov, 49.2000, 21.6667
+Strázske, 48.8833, 21.8333
+Stupava, 48.2833, 17.0333
+Svidník, 49.3000, 21.5833
+Svit, 49.0500, 20.2000
+Tisovec, 48.7167, 19.9500
+Topol'cany, 48.5667, 18.1667
+Trebišov, 48.6333, 21.7167
+Trencín, 48.9000, 18.0667
+Trnava, 48.3833, 17.5833
+Trstená, 49.3667, 19.6167
+Turciansky Svätý Martin > Martin, 49.0833, 18.9167
+Turna nad Bodvou, 48.6167, 20.8833
+Turzovka, 49.4167, 18.6500
+Ubl'a, 48.9167, 22.3833
+Vel'ké Kapušany, 48.5500, 22.0667
+Vranov nad Topl'ou, 48.9000, 21.6833
+Vráble, 48.2500, 18.3167
+Vrútky, 49.1167, 18.9167
+Zarnovica, 48.4833, 18.7333
+Zdiar, 49.2833, 20.2667
+Ziar nad Hronom, 48.6000, 18.8667
+Zilina, 49.2333, 18.7667
+Zlaté Moravce, 48.4167, 18.4000
+Zvolen, 48.5833, 19.1333
+Érsekújvár, 47.9833, 18.1667
+Šafárikovo, 48.4500, 20.3333
+Šahy, 48.0833, 18.9500
+Šal'a, 48.1500, 17.8667
+Štúrovo, 47.8000, 18.8167
+Šurany, 48.1000, 18.2333
