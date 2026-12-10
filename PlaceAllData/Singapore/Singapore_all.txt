@@ -1,0 +1,30 @@
+Ama Keng, 1.4000, 103.7000
+Bedok, 1.3167, 103.9500
+Bukit Panjang, 1.3833, 103.7667
+Bukit Timah, 1.3333, 103.7833
+Bulim, 1.3833, 103.7167
+Buona Vista, 1.2667, 103.7833
+Changi, 1.3833, 103.9833
+Choa Chu Kang, 1.3667, 103.6833
+Chong Pang, 1.4333, 103.8333
+Jalan Kayu, 1.4000, 103.8667
+Jurong, 1.3500, 103.7000
+Kampong Kranji, 1.4333, 103.7667
+Kampong Loyang, 1.3667, 103.9667
+Kampong Tanjong Keling, 1.3000, 103.7000
+Kranji, 1.4333, 103.7500
+Lokyang, 1.3333, 103.6833
+Mandai, 1.4167, 103.7500
+Nee Soon, 1.4000, 103.8167
+Pasir Panjang, 1.2833, 103.7833
+Paya Lebar, 1.3667, 103.8833
+Punggol, 1.4167, 103.9167
+Seletar, 1.4167, 103.8833
+Sembawang, 1.4500, 103.8333
+Serangoon, 1.3667, 103.9000
+Singapore, 1.2833, 103.8500
+Thong Hoe, 1.4167, 103.7000
+Tuas, 1.3167, 103.6333
+Woodlands, 1.4500, 103.7667
+Yan Kit, 1.3667, 103.9667
+Yio Chu Kang, 1.3833, 103.8500
