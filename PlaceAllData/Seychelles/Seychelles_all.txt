@@ -1,0 +1,18 @@
+Aldabra Islands, -9.4167, 46.3667
+Alphonse Island, -7.0000, 52.7500
+Amirante Islands, -6.0000, 53.1667
+Assumption Island, -9.7500, 46.5000
+Astove Island, -10.1000, 47.7500
+Cerf Island, -9.5333, 50.9833
+Coetivy Island, -7.1333, 56.2667
+Cosmoledo Group, -9.7167, 47.5833
+Farquhar Group, -10.1667, 51.1667
+La Digue Island, -4.3500, 55.8333
+Mahé Island, -4.6667, 55.4667
+Platte Island, -5.8667, 55.3833
+Praslin Island, -4.3167, 55.7333
+Providence Island, -9.2333, 51.0333
+Silhouette Island, -4.4833, 55.2333
+St Pierre Island, -9.4667, 50.6833
+Victoria, -4.6333, 55.4500
+Île Desroches, -5.8667, 53.5000
