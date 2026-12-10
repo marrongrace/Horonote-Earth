@@ -1,0 +1,94 @@
+Ajdovšcina, 45.8833, 13.8833
+Anhovo, 46.0500, 13.6167
+Beltinci, 46.6000, 16.2500
+Bled, 46.3667, 14.1000
+Bohinjska Bistrica, 46.2833, 13.9500
+Bovec, 46.3333, 13.5500
+Brestanica, 45.9833, 15.4833
+Brezice, 45.9000, 15.6000
+Brtonigla, 45.3833, 13.6333
+Celje, 46.2333, 15.2667
+Cepovan, 46.0500, 13.7833
+Cerknica, 45.8000, 14.3667
+Crna, 46.4667, 14.8500
+Crnomelj, 45.5667, 15.1833
+Domzale, 46.1333, 14.6000
+Dragvograd, 46.5833, 15.0333
+Dutovlje, 45.7667, 13.8333
+Gornja Radgona, 46.6833, 16.0000
+Gornji Grad, 46.3000, 14.8167
+Hodoš, 46.8333, 16.3333
+Idrija, 46.0000, 14.0167
+Ilirska Bistrica, 45.5667, 14.2500
+Izola, 45.5333, 13.6667
+Jesenice, 46.4500, 14.0667
+Kamnik, 46.2167, 14.6167
+Kanal, 46.0833, 13.6333
+Kobarid, 46.2500, 13.5833
+Kocevje, 45.6333, 14.8667
+Komen, 45.8167, 13.7333
+Koper, 45.5500, 13.7333
+Krainburg > Kranj, 46.2500, 14.3500
+Kranj, 46.2500, 14.3500
+Kranjska Gora, 46.4833, 13.7833
+Krško, 45.9667, 15.4833
+Laibach > Ljubljana, 46.0500, 14.5167
+Laško, 46.1500, 15.2333
+Lenart, 46.5833, 15.8333
+Litija, 46.0500, 14.8333
+Ljubljana, 46.0500, 14.5167
+Ljutomer, 46.5167, 16.2000
+Log pod Mangartom, 46.4000, 13.6000
+Lokve, 46.0167, 13.8167
+Marburg an der Drau > Maribor, 46.5500, 15.6500
+Maribor, 46.5500, 15.6500
+Metlika, 45.6500, 15.3167
+Miren, 45.9000, 13.6167
+Mislinja, 46.4667, 15.2333
+Mojstrana, 46.4500, 13.9333
+Most na Soci, 46.1500, 13.7333
+Motovun, 45.3333, 13.8333
+Murska Sobota, 46.6667, 16.1667
+Muta, 46.6167, 15.1667
+Na Logu, 46.3833, 13.7500
+Nova Gorica, 45.9500, 13.6500
+Novo Mesto, 45.8000, 15.1667
+Ormoz, 46.4167, 16.1500
+Pesnica, 46.6000, 15.6833
+Piran, 45.5333, 13.5667
+Plave, 46.0333, 13.6000
+Podkoren, 46.5000, 13.7500
+Portoroz, 45.5167, 13.6000
+Postojna, 45.7833, 14.2167
+Pragersko, 46.3833, 15.6667
+Ptuj, 46.4167, 15.8667
+Radece, 46.0667, 15.1833
+Radenci, 46.6333, 16.0500
+Radlje ob Dravi, 46.6167, 15.2167
+Radovljica, 46.3500, 14.1833
+Ratece, 46.5000, 13.7167
+Ribnica, 45.7333, 14.7333
+Rogaška Slatina, 46.2333, 15.6333
+Savudrija, 45.5000, 13.5000
+Sezana, 45.7000, 13.8667
+Slovenj Gradec, 46.5167, 15.0833
+Slovenska Bistrica, 46.3833, 15.5667
+Soca, 46.3333, 13.6500
+Sodrazica, 45.7667, 14.6333
+Stara Fuzina, 46.2833, 13.9000
+Tolmin, 46.1833, 13.7333
+Trbovlje, 46.1667, 15.0500
+Trzic, 46.3667, 14.3167
+Velenje, 46.3500, 15.1000
+Velike Lašce, 45.8333, 14.6333
+Vinica, 45.4667, 15.2500
+Vipava, 45.8500, 13.9667
+Vitanje, 46.3833, 15.3000
+Vrhnika, 45.9667, 14.3000
+Zaga, 46.3000, 13.4833
+Zalec, 46.2500, 15.1667
+Zuzemberk, 45.8333, 14.9333
+Šentjur, 46.2167, 15.4000
+Škofije, 45.5667, 13.8000
+Škofja Loka, 46.1667, 14.3000
+Šoštanj, 46.3833, 15.0500
