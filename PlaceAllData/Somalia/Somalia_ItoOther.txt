@@ -1,0 +1,137 @@
+Ida, 0.2333, 42.2500
+Iidaan(Iddan), 6.1000, 48.9833
+Ilad, 10.1500, 47.8667
+Iredame, 10.4833, 49.3500
+Isha Badoia, 3.1333, 43.6500
+Iskushuban, 10.2833, 50.2333
+Jamaame(Margherita), 0.0667, 42.7667
+Jannaale, 1.8000, 44.7000
+Jersale, 2.6833, 45.4333
+Jialalassi, 3.4167, 45.6667
+Jibagalle, 8.0667, 48.6500
+Jibaganleh, 8.0833, 48.6167
+Jibalei, 10.1500, 50.8833
+Jiiqley(Jigley), 4.4167, 45.3667
+Jilib, 0.4833, 42.7667
+Jire, 5.3667, 48.0833
+Johar, 2.8000, 45.5500
+Jontoy, -0.0833, 42.5833
+Jowhar, 2.7667, 45.5167
+Jumbo(Jumboo), -0.2500, 42.6333
+Kabanjifa, 3.5667, 43.5000
+Kalis, 8.3833, 49.0833
+Kamsuuma(Kam Summa), 0.2500, 42.7833
+Karin, 10.8500, 45.7833
+Kelyexeed(Kelyehed), 8.7667, 49.2000
+Kenaf, 1.6167, 41.6000
+Kismaayo(Kismayu), -0.3667, 42.5333
+Kor Aban, 3.9667, 42.7333
+Koraa Shiir, 3.3000, 46.2667
+Korashir, 3.3333, 46.3667
+Kotton, 9.5833, 50.4667
+Kursole, 2.2667, 45.4667
+Kurtumo, 7.4667, 49.0000
+Laas Caanood, 8.4667, 47.3500
+Laas Dawaco, 10.4667, 49.0833
+Laas Dhaareed, 10.1667, 45.9833
+Laas Qoray(Las Khoreh), 11.1667, 48.2167
+Las Anod, 8.4333, 47.4000
+Las Dawá‘o, 10.4667, 49.0500
+Las Dureh, 10.1667, 46.0167
+Lugh Ganane, 3.9333, 42.5333
+Luuq, 3.8000, 42.5500
+Madamarodi, 2.6167, 44.6167
+Madaxmaroodi, 2.6500, 44.6000
+Mahadday Weyne(Mahadday Weyn), 2.9667, 45.5333
+Mait, 10.9500, 47.1000
+Manas, 2.9500, 43.4667
+Margherita > Jamaame, 0.0667, 42.7667
+Marka, 1.7167, 44.8833
+Maydh, 11.0000, 47.1167
+Meleden(Meledin), 10.4167, 49.8500
+Mereeg, 3.7667, 47.3000
+Merin Gubai, 1.4333, 44.3333
+Moccoidumis, 1.6000, 44.4333
+Mokkoidumis, 1.6667, 44.5333
+Mooti, 0.5833, 41.9333
+Moqokorei, 4.0667, 46.1333
+Muqdisho(Mogadishu), 2.0667, 45.3667
+Murcanyo, 11.6833, 50.4500
+Märeg, 3.7833, 47.3000
+Nabadid, 9.6500, 43.4667
+Obbia, 5.3333, 48.6333
+Oddur, 4.1667, 43.8833
+Odweina, 9.3833, 45.0667
+Ood Weyne, 9.4167, 45.0667
+Orgof, 3.0500, 41.7333
+Qandala, 11.4667, 49.8667
+Qaradog, 9.5000, 46.9500
+Qardho, 9.5000, 49.0833
+Rabaable(Rabableh), 8.2833, 48.3000
+Rocca Littorio, 6.7667, 47.4333
+Saba Wanak, 10.5500, 44.1333
+Salagle, 1.8333, 42.2833
+Salahin, 2.9500, 46.4333
+Samaso, 3.2000, 43.7333
+Saránley, 2.3667, 42.2833
+Seemade, 7.1667, 48.6000
+Serenli, 2.3667, 42.3333
+Seylac, 11.3500, 43.4833
+Shawo, 3.4333, 45.3500
+Sidimo, 2.4500, 41.9667
+Sijerdero, 8.7833, 48.0333
+Silil(Sillil), 10.9833, 43.4333
+Sinadhago(Sinadogo), 5.3667, 46.3333
+Sinujif, 8.5500, 48.9833
+Solola, 0.1167, 41.5167
+Sooyaac, 0.0500, 42.2833
+Soya‘, 0.0167, 42.3333
+Sèmmade, 7.1667, 48.6500
+Taleex, 9.1500, 48.4333
+Taleh, 9.2000, 48.3833
+Tarba, 0.8000, 42.6500
+Tarri, 0.7000, 41.6333
+Tarri Mashen, 0.7500, 41.8333
+Tayeegle(Tayegle), 4.0333, 44.5167
+Ted Ceidaar Dabole(Ted), 4.4000, 43.9167
+Tohèn, 11.7000, 51.2833
+Tootias, 3.9500, 43.9500
+Tosilei, 1.4167, 41.4000
+Totías, 3.9500, 43.9667
+Waajid, 3.8000, 43.2500
+Wadamago, 8.9167, 46.2833
+Wailo, 9.4167, 48.9167
+Wajid, 3.8333, 43.2333
+Wakalla Wen, 2.0000, 42.5000
+Wakalla Yero, 1.7833, 42.7000
+Wanle Iten, 2.6333, 44.9167
+Wanle Weyne, 2.6167, 44.9000
+War Galla, 1.1667, 41.1833
+Wargalo, 6.2833, 47.5167
+Warinchiui, 3.4833, 42.7167
+Warshiikh, 2.3000, 45.8000
+Warshikh, 2.3000, 45.8000
+Warti Kogon, 3.1667, 45.0333
+Wassage, 2.9333, 46.0333
+Weel Shimbirro, 2.3833, 44.2667
+Wel Koban, 2.5500, 44.3333
+Wel Shimbiro, 2.3833, 44.2667
+Welo, 9.4500, 48.9500
+Weregta, 1.5000, 42.4667
+Xaafuun, 10.4167, 51.2667
+Xalin, 9.1000, 48.6167
+Xarardheere, 4.6500, 47.8500
+Xiis, 10.8833, 46.9000
+Xuddun, 9.1500, 47.4667
+Xuddur, 4.1167, 43.9000
+Yaaq-Baraawe, 1.9500, 43.1833
+Yageg, 3.2667, 44.0000
+Yak Monis, 0.6167, 41.4167
+Yaq Braway, 2.0000, 43.7500
+Yeed, 4.5500, 43.0333
+Yoontow, -0.1333, 42.5667
+Zauel, 3.5500, 43.7500
+Zawel, 3.5500, 43.7833
+Zeila(Zalia), 11.3500, 43.5000
+‘Alula, 11.9667, 50.8000
+‘Omar Gambon, 3.2000, 45.8333
