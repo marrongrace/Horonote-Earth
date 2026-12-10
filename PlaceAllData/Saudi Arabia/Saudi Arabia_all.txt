@@ -1,0 +1,165 @@
+'Ar'ar, 30.9833, 41.0333
+Aba as-Su'ud, 17.4833, 44.1333
+Abha, 18.2167, 42.5000
+Abu an-Na'am, 25.2500, 38.8500
+Abu Rubayq, 23.7333, 39.7000
+Abu ‘Arish, 16.9500, 42.8333
+Abyar ‘Ali, 24.4167, 39.5333
+Ad-Dafinah, 23.3000, 41.9667
+Ad-Dammam, 26.4333, 50.1167
+Ad-Dar al-Hamra', 27.3167, 37.7333
+Ad-Darb, 17.7167, 42.2500
+Ad-Dawadimi, 24.4667, 44.3000
+Ad-Dilam, 23.9833, 47.2000
+Ad-Duqah, 19.6000, 40.9000
+Ad-Duwayd, 30.2500, 42.2833
+Al-Aflaj, 22.2500, 46.8333
+Al-Baha, 20.0167, 41.4667
+Al-Barrah, 24.9167, 45.8667
+Al-Bi'r, 28.8333, 36.3167
+Al-Bi'r al-Jadid, 26.0167, 38.4833
+Al-Bid‘, 28.4167, 35.0667
+Al-Birk, 18.2167, 41.5500
+Al-Ghat, 26.0000, 45.0500
+Al-Ghazalah, 26.8000, 41.3167
+Al-Hadithah, 31.5000, 37.1500
+Al-Hamra', 23.9500, 38.8667
+Al-Hariq, 23.6167, 46.5167
+Al-Hawtah, 23.4500, 46.7667
+Al-Hayyaniyah, 28.6333, 42.7500
+Al-Hufuf, 25.3667, 49.5667
+Al-Hulwah, 23.4500, 46.7833
+Al-Huwayyit, 25.6000, 40.3833
+Al-Jalamid, 31.3333, 39.9333
+Al-Jawf, 29.8333, 39.8667
+Al-Kahfah, 27.0667, 43.0333
+Al-Khabra', 25.9833, 43.6500
+Al-Khubar, 26.2833, 50.2000
+Al-Khurmah, 21.9000, 42.0500
+Al-Lidam, 20.4833, 44.8333
+Al-Lith, 20.1500, 40.2667
+Al-Madinah(Medina), 24.4667, 39.6000
+Al-Maqnah, 28.4000, 34.7500
+Al-Midhnab, 25.9000, 44.2333
+Al-Mubarraz, 25.4100, 49.5808
+Al-Mubarraz, 22.2833, 46.7333
+Al-Musayjid, 24.0833, 39.1000
+Al-Muwassam, 16.4167, 42.3333
+Al-Muwayh, 22.7500, 41.6000
+Al-Muwaylih, 27.6833, 35.4500
+Al-Qadimah, 22.3500, 39.1500
+Al-Qahmah, 18.0000, 41.6833
+Al-Qalibah, 28.5333, 37.7000
+Al-Qarah, 29.8667, 40.2500
+Al-Qatif, 26.5500, 50.0000
+Al-Qaysumah, 28.2667, 46.0500
+Al-Qunfudhah, 19.1333, 41.0833
+Al-Quway‘iyah, 24.0500, 45.2500
+Al-Wajh, 26.2500, 36.4333
+Al-Yamamah > As-Sulaymaniyah, 24.1500, 47.3167
+Al-‘Abis, 18.0667, 43.1667
+Al-‘Awsajiyah, 26.8167, 41.6833
+Al-‘Ubaylah, 21.9833, 50.9500
+Al-‘Ulá, 26.6167, 37.8667
+Al-‘Uqayr, 25.6500, 50.2000
+Al-‘Uyaynah, 24.9000, 46.3833
+An-Nafi, 24.9500, 43.7000
+Ansab, 29.1833, 44.7167
+Ar-Rabad, 23.1833, 39.5333
+Ar-Rass, 25.8667, 43.4667
+Ar-Rawdah, 26.0833, 40.6167
+Ar-Rimah, 25.5667, 47.1500
+Ar-Riyad(Riyadh), 24.6333, 46.7167
+As-Sabya, 17.1500, 42.6167
+As-Sidr, 23.4500, 39.7500
+As-Sulaymaniyah, 24.1500, 47.3167
+As-Sulaymi, 26.2833, 41.3500
+As-Sulayyil, 20.4500, 45.5667
+Ash-Shaqra', 25.2500, 45.2500
+Ash-Sharmah, 28.0167, 35.3000
+Ash-Shufayyah, 23.8333, 39.1333
+Ash-Shuqayq, 17.7167, 42.0167
+Ash-Shurayf, 25.7167, 39.2333
+At-Ta'if, 21.2667, 40.4000
+At-Turayf, 31.7333, 38.5500
+At-Tuwayyah, 27.6000, 41.2167
+Az-Zahran(Dhahran), 26.3000, 50.1333
+Az-Zilfi, 26.3000, 44.8000
+Badr Hunayn, 23.7333, 38.7667
+Bahrah, 21.4000, 39.4833
+Bi'r Nasif, 24.8500, 39.1833
+Buqayq, 25.9333, 49.6667
+Buraydah, 26.3333, 43.9833
+Dahaban, 21.9167, 39.0667
+Dawqah, 19.6000, 40.9000
+Dirs, 18.5333, 42.0833
+Duba', 27.3500, 35.6667
+Fayd, 27.1167, 42.4500
+Ghurayrah, 18.6167, 42.6833
+Ha'il, 27.5500, 41.7000
+Hadiyah, 25.5667, 38.6833
+Hafirat al-‘Ayda, 26.4333, 39.1667
+Hamdah, 19.0333, 43.6000
+Hamdanah, 19.9667, 40.5833
+Hanak, 25.5500, 36.9333
+Haql, 29.3000, 34.9500
+Harad, 24.1333, 49.0833
+Huraymila', 25.1333, 46.1333
+Jalajil, 25.6833, 45.4667
+Jarad, 18.9833, 41.4000
+Jiddah, 21.5000, 39.2000
+Jizan, 16.9000, 42.4833
+Jubbah, 28.0333, 40.9333
+Juha, 16.6833, 42.9000
+Kaf, 31.4000, 37.4000
+Khamis Mushayt, 18.3000, 42.7333
+Khaybar, 25.7000, 39.5167
+Khuff, 24.9500, 44.7000
+Kulakh, 21.3000, 40.6833
+Lawqah, 29.8167, 42.7500
+Layla, 22.2833, 46.7500
+Linah, 28.7000, 43.8000
+Mada'in Salih, 26.8000, 37.8833
+Madrakah, 21.9833, 39.9833
+Mahd adh-Dhahab, 23.5000, 40.8667
+Majma‘ah, 25.9000, 45.3333
+Makkah(Mecca), 21.4500, 39.8167
+Mastabah, 20.8167, 39.3333
+Masturah, 23.1000, 38.8333
+Ma‘qala', 26.5167, 47.3167
+Miná, 21.4167, 39.8667
+Muná, 21.4167, 39.8667
+Najran, 17.4667, 44.1000
+Qafarah, 23.9833, 45.1833
+Qal‘At al-Akhdar, 28.1000, 37.1167
+Qal‘At al-Mu‘Azzam, 27.7167, 37.4500
+Qal‘at Bishah, 20.0167, 42.6000
+Qana, 27.7833, 41.4167
+Qasr Aba as-Sa'ud, 17.4833, 44.1333
+Qizan, 16.9000, 42.4833
+Qulban al-‘Isawiyah, 30.6333, 37.8833
+Ra'is, 23.5667, 38.6000
+Rabigh, 22.8000, 39.0167
+Rafha', 29.7000, 43.5000
+Rawhah, 19.4667, 41.8000
+Sabya, 17.1500, 42.6167
+Sakakah, 29.9833, 40.1000
+Sufaynah, 23.1500, 40.5333
+Suq Suwayq, 24.3833, 38.4500
+Tabuk, 28.3833, 36.5833
+Tayma', 27.6333, 38.4833
+Thadiq, 25.3000, 45.8667
+Turabah, 21.2167, 41.6500
+Umm al-Birak, 23.4167, 39.2167
+Umm al-Khashab, 17.3500, 42.5333
+Umm Lajj, 25.0667, 37.2167
+Yanbu‘, 24.0833, 38.0500
+Zahran, 17.6667, 43.5000
+Zalim, 22.7194, 42.1667
+Zurayghit, 26.4833, 40.5500
+‘Afif, 23.9167, 42.9333
+‘Ayn Dar, 25.9833, 49.3833
+‘Aynunah, 28.0833, 35.1333
+‘Unayzah, 26.1000, 43.9333
+‘Usfan, 21.9167, 39.3500
+‘Ushayrah, 21.7667, 40.6333
