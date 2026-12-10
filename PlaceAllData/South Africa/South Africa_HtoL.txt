@@ -1,0 +1,205 @@
+Haarlem, -33.7333, 23.3333
+Haenertsburg, -24.0000, 29.8333
+Haga-Haga, -32.7667, 28.2333
+Hamberg, -26.1833, 27.8833
+Hamburg, -33.2833, 27.4667
+Hammonia, -28.7167, 27.8167
+Hankey, -33.8333, 24.8667
+Hanover, -31.0667, 24.4833
+Hanover Road, -30.9667, 24.5500
+Harding, -30.5667, 29.9667
+Harrismith, -28.3000, 29.0500
+Hartbeesfontein, -26.7000, 26.4333
+Hartbeespoort, -25.7333, 27.8667
+Hartswater, -27.5667, 24.7167
+Hattingspruit, -28.1500, 30.1833
+Hauptsrus, -26.5500, 26.3000
+Heidelberg(Gauteng), -26.5333, 28.3000
+Heidelberg(Western Cape), -34.1000, 20.9833
+Heilbron, -27.3500, 27.9667
+Helpmekaar, -28.4833, 30.4833
+Hendrina, -26.1833, 29.7500
+Hennenman, -27.9833, 27.0167
+Herbertsdale, -34.0167, 21.7667
+Hermanus, -34.4167, 19.2667
+Hermon, -33.4500, 18.9833
+Hertzogville, -28.1333, 25.5500
+Heuningspruit, -27.4333, 27.4667
+Higgs' Hope, -29.3167, 23.2667
+Hillandale, -33.1000, 20.6000
+Himeville, -29.7333, 29.5167
+Hlabisa, -28.1333, 31.8667
+Hlobane, -27.7000, 31.0000
+Hluhluwe, -28.0167, 32.2500
+Hofmeyr, -31.6500, 25.8333
+Holgate, -33.9833, 22.3500
+Hondeklipbaai, -30.3333, 17.3000
+Honderfontein, -32.2000, 21.3667
+Honeydew, -26.0833, 27.9167
+Hoogte, -27.4667, 28.0500
+Hoopstad, -27.9000, 25.9667
+Hopefield, -33.0667, 18.3667
+Hopetown, -29.5667, 24.0500
+Hotazel, -27.2500, 23.0000
+Hottentotskloof, -33.2500, 19.6667
+Houtkop, -26.6000, 27.8667
+Houtkraal, -30.3833, 24.0833
+Howick, -29.4667, 30.2333
+Humansdorp, -34.0333, 24.7667
+Hutchinson, -31.5000, 23.1500
+Idutywa, -32.0333, 28.2667
+Ilinge, -31.9833, 27.0333
+Illovo, -30.0833, 30.8333
+Impendle, -29.6167, 29.9167
+Inanda, -26.1167, 28.0500
+Indwe, -31.4500, 27.3833
+Ingogo, -27.5333, 29.9333
+Ingwavuma, -27.1500, 32.0000
+Irene, -25.8500, 28.2167
+Isando, -26.1500, 28.2000
+Isipingo Beach, -29.9833, 30.9500
+Iswepe, -26.8333, 30.5167
+Ixopo, -30.1333, 30.0000
+Jabavu, -26.2500, 27.8833
+Jacobsdal, -29.2167, 24.6833
+Jagersfontein, -29.7333, 25.4833
+Jamestown, -31.1000, 26.7500
+Jan Kempdorp(Andalusia), -27.9167, 24.8500
+Jansenville, -32.9500, 24.6667
+Johannesburg, -26.2500, 28.0000
+Jonkersberg, -33.9167, 22.2500
+Joubertina, -33.8333, 23.8500
+Juriesfontein, -31.6667, 22.1333
+Kaalspruit, -29.2500, 26.1667
+Kaapmuiden, -25.5500, 31.3333
+Kakamas, -28.7500, 20.5500
+Kalkmond, -28.6667, 20.4333
+Kalkstasie, -30.0000, 18.9167
+Kameel, -26.6333, 24.9667
+Kamieskroon, -30.1500, 17.9333
+Kanoneiland, -28.6500, 21.0833
+Kareedouw, -33.9500, 24.3000
+Karos, -28.4000, 21.5833
+Kasuka, -33.6667, 26.6833
+Kei Mouth, -32.6833, 28.3667
+Kei Road, -32.7000, 27.5333
+Keimoes, -28.6833, 21.0000
+Keiskammahoek, -32.6833, 27.1500
+Kempton Park, -26.1000, 28.2333
+Kendal, -26.0667, 28.9667
+Kendrew, -32.5333, 24.5000
+Kenhardt, -29.3167, 21.2000
+Kentani, -32.5167, 28.3167
+Kestell, -28.3167, 28.6333
+Keurboomsrivier, -34.0000, 23.4000
+Kew, -26.1333, 28.1000
+Khandla, -28.6167, 31.0833
+Kidd's Beach, -33.1500, 27.7000
+Kimberley, -28.7167, 24.7667
+King William's Town, -32.8500, 27.3667
+Kingsley, -27.9167, 30.5500
+Kingswood, -27.4833, 25.7667
+Kinross, -26.3667, 29.0500
+Kirkwood, -33.3667, 25.2500
+Klaarstroom, -33.3333, 22.5333
+Klawer, -31.7333, 18.6000
+Klein Elandsvlei, -26.1500, 27.6500
+Klein-Soutpan, -30.4333, 22.4333
+Kleinbegin, -28.8333, 21.6000
+Kleinmond, -34.3500, 19.0500
+Klerksdorp, -26.9667, 26.6500
+Klerkskraal, -26.2500, 27.1667
+Klipbakken, -28.8333, 21.3500
+Klipdale, -34.3167, 19.9500
+Klipplaat, -33.0333, 24.3500
+Klippoortje, -26.2833, 28.2333
+Klipriviersoog, -26.3000, 27.8833
+Kliptown, -26.2833, 27.8833
+Klipwerf, -31.1500, 19.8667
+Knapdaar, -30.7167, 26.1500
+Knoppiesfontein, -26.0833, 28.4167
+Knysna, -34.0333, 23.0333
+Kocksoord, -26.2167, 27.6500
+Koegas, -29.2667, 22.3333
+Koekenaap, -31.5000, 18.3000
+Koffiefontein, -29.5000, 25.0000
+Kokstad, -30.5333, 29.4833
+Komatipoort, -25.4167, 31.9167
+Komga, -32.5833, 27.9167
+Komkans, -31.2667, 18.1500
+Kommadagga, -33.1500, 25.9167
+Kommandodrif, -27.5000, 26.2333
+Kommandokraal, -33.1000, 22.8500
+Kommetjie, -34.1333, 18.3500
+Koopan-Noord, -26.8833, 20.6833
+Koopan-Suid, -27.2500, 20.3667
+Koopmansfontein, -28.2333, 24.0167
+Koosfontein, -27.3667, 25.4500
+Kootjieskolk, -31.2500, 20.3500
+Koppies, -27.3333, 27.5000
+Korga, -30.2000, 20.4667
+Koringberg, -33.0167, 18.6667
+Koringplaas, -32.8000, 20.9667
+Koster, -25.9500, 26.7000
+Kowie > Port Alfred, -33.6000, 26.9167
+Kraaifontein, -33.8333, 18.7167
+Kraal, -26.5667, 28.4333
+Kraankuil, -29.8667, 24.1667
+Kranskop, -29.0000, 30.7833
+Kriel, -26.2667, 29.2333
+Kroondal, -25.7500, 27.3167
+Kroonstad, -27.7667, 27.2000
+Krugersdorp, -26.0833, 27.5833
+Krugersdorp West, -26.1000, 27.7500
+Kruidfontein, -32.8500, 21.9500
+Kruisfontein, -34.0000, 24.7167
+Kruisrivier, -33.4333, 21.9167
+Kruisvallei, -33.8833, 23.1667
+Kuruman, -27.4667, 23.4667
+Kwa-Mbonambi, -28.6000, 32.0833
+Kwa-Thema, -26.3000, 28.3833
+Ladismith, -33.5000, 21.2667
+Lady Frere, -31.7333, 27.2667
+Lady Grey, -30.7500, 27.2167
+Ladybrand, -29.3167, 27.4167
+Ladysmith, -28.5667, 29.7500
+Laingsburg, -33.1833, 20.8500
+Lakefield, -26.1833, 28.3000
+Lakeside, -26.1000, 28.1500
+Lambert's Bay, -32.0833, 18.2833
+Lambrechts Drift, -28.5167, 21.7167
+Lambton, -26.2500, 28.1667
+Langebaan, -33.1000, 18.0333
+Langklip, -28.2000, 20.3333
+Largo, -26.2667, 28.5167
+Leeu-Gamka, -32.7833, 21.9833
+Leeudoringstad, -27.2500, 26.1667
+Leipoldtville, -32.2333, 18.5000
+Lekkeroog, -30.7167, 20.0000
+Lemoenshoek, -33.8500, 20.8500
+Lenz, -26.3167, 27.8167
+Leslie, -26.4500, 28.9167
+Letjiesbos, -32.5667, 22.2667
+Lewisham, -26.1167, 27.8167
+Libode, -31.5500, 29.0333
+Lichtenburg, -26.1333, 26.1333
+Lidgetton, -29.4167, 30.0833
+Lindley, -27.9333, 27.9500
+Linmeyer, -26.2667, 28.0667
+Lockwillow, -26.2833, 27.8333
+Loeriesfontein, -30.9333, 19.4333
+Lohatlha, -28.0333, 23.0667
+Lombardy, -26.1167, 28.1333
+Lothair, -26.4333, 30.4500
+Louis Trichardt, -23.0167, 29.7167
+Louisvale, -28.5500, 21.2000
+Louwsburg, -27.6167, 31.1167
+Lower Loteni, -29.5333, 29.6000
+Loxton, -31.5000, 22.3667
+Luckhoff, -29.7333, 24.7167
+Luipaardsvlei, -26.2667, 27.7000
+Lusikisiki, -31.4167, 29.5000
+Lutzputs, -28.0500, 20.6667
+Lutzville, -31.5500, 18.3667
+Lydenburg, -25.1667, 30.4833
+Lyttelton, -25.8333, 28.1833

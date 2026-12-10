@@ -1,0 +1,164 @@
+Daggafontein, -26.3000, 28.4667
+Daleside, -26.5000, 28.0667
+Dalton, -29.3333, 30.6667
+Dalview, -26.2500, 28.3500
+Daniëlskuil, -28.1833, 23.5500
+Dannhauser, -28.0667, 30.0667
+Darling, -33.3833, 18.3833
+Darnall, -29.3833, 31.3000
+Daskop, -33.7333, 22.7167
+Dassiefontein, -31.5833, 24.4167
+Davel, -26.4000, 29.6667
+Daveyton Location, -26.1500, 28.4167
+De Aar, -30.6500, 24.0000
+De Doorns, -33.4667, 19.6833
+De Hoek, -32.9500, 18.7667
+De Naauwte, -30.1333, 21.7000
+De Rust, -33.5000, 22.5333
+Dealesville, -28.6667, 25.6167
+Deelfontein, -30.9833, 23.8000
+Deelpan, -26.3167, 25.6000
+Delareyville, -26.7333, 25.4833
+Delmas, -26.1333, 28.7167
+Delportshoop, -28.3667, 24.3333
+Deneysville, -26.8833, 28.1000
+Derby, -25.9167, 27.0333
+Derdepoort, -24.7000, 26.3333
+Despatch, -33.7667, 25.5000
+Devon, -26.3500, 28.8000
+Dewetsdorp, -29.5500, 26.5667
+Dibeng, -27.5833, 22.9000
+Dicks, -27.7167, 30.1667
+Die Boss, -31.9833, 19.7333
+Diemansputs, -29.9000, 21.5500
+Dirkiesdorp, -27.1667, 30.4167
+Dirkiesrus, -26.3333, 24.7333
+Discovery, -26.1667, 27.9000
+Donegal, -26.1667, 23.9667
+Donkerpoort, -30.5333, 25.5000
+Donnybrook, -29.8833, 29.8000
+Doorndam, -28.0500, 21.0500
+Dordrecht, -31.3333, 27.0500
+Doringbaai, -31.8000, 18.2500
+Douglas, -29.0667, 23.7667
+Dover, -27.0333, 27.7667
+Duiwelskloof, -23.7000, 30.1000
+Dullstroom, -25.4500, 30.1167
+Dundee, -28.2000, 30.2667
+Dunvegan, -26.1500, 28.1500
+Durban, -29.9167, 30.9333
+Durbanville, -33.8333, 18.6500
+Dwyka, -33.0333, 21.5000
+Dysselsdorp, -33.5667, 22.4667
+East London(Oos-Londen), -33.0000, 27.9167
+Edenburg, -29.7500, 25.9333
+Edendale, -29.6500, 30.3000
+Edenvale, -26.1333, 28.1500
+Edenvale Location, -26.1333, 28.1833
+Edenville, -27.6167, 27.5667
+Elandsbaai, -32.3167, 18.3500
+Elandsfontein, -26.1667, 28.2000
+Elandskraal, -28.4667, 30.5333
+Elandsvlei, -32.3167, 19.5500
+Eldoradopark, -26.3000, 27.8833
+Eleazer(Eleaser), -26.6667, 26.8833
+Elim, -34.5833, 19.7500
+Elliot, -31.3000, 27.8333
+Elliotdale, -31.9167, 28.6333
+Ellisras, -23.6667, 27.7667
+Elsburg, -26.2500, 28.2000
+Elspark, -26.2667, 28.2333
+Empangeni, -28.8333, 31.8000
+Engcobo, -31.6167, 28.0000
+Ermelo, -26.5667, 29.9667
+Eshowe, -28.9667, 31.4833
+Esperanza, -30.3500, 30.6667
+Estancia, -26.2833, 29.8667
+Estcourt, -29.0167, 29.8667
+Evaton, -26.5167, 27.9000
+Ewbank, -26.2333, 23.5833
+Excelda, -32.2667, 22.1333
+Excelsior, -28.9333, 27.1000
+Fauresmith, -29.7000, 25.3500
+Felixton, -28.8333, 31.8833
+Ferndale, -26.0833, 27.9833
+Ferreira, -29.2167, 26.1667
+Ficksburg, -28.9500, 27.8333
+Finaalspan, -26.2833, 28.2500
+Finsbury, -26.2167, 27.6500
+Flagstaff, -31.0833, 29.4833
+Florentia, -26.2667, 28.1333
+Florida, -26.1833, 27.9167
+Florisbad, -28.7667, 26.1000
+Fochville, -26.5000, 27.5000
+Fontainebleau, -26.1167, 27.9833
+Fort Beaufort, -32.7667, 26.6667
+Fort Nottingham, -29.4167, 29.9167
+Fouriesburg, -28.6333, 28.2333
+Fourteen Streams, -28.0667, 24.8833
+Frankfort(Free State), -27.2833, 28.5000
+Frankfort(Eastern Cape), -32.7333, 27.4333
+Franklin, -30.3000, 29.5000
+Franschhoek, -33.9167, 19.1500
+Fraserburg, -31.9167, 21.5000
+Frere, -28.8667, 29.7833
+Friedesheim, -27.9167, 26.7167
+Ga-Mankoeng, -23.9500, 29.7000
+Gamoep, -29.9167, 18.4167
+Gannahoek, -26.7333, 24.1333
+Gannapan, -30.3833, 22.2000
+Gansbaai, -34.5833, 19.3667
+Ganyesa, -26.5833, 24.1667
+Garies, -30.5000, 18.0000
+Garskolk, -30.6833, 22.0333
+Geduld, -26.2500, 28.4167
+Geluk, -27.0167, 24.3000
+Geluksburg, -28.5000, 29.5500
+Genadendal, -34.0333, 19.5500
+Geneva, -27.8333, 27.1333
+George, -33.9667, 22.4000
+Gerdau, -26.4667, 26.1000
+Gerdview, -26.1667, 28.1833
+Germiston, -26.2167, 28.1667
+Germiston South, -26.2500, 28.1667
+Geysdorp, -26.5333, 25.3000
+Gingindlovu, -29.0333, 31.5000
+Glen Avon, -31.7167, 26.2000
+Glencoe, -28.2000, 30.1167
+Glenside, -29.4167, 30.7833
+Glenvista, -26.2833, 28.2167
+Glückstadt, -27.9500, 31.0333
+Goedemoed, -30.5500, 26.4333
+Golela, -27.3333, 31.9167
+Gonubie, -32.9500, 28.0167
+Gonubie Mouth, -32.9500, 28.0167
+Good Hope, -31.8500, 21.9167
+Goodhouse, -28.9500, 18.2167
+Gordon's Bay, -34.1667, 18.8667
+Gouda, -33.3167, 19.0667
+Graaff-Reinet, -32.2333, 24.5333
+Graafwater, -32.0000, 18.6167
+Grabouw, -34.1500, 19.0333
+Grahamstown, -33.3167, 26.5167
+Granaatboskolk, -30.0333, 19.8500
+Grasbult, -30.8667, 21.7833
+Graskop, -24.9667, 30.8167
+Grasmere, -26.4333, 27.8667
+Gravelotte, -23.9333, 30.5667
+Greenhills, -26.1667, 27.6667
+Greenlands, -27.1167, 27.6667
+Greenside, -26.1500, 28.0167
+Greylingstad, -26.7333, 28.7500
+Greyton, -34.0667, 19.6333
+Greytown, -29.1167, 30.5000
+Griekwastad, -28.8167, 23.2500
+Groblersdal, -25.2500, 29.4167
+Groblershoop, -28.9167, 20.9833
+Groefontein, -24.7500, 28.5167
+Groenvlei, -27.4500, 30.2167
+Grondneus, -28.1000, 20.8000
+Groot Elandsvlei, -26.1333, 27.6667
+Groot-Brakrivier, -34.0167, 21.7667
+Groot-Marico, -25.6167, 26.4333
+Grootpan, -25.9667, 26.5500
+Grootvlei, -26.7333, 28.5333

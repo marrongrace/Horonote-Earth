@@ -1,0 +1,229 @@
+Machadodorp, -25.6667, 30.2333
+Macleantown, -32.7833, 27.7500
+Maclear, -31.0333, 28.3833
+Madibogo, -26.4167, 25.1667
+Mafeking, -25.8833, 25.6500
+Mafikeng, -25.8833, 25.6500
+Magudu, -27.5167, 31.6667
+Mahlabatini, -28.2333, 31.5000
+Mahlangasi, -27.6167, 31.7000
+Maizefield, -26.4667, 29.5167
+Makwassie, -27.4333, 26.0000
+Malgas, -34.3000, 20.5833
+Malmesbury, -33.4667, 18.7333
+Malvern East, -26.2000, 28.1333
+Mamelodi, -25.7072, 28.3472
+Mamre, -33.5000, 18.4833
+Mansieville Location, -26.0833, 27.7500
+Maokeng, -27.7500, 27.1667
+Mapleton, -26.3333, 28.2333
+Mapumulo, -29.1833, 31.0333
+Maputa, -26.9833, 32.7667
+Maraisburg, -26.1833, 27.9333
+Marble Hall, -24.9500, 29.2167
+Marburg, -30.7333, 30.4333
+Mareetsane, -26.1500, 25.4167
+Margate, -30.8833, 30.3500
+Marianhill, -29.8667, 30.8333
+Mariannhill, -29.8667, 30.8333
+Marikana, -25.7000, 27.5000
+Marquard, -28.9000, 27.4667
+Marydale, -29.3833, 22.0833
+Matatiele, -30.4000, 28.7167
+Matsap, -28.6333, 22.7833
+McGregor, -33.9500, 19.8333
+Mdantsana, -32.9333, 27.7000
+Meadowlands, -26.2167, 27.9000
+Melkbosstrand, -33.7167, 18.4500
+Melmoth, -28.6333, 31.4000
+Memel, -27.7167, 29.5000
+Meredale, -26.2833, 27.9833
+Merriman, -31.2167, 23.6333
+Merwede, -31.6333, 23.8000
+Merweville, -32.6667, 21.5167
+Mesa, -26.4833, 26.9833
+Messina, -22.3833, 30.0000
+Meyerton, -26.5500, 28.0167
+Mica, -24.1667, 30.8000
+Mid Illovo, -29.9833, 30.4167
+Middelburg(Eastern Cape), -31.5000, 25.0000
+Middelburg(Mpumalanga), -25.7833, 29.4667
+Middelpos, -31.9167, 20.2167
+Middelvlei, -26.2333, 27.6333
+Middelwit, -24.9667, 27.0000
+Middenin, -27.7167, 28.0333
+Midway, -26.3000, 27.8500
+Migdol, -26.9000, 25.4500
+Minard, -31.2833, 27.5833
+Mjanyana, -31.8333, 28.1667
+Mkuze, -27.6167, 32.0333
+Modderbee, -26.1667, 28.4000
+Modderfontein, -26.0833, 28.1667
+Modderrivier, -29.0333, 24.6333
+Mofolo, -26.2333, 27.8833
+Molteno, -31.3667, 26.3667
+Mondeor, -26.2833, 28.0000
+Montagu, -33.7500, 20.1333
+Monument, -26.1000, 27.7167
+Mooirivier, -29.2167, 29.8333
+Mooketsi, -23.5833, 30.0833
+Moolman, -27.1667, 30.8833
+Moorreesburg, -33.1333, 18.6667
+Mopane, -22.6167, 29.8667
+Morgan's Bay, -32.7167, 28.3333
+Morgenzon, -26.7500, 29.6000
+Moroka, -26.2667, 27.8667
+Morokweng, -26.2000, 23.7500
+Mosselbaai(Mossel Bay), -34.1833, 22.1333
+Mount Alida, -29.1500, 30.3000
+Mount Ayliff, -30.9000, 29.3333
+Mount Fletcher, -30.6667, 28.5000
+Mount Frere, -31.0000, 28.9667
+Mount Prospect, -27.4833, 29.8833
+Mount Stewart, -33.1667, 24.4333
+Mqanduli, -31.8000, 28.7667
+Mtubatuba, -28.5000, 32.1333
+Mtunzini, -28.9500, 31.7667
+Muiskraal, -33.9333, 21.2167
+Muldersvlei, -30.6833, 22.2167
+Murraysburg, -31.9667, 23.7833
+Mynfontein, -30.9167, 23.9500
+N'Rougas, -29.1167, 21.1500
+Nababiep, -29.6000, 17.7667
+Naboomspruit, -24.5333, 28.6000
+Namies, -29.3000, 19.2167
+Nancefield, -26.2833, 27.8833
+Napier, -34.4833, 19.8833
+Natalspruit, -26.3167, 28.1500
+Nelspoort, -32.1167, 23.0000
+Nelspoortjie, -29.9667, 22.4167
+Nelspruit, -25.5000, 30.9667
+New Ermelo, -26.5333, 30.0333
+New Hanover, -29.4667, 30.4667
+New Homefield, -26.3167, 28.2167
+New Machavie, -26.8000, 26.9500
+New Redruth, -26.2667, 28.1167
+Newcastle, -27.8167, 29.9167
+Newmarket, -26.2833, 28.1333
+Ngome, -27.7667, 31.4667
+Ngqeleni, -31.6667, 29.0333
+Ngweni, -27.9333, 32.2500
+Nhlazatshe, -28.1667, 31.2333
+Niekerkshoop, -29.3167, 22.8500
+Nieu Bethesda, -31.8500, 24.5667
+Nieuwoudtville, -31.3833, 19.1167
+Nigel, -26.5000, 28.4667
+Nkandla, -28.6167, 31.0833
+Nkwalini, -28.7500, 31.5500
+Noenieput, -27.4833, 20.1000
+Nondweni, -28.1833, 30.8167
+Nongoma, -27.9667, 31.5833
+Normandien, -27.9500, 29.7833
+North Germiston, -26.2333, 28.1500
+Northam, -25.0500, 27.1833
+Northmead, -26.1667, 28.3333
+Norvalspont, -30.6333, 25.4500
+Nottingham Road, -29.3667, 30.0000
+Noupoort, -31.1667, 24.9500
+Nous, -28.7333, 19.8667
+Nqamakwe, -32.2000, 27.9333
+Nqutu, -28.2167, 30.5333
+Nseleni, -28.5500, 31.6500
+Ntambanana, -28.6000, 31.7500
+Nufcor, -26.2833, 27.7333
+Nuwerus, -31.1333, 18.4000
+Nylstroom, -24.7000, 28.3333
+Obobogorap, -27.3000, 20.0667
+Ockies, -31.5167, 21.6833
+Odendaalsrus, -27.8000, 26.7500
+Ogies, -26.0333, 29.0667
+Ohrigstad, -24.8167, 30.5500
+Okiep, -29.6500, 17.8833
+Olifantshoek, -27.9500, 22.7000
+Omdraaisvlei, -30.1333, 23.1333
+Onderstedorings, -30.2167, 20.6167
+Onseepkans, -28.7667, 19.2333
+Orangeville, -27.0000, 28.2500
+Oranjefontein, -23.4167, 27.6833
+Oranjerivier, -29.6667, 24.2000
+Oranjeville, -27.0000, 28.2500
+Orkney, -27.0000, 26.6500
+Orlando, -26.2333, 27.9167
+Orlando West Extension, -26.2500, 27.9000
+Oshoek, -26.2167, 30.9833
+Ottosdal, -26.9667, 26.0000
+Ottoshoop, -25.7500, 25.9833
+Oudtshoorn, -33.5833, 22.2333
+Paarl, -33.7500, 18.9333
+Pacaltsdorp, -34.0000, 22.4667
+Palmford, -27.1833, 29.7000
+Pampoenpoort, -31.0500, 22.6667
+Paradise Hill, -26.3000, 28.0000
+Park Rynie, -30.4167, 30.5833
+Parkdene, -26.2333, 28.2667
+Parkhill Gardens, -26.2333, 28.1833
+Parow, -33.8833, 18.6167
+Parys, -26.9333, 27.4333
+Patensie, -33.7667, 24.8167
+Paterson, -33.4333, 25.9667
+Paul Roux, -28.3000, 27.9833
+Paulpietersburg, -27.5000, 30.8500
+Paynesville, -26.2333, 28.4667
+Peachdale, -26.5000, 24.7000
+Pearston, -32.5833, 25.1333
+Peddie, -33.2333, 27.1167
+Pella, -29.0167, 19.1000
+Penge, -24.3667, 30.2167
+Perdekop, -27.2167, 29.6333
+Petersfield, -26.2333, 28.4333
+Petit, -26.1000, 28.3667
+Petrus Steyn, -27.6333, 28.1333
+Petrusburg, -29.1333, 25.4500
+Petrusville, -30.0833, 24.6833
+Phalaborwa, -23.9167, 31.2167
+Philadelphia, -33.6667, 18.6000
+Philippolis, -30.3167, 25.2167
+Philipstown, -30.4333, 24.4833
+Pienaarsrivier, -25.2500, 28.3000
+Piet Retief, -27.0167, 30.8333
+Pietermaritzburg, -29.6167, 30.2667
+Pietersburg, -23.9000, 29.4167
+Pietersfield, -26.2333, 28.4333
+Piketberg, -32.9000, 18.7667
+Pilgrim's Rest, -24.9167, 30.7333
+Pimville, -26.3000, 27.9000
+Pinetown, -29.8667, 30.7667
+Platrand, -27.1333, 29.4833
+Plettenbergbaai, -34.0667, 23.3667
+Pofadder, -29.1667, 19.3667
+Pomeroy, -28.5500, 30.4333
+Pomfret, -25.8333, 23.5333
+Pomona Estates, -26.1000, 28.2500
+Poortjie, -30.2167, 22.7333
+Port Alfred(Kowie), -33.6000, 26.9167
+Port Edward, -31.0333, 30.2167
+Port Elizabeth, -33.9667, 25.6667
+Port Nolloth, -29.2833, 16.8500
+Port Shepstone, -30.7667, 30.3667
+Port St John's, -31.6333, 29.5500
+Porterville, -33.0000, 19.0000
+Postmasburg, -28.3000, 23.0833
+Potchefstroom, -26.7667, 27.0167
+Potfontein, -30.2000, 24.1333
+Potgietersrus, -24.2500, 28.9167
+Potsdam, -32.9333, 27.7000
+Pretoria, -25.7500, 28.1667
+Pretoriusvlei, -28.5000, 22.9833
+Prieska, -29.6667, 22.7000
+Primrose, -26.2000, 28.1667
+Prince Albert, -33.2167, 22.0333
+Prince Albert Road, -33.0167, 21.6667
+Prince Alfred Hamlet, -33.3000, 19.3333
+Prinskof, -32.1000, 20.8833
+Protea, -26.2833, 27.8500
+Protem, -34.2667, 20.0833
+Pudimoe, -27.4333, 24.7333
+Punda Milia, -22.6667, 31.0833
+Putfontein, -26.1333, 28.4000
+Putfontein Landbouhoewes, -26.1333, 28.4000
+Putsonderwater, -29.1500, 21.8500

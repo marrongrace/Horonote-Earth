@@ -1,0 +1,206 @@
+Aalwynsfontein, -30.4500, 18.6333
+Aansluit, -26.7333, 22.4667
+Aberdeen, -32.4833, 24.0500
+Abrahamsdam, -29.1333, 22.6500
+Acornhoek, -24.6167, 31.0333
+Acton Homes, -28.6000, 29.4333
+Addo, -33.5333, 25.7500
+Adelaide, -32.7000, 26.3333
+Adendorp, -32.3333, 24.5500
+Aggeneis, -29.0500, 18.8500
+Agulhas, -34.8333, 20.0000
+Albert Falls, -29.4500, 30.4167
+Albertinia, -34.2167, 21.6000
+Alberton, -26.2667, 28.1333
+Albertynsville, -26.2833, 27.8667
+Alcockspruit, -27.9167, 30.0167
+Alexander Bay, -28.6667, 16.5000
+Alexandra, -26.1000, 28.0833
+Alexandria, -33.6500, 26.4000
+Alice, -32.7833, 26.8333
+Alicedale, -33.3000, 26.0833
+Aliwal North, -30.7500, 26.7500
+Allanridge, -27.9167, 26.7333
+Alldays, -22.7333, 29.0667
+Amalia, -27.2667, 25.0500
+Amatikulu, -29.1000, 31.4500
+Amersfoort, -26.9833, 29.8833
+Amsterdam, -26.5833, 30.7500
+Ancona, -27.6667, 26.5333
+Andalusia > Jan Kemdorp, -27.9167, 24.8500
+Antwerp, -26.1000, 28.1667
+Anysberg, -33.5167, 20.7667
+Appleby, -27.6500, 22.6000
+Argent, -26.0667, 28.8333
+Arlington, -28.1000, 27.9000
+Ascent, -27.2000, 29.0500
+Ashton, -33.8333, 20.0833
+Askham, -26.9833, 20.7833
+Askraal, -34.1500, 20.8667
+Augrabies, -28.6167, 20.3333
+Aurora, -32.7000, 18.4833
+Austin's Post, -29.5333, 25.8167
+Avondrust, -34.3500, 21.8500
+Avontuur, -33.7333, 23.1833
+Baardskeerdersbos, -34.5667, 19.5833
+Babanango, -28.5000, 31.0000
+Badplaas, -25.9500, 30.5833
+Bakenkop, -28.0167, 23.0333
+Bakerville, -26.0000, 26.1000
+Bakoondfontein, -32.7167, 22.5000
+Balfour, -26.7333, 28.5167
+Ballengeich, -27.8667, 29.9833
+Balmoral, -25.8667, 28.9833
+Baltimore, -23.2500, 28.3333
+Bapsfontein, -26.1333, 28.4167
+Baragwanath, -26.2667, 27.9833
+Barberton, -25.8000, 31.0500
+Barkly East, -30.9667, 27.5500
+Barkly West, -28.0833, 24.5167
+Baroe, -33.2167, 24.5500
+Barrydale, -33.9167, 20.7167
+Bathurst, -33.5000, 26.8333
+Battlemount, -26.9500, 23.7667
+Bayala, -27.7833, 32.1333
+Beaufort West, -32.3000, 22.6000
+Bedford, -32.6833, 26.0833
+Beestekraal, -25.3833, 27.6333
+Beginsel, -26.9500, 20.6500
+Bekkersdal, -26.3000, 27.7000
+Belcobos, -27.1667, 24.0000
+Belfast, -25.7167, 30.0500
+Bell, -33.2500, 27.3833
+Bellville, -33.8833, 18.6000
+Belmont, -29.4667, 24.3667
+Benoni, -26.3167, 28.4500
+Benoni South, -26.2167, 28.3000
+Benoni-Suid, -26.2167, 28.3000
+Bergplaas, -33.9000, 22.6667
+Bergville, -28.8667, 29.3000
+Berlin, -32.9000, 27.5833
+Bernhardina, -27.8833, 28.6667
+Bethal, -26.4500, 29.4667
+Bethelsdorp, -33.8667, 25.5667
+Bethesdaweg, -31.9167, 24.7500
+Bethlehem(Free State), -28.2500, 28.2500
+Bethlehem(North-West), -27.1667, 24.0000
+Bethulie, -30.5333, 25.9833
+Betty's Bay, -34.3667, 18.8667
+Biesiesvlei, -26.3667, 25.9167
+Bilkfontein, -27.8333, 23.9333
+Bisho, -32.8333, 27.3333
+Bitterfontein, -31.0000, 18.5333
+Biyela, -27.7833, 32.1333
+Bizana, -30.9667, 29.8667
+Blackheath, -26.1333, 27.9667
+Bladgrond, -28.8667, 19.9500
+Blanco, -33.9500, 22.4000
+Bloedrivier(Northern Providence), -23.8167, 29.3667
+Bloedrivier(KwaZulu-Natal), -28.1000, 30.5500
+Bloekomspruit, -26.7500, 28.3500
+Bloemfontein, -29.2000, 26.1167
+Bloemhof, -27.6333, 25.5333
+Blouberg, -23.1333, 28.9333
+Bloubergstrand, -33.7833, 18.4667
+Bo-Wadrif, -32.4333, 20.1167
+Bochum, -23.2833, 29.1167
+Boerboonfontein, -33.7167, 20.5333
+Boesmansriviermond, -33.7000, 26.6500
+Boetsap, -27.9833, 24.5000
+Bokfontein, -32.8000, 19.2667
+Bokhara, -27.9500, 20.5000
+Boksburg, -26.2000, 28.2333
+Boksburg North, -26.2000, 28.2500
+Boksburg South, -26.2333, 28.2500
+Boksburg West, -26.2167, 28.2333
+Boksburg-Noord, -26.2000, 28.2500
+Bon Accord, -25.6333, 28.1833
+Bonaero Park, -26.1167, 28.2667
+Bonnievale, -33.9500, 20.1000
+Boomrivier, -29.5500, 20.4500
+Boons, -25.9833, 27.2167
+Bordeaux, -26.1000, 28.0167
+Boshoek, -25.5000, 27.1500
+Boshof, -28.5667, 25.0667
+Boskop, -26.5667, 27.1333
+Boskuil, -27.3833, 25.8500
+Botersleegte, -30.5833, 21.3667
+Botha's Hill, -29.7500, 30.7500
+Bothaville, -27.4500, 26.6000
+Brackenhurst, -26.3167, 28.1000
+Brakpan, -26.2167, 28.3333
+Brakpoort, -31.3333, 23.3667
+Brakputs, -29.4833, 18.4000
+Brandfort, -28.7833, 26.5000
+Brandkop, -31.2167, 19.2167
+Brandvlei(Northern Cape), -30.4167, 20.5000
+Brandvlei(Gauteng), -26.1167, 27.6500
+Braunschweig, -32.8000, 27.3667
+Bredasdorp, -34.5333, 20.0333
+Bredell, -26.0833, 28.2833
+Breidbach, -32.9000, 27.4500
+Brenthurst, -26.2667, 28.3833
+Brentwood Park, -26.1333, 28.3000
+Brereton Park, -26.9167, 30.5000
+Breyten, -26.2667, 30.0000
+Brits, -25.7000, 27.7500
+Britstown, -30.6167, 23.5000
+Britten, -27.7000, 25.2833
+Broedersput, -26.8167, 25.1333
+Bronkhorstspruit, -25.8333, 28.7167
+Broodsnyersplaas, -26.0500, 29.4833
+Broteni, -29.6333, 29.7000
+Buchufontein, -30.3000, 19.6000
+Bultfontein, -28.3333, 26.0833
+Bulwater, -32.4833, 21.8000
+Bulwer, -29.7667, 29.7833
+Bundu, -29.7500, 22.0333
+Burger Township, -26.0833, 27.7667
+Burgersdorp, -31.0000, 26.3333
+Butterworth, -32.3833, 28.0667
+Buxton, -27.6333, 24.7000
+Cala, -31.5000, 27.6167
+Caledon, -34.2000, 19.3833
+Calitzdorp, -33.5500, 21.7000
+Calvinia, -31.4167, 19.7500
+Camden, -26.6333, 30.1167
+Campbell, -28.8000, 23.7333
+Camperdown, -29.7000, 30.5500
+Candover, -27.4667, 31.9500
+Cape Town(Kaapstad), -33.9167, 18.3667
+Cardington, -27.1833, 23.5000
+Carletonville, -26.3833, 27.3667
+Carnarvon, -30.9333, 22.1333
+Carolina, -26.0833, 30.1000
+Cathcart, -32.3000, 27.1500
+Cedarmont, -26.8333, 29.0167
+Cedarville, -30.3833, 29.0500
+Ceres, -33.3500, 19.3000
+Chamdor, -26.1333, 27.8000
+Charl Cilliers, -26.6500, 29.2000
+Charlestown, -27.5000, 29.9167
+Chrissiesmeer, -26.2667, 30.2167
+Christiana, -27.8667, 25.1333
+Cinderella, -26.2500, 28.2667
+Citrusdal, -32.6000, 19.0000
+Clanwilliam, -32.1833, 18.9000
+Clarens, -28.5000, 28.4833
+Clifford, -31.0667, 27.4667
+Clocolan, -29.0000, 27.5000
+Cloverdene, -26.1500, 28.3667
+Clydesdale, -26.9000, 27.9167
+Coalbrook, -26.8500, 27.8833
+Coalville, -26.0167, 29.1667
+Cofimvaba, -32.0000, 27.5833
+Colenso, -28.8333, 29.7333
+Colesberg, -30.7500, 25.0833
+Coligny, -26.2833, 26.2500
+Commondale, -27.3333, 30.9333
+Comptonville, -26.2833, 27.9667
+Conway, -31.7167, 25.2667
+Cookhouse, -32.7333, 25.8000
+Cornelia, -27.2167, 28.8667
+Cradock, -32.1333, 25.6000
+Crafthole, -26.4000, 24.0500
+Creighton, -30.0167, 29.8500
+Cullinan, -25.6667, 28.5333

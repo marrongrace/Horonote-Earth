@@ -1,0 +1,224 @@
+Qamata, -32.0000, 27.3500
+Queenstown, -31.8667, 26.8667
+Qumbu, -31.1667, 28.8000
+Raceview, -26.2833, 28.1333
+Ramathlabama, -25.6667, 25.5833
+Ramsgate, -30.9333, 30.3167
+Randburg, -26.1000, 27.9833
+Randfontein, -26.1833, 27.7000
+Randgate, -26.1833, 27.6833
+Ravenswood, -26.1833, 28.2500
+Rawsonville, -33.6833, 19.3333
+Rayton, -25.7500, 28.5333
+Recife, -34.0333, 25.7333
+Reddersburg, -29.6333, 26.1167
+Redelinghuys, -32.5000, 18.5500
+Redlands, -29.8667, 22.9500
+Reef Point, -34.1833, 24.6000
+Regents Park, -26.2500, 28.0667
+Regina, -27.0333, 26.5000
+Reitz, -27.8833, 28.5167
+Reivilo, -27.6000, 24.1333
+Remhoogte, -29.5500, 23.0167
+Republic Observatory, -26.1833, 28.0833
+Rhodes, -30.7833, 27.9833
+Rhodes Park, -26.2000, 28.1000
+Richard's Bay, -28.7833, 32.1000
+Richmond(KwaZulu-Natal), -29.9000, 30.1333
+Richmond(Northern Cape), -31.3833, 23.9333
+Riebeek-Kasteel, -33.3833, 18.8833
+Riebeek-Oos, -33.1667, 26.1667
+Riebeek-Wes, -33.3500, 18.8667
+Riet, -29.0000, 23.9000
+Rietbron, -32.9000, 23.1667
+Rietfontein, -26.7333, 20.0167
+Riethuiskraal, -34.3333, 21.3667
+Rietspruit, -26.1000, 27.6500
+Rietvlei, -30.4833, 29.8500
+Ritchie, -29.0333, 24.6333
+Rivasdale, -26.2833, 27.9333
+River View, -28.4500, 32.1667
+Riversdale, -34.1167, 21.2500
+Riviersonderend, -34.1500, 19.9167
+Roadside, -27.5167, 28.8667
+Robertsham, -26.2500, 28.0000
+Robertson, -33.7667, 19.8333
+Robinson, -26.1500, 27.7167
+Roelofskamp, -26.1667, 24.4000
+Roksana, -26.1167, 28.0667
+Rondebult, -26.3000, 28.2333
+Rongola, -27.3667, 31.6167
+Roodepoort-Maraisburg, -26.1833, 27.9000
+Rooiberge, -28.4500, 28.4333
+Rooidam, -28.1167, 21.2500
+Rooiduinepunt, -31.9500, 18.2833
+Rooilyf, -28.8167, 21.9500
+Roosboom, -28.6000, 29.7333
+Rorke's Drift, -28.3333, 30.5333
+Rosboom, -28.6000, 29.7333
+Rosebank, -26.1500, 28.0333
+Rosedene, -32.0167, 22.1167
+Rosendal, -28.5000, 27.9167
+Roseneath, -26.2833, 28.1833
+Rosettenville, -26.2500, 28.0500
+Rosherville Dam, -26.2333, 28.1167
+Rosmead, -31.4833, 25.1333
+Rossouw, -31.1500, 27.3000
+Rostrataville, -26.8167, 25.6500
+Rostraville, -26.8167, 25.6500
+Rouxville, -30.4833, 26.7667
+Rowhill, -26.2333, 28.4333
+Royal Natal Natl Park, -28.7500, 28.9500
+Rustenburg, -25.6167, 27.1333
+Rustfontein, -30.4667, 29.2833
+Rustig, -27.3667, 27.1500
+Rusville, -26.1667, 28.3000
+Rutig, -27.3667, 27.1500
+Rykaartspos, -26.5333, 26.6500
+Rynfield, -26.1500, 28.3333
+Sabie, -25.1667, 30.8000
+Sakrivier, -30.9000, 20.4667
+Saldanha, -33.0000, 17.9333
+Salem, -33.4667, 26.4833
+Salt Lake, -29.2667, 24.0000
+Sand River Valley, -28.4667, 29.5500
+Sandheuwel, -31.7667, 20.8000
+Sandspruit, -27.3000, 29.8000
+Sannieshof, -26.5000, 25.7833
+Saracen, -27.2667, 24.0333
+Saron, -33.1833, 19.0167
+Sasolburg, -26.8000, 27.7500
+Satara, -24.4833, 31.7833
+Satarar Uskamp, -24.4833, 31.7833
+Schapenrust, -26.2667, 28.3667
+Schmidtsdrif, -28.6833, 24.0333
+Schoombee, -31.4667, 25.5000
+Schweizer-Reneke, -27.1833, 25.3000
+Scottburgh, -30.3167, 30.6667
+Seekoegat, -33.0500, 22.5167
+Selcourt, -26.3000, 28.4500
+Selection Park, -26.3000, 28.4500
+Senekal, -28.5000, 27.5333
+Setlagodi, -26.2667, 25.1000
+Settlers, -25.0333, 28.5000
+Severn, -26.6000, 22.8667
+Seweweekspoort, -33.3667, 21.4167
+Seymour, -32.5500, 26.7667
+Sezela, -30.4000, 30.7000
+Shakaskraal, -29.4333, 31.2333
+Shannon, -29.1333, 26.3000
+Sheepmoor, -26.7000, 30.2167
+Shingwidzi, -23.0833, 31.4167
+Shongwe, -27.4000, 32.4167
+Sibasa, -22.8833, 30.5500
+Sihlepu, -27.7000, 32.1000
+Silver Streams, -28.3333, 23.5500
+Silverfields, -26.1167, 27.8167
+Simon's Town, -34.2333, 18.4333
+Simonstad, -34.2333, 18.4333
+Sinclair, -26.1167, 28.4000
+Sishen, -27.9167, 22.9833
+Skerpioensdrif, -31.0833, 21.5500
+Skipskop, -34.5500, 20.4167
+Skoenmakerskop, -34.0333, 25.5500
+Skuilte, -26.1167, 28.3167
+Skukuza, -25.0167, 31.6333
+Slurry, -25.8167, 25.8667
+Smithfield, -30.1500, 26.5000
+Sodium, -30.1833, 23.1500
+Soekmekaar, -23.4667, 29.9667
+Solheim, -26.1833, 28.1667
+Somerset East, -32.7000, 25.5833
+Somerset West, -34.1333, 18.8333
+Sononder, -29.7167, 21.8500
+Sonop, -25.6500, 27.7000
+Sonskyn, -30.7833, 26.4667
+Sonstraal, -27.1167, 22.4667
+South Crest, -26.2500, 28.1167
+South Germiston, -26.2500, 28.1667
+Southcrest, -26.2500, 28.1167
+Soutpan, -28.7167, 26.0667
+Soweto, -26.2333, 27.9000
+Spreeufontein, -33.3667, 20.7500
+Springbok, -29.7167, 17.9167
+Springfield, -29.0333, 22.8833
+Springfontein, -30.3167, 25.6000
+Springs, -26.2167, 28.4167
+St Faith's, -30.5000, 30.2000
+St Lucia Estuary, -28.3667, 32.4167
+St Mark's, -32.0167, 27.3667
+Standerton, -26.9667, 29.1167
+Stanford, -34.4333, 19.4833
+Stanger, -29.4500, 31.2333
+Steel's Drift, -27.3500, 29.5000
+Steinkopf, -29.3000, 17.7167
+Stella, -26.6333, 24.8000
+Stellenbosch, -33.9667, 18.8333
+Sterkaar, -31.0833, 23.7000
+Sterkspruit, -30.5333, 27.3667
+Sterkstroom, -31.5333, 26.5333
+Sterling, -31.2667, 21.4667
+Steynsburg, -31.2500, 25.8167
+Steynsrus, -27.9667, 27.5500
+Steytlerville, -33.3500, 24.3500
+Stilbaai, -34.4000, 21.4333
+Stilfontein, -26.8333, 26.8333
+Stintonville, -26.2333, 28.2167
+Stoffberg, -25.4833, 29.8167
+Stormsrivier, -33.9833, 23.8667
+Stormsvlei, -34.0833, 20.1000
+Strand, -34.1000, 18.8333
+Strubenvale, -26.2667, 28.4667
+Struisbaai, -34.8167, 20.0667
+Struisbult, -26.3167, 28.4833
+Strydenburg, -29.9667, 23.6667
+Strydomsvlei, -33.1667, 23.0500
+Strydpoort, -27.0000, 25.9667
+Stutterheim, -32.5500, 27.4667
+Suidvaal, -26.8667, 29.7833
+Sundra, -26.1833, 28.5500
+Sunnyridge, -26.1667, 28.1833
+Sutherland, -32.4000, 20.6667
+Suurbekom, -26.3167, 27.7333
+Suurbraak, -34.0000, 20.6500
+Swartberg, -30.2500, 29.3833
+Swartplaas, -26.1333, 26.9500
+Swartruggens, -25.6667, 26.7000
+Swellendam, -34.0333, 20.4333
+Syferbult, -26.0000, 27.3333
+Tabankulu, -30.9667, 29.3167
+Talana, -28.1667, 30.2500
+Tarkastad, -32.0000, 26.2667
+Taung, -27.5500, 24.7833
+Tembisa, -25.9667, 28.2333
+Tendeka, -27.7333, 30.9000
+Thaba Nchu, -29.2833, 26.8667
+Thabazimbi, -24.6833, 27.3500
+Theunissen, -28.5000, 26.6833
+Thohoyandou, -23.0000, 30.4833
+Thornhill, -26.1167, 28.1500
+Three Sisters, -31.9000, 23.1000
+Tlhakgameng, -26.4500, 24.3500
+Tlhakmeng, -26.4500, 24.3500
+Tom Burke, -23.0833, 28.0000
+Tongaat, -29.6167, 31.0500
+Tosca, -25.8833, 23.9667
+Touwsrivier, -33.3333, 20.0000
+Trichardt, -26.4667, 29.2167
+Trompsburg, -30.0167, 25.7667
+Trooilapspan, -28.6667, 21.4167
+Tsembeyi, -31.6000, 27.0500
+Tshidilamolomo, -25.8333, 24.6833
+Tsineng, -27.1000, 23.0667
+Tsolo, -31.3000, 28.6167
+Tsomo, -32.0000, 27.7000
+Tugela, -29.1500, 31.4833
+Tugela Beach, -29.2000, 31.5167
+Tugela Ferry, -28.7333, 30.4500
+Tulbagh, -33.2833, 19.1500
+Tulpfontein, -32.7333, 19.7167
+Twee Rivieren, -26.4500, 20.6167
+Tweeling, -27.6333, 28.5167
+Tweespruit, -29.1833, 27.0167
+Tylden, -32.1167, 27.0833
+Tzaneen, -23.8333, 30.1500
