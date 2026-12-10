@@ -1,0 +1,64 @@
+Adam Port, -9.5667, 161.5500
+Aola, -9.5333, 160.4833
+Auki, -8.7667, 160.7000
+Avu Avu, -9.8333, 160.3833
+Bagarai, -10.8000, 162.0667
+Bambatana, -7.0333, 156.8000
+Bellona Island, -11.2833, 159.7833
+Bina, -8.9167, 160.7667
+Bola, -9.6167, 160.6500
+Choiseul Island, -7.0833, 157.0000
+Dadali, -8.1167, 159.1000
+Dala, -8.5833, 160.6667
+Fauabu, -8.5667, 160.7167
+Fual(Fula), -8.9500, 161.1000
+Gatere, -7.9167, 159.1000
+Gizo, -8.1000, 156.8500
+Guadalcanal Island, -9.5333, 160.2000
+Henderson Field, -9.4333, 160.4500
+Honiara, -9.4333, 159.9500
+Inakona, -9.8167, 160.0333
+Kia, -7.5500, 158.4333
+Kira Kira, -10.4500, 161.9167
+Kolombagia, -8.0167, 157.6000
+Korrigole Harbour, -8.0500, 158.9833
+Lambeti, -8.3333, 157.2833
+Lata, -10.7833, 165.7167
+Luti, -7.2333, 156.9833
+Malaita Island, -9.0000, 161.0000
+Manano(Manango), -6.8500, 157.9667
+Manawai, -9.0833, 161.1833
+Maraugoa, -10.4333, 161.4500
+Maravari, -7.8500, 156.7000
+Maravovo, -9.2833, 159.6333
+Mbola, -9.6167, 160.6500
+Mundi Mundi, -7.6500, 156.5000
+Nendö(Santa Cruz), -10.7500, 165.9000
+New Georgia Island, -8.2500, 157.5000
+Nukiki, -6.7667, 156.4667
+Oteotea, -9.0833, 161.1833
+Papara, -7.0333, 156.8000
+Pukauli, -9.8333, 160.3833
+Rendova, -8.4500, 157.3000
+Rennell Island, -11.6667, 160.1667
+Ronroni, -9.6167, 159.9667
+San Cristóbal Island, -10.6000, 161.7500
+Santa Isabel Island, -8.0000, 159.0000
+Sasamungga, -7.0333, 156.7833
+Sepi, -8.5500, 159.8333
+Siota, -9.0500, 160.3167
+Su'u, -9.1667, 160.9333
+Susubona, -8.3000, 159.4500
+Tanabuli, -8.4000, 159.8167
+Tangarare, -9.5833, 159.6500
+Tingoa, -11.5333, 160.0500
+Tomba-tomba, -6.6333, 156.6167
+Tulaghi, -9.1000, 160.1500
+Tulagi, -9.1000, 160.1500
+Tunnibuli, -8.4000, 159.8167
+Ugali, -8.4500, 157.4167
+Velaviruru, -7.4167, 157.5000
+Viru Harbour, -8.5000, 157.7500
+Visale, -9.2500, 159.7000
+Visale Mission, -9.2500, 159.7000
+Yandina, -9.1167, 159.2167
