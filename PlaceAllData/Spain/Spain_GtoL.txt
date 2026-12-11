@@ -1,0 +1,161 @@
+Galaroza, 37.9167, -6.7000
+Gallur, 41.8667, -1.3167
+Gandesa, 41.0500, 0.4333
+Gandía, 38.9667, -0.1833
+Garrovillas, 39.7167, -6.5500
+Gaucín, 36.5167, -5.3167
+Gavá, 41.3000, 2.0167
+Gerona, 41.9833, 2.8167
+Getafe, 40.3000, -3.7167
+Gibraleón, 37.3833, -6.9667
+Gijón, 43.5333, -5.6667
+Ginzo de Limia, 42.0500, -7.7167
+Gondomar, 42.1167, -8.7500
+Grado, 43.3833, -6.0667
+Granada, 37.1833, -3.6000
+Granadella, 41.3500, 0.6667
+Grandas, 43.2167, -6.8667
+Granollers, 41.6167, 2.3000
+Grazalema, 36.7667, -5.3667
+Grañén, 41.9333, -0.3667
+Guadalajara, 40.6333, -3.1667
+Guadalcanal, 38.1000, -5.8167
+Guadix, 37.3000, -3.1333
+Guardo, 42.7833, -4.8333
+Guareña, 38.8500, -6.1000
+Guernica y Luno, 43.3167, -2.6833
+Guijuelo, 40.5500, -5.6667
+Guitiriz, 43.1833, -7.9000
+Gádor, 36.9500, -2.4833
+Gérgal, 37.1167, -2.5500
+Haro, 42.5833, -2.8500
+Hellín, 38.5167, -1.6833
+Herencia, 39.3500, -3.3667
+Herrera de Pisuerga, 42.6000, -4.3333
+Herrera del Duque, 39.1667, -5.0500
+Hervás, 40.2667, -5.8500
+Hinojosa del Duque, 38.5000, -5.1500
+Hospital de Órbigo, 42.4667, -5.8833
+Hospitalet, 41.3667, 2.1333
+Hoyos, 40.1667, -6.7167
+Huelma, 37.6500, -3.4500
+Huelva, 37.2667, -6.9500
+Huesca, 42.1333, -0.4167
+Huete, 40.1333, -2.6833
+Huércal-Overa, 37.3833, -1.9500
+Huéscar, 37.8167, -2.5333
+Híjar, 41.1667, -0.4500
+Húmera, 40.4333, -3.7833
+Ibiza, 38.9000, 1.4333
+Ibiza Island, 39.0000, 1.4167
+Igualada, 41.5833, 1.6333
+Illescas, 40.1167, -3.8333
+Inca, 39.7167, 2.9000
+Infiesto, 43.3500, -5.3667
+Iniesta, 39.4333, -1.7500
+Irurzun, 42.9167, -1.8333
+Irún, 43.3500, -1.7833
+Isaba, 42.8667, -0.9167
+Isla Cristina, 37.2000, -7.3167
+Isla Dragonera, 39.5833, 2.3167
+Isla Ibiza, 39.0000, 1.4167
+Islas Baleares, 39.5000, 3.0000
+Islas Columbretes, 39.8667, 0.6667
+Iznalloz, 37.3833, -3.5167
+Jaca, 42.5667, -0.5500
+Jadraque, 40.9167, -2.9167
+Jaraicejo, 39.6667, -5.8167
+Jaraiz de la Vera, 40.0667, -5.7500
+Jarandilla, 40.1333, -5.6500
+Jaén, 37.7667, -3.7833
+Jerez de la Frontera, 36.6833, -6.1333
+Jerez de los Caballeros, 38.3167, -6.7667
+Jijona, 38.5333, -0.5000
+Jimena de la Frontera, 36.4333, -5.4500
+Jumilla, 38.4833, -1.2833
+Játiva, 38.9833, -0.5167
+Jávea, 38.7833, 0.1667
+Jódar, 37.8333, -3.3500
+La Albuera, 38.7167, -6.8167
+La Aldehuela, 40.3000, -3.6000
+La Algaba, 37.4667, -6.0167
+La Almarcha, 39.6833, -2.3667
+La Almunia de Doña Godina, 41.4833, -1.3667
+La Bañeza, 42.3000, -5.9000
+La Bisbal, 41.9500, 3.0500
+La Campana, 37.5667, -5.4333
+La Carolina, 38.2500, -3.6167
+La Cañiza, 42.2167, -8.2667
+La Coruña, 43.3667, -8.3833
+La Creu, 41.5333, 2.1167
+La Estación, 41.5667, 2.2333
+La Estrada, 42.6833, -8.4833
+La Floresta, 41.4500, 2.0667
+La Florida, 41.5167, 2.2000
+La Fregeneda, 40.9833, -6.8667
+La Fuente de San Esteban, 40.8000, -6.2500
+La Gallega, 41.9000, -3.2667
+La Guardia, 41.9000, -8.8833
+La Gudiña, 42.0667, -7.1333
+La Llagosta, 41.5167, 2.2000
+La Línea, 36.1667, -5.3167
+La Marañosa, 40.2833, -3.5833
+La Nava de Ricomalillo, 39.6500, -4.9833
+La Orotava, 28.3833, -16.5167
+La Palma, 41.4167, 1.9667
+La Palma del Condado, 37.3833, -6.5500
+La Poveda, 40.3167, -3.4833
+La Puebla, 39.7667, 3.0167
+La Puebla de Cazalla, 37.2333, -5.3167
+La Puebla de Montalbán, 39.8667, -4.3500
+La Rambla, 37.6000, -4.7333
+La Robla, 42.8000, -5.6167
+La Roca de la Sierra, 39.1167, -6.6833
+La Roda, 39.2167, -2.1500
+La Solana, 38.9333, -3.2333
+La Unión, 37.6167, -0.8667
+La Vecilla de Curueño, 42.8500, -5.4000
+Lage, 43.2167, -9.0000
+Laguardia, 42.5500, -2.5833
+Lalín, 42.6500, -8.1167
+Landete, 39.9000, -1.3667
+Laracha, 43.2500, -8.5833
+Laredo, 43.4000, -3.4167
+Las Cabezas de San Juan, 36.9833, -5.9333
+Las Palmas de Gran Canaria, 28.1000, -15.4000
+Las Rozas de Madrid, 40.4833, -3.8667
+Lebrija, 36.9167, -6.0667
+Ledesma, 41.0833, -6.0000
+Leganés, 40.3167, -3.7500
+Lepe, 37.2500, -7.2000
+Lequeitio, 43.3667, -2.5000
+Lerma, 42.0333, -3.7500
+Les Fonts, 41.5333, 2.0333
+León, 42.6000, -5.5667
+Lillo, 39.7167, -3.3000
+Linares, 38.0833, -3.6333
+Liria, 39.6333, -0.6000
+Llanes, 43.4167, -4.7500
+Llansá, 42.3667, 3.1500
+Llerena, 38.2333, -6.0167
+Llivia, 42.4667, 1.9833
+Lluchmayor, 39.4833, 2.9000
+Lodosa, 42.4167, -2.0833
+Logrosán, 39.3333, -5.4833
+Logroño, 42.4667, -2.4500
+Loja, 37.1667, -4.1500
+Lora del Río, 37.6500, -5.5333
+Lorca, 37.6667, -1.7000
+Los Llanos de Aridane, 28.6500, -17.9000
+Los Navalmorales, 39.7167, -4.6333
+Los Palacios y Villafranca, 37.1667, -5.9333
+Los Santos de Maimona, 38.4500, -6.3833
+Los Yébenes, 39.5667, -3.8833
+Lozoyuela, 40.9167, -3.6167
+Luarca, 43.5333, -6.5333
+Lucena, 37.4000, -4.4833
+Lucena del Cid, 40.1333, -0.2833
+Lugo, 43.0000, -7.5667
+Lumbrales, 40.9333, -6.7167
+Luque, 37.5500, -4.2667
+Lérida, 41.6167, 0.6167

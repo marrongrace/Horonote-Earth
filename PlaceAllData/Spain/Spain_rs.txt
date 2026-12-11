@@ -1,0 +1,129 @@
+Ramales de la Victoria, 43.2500, -3.4500
+Redondela, 42.2833, -8.6000
+Reinosa, 43.0000, -4.1333
+Reixach, 41.5000, 2.2000
+Rentería, 43.3167, -1.9000
+Requena, 39.4833, -1.1000
+Reus, 41.1500, 1.1167
+Revilla del Campo, 42.2167, -3.5333
+Riaza, 41.2833, -3.4667
+Riaño, 42.9667, -5.0167
+Ribadavia, 42.2833, -8.1333
+Ribadeo, 43.5333, -7.0333
+Ribadesella, 43.4667, -5.0667
+Ribas de Jarama, 40.3833, -3.5167
+Ripoll, 42.2000, 2.2000
+Ripollet, 41.5000, 2.1667
+Rivas-Vaciamadrid, 40.3333, -3.5167
+Riópar, 38.5000, -2.4500
+Roa, 41.7000, -3.9167
+Robleda, 40.3833, -6.6000
+Robledo, 38.7667, -2.4333
+Rodalquilar, 36.8500, -2.0500
+Roncesvalles, 43.0167, -1.3167
+Ronda, 36.7333, -5.1667
+Rota, 36.6167, -6.3500
+Rubí, 41.4833, 2.0333
+Rute, 37.3167, -4.3667
+Rábade, 43.1167, -7.6167
+Sabadell, 41.5500, 2.1000
+Sabiñánigo, 42.5167, -0.3667
+Sacedón, 40.4833, -2.7167
+Sada, 43.3500, -8.2500
+Sagunto, 39.6833, -0.2667
+Sahagún, 42.3667, -5.0333
+Salamanca, 40.9667, -5.6500
+Salas de los Infantes, 42.0167, -3.2833
+Saldaña, 42.5167, -4.7333
+Sama(de Langreo), 43.3000, -5.6833
+San Andrés de la Barca, 41.4500, 1.9833
+San Antonio Abad, 38.9667, 1.3000
+San Bartolomé de la Cuadra, 41.4333, 2.0333
+San Baudilio de Llobregat, 41.3500, 2.0500
+San Carlos de la Rápita, 40.6167, 0.6000
+San Clemente, 39.4000, -2.4333
+San Clemente de Llobregat, 41.3333, 2.0000
+San Cristóbal de la Laguna, 28.4833, -16.3167
+San Cugat del Vallés, 41.4667, 2.0833
+San Esteban de Gormaz, 41.5833, -3.2000
+San Fausto de Campcentellas, 41.5167, 2.2333
+San Felíu de Guixols, 41.7833, 3.0333
+San Felíu de Llobregat, 41.3833, 2.0500
+San Fernando, 36.4667, -6.2000
+San Fernando de Henares, 40.4333, -3.5333
+San Ginés de Vilasar, 41.5167, 2.3667
+San Ildefonso o La Granja, 40.9000, -4.0000
+San Juan Bautista, 39.0833, 1.5000
+San Juan de Vilasar, 41.5000, 2.4000
+San Juan Despí, 41.3667, 2.0667
+San Justo Desvern, 41.3833, 2.0833
+San Lorenzo de El Escorial, 40.5833, -4.1500
+San Lorenzo de la Parrilla, 39.8500, -2.3667
+San Marco, 43.2167, -8.2833
+San Martín de Valdeiglesias, 40.3500, -4.4000
+San Mateo, 40.4667, 0.1833
+San Miguel, 28.0833, -16.6167
+San Nicolás, 27.9833, -15.7667
+San Pedro de Premiá, 41.5167, 2.3500
+San Quírico de Tarrasa, 41.5333, 2.0833
+San Roque, 36.2167, -5.4000
+San Sebastián(San Sebastian), 43.3167, -1.9833
+San Sebastián de la Gomera, 28.1000, -17.1000
+San Sebastián de los Reyes, 40.5500, -3.6333
+San Vicente de Alcántara, 39.3500, -7.1333
+San Vicente de Baracaldo, 43.3000, -2.9833
+San Vicente de la Barquera, 43.4333, -4.4000
+San Vicente dels Horts, 41.4000, 2.0167
+Sangüesa, 42.5833, -1.2833
+Sanlúcar de Barrameda, 36.7833, -6.3500
+Sanlúcar la Mayor, 37.3833, -6.2000
+Santa Amalia, 39.0167, -6.0167
+Santa Catalina de Armada, 43.0333, -8.8167
+Santa Coloma de Cervelló, 41.3667, 2.0167
+Santa Coloma de Farnés, 41.8667, 2.6667
+Santa Coloma de Gramanet, 41.4500, 2.2167
+Santa Cruz de la Palma, 28.6833, -17.7500
+Santa Cruz de la Zarza, 39.9667, -3.1667
+Santa Cruz de Mudela, 38.6333, -3.4667
+Santa Cruz de Tenerife, 28.4500, -16.2333
+Santa Eugenia, 42.5500, -9.0000
+Santa Eulalia, 40.5667, -1.3167
+Santa Eulalia del Río, 38.9833, 1.5167
+Santa Fé, 37.1833, -3.7167
+Santa María de Barbará, 41.5167, 2.1333
+Santa María la Real de Nieva, 41.0667, -4.4000
+Santa Perpetua de Moguda, 41.5333, 2.1833
+Santa Quiteria, 41.5667, 2.3167
+Santander, 43.4667, -3.8000
+Santañy, 39.3667, 3.1167
+Santiago de Compostela, 42.8833, -8.5500
+Santisteban del Puerto, 38.2500, -3.2000
+Santo Domingo de la Calzada, 42.4333, -2.9500
+Santoña, 43.4500, -3.4500
+Sardanyola, 41.5000, 2.1500
+Sariñena, 41.8000, -0.1667
+Sarria, 42.7833, -7.4000
+Sedano, 42.7167, -3.7500
+Segorbe, 39.8500, -0.4833
+Segovia, 40.9500, -4.1167
+Seo de Urgel, 42.3500, 1.4667
+Sepúlveda, 41.3000, -3.7500
+Sequeros, 40.5167, -6.0167
+Sestao, 43.3000, -3.0000
+Sevilla, 37.3833, -5.9833
+Sierra de Outes, 42.8500, -8.9000
+Sigüenza, 41.0667, -2.6333
+Sigüés, 42.6333, -1.0000
+Socuéllamos, 39.2833, -2.8000
+Solsona, 41.9833, 1.5167
+Sonseca, 39.7000, -3.9500
+Sorbas, 37.1167, -2.1167
+Soria, 41.7667, -2.4667
+Sort, 42.4000, 1.1333
+Sos del Rey Católico, 42.5000, -1.2167
+Soto de Aldovea, 40.4333, -3.4500
+Soto de Pajares, 40.2833, -3.5333
+Sueca, 39.2000, -0.3167
+Sumbilla, 43.1667, -1.6667
+Sádaba, 42.2833, -1.2667
+Sóller, 39.7667, 2.7000
