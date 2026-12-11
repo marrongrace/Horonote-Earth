@@ -1,0 +1,160 @@
+Jabal al-Awliya', 15.2333, 32.5000
+Jabal Dud, 13.4167, 33.1500
+Jabal Qerri, 16.2500, 32.8000
+Jefawa, 10.9500, 23.8000
+Jidad, 11.0833, 24.7333
+Jirban, 11.0500, 30.6000
+Jubayt, 18.9500, 36.8333
+Jughna, 12.4000, 25.1000
+Kabkabiyah, 13.6500, 24.0833
+Kabna, 19.1667, 32.6833
+Kabr, 10.9000, 26.8333
+Kabushiyah, 16.8833, 33.7000
+Kadodo, 11.0667, 29.5167
+Kaduqli, 11.0167, 29.7167
+Kafia Kingi, 9.2667, 24.4167
+Kagmar, 14.4000, 30.4167
+Karmah, 19.6333, 30.4167
+Karora, 17.7000, 38.3667
+Kas, 12.5000, 24.2833
+Kassala, 15.4667, 36.4000
+Kassinger, 18.7500, 31.9000
+Kawm, 13.5167, 22.8333
+Keri Kera, 12.3500, 32.7667
+Khashm al-Qirbah, 14.9667, 35.9167
+Khashum, 12.4500, 28.0333
+Khuwayy, 13.0833, 29.2333
+Kiteiyab, 17.2000, 33.7167
+Kokka, 20.0000, 30.5833
+Korgus, 19.2167, 33.4833
+Kosha, 20.8167, 30.5333
+Kubbi, 11.1333, 25.2333
+Kubbum, 11.7833, 23.7833
+Kuhayli, 19.4167, 32.8333
+Kulaykili, 11.3500, 25.6000
+Kumbar, 12.0500, 30.2667
+Kuraymah, 18.5500, 31.8500
+Kurmuk, 10.5500, 34.2833
+Kurti, 18.1167, 31.5500
+Kusti, 13.1667, 32.6667
+Kutum, 14.2000, 24.6667
+Lukka, 14.5500, 23.7000
+Ma'mun, 12.2500, 22.6833
+Majeigha, 11.5500, 24.6667
+Majrur, 14.0167, 30.4500
+Malawiya, 15.2667, 36.2000
+Malha Wells, 15.1333, 26.2000
+Marawi, 18.4833, 31.8167
+Markundi, 11.5500, 23.8167
+Meheisa, 19.6167, 32.9500
+Mellit, 14.1333, 25.5500
+Menawashei, 12.6667, 24.9833
+Miski, 14.8500, 24.2167
+Mismar, 18.2167, 35.6333
+Misterei, 13.1167, 22.1500
+Mitatib, 16.0500, 36.1833
+Mortesoro, 10.2000, 34.1500
+Muhammad Qawl, 20.9000, 37.0833
+Mulwad, 18.6500, 30.5833
+Mumu, 12.1000, 23.7000
+Muqatta‘, 14.6667, 35.8500
+Murnei, 12.9500, 22.8667
+Mu‘allaqah, 13.4667, 23.9500
+Nabalat al-Hajanah, 13.2167, 29.0333
+Nadi, 18.6667, 33.7000
+Naui, 18.4667, 30.7167
+Na‘am, 9.7000, 28.4500
+New Alfa, 15.1667, 35.6667
+Niaro, 10.6333, 31.5167
+Nyala, 12.0500, 24.8833
+Ogr, 12.0333, 27.1000
+Qala‘ an-Nahl, 13.6333, 34.9500
+Qallabat(Ash-Shalqiyah), 12.9667, 36.1500
+Qallabat(Darfur), 12.7167, 23.4333
+Qawz Rajab, 16.0667, 35.5667
+Qurdud, 10.2833, 29.9333
+Qurrasah, 14.6333, 32.2000
+Rabak, 13.1500, 32.7333
+Rahad al-Barai, 11.3000, 23.8833
+Rajaj, 10.9167, 24.7167
+Rashad, 11.8500, 31.0667
+Rufa‘ah, 14.7667, 33.3667
+Sahaba, 18.9167, 30.4667
+Salalah, 21.3167, 36.2167
+Salim, 12.8667, 28.6667
+Sallum, 19.3833, 37.1000
+Sannar, 13.5500, 33.6333
+Saqiat al-‘Abd, 20.8000, 30.3167
+Sawakin, 19.1167, 37.3333
+Sawdiri, 14.4167, 29.0833
+Seilo, 12.3333, 23.8333
+Shambat, 15.6667, 32.5333
+Shandi, 16.7000, 33.4333
+Shatawi, 14.6500, 32.1000
+Sherab, 10.7167, 24.7833
+Shibarni, 14.8333, 24.4167
+Shigaib, 15.0167, 23.6000
+Shuwak, 14.3833, 35.8667
+Sinjah, 13.1500, 33.9333
+Sinkat, 18.8333, 36.8333
+Siyeteb, 18.0000, 35.0167
+Sumayh, 12.7167, 30.8333
+Sunjikay, 12.3333, 29.7667
+Suq‘at al-Jamal, 12.8000, 27.7000
+Talawdi, 10.6333, 30.3833
+Tandalti, 13.0167, 31.8667
+Taqatu‘ Hayya, 18.3333, 36.3667
+Tawkar, 18.4333, 37.7333
+Tayyarah, 13.2000, 30.7833
+Tehamiyam, 18.3333, 36.5333
+Tereida, 10.5833, 31.2833
+Tibari, 5.0167, 31.7167
+Timinar, 19.0333, 30.4833
+Togni, 18.0667, 35.2167
+Trinkitat, 18.6833, 37.7167
+Tullus, 11.0500, 24.5500
+Tungaru, 10.2333, 30.7000
+Ughaybish, 10.8667, 31.0833
+Ulu, 10.7167, 33.4833
+Umm Badr, 14.2333, 27.9500
+Umm Bayyu‘d, 12.0833, 31.6667
+Umm Bel, 13.5333, 28.0667
+Umm Boim, 11.7167, 25.9500
+Umm Dabbi, 14.6167, 30.3833
+Umm Dam, 13.7500, 30.9833
+Umm Dhibban(Kurdufan), 14.2333, 29.6167
+Umm Dhibban(Al-Khartum), 15.4333, 32.8500
+Umm Digulgulaya, 10.4833, 24.9500
+Umm Durman(Omdurman), 15.6333, 32.5000
+Umm Jamalah, 11.4500, 28.2000
+Umm Kaddadah, 13.6000, 26.7000
+Umm Kuwaykah, 13.0000, 32.2833
+Umm Mirdi, 18.9833, 33.5333
+Umm Qantur, 14.2833, 31.3667
+Umm Qurayn, 9.9667, 28.9167
+Umm Ruwabah, 12.9000, 31.2167
+Umm Sayyalah, 14.4167, 31.1667
+Umm Shalil, 10.8500, 23.7000
+Umm Shanqah, 13.2333, 27.2333
+Wad al-Haddad, 13.8167, 33.5333
+Wad Ban Naqa, 16.5000, 33.1333
+Wad Bandah, 13.1000, 27.9500
+Wad Hamid, 16.5000, 32.8000
+Wad Madani, 14.4167, 33.4667
+Wadi Halfa', 21.9333, 31.3333
+Wawa, 20.4333, 30.3500
+Ya‘qub, 12.4833, 25.1833
+Zakfero, 12.1667, 27.5833
+Zalingei, 12.9000, 23.4833
+‘Abd Allah, 13.5000, 23.0333
+‘Abidin, 13.5500, 29.6333
+‘Abidiyah, 18.2333, 33.9500
+‘Abri(Ash-Shamaliyah), 20.8000, 30.3333
+‘Abri(Kurdufan), 11.6667, 30.4667
+‘Akasha East, 21.0833, 30.7167
+‘Amar Jadid, 14.4667, 25.2333
+‘Amarat Abu Sinn, 15.3500, 35.7500
+‘Amm-Adam, 16.3667, 36.1000
+‘Aqiq, 18.2333, 38.2000
+‘Atbarah, 17.7000, 33.9833
+‘Iyal Bakhit, 13.4167, 28.6833

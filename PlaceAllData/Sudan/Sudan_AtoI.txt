@@ -1,0 +1,148 @@
+Abekr, 12.7167, 28.9167
+Abu Dawm, 16.2667, 32.6000
+Abu Dis, 19.1333, 33.5667
+Abu Dulayq, 15.9000, 33.8167
+Abu Gelba, 13.1833, 31.8667
+Abu Hamad, 19.5333, 33.3167
+Abu Haraz(Ash-Shamariyah), 19.0667, 32.1167
+Abu Haraz(Kurdufan), 12.9667, 29.8667
+Abu Jabirah, 11.0667, 26.8500
+Abu Jubayhah, 11.4500, 31.2333
+Abu Kulaywat, 12.3333, 26.0000
+Abu Matariq, 10.9667, 26.2833
+Abu Na‘amah, 12.7333, 34.1333
+Abu Shanab(Kurdufan,North Kordofan), 13.9500, 27.7833
+Abu Shanab(Kurdufan,South Kordofan), 10.7833, 29.5333
+Abu Tunaytin, 14.4000, 31.0167
+Abu Zabad, 12.3500, 29.2500
+Abyad, 13.7667, 26.4667
+Abyei, 9.6000, 28.4333
+Ad-Dabbah, 18.0500, 30.9500
+Ad-Damir, 17.5833, 33.9667
+Ad-Du'ayn, 11.4333, 26.1500
+Ad-Duwaym, 14.0000, 32.3167
+Adarama, 17.0833, 34.9000
+Adarot, 17.8333, 36.1167
+Agaru, 10.9833, 34.7333
+Al-Ait, 12.3667, 27.4500
+Al-Barun, 11.7333, 33.5000
+Al-Bauga, 18.2667, 33.9167
+Al-Fashir, 13.6333, 25.3500
+Al-Fifi, 10.0500, 25.0167
+Al-Garef, 12.0500, 34.3167
+Al-Gebir, 13.7167, 29.8167
+Al-Hajalij, 14.6000, 31.9000
+Al-Hawatah, 13.4167, 34.6333
+Al-Hillah, 13.4500, 27.1333
+Al-Hudayb, 13.0000, 32.8333
+Al-Husayhisah, 14.7333, 33.3000
+Al-Jabalayn, 12.6000, 32.8000
+Al-Jayli, 16.0167, 32.6000
+Al-Jubayn, 12.1167, 35.1667
+Al-Junaynah, 13.4500, 22.4500
+Al-Kab, 19.3000, 32.7167
+Al-Kamilin, 15.0833, 33.1833
+Al-Karabah, 18.5500, 33.7000
+Al-Kawah, 13.7333, 32.5000
+Al-Khandaq, 18.6000, 30.5667
+Al-Khartum, 15.6000, 32.5333
+Al-Khartum Bahri, 15.6333, 32.5500
+Al-Lagowa, 11.4000, 29.1333
+Al-Layyah, 16.2667, 35.4167
+Al-Mafazah, 13.6000, 34.5500
+Al-Manaqil, 14.2500, 32.9833
+Al-Masid, 15.2500, 32.9500
+Al-Matammah, 16.7167, 33.3667
+Al-Matnah, 13.7833, 35.0500
+Al-Muglad, 11.0333, 27.7333
+Al-Musallamiyah, 14.5667, 33.3500
+Al-Qadarif, 14.0333, 35.4000
+Al-Qutaynah, 14.8667, 32.3500
+Al-Quwaysi, 13.3333, 34.0833
+Al-Ubayyid, 13.1833, 30.2167
+Al-Udayyah, 12.0500, 28.2833
+Al-Wazz, 15.0167, 30.1667
+Al-‘Abbasiyah, 12.1667, 31.3000
+Al-‘Atrun, 18.1833, 26.6000
+An-Nawfalab, 15.8667, 32.5333
+An-Nuhud, 12.7000, 28.4333
+Ar-Rahad, 12.7167, 30.6500
+Ar-Rusayris, 11.8500, 34.3833
+Ar-Ru‘at, 12.3500, 32.2833
+Ar-Usayris, 11.8500, 34.3833
+Argo, 19.5167, 30.4167
+Aroma, 15.8167, 36.1333
+As-Safiyah, 15.5167, 30.1167
+As-Sa‘ata, 13.6167, 29.9833
+As-Sufayyah, 15.5000, 34.7000
+As-Sumayh, 9.8167, 27.6500
+Ash-Shurayk, 18.8000, 33.5667
+At-Tuwayshah, 12.3500, 26.5333
+Az-Zaydab, 17.4333, 33.8833
+Babanusah, 11.3333, 27.8000
+Bagawi, 12.3167, 34.3500
+Barah, 13.7000, 30.3667
+Barakah, 10.9667, 27.9833
+Barbar, 18.0167, 33.9833
+Bardai, 12.7167, 21.8833
+Bargnop, 9.5000, 28.4667
+Belbubulo, 9.9500, 34.0667
+Beringil, 12.1667, 25.6833
+Betbetti, 15.1000, 24.2000
+Bint Goda, 13.2833, 31.5500
+Bobuk, 11.5000, 34.0833
+Buddu, 11.9000, 24.1333
+Bur Sudan(Port Sudan), 19.6167, 37.2333
+Buram, 10.8167, 25.1667
+Dagash, 19.3667, 33.4000
+Daghfali, 19.2833, 32.5000
+Dalami, 11.8667, 30.4667
+Dalqu, 20.1167, 30.6167
+Dam Gamad, 13.2833, 27.4667
+Dango, 10.0000, 24.7500
+Daqqaq, 12.9333, 26.9667
+Dar Zubi, 13.1167, 23.6667
+Darafisah, 13.3833, 31.9833
+Dawrah, 12.3667, 24.3167
+Derudeb, 17.5333, 36.1000
+Dibs, 12.5667, 24.2333
+Dilling, 12.0500, 29.6500
+Dirrah, 13.6167, 26.1000
+Disah, 12.0333, 34.3167
+Doka, 13.5167, 35.7667
+Dunkuj, 12.8333, 32.8167
+Dunqulah, 19.1667, 30.4833
+Dunqulah al-Qadimah, 18.2167, 30.7500
+Dunqunab, 21.1000, 37.0833
+El Karafab, 18.1667, 31.6000
+Eriba, 16.6167, 36.0667
+Erkowit, 18.7667, 37.1167
+Ermil Post, 13.6167, 27.6000
+Es-Suki, 13.3333, 33.9000
+Faki Sadiq, 12.1333, 23.9167
+Fakrinkotti, 18.0167, 31.3333
+Fongfong, 12.9333, 23.2333
+Gabras, 10.2667, 26.2333
+Gadamai, 17.1500, 36.1000
+Gaghamni, 11.6833, 28.3167
+Galegu, 12.6000, 35.0333
+Gebeit Mine, 21.0500, 36.3167
+Gharig, 10.7833, 27.5500
+Ghubaysh, 12.1500, 27.3500
+Gizen, 10.8167, 34.8000
+Goshabi, 17.9667, 31.1000
+Habilah, 12.6833, 22.5500
+Hadaliya, 16.1667, 36.1000
+Hajar Banga, 11.5000, 23.0000
+Hala'ib, 22.2167, 36.6333
+Halasa, 14.4333, 30.6500
+Hamad, 14.3500, 33.1833
+Hamrat ash-Shaykh, 14.5833, 27.9667
+Handub, 19.2333, 37.2667
+Harun, 11.3333, 25.7167
+Hayban, 11.2167, 30.5167
+Hudi, 17.7000, 34.2833
+Hukumah, 13.8667, 36.1167
+Humaydah, 14.3667, 22.5167
+Husheib, 14.9000, 35.1167
+Imasa, 18.0167, 36.2000
