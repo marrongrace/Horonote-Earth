@@ -1,0 +1,18 @@
+Albina, 5.5000, -54.0500
+Apoera, 5.2000, -57.1667
+Berg en Dal, 5.1500, -55.0667
+Brokopondo, 5.0667, -54.9667
+Charlottenburg, 5.8500, -54.7667
+Coronie, 5.8667, -56.3833
+Groningen, 5.8000, -55.4667
+Kwakoegron, 5.2500, -55.3333
+Lelydorp, 5.7000, -55.2333
+Moengo, 5.6167, -54.4000
+Nieuw Amsterfam, 5.8833, -55.0833
+Nieuw Nickerie, 5.9500, -56.9833
+Onverwacht, 5.6000, -55.2000
+Paramaribo, 5.8333, -55.1667
+Paranam, 5.6167, -55.1000
+Republiek, 5.5000, -55.2500
+Totness, 5.8833, -56.3167
+Wageningen, 5.7667, -56.6833
