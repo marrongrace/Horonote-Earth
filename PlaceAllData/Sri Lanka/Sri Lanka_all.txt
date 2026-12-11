@@ -1,0 +1,33 @@
+Ambalangoda, 6.2333, 80.0500
+Anuradhapura, 8.3500, 80.3833
+Badulla, 6.9833, 81.0500
+Batticaloa, 7.7167, 81.7000
+Chilaw, 7.5667, 79.7833
+Colombo, 6.9333, 79.8500
+Dehiwala-Mount Lavinia, 6.8500, 79.8667
+Galle, 6.0333, 80.2167
+Gampola, 7.1667, 80.5667
+Hambantota, 6.1167, 81.1167
+Jaffna, 9.6667, 80.0000
+Kalutara, 6.5833, 79.9667
+Kandy, 7.3000, 80.6333
+Kegalla, 7.2500, 80.3500
+Kotte, 6.9000, 79.9000
+Kurunegala, 7.4833, 80.3667
+Mannar, 8.9833, 79.9000
+Matale, 7.4667, 80.6167
+Matara, 5.9333, 80.5500
+Moratuwa, 6.7667, 79.8833
+Nawalapitiya, 7.0500, 80.5333
+Negombo, 7.2167, 79.8333
+Nuwara Eliya, 6.9667, 80.7667
+Panadura, 6.7167, 79.9000
+Polonnaruwa, 7.9333, 81.0000
+Puttalam, 8.0333, 79.8167
+Ratnapura, 6.6833, 80.4000
+Sigiriya, 7.9500, 80.7500
+Talaimannar, 9.0833, 79.7333
+Tangalla, 6.0167, 80.8000
+Trincomalee, 8.5667, 81.2333
+Vavuniya, 8.7500, 80.5000
+Weligama, 5.9667, 80.4167
