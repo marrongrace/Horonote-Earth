@@ -1,0 +1,182 @@
+Ebnat, 47.2500, 9.1333
+Echallens, 46.6333, 6.6333
+Eglisau, 47.5667, 8.5333
+Egnach, 47.5500, 9.3833
+Einsiedeln, 47.1333, 8.7500
+Elm, 46.9167, 9.1833
+Embrach, 47.5000, 8.6000
+Emmenbrücke, 47.0667, 8.2833
+Engelberg, 46.8167, 8.4167
+Engwilen, 47.6167, 9.0833
+Ennenda, 47.0167, 9.0833
+Entlebuch, 47.0000, 8.0667
+Eriswil, 47.0833, 7.8500
+Erlach, 47.0500, 7.1000
+Ermatingen, 47.6833, 9.1000
+Erstfeld, 46.8167, 8.6500
+Escholzmatt, 46.9167, 7.9333
+Estavayer-le-Lac, 46.8500, 6.8333
+Euseigne, 46.1667, 7.4167
+Evionnaz, 46.1833, 7.0167
+Evolène, 46.1167, 7.5000
+Faido, 46.4833, 8.8000
+Feldis, 46.8000, 9.4333
+Ferret, 45.9167, 7.1000
+Fiesch, 46.3333, 8.1667
+Filzbach, 47.1167, 9.1333
+Flawil, 47.4000, 9.2000
+Fleurier, 46.9000, 6.5833
+Flims, 46.8333, 9.2833
+Flums, 47.0833, 9.3333
+Flüelen, 46.9000, 8.6333
+Flühli, 46.8833, 8.0167
+Frauenfeld, 47.5667, 8.9000
+Fribourg(Freiburg), 46.8000, 7.1500
+Frick, 47.5167, 8.0167
+Frutigen, 46.5833, 7.6500
+Fuldera, 46.6167, 10.3667
+Fusio, 46.4500, 8.6667
+Gadmen, 46.7333, 8.3500
+Gais, 47.3667, 9.4500
+Gams, 47.2000, 9.4667
+Gandria, 46.0167, 9.0000
+Gelfingen, 47.2167, 8.2667
+Gelterkinden, 47.4667, 7.8500
+Genève(Geneva), 46.2000, 6.1500
+Gerlafingen, 47.1667, 7.5667
+Gersau, 47.0000, 8.5333
+Gerzensee, 46.8500, 7.5500
+Giornico, 46.4000, 8.8667
+Giswil, 46.8333, 8.1833
+Gland, 46.4333, 6.2667
+Glarus, 47.0333, 9.0667
+Glattfelden, 47.5500, 8.5000
+Gletsch, 46.5667, 8.3667
+Goldau, 47.0500, 8.5500
+Goppenstein, 46.3667, 7.7500
+Gordola, 46.1833, 8.8667
+Gossau, 47.4167, 9.2500
+Grandson, 46.8167, 6.6333
+Greifensee, 47.3667, 8.6833
+Grenchen, 47.1833, 7.4000
+Grimmialp, 46.5667, 7.4833
+Grindelwald, 46.6167, 8.0333
+Grolley, 46.8333, 7.0833
+Gross Höchstetten, 46.9167, 7.6333
+Gruyères, 46.5833, 7.0833
+Grächen, 46.2000, 7.8333
+Gstaad, 46.4667, 7.2833
+Gsteig, 46.3833, 7.2667
+Guttannen, 46.6500, 8.3000
+Gwatt, 46.7167, 7.6333
+Gänsbrunnen, 47.2667, 7.4667
+Göschenen, 46.6667, 8.5833
+Hallau, 47.7000, 8.4500
+Hasle, 47.0167, 7.6500
+Heiden, 47.4500, 9.5500
+Henniez, 46.7333, 6.9000
+Herisau, 47.3833, 9.2833
+Herznach, 47.4667, 8.0500
+Herzogenbuchsee, 47.2000, 7.6833
+Hindelbank, 47.0500, 7.5333
+Hinterrhein, 46.5333, 9.2000
+Hinwil, 47.3000, 8.8500
+Hochdorf, 47.1667, 8.2833
+Horgen, 47.2500, 8.6000
+Horw, 47.0167, 8.3000
+Hospental, 46.6167, 8.5667
+Hundwil, 47.3667, 9.3167
+Huttwil, 47.1167, 7.8500
+Il Fuorn, 46.6667, 10.2000
+Ilanz, 46.7667, 9.2000
+Indemini, 46.1000, 8.8333
+Innerferrera, 46.5167, 9.4667
+Innerthal, 47.1000, 8.9333
+Innertkirchen, 46.7000, 8.2333
+Ins, 47.0000, 7.1000
+Interlaken, 46.6833, 7.8500
+Intragna, 46.1667, 8.7000
+Iseltwald, 46.7167, 7.9667
+Isone, 46.1333, 8.9833
+Jegenstorf, 47.0500, 7.5000
+Jenaz, 46.9167, 9.7500
+Kallnach, 47.0167, 7.2333
+Kaltbrunn, 47.2000, 9.0333
+Kandersteg, 46.5000, 7.6667
+Kerzers, 46.9667, 7.2000
+Kesswil, 47.6000, 9.3333
+Kiental, 46.5833, 7.7167
+Kilchberg, 47.3167, 8.5500
+Kirchberg(Bern), 47.0833, 7.5833
+Kirchberg(Sankt Gallen), 47.4167, 9.0500
+Kleinlützel, 47.4333, 7.4167
+Klingnau, 47.5833, 8.2500
+Klosters, 46.9000, 9.8833
+Kloten, 47.4500, 8.5833
+Koblenz, 47.6167, 8.2333
+Konolfingen, 46.8833, 7.6333
+Kreuzlingen, 47.6500, 9.1833
+Kriens, 47.0333, 8.2833
+Köniz, 46.9333, 7.4167
+Küblis, 46.9167, 9.7833
+Küsnacht, 47.3167, 8.5833
+Küssnacht am Rigi, 47.0833, 8.4500
+Küttigen, 47.4167, 8.0500
+L'Isle, 46.6167, 6.4167
+La Brévine, 46.9833, 6.6000
+La Chaux-de-Fonds, 47.1000, 6.8333
+La Neuveville, 47.0667, 7.1000
+La Punt, 46.5833, 9.9167
+La Roche, 46.7000, 7.1333
+La Sagne, 47.0500, 6.8000
+La Sarraz, 46.6667, 6.5167
+La Tour-de-Peilz, 46.4500, 6.8167
+Lachen, 47.2000, 8.8500
+Lancy, 46.1833, 6.1167
+Landquart, 46.9667, 9.5500
+Langenbruck, 47.3500, 7.7667
+Langenthal, 47.2167, 7.7833
+Langnau, 46.9500, 7.7833
+Langwies, 46.8167, 9.7167
+Lantsch, 46.6833, 9.5667
+Latterbach, 46.6667, 7.5833
+Laufen, 47.4167, 7.5000
+Laufenburg(Baden), 47.5500, 8.0667
+Laupen, 46.9000, 7.2333
+Lausanne, 46.5167, 6.6333
+Lauterbrunnen, 46.6000, 7.9167
+Lavin, 46.7667, 10.1000
+Le Brassus, 46.5833, 6.2167
+Le Châble, 46.0833, 7.2000
+Le Châtelard, 46.0667, 6.9667
+Le Locle, 47.0500, 6.7500
+Le Noirmont, 47.2167, 6.9667
+Le Pont, 46.6667, 6.3333
+Le Prese, 46.3000, 10.0667
+Lengnau, 47.1833, 7.3667
+Lenk, 46.4667, 7.4500
+Lenzburg, 47.3833, 8.1833
+Lenzerheide(Lai), 46.7333, 9.5500
+Les Diablerets, 46.3500, 7.1667
+Les Haudères, 46.0833, 7.5167
+Les Marécottes, 46.1167, 7.0000
+Les Mosses, 46.4000, 7.1167
+Les Ponts-De-Martel, 46.9000, 6.6833
+Les Verrières, 46.9000, 6.5000
+Leuk, 46.3167, 7.6333
+Leukerbad, 46.3833, 7.6333
+Leysin, 46.3500, 7.0167
+Lichtensteig, 47.3167, 9.0833
+Liestal, 47.4833, 7.7333
+Linthal, 46.9167, 9.0000
+Littau, 47.0500, 8.2667
+Locarno, 46.1667, 8.8000
+Lucens, 46.7000, 6.8333
+Lugano, 46.0167, 8.9667
+Lumbrein, 46.6833, 9.1333
+Lungern, 46.7833, 8.1667
+Lutry, 46.5000, 6.6833
+Luzern, 47.0500, 8.3000
+Lyss, 47.0667, 7.3000
+Läufelfingen, 47.4000, 7.8500
+Lützelflüh, 47.0000, 7.6833
