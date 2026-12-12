@@ -1,0 +1,148 @@
+Abu Kamal, 34.4500, 40.9167
+Ad-Dana, 36.2167, 36.7667
+Ad-Dayr, 32.4667, 36.4500
+Ad-Dimas, 33.5833, 36.0833
+Akhtarin, 36.5167, 37.3333
+Al-Arak, 34.6333, 38.5833
+Al-Atarib, 36.1333, 36.8167
+Al-Bab, 36.3667, 37.5167
+Al-Batrunah, 33.6500, 36.0333
+Al-Butaynah, 32.9500, 36.7000
+Al-Ghariyah, 32.3833, 36.6500
+Al-Ghizlaniyah, 33.3833, 36.4500
+Al-Haffah, 35.5833, 36.0333
+Al-Hafir al-Fawqani, 33.7000, 36.4667
+Al-Hamidiyah, 34.7167, 35.9333
+Al-Harak, 32.7333, 36.3000
+Al-Harrah, 33.0500, 36.0000
+Al-Hasakah, 36.4833, 40.7500
+Al-Hijanah, 33.3500, 36.5500
+Al-Jibab, 33.1000, 36.2500
+Al-Junaynah, 32.9000, 36.7333
+Al-Kafr, 32.6333, 36.6333
+Al-Kawm, 35.1833, 38.8667
+Al-Khushniyah, 33.0000, 35.8000
+Al-Kiswah, 33.3500, 36.2333
+Al-Ladhiqiyah(Latakia), 35.5167, 35.7833
+Al-Majdal, 32.7833, 36.5000
+Al-Mashquq, 32.4000, 36.7167
+Al-Mashrafah, 34.8333, 36.8667
+Al-Mayadin, 35.0167, 40.4500
+Al-Mazzah, 33.5000, 36.2500
+Al-Mismiyah, 33.1333, 36.3833
+Al-Musayfirah, 32.6167, 36.3333
+Al-Mushannaf, 32.7333, 36.7667
+Al-Muta‘Iyah, 32.4833, 36.2833
+Al-Mu‘Azzamiyah, 33.7500, 36.6500
+Al-Qabun, 33.5500, 36.3333
+Al-Qadam, 33.4667, 36.2833
+Al-Qamishli, 37.0333, 41.2333
+Al-Qaryatayn, 34.2333, 37.2333
+Al-Qunaytirah, 33.1167, 35.8167
+Al-Qurayyah, 32.5333, 36.6000
+Al-Qusayr, 34.5167, 36.5833
+Al-Qutayfah, 33.7333, 36.6000
+Al-‘Al, 32.8000, 35.7333
+Al-‘Anat, 32.3500, 36.8000
+Al-‘Anz, 32.3833, 36.6333
+Al-‘Asharah, 34.9167, 40.5667
+An-Nabk, 34.0167, 36.7333
+An-Nakhl, 33.0000, 36.1167
+An-Namir, 32.7833, 36.2167
+An-Nasiriyah, 33.8667, 36.8167
+Ar-Rafid, 32.9500, 35.8833
+Ar-Raqqah, 35.9333, 39.0167
+Ar-Rastan, 34.9167, 36.7333
+Ar-Ruhaybah, 33.7500, 36.7000
+Ar-Rushaydah, 32.6667, 36.8333
+Ariha, 35.8000, 36.6000
+As-Sabkhah, 35.8000, 39.2500
+As-Safirah, 36.0667, 37.3667
+As-Salamiyah, 35.0167, 37.0500
+As-Sanamayn, 33.0833, 36.1667
+As-Saqlabiyah, 35.3667, 36.3833
+As-Sijn, 32.7833, 36.4667
+As-Sukhnah, 34.8667, 38.8667
+As-Summaqiyat, 32.4333, 36.4000
+As-Suwar, 35.5000, 40.6500
+As-Suwayda', 32.7000, 36.5667
+Ash-Shaykh Miskin, 32.8167, 36.1500
+Ash-Shaykh Sa‘d, 32.8333, 36.0333
+At-Tall, 33.6000, 36.3000
+At-Tayyibah(Dar‘a), 32.5500, 36.2333
+At-Tayyibah(As-Suwayda'), 32.8000, 36.7667
+Ath-Tha‘lah, 32.7000, 36.4333
+Az-Zabdani, 33.7167, 36.0833
+Az-Zarbah, 36.0667, 36.9833
+A‘zaz, 36.5833, 37.0500
+Badda, 33.6833, 36.4333
+Baniyas(Al-Qunaytirah), 33.2500, 35.6833
+Baniyas(Tartus), 35.1833, 35.9500
+Barzah, 33.5667, 36.3167
+Bayt Jinn, 33.3167, 35.8833
+Bayya‘iyah al-Kabirah, 35.7000, 37.1500
+Bulbul, 36.7667, 36.8167
+Buraq, 33.1667, 36.4833
+Buraykah, 32.8333, 36.5667
+Burj Islam, 35.6833, 35.8000
+Burj Safita, 34.8167, 36.1167
+Busayrah, 35.1500, 40.4333
+Busrá al-Hariri(Bosor), 32.8333, 36.3333
+Busrá ash-Sham, 32.5167, 36.4833
+Butayhah, 32.9333, 35.8833
+Buwaydan, 33.2000, 36.4333
+Dablan, 34.8667, 40.5667
+Dama, 32.9500, 36.4167
+Dar Ta‘Izzah, 36.2833, 36.8500
+Darayya, 33.4500, 36.2500
+Darbasiyah, 37.0667, 40.6500
+Darkush, 35.9833, 36.3833
+Dar‘a, 32.6167, 36.1000
+Dayr az-Zawr, 35.3333, 40.1500
+Dayr Hafir, 36.1500, 37.7000
+Dayr Qanun, 33.6000, 36.1333
+Dayr ‘Ali, 33.2833, 36.3000
+Dayr ‘Atiyah, 34.1000, 36.7667
+Dayrik, 37.1667, 42.1333
+Da‘il, 32.7500, 36.1333
+Dibbin, 32.4333, 36.5667
+Dimashq(Damascus), 33.5000, 36.3000
+Dulq Maghar, 36.3667, 38.6500
+Duma, 33.5833, 36.4000
+Dumayr, 33.6333, 36.6667
+Dummar, 33.5333, 36.2333
+Fiq, 32.7833, 35.7000
+Furqlus, 34.6000, 37.0833
+Ghabaghib, 33.1667, 36.2167
+Ghariyat al-Gharbiyah, 32.6833, 36.2167
+Ghariyat ash-Sharqiyah, 32.6667, 36.2667
+Ghasm, 32.5500, 36.3667
+Ghunthur, 34.3833, 37.1500
+Halab(Aleppo), 36.2000, 37.1667
+Halbun, 33.6667, 36.2500
+Hamah, 35.1333, 36.7500
+Hammam at-Turkuman, 36.5333, 39.0500
+Harasta al-Basal, 33.5667, 36.3667
+Harim, 36.2000, 36.5167
+Harithan, 36.2667, 37.0833
+Harran al-‘Awamid, 33.4500, 36.5667
+Hims(Homs), 34.7333, 36.7167
+Hinah, 33.3500, 35.9333
+Hirjillah, 33.3667, 36.3000
+Hisyah, 34.4000, 36.7500
+Ibta‘, 32.7833, 36.1500
+Idlib, 35.9167, 36.6333
+Imtan, 32.4000, 36.8167
+Izra‘, 32.8500, 36.2500
+Jaba, 33.1667, 35.9333
+Jablah, 35.3500, 35.9167
+Jarabulus, 36.8167, 38.0167
+Jaramanah, 33.4833, 36.3500
+Jawbar, 33.5167, 36.3167
+Jayrud, 33.8167, 36.7333
+Jisr ash-Shughur, 35.8000, 36.3167
+Jubb al-Jarrah, 34.8167, 37.3167
+Jubbata al-Khashab, 33.2167, 35.8167
+Judaydat al-Khas, 33.4000, 36.5500
+Judaydat ‘Artuz, 33.4333, 36.1667
+Juwayzah, 33.0333, 35.8500

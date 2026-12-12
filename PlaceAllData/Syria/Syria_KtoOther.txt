@@ -1,0 +1,115 @@
+Kafr Naffakh, 33.0667, 35.7333
+Kafr Nasij, 33.1500, 36.0500
+Kafr Susah, 33.4833, 36.2667
+Kafr Takharim, 36.1167, 36.5167
+Kanakir, 33.2500, 36.0833
+Kasrat Muraybit, 36.0333, 38.1333
+Kassab, 35.9333, 35.9833
+Khabab, 33.0000, 36.2667
+Khalkhalah, 33.0667, 36.5333
+Khan Abu Shamat, 33.6667, 36.9000
+Khan Arnabah, 33.1833, 35.8833
+Khan Shaykhun, 35.4333, 36.6333
+Kharaba, 32.5667, 36.4500
+Khirbat al-Ghazalah, 32.7333, 36.2000
+Khirbat ‘Awwad, 32.3167, 36.7167
+Khisfin, 32.8500, 35.8167
+Knaddah, 35.7500, 36.2000
+Kufayr Yabus, 33.7000, 36.0167
+Lahitah, 32.9833, 36.5833
+Madaya, 33.6833, 36.1000
+Mahajjah, 32.9500, 36.2333
+Mallah, 32.5000, 36.8500
+Manbij, 36.5167, 37.9500
+Mansurah, 33.1333, 35.8000
+Mari‘, 36.4667, 37.1833
+Marmarita, 34.7833, 36.2500
+Maskanah, 36.0167, 38.0833
+Masyaf, 35.0500, 36.3500
+Mas‘adah(Cæsarea Philippi), 33.2333, 35.7500
+Mayir, 36.3833, 37.0333
+Mazra‘at Bayt Jinn, 33.3167, 35.9167
+Ma‘arrat an-Nu‘man, 35.6333, 36.6667
+Ma‘arrat Misrin, 36.0167, 36.6667
+Ma‘arrat Saydnaya, 33.6833, 36.3833
+Ma‘lula, 33.8333, 36.5500
+Minin, 33.6500, 36.3000
+Mughr, 33.0833, 35.7167
+Muhradah, 35.2500, 36.5833
+Mukharram al-Fawqani, 34.8167, 37.0667
+Mutbin, 33.1500, 36.2500
+Muzayrib, 32.7000, 36.0167
+Najha, 33.3833, 36.3667
+Nasib, 32.5500, 36.1833
+Nawá, 32.8833, 36.0500
+Nu‘aymah, 32.6333, 36.1667
+Qabbasin, 36.4167, 37.5667
+Qanayah, 33.0167, 36.1833
+Qan‘Abah, 33.1333, 35.6667
+Qara, 34.1500, 36.7333
+Qasim, 32.9833, 36.0833
+Qatana, 33.4333, 36.0833
+Qatma, 36.6000, 36.9500
+Qaytah, 33.0667, 36.1333
+Qisraya, 34.8833, 36.4333
+Qudaym, 35.0500, 38.4167
+Ra's al-‘Ayn, 36.8500, 40.0667
+Rankus, 33.7500, 36.3833
+Rudaymah al-Liwa', 33.0167, 36.5833
+Sadad, 34.3000, 36.9333
+Saham al-Jawlan, 32.7667, 35.9333
+Sahwat al-Qamh, 32.6000, 36.3833
+Salah, 32.6333, 36.7667
+Salkhad, 32.4833, 36.7167
+Salqin, 36.1333, 36.4500
+Saluq ‘Atiq, 36.6000, 39.1167
+Samj, 32.4500, 36.5000
+Saraqib, 35.8667, 36.8000
+Saydnaya, 33.7000, 36.3667
+Sa‘sa‘, 33.2833, 36.0333
+Shaddadi, 36.0333, 40.7500
+Shahba', 32.8500, 36.6167
+Shaqqa, 32.8833, 36.7000
+Shaqra', 32.9000, 36.2333
+Shaykh al-Hadid, 36.5000, 36.5833
+Sha‘f, 32.6333, 36.8500
+Shinirah, 32.3667, 36.7500
+Shinshar, 34.6000, 36.7333
+Shuyukh al-Fawqani, 36.7667, 38.0500
+Sirghaya, 33.8000, 36.1500
+Suran(Hamah), 35.2833, 36.7500
+Suran(Halab), 36.5667, 37.2167
+Suwaydah, 35.7667, 39.6333
+Tabaqah, 35.8667, 38.5667
+Tafas, 32.7333, 36.0667
+Tall al-Abyad, 36.6833, 38.9500
+Tall Bisah, 34.8333, 36.7333
+Tall Kalakh, 34.6667, 36.2500
+Tall Kushik, 36.8000, 42.0667
+Tall Rif‘at, 36.4667, 37.1000
+Tall Salhab, 35.2500, 36.3667
+Tall Tamir, 36.6500, 40.3667
+Tartus, 34.8833, 35.8833
+Tasil, 32.8333, 35.9667
+Tibnah, 32.9833, 36.2167
+Tisiyah, 32.4000, 36.4500
+Tiyas, 34.5500, 37.6667
+Tudmur(Palmyra), 34.5500, 38.2833
+Umm Walad, 32.6500, 36.4333
+Yabrud, 33.9667, 36.6667
+Yadudah, 32.6667, 36.0667
+Zakiyah, 33.3333, 36.1333
+‘Abbadah, 33.5000, 36.5500
+‘Adhra', 33.6167, 36.5000
+‘Afrin, 36.5167, 36.8667
+‘Ahirah, 32.8833, 36.4667
+‘Ajami, 36.4667, 37.7000
+‘Amuda, 37.0833, 40.9000
+‘Aqraba, 33.1000, 36.0000
+‘Assal al-Ward, 33.8667, 36.4000
+‘Assan, 36.0833, 37.2333
+‘Ayn al-‘Arab, 36.9000, 38.3500
+‘Ayn Diwar, 37.2833, 42.1833
+‘Ayrah, 32.6167, 36.5333
+‘Urman, 32.5000, 36.7500
+‘Uwaynat, 35.7167, 36.0833
