@@ -1,0 +1,258 @@
+Gabtown, 36.3900, -82.6161
+Gadsden, 35.7758, -88.9900
+Gail, 35.4333, -88.6500
+Gainesboro, 36.3556, -85.6589
+Gainesville, 35.4133, -89.6092
+Gainsville, 35.4167, -89.5333
+Gaitherville, 35.2456, -87.3653
+Galaxy Heights, 35.1261, -85.2583
+Galbraith Springs, 36.3692, -83.1792
+Galen, 36.5767, -85.9619
+Galewood, 35.8981, -84.0300
+Gallatin, 36.3883, -86.4467
+Gallaway, 35.3258, -89.6161
+Galloway Landing, 36.0092, -83.4078
+Galloway Mill, 36.4989, -82.2989
+Gandy, 35.2200, -87.4039
+Gann, 36.0086, -88.7369
+Gant, 35.6561, -87.1650
+Gap Creek, 36.2856, -82.2325
+Gap of the Ridge, 36.5267, -86.1111
+Gap Spring, 35.0056, -84.7850
+Garber, 36.2189, -82.4614
+Gardner, 36.3583, -88.8981
+Garland(Tipton), 35.5883, -89.7525
+Garland(Knox), 35.8581, -84.1083
+Garner Ford, 35.1908, -86.2967
+Garrard Ford, 35.3036, -88.0594
+Garrard Landing, 35.3933, -88.1044
+Garrett, 35.6019, -88.1761
+Garretts Mill, 36.4264, -85.2983
+Garrettsburg, 35.9564, -88.2764
+Gassaway, 35.9397, -85.9956
+Gates, 35.8383, -89.4061
+Gates Ford, 35.4642, -85.3125
+Gath, 35.7800, -85.7908
+Gatlinburg, 35.7142, -83.5103
+Gattistown, 35.2081, -86.3958
+Gause, 36.4367, -87.0508
+Gaylan Heights, 35.0728, -85.2300
+Genesis, 36.1092, -84.9172
+Geneva, 35.1214, -87.6222
+Gennett Camp, 36.2342, -84.2914
+Gentry, 36.1814, -85.7461
+George W Lee, 35.1333, -90.0500
+Georgetown(Bradley), 35.2864, -84.9461
+Georgetown(Gibson), 36.0128, -88.9550
+Georgetown(McMinn), 35.4019, -84.6886
+Georgia Crossing, 35.1883, -86.0458
+Germantown(Shelby), 35.0867, -89.8100
+Germantown(Cheatham), 36.2283, -87.1292
+Germantown(Davidson), 36.2794, -86.8736
+Gernt, 36.4453, -84.7147
+Gerren Heights, 35.5825, -85.1353
+Gibbs(Knox), 36.1167, -83.8500
+Gibbs(Obion), 36.4111, -89.0039
+Gibbs Crossroads, 36.4492, -85.8806
+Gibson, 35.8753, -88.8467
+Gibson County General Hospital, 35.9628, -88.9389
+Gibson Wells, 35.8806, -89.0394
+Gibsontown, 36.5511, -82.5453
+Gift, 35.5522, -89.5644
+Gilchrist, 35.2056, -88.4261
+Giles County Hospital, 35.1961, -87.0214
+Giles Town, 35.3244, -90.0431
+Gillises Mills, 35.1356, -88.0353
+Gilmore, 35.6878, -88.8069
+Gilreath Mill, 36.5544, -85.0325
+Gilt Edge, 35.5511, -89.8244
+Gin House Lake, 35.4500, -89.8167
+Gin Landing, 35.4497, -88.0444
+Gismonda, 35.9592, -88.1181
+Gladdice, 36.3464, -85.8056
+Glade, 35.7400, -83.4622
+Glades(Morgan), 36.2425, -84.7900
+Glades(Sevier), 35.7167, -83.5167
+Gladeville, 36.1125, -86.4164
+Gladstone, 36.1844, -82.5733
+Glass, 36.2647, -89.2536
+Gleason, 36.2136, -88.6125
+Glen, 35.3597, -85.9169
+Glen Alice, 35.8058, -84.7406
+Glen Alpine, 36.4867, -82.5939
+Glencliff, 36.1225, -86.7183
+Glendale(Lawrence), 35.1103, -87.3872
+Glendale(Davidson), 36.1167, -86.8667
+Glendale(Hamilton), 35.1069, -85.3314
+Glendale(Loudon), 35.7311, -84.2072
+Glendale(Maury), 35.5406, -86.9886
+Glendale(Washington), 36.3272, -82.6067
+Glendale Estates, 35.1989, -87.0119
+Glenkirk Landing, 35.4094, -87.9678
+Glenmary, 36.3108, -84.6247
+Glenmore Estates, 35.8361, -83.9556
+Glenobey, 36.3853, -85.0092
+Glenview(Davidson), 36.1281, -86.7003
+Glenview(Coffee), 35.4769, -86.0803
+Glenwilde, 36.2667, -87.3667
+Glenwood(Knox), 36.0381, -84.0028
+Glenwood(Hamilton), 35.0369, -85.2672
+Glenwood(Humphreys), 36.0300, -87.8203
+Glenwylde, 36.2956, -87.3439
+Glimp, 35.6994, -89.6444
+Globe, 35.4350, -86.8725
+Glover Crossroad, 36.4492, -86.9467
+Glover Hill, 35.0631, -85.6517
+Gnat Grove, 35.2992, -86.8131
+Gnat Hill, 35.6242, -86.1403
+Goat City, 35.8275, -88.7600
+Gobey, 36.1489, -84.5997
+Godwin, 35.6517, -87.0494
+Goffton, 36.1039, -85.4406
+Goin, 36.4233, -83.7222
+Golddust, 35.7253, -89.8586
+Goldpoint, 35.1000, -85.2500
+Good Hope(Campbel), 36.5833, -84.1333
+Good Hope(Dyer), 36.0592, -89.2861
+Good Hope(McNairy), 35.2558, -88.4886
+Good Luck, 36.1203, -88.9069
+Goodall Hospital, 35.9736, -86.5103
+Goodbars, 35.7408, -85.6014
+Goodfield, 35.4664, -84.8258
+Goodlark Hospital, 36.0733, -87.3761
+Goodlark Medical Center, 36.0733, -87.3761
+Goodlettsville, 36.3231, -86.7133
+Goodrich, 35.8447, -87.4786
+Goodspring, 35.1433, -87.1014
+Goodsprings, 35.3328, -84.5600
+Goose Horn, 36.4425, -85.8261
+Gooseneck(Blount), 35.7528, -84.1072
+Gooseneck(Anderson), 36.2217, -84.0272
+Gordon, 35.2042, -87.0506
+Gordonsburg, 35.5697, -87.4239
+Gordonsville, 36.1725, -85.9297
+Gorman, 36.1044, -87.7078
+Goshen, 36.4653, -82.7397
+Gossburg, 35.6619, -86.2161
+Graball(Marshall), 35.3092, -86.8086
+Graball(Sumner), 36.4825, -86.4381
+Graball(Gibson), 35.8725, -88.7447
+Grady, 35.3461, -84.5164
+Graham, 35.8742, -87.4625
+Graham Mill, 36.1772, -82.5444
+Grand Junction, 35.0489, -89.1869
+Grandmother Ford, 35.8528, -87.7236
+Grandview(Hardin), 35.3817, -88.1178
+Grandview(Greene), 36.2631, -82.7208
+Grandview(Knox), 35.9092, -83.8586
+Grandview(Rhea), 35.7436, -84.8400
+Grandview Terrace, 36.5833, -82.1833
+Granite, 36.1300, -84.1642
+Grant(Hamilton), 35.2925, -85.2358
+Grant(Smith), 36.1889, -86.0722
+Grantsboro, 36.3147, -84.0681
+Granville, 36.2711, -85.7953
+Grasshopper, 35.3667, -85.0000
+Grassland, 35.9500, -86.8833
+Grassy Cove, 35.8406, -84.9181
+Grassy Creek, 35.0025, -84.4394
+Grassy Fork, 35.8172, -83.0914
+Gratio, 36.2586, -89.4253
+Gravel Hill(McNairy), 35.0867, -88.5244
+Gravel Hill(Washington), 36.2167, -82.6333
+Gravelly Hill, 36.1014, -83.4828
+Gravelly Hills, 35.8289, -84.1325
+Gravelotte, 36.2667, -87.0667
+Graveltown, 36.3511, -85.9636
+Graveston, 36.1594, -83.8256
+Gray, 36.4197, -82.4767
+Gray Acres, 36.5833, -82.1833
+Graymere Manor, 35.5931, -87.0789
+Grays Camp, 36.4575, -89.3594
+Grays Crossing(Bedford), 35.4983, -86.4008
+Grays Crossing(Houston), 36.3306, -87.7519
+Graysburg, 36.3144, -82.6806
+Graysville, 35.4469, -85.0844
+Graytown, 35.7908, -87.3997
+Green Acres(Sullivan), 36.5256, -82.5317
+Green Acres(Giles), 35.1858, -87.0533
+Green Acres(Knox), 35.9667, -83.9667
+Green Acres(Roane), 35.8439, -84.5114
+Green Brier, 36.6128, -85.1314
+Green Field, 35.1419, -87.0583
+Green Grove, 36.4647, -86.1731
+Green Hill(Walson), 36.2228, -86.5494
+Green Hill(Warren), 35.8317, -85.7956
+Green Hills(Davidson), 36.1036, -86.8167
+Green Hills(Maury), 35.6167, -87.0333
+Green Hills Village, 36.1000, -86.8333
+Green Meadow(Blount), 35.7781, -84.0025
+Green Meadow(Bradley), 35.1228, -84.8936
+Green Pine, 36.2697, -82.2775
+Green Pond, 36.2106, -85.1769
+Green Valley(Knox), 35.9236, -84.0656
+Green Valley(Macon), 36.6097, -86.0403
+Green Village, 36.5361, -82.6769
+Greenback, 35.6611, -84.1722
+Greenbrier(Robertson), 36.4275, -86.8047
+Greenbrier(Sevier), 35.6833, -83.6386
+Greenbrier(Williamson), 35.8450, -87.1417
+Greenbrier(Cheatham), 36.2764, -87.1181
+Greene Valley Developmental Center, 36.1833, -82.7419
+Greene Valley Hospital, 36.1833, -82.7419
+Greene Valley Mental Hospital, 36.1833, -82.7419
+Greeneville, 36.1631, -82.8311
+Greeneville Hospital, 36.1644, -82.8325
+Greenfield, 36.1533, -88.8006
+Greenfield Bend, 35.6828, -87.2731
+Greenfields, 36.5344, -82.5361
+Greenhaw, 35.2231, -86.0100
+Greenhill, 36.0261, -83.4828
+Greenland, 36.5025, -82.7867
+Greenlawn, 36.2433, -86.5619
+Greens Crossroad, 35.7889, -85.7156
+Greens Mill, 35.1764, -85.2264
+Greens View, 35.2175, -85.9186
+Greentown, 35.2908, -85.6589
+Greenvale, 35.9997, -86.1978
+Greenway, 36.0206, -83.9228
+Greenwood(Jackson), 36.3764, -85.5439
+Greenwood(Macon), 36.5083, -85.8619
+Greenwood(Wilson), 36.1464, -86.2347
+Greenwood(Rutherford), 35.7078, -86.6458
+Greenwood(Washington), 36.2606, -82.4258
+Greenwood Forest, 36.0553, -83.9375
+Greenwood Heights, 35.9744, -84.0233
+Greer Ford, 35.5461, -85.2336
+Greivertown, 35.8353, -84.7928
+Greystone, 36.1003, -82.7078
+Greystone Estates, 36.5833, -82.1833
+Greystone Heights, 35.7172, -83.5158
+Griffen, 35.2761, -89.5003
+Griffin Corner, 35.3258, -89.9856
+Griffintown, 36.1825, -87.1375
+Griffith, 35.0500, -88.5833
+Griffith Creek, 35.2839, -85.5500
+Grigsby, 36.3239, -82.9961
+Grimsley, 36.2669, -84.9844
+Grinders, 35.8000, -87.4500
+Grizzard, 36.0283, -88.9856
+Gronanville, 36.3833, -89.4833
+Gross Crossroad, 36.4558, -82.3494
+Gruetli, 35.3708, -85.6600
+Gudger, 35.4744, -84.4242
+Guild, 35.0500, -85.5333
+Gulf Park, 35.9331, -84.1097
+Gulfwood, 35.9303, -84.0864
+Gum, 35.7447, -86.3258
+Gum Creek, 35.2925, -86.0069
+Gum Flat, 35.7150, -88.9839
+Gum Spring(Cocke), 35.9911, -83.2211
+Gum Spring(White), 35.8794, -85.5717
+Gum Springs(Lawrence), 35.1917, -87.2919
+Gum Springs(Lincoln), 35.0886, -86.4089
+Gum Springs(Macon), 36.4444, -85.9453
+Gumdale, 35.5183, -87.9931
+Gunnings, 36.5319, -82.3856
+Guntown, 36.3944, -82.9889
+Guys, 35.0347, -88.5586

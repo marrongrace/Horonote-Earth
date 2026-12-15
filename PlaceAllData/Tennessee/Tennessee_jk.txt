@@ -1,0 +1,179 @@
+Jacks Creek, 35.4686, -88.5208
+Jacksboro, 36.3300, -84.1839
+Jackson, 35.6144, -88.8139
+Jackson Clinic of Henderson, 35.4411, -88.6425
+Jackson County Hospital, 36.3489, -85.6561
+Jackson Heights(Maury), 35.6403, -87.0092
+Jackson Heights(Rutherford), 35.8500, -86.3833
+Jackson Range Station, 35.5394, -88.5128
+Jackson Square, 36.0247, -84.2403
+Jackson Suburban, 35.6000, -88.8167
+Jackson-Madison County General Hospital, 35.6367, -88.8317
+Jacksonville, 36.3000, -89.3194
+Jakestown, 35.8500, -86.3833
+Jalapa, 35.3442, -84.3619
+Jamestown(Fentress), 36.4275, -84.9319
+Jamestown(Tipton), 35.5511, -89.8622
+Jarrell, 36.0653, -88.5731
+Jasper, 35.0742, -85.6261
+Jaybird(Cocke), 35.9658, -83.2011
+Jaybird(Hamblen), 36.2572, -83.2392
+Jeannette, 35.7408, -88.0994
+Jearoldstown, 36.3631, -82.7025
+Jefferson, 35.8944, -85.7111
+Jefferson City, 36.1222, -83.4925
+Jefferson County Memorial Hospital, 36.1228, -83.4953
+Jefferson Estates, 36.1500, -83.4167
+Jefferson Memorial Hospital, 36.1228, -83.4953
+Jefferson Springs, 36.0014, -86.4583
+Jellico, 36.5878, -84.1269
+Jellico Community Hospital, 36.5736, -84.1286
+Jena, 35.6547, -84.1558
+Jenkins Hill, 35.8167, -83.5500
+Jenkins Mill, 35.7869, -83.2422
+Jenkins Village, 36.5189, -85.8072
+Jenkinsville, 36.0519, -89.4158
+Jennings Bluff Landing, 35.5936, -88.0189
+Jere Baxter, 36.2167, -86.7333
+Jeremiah, 36.2258, -85.4042
+Jernigan Town, 36.5222, -86.6847
+Jersey, 35.0697, -85.1928
+Jerusalem, 35.2433, -86.7844
+Jesse Holman Jones Hospital, 36.5083, -86.8811
+Jessie, 35.7536, -85.7422
+Jeter Landing, 35.4256, -88.0158
+Jewell, 36.3361, -88.6064
+Jewett, 35.7717, -84.9361
+Jimtown, 35.9711, -83.1686
+Joelton, 36.3131, -86.8653
+John F Byrne Center for Community Mental Health Sciences, 36.0264, -84.2419
+John Sevier, 36.0400, -83.8156
+John W Haraton Regional Medical Center, 35.3822, -86.2311
+John W Harton Memorial Hospital, 35.3822, -86.2311
+John W Harton Regional Medical Center, 35.3822, -86.2311
+Johnson City, 36.3133, -82.3536
+Johnson City Eye and Ear Hospital, 36.3239, -82.3550
+Johnson City Medical Center Hospital, 36.3069, -82.3847
+Johnson County Memorial Hospital, 36.5036, -81.8231
+Johnson Ford, 35.3728, -88.0797
+Johnsons Chapel, 35.9333, -85.4667
+Johnsons Crossroads, 36.4942, -86.5931
+Johnsons Grove, 35.7672, -89.1956
+Johnsons Mill, 35.7767, -87.2308
+Johnsons Store, 36.5333, -82.6833
+Johnsonville, 36.0600, -87.9528
+Johnstown, 35.3500, -86.2000
+Johntown, 36.3644, -86.0736
+Jones, 35.6722, -89.1414
+Jones Chapel, 36.5667, -85.1333
+Jones Cove, 35.8294, -83.3264
+Jones Ford, 36.1614, -84.9439
+Jones Mill, 36.4464, -88.4606
+Jones Valley, 35.7597, -87.2536
+Jonesboro, 36.2942, -82.4736
+Jonestown, 35.3947, -87.2128
+Jonesville(Fentress), 36.1833, -84.9372
+Jonesville(Roane), 35.9831, -84.3914
+Joppa, 35.8231, -85.6361
+Joppa, 36.2375, -83.6153
+Jordonia, 36.2092, -86.8653
+Jug Town, 35.8500, -86.3833
+Jumbo, 35.8664, -88.4906
+Junction, 35.8031, -83.0139
+Juno, 35.6981, -88.5206
+Kalida, 36.0028, -84.3572
+Kansas, 36.4528, -86.3806
+Kansas City, 36.1931, -82.4694
+Karns, 35.9819, -84.1139
+Kaywood, 35.3500, -86.2300
+Kedron(Giles), 35.0506, -87.0453
+Kedron(Maury), 35.7022, -86.8983
+Keebler Crossroads, 36.3644, -82.4792
+Keefe, 36.3356, -89.4419
+Keeling, 35.4378, -89.4733
+Keenburg, 36.3869, -82.2272
+Keese, 35.2058, -86.0983
+Keister, 36.1364, -83.4639
+Kellertown, 35.5339, -86.2886
+Kelley Town, 36.0375, -84.3611
+Kellys Landing, 35.5317, -87.9772
+Kelso, 35.1258, -86.4686
+Keltonburg, 35.8761, -85.7472
+Kemmer Hill, 35.6778, -84.8689
+Kempville, 36.3467, -85.8633
+Kendricks Creek, 36.5167, -82.5333
+Kennedy Veterans Administration Hospital, 35.1044, -89.9267
+Kenneytown, 36.2731, -82.8589
+Kenton, 36.2022, -89.0122
+Kenwood, 36.5781, -87.3906
+Kepler, 36.4019, -82.8853
+Kerrville, 35.3814, -89.8589
+Ketchen, 36.5706, -84.3172
+Ketner Mill, 35.1381, -85.5172
+Kettle Mills, 35.6761, -87.2897
+Key, 35.9333, -85.4667
+Key Corner, 35.9314, -89.4906
+Key Ford, 36.3378, -84.8050
+Key Station, 36.3833, -81.7167
+Keyes Point, 35.7214, -89.9103
+Keys Chapel, 35.4833, -86.4500
+Keys Mill, 36.3483, -82.5178
+Keystone, 36.3231, -82.3322
+Khotan, 36.0767, -84.3333
+Kidwell, 36.5808, -83.9072
+Killians Chapel, 35.4333, -85.7167
+Kilsyth, 36.4286, -84.0831
+Kimball, 35.0478, -85.6719
+Kimberlin Heights, 35.9306, -83.7514
+Kimbro, 36.0292, -86.6133
+Kimbrough Crossroad, 36.1125, -83.3431
+Kimery, 36.1803, -88.8647
+Kimmins, 35.6203, -87.5378
+Kincaid, 35.5717, -84.2828
+Kincheloe Mill, 36.4172, -82.5583
+Kinderhook, 35.7950, -87.1892
+King, 36.5500, -83.9500
+King Arthur Court, 35.9992, -84.1147
+King Springs, 36.3167, -82.3500
+Kingfield, 35.9267, -87.0392
+Kings Daughters Hospital, 35.6103, -87.0406
+Kings Point, 35.0903, -85.2339
+Kings Ridge, 35.1589, -85.2428
+Kingsley Station, 35.9183, -83.9297
+Kingsport, 36.5483, -82.5619
+Kingsport Health Center, 36.5358, -82.5322
+Kingston, 35.8808, -84.5086
+Kingston Heights, 35.8886, -84.5356
+Kingston Hills, 35.9144, -84.0408
+Kingston Springs, 36.1019, -87.1150
+Kingston Woods, 35.9069, -84.0436
+Kinneys, 36.5283, -86.9456
+Kinzel Springs, 35.6869, -83.7964
+Kirby, 36.4789, -85.9083
+Kirk, 35.1019, -89.6253
+Kirkland(Williamson), 35.8072, -86.6628
+Kirkland(Lincoln), 35.0622, -86.6292
+Kirkstall, 36.0400, -84.1908
+Kirkwood, 36.5933, -87.2153
+Kiser, 35.7411, -84.1667
+Kissling Crossing, 35.1675, -86.1317
+Kitchens, 35.4808, -87.5697
+Kite, 36.4000, -83.0000
+Kittrell, 35.8236, -86.2447
+Kittrell Landing, 35.4878, -87.9786
+Kleburne, 35.7392, -86.9728
+Kline, 35.1833, -86.1167
+Klondike, 36.4389, -83.1317
+Knapp, 36.2167, -84.1500
+Knob Creek(Lauderdale), 35.8808, -89.5311
+Knob Creek(Lawrence), 35.1825, -87.4789
+Knob Creek(Sevier), 35.8364, -83.7381
+Knob Creek Mill, 36.3489, -82.4044
+Knollwood, 35.1161, -85.2858
+Knox County Health Center, 35.9775, -83.9272
+Knox County Hospital, 36.0853, -83.8411
+Knox Park, 35.4503, -84.5772
+Knoxville, 35.9606, -83.9208
+Kodak, 35.9744, -83.6269
+Koko, 35.4789, -89.2717
+Kyles Ford, 36.5708, -83.0433

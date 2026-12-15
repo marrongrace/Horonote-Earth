@@ -1,0 +1,540 @@
+Babbs Mill, 36.2636, -82.7772
+Bacchus, 36.5092, -83.6039
+Bachelder, 35.5428, -87.3211
+Backwoods, 36.1761, -82.1503
+Bacon Gap, 35.8667, -84.5167
+Bacon Hospital, 35.7347, -84.3342
+Bagdad, 36.3833, -85.9500
+Baggettsville, 36.4767, -86.7303
+Bailey, 35.0508, -89.7286
+Bailey Town, 35.9572, -83.2808
+Baileyton, 36.3342, -82.8369
+Bain, 36.1669, -88.1481
+Baird-Dulany Hosital, 36.0342, -89.3850
+Bairds Mills, 36.1022, -86.3317
+Baker Bluff, 36.4667, -82.4664
+Baker Crossroads, 35.9961, -85.1106
+Bakers, 36.3722, -86.7600
+Bakers Crossroads, 36.0133, -85.5522
+Bakersworks, 36.0772, -87.2633
+Bakerton, 36.5128, -85.8047
+Bakertown(Davidson), 36.1000, -86.7500
+Bakertown(Moore), 35.2586, -86.3303
+Bakerville, 35.9436, -87.8742
+Bakewell, 35.3433, -85.1331
+Bald Crossing, 36.2625, -82.5181
+Bald Point, 36.4111, -83.3608
+Baldwin Ford, 36.5961, -83.3058
+Bales Ford, 36.5819, -83.3333
+Ball Camp, 35.9528, -84.1219
+Ball Play, 35.0667, -84.7333
+Balltown, 35.3333, -84.5333
+Balmoral, 35.1072, -85.3467
+Baltimore, 35.9842, -83.0594
+Bangham, 36.1833, -85.4667
+Banner, 35.7167, -83.5167
+Banner Hill, 36.1306, -82.4247
+Banner Springs, 36.2478, -84.9311
+Baptist, 36.1500, -86.7833
+Baptist Hospital, 36.1542, -86.8022
+Baptist Hospital East, 35.1322, -89.8611
+Baptist Memorial Hosital, 36.0225, -88.4103
+Baptist Memorial Hospital(Lauderdale), 35.7458, -89.5494
+Baptist Memorial Hospital(Obion), 36.4142, -89.0442
+Baptist Memorial Hospital(Shelby), 35.1394, -90.0306
+Baptist Memorial Hospital Tipton, 35.5356, -89.6775
+Baptist Ridge, 36.4839, -85.5242
+Barefoot, 36.6358, -86.1922
+Barfield, 35.7850, -86.4267
+Bargerton, 35.7319, -88.4856
+Barkertown, 35.3917, -85.5531
+Barley Ford, 36.5944, -83.3142
+Barnard, 35.7667, -84.5667
+Barnardsville, 35.8667, -84.5167
+Barnes(Pickett), 36.5564, -85.2472
+Barnes(Washington), 36.3531, -82.3106
+Barnes Ford, 35.9789, -84.8511
+Barnesville, 35.4353, -87.3856
+Baroness Erlanger Hospital, 35.0489, -85.2911
+Barr, 35.8822, -89.7311
+Barren Plain, 36.6014, -86.9194
+Barretville, 35.3736, -89.7633
+Barrons Corner, 36.0700, -88.9353
+Barthelia, 36.3450, -86.2561
+Bartlebaugh, 35.1164, -85.1669
+Bartlett, 35.2044, -89.8739
+Barton Mill, 35.5192, -84.6094
+Barton Springs, 36.2364, -83.2353
+Bass Bay, 36.2822, -87.9758
+Bates, 35.9100, -87.3744
+Bates Hill, 35.7306, -85.9314
+Bath Springs, 35.4397, -88.0878
+Batley, 36.0292, -84.2883
+Baucom, 35.5350, -86.2222
+Baugh, 35.0731, -86.8506
+Baugh Spring, 35.1772, -84.9869
+Baxter, 36.1536, -85.6436
+Bazel Town, 35.9619, -84.5336
+Beacon, 35.6283, -88.1831
+Bean Station, 36.3436, -83.2842
+Beans Creek, 35.0617, -86.2467
+Bear Creek, 36.5500, -84.4500
+Bear Spring, 36.4753, -87.7547
+Bear Stand, 36.2786, -82.0883
+Bear Wallow, 35.6892, -86.7608
+Beard Ford, 35.4522, -87.4358
+Bearden, 35.9328, -84.0028
+Beardstown, 35.7122, -87.7992
+Beartown, 36.5700, -82.5956
+Bearwallow, 36.2983, -86.9953
+Beasley, 35.6800, -86.6519
+Beasley Crossroads, 35.8678, -87.1472
+Beaver, 35.5025, -89.8108
+Beaver Hill, 36.2347, -85.2933
+Beaver Ridge, 35.9667, -83.9667
+Beaverdam Springs, 35.6819, -87.6044
+Beckwith, 36.2067, -86.4589
+Bedford, 35.4636, -86.5736
+Bedford County Hospital, 35.4936, -86.4719
+Beech Bluff, 35.5964, -88.6314
+Beech Bottom, 36.4653, -86.0081
+Beech Creek, 36.4500, -82.7833
+Beech Fork, 36.2344, -84.3050
+Beech Grove(Trousdale), 36.4192, -86.0933
+Beech Grove(Maury), 35.6197, -86.9725
+Beech Grove(Anderson), 36.2344, -84.1900
+Beech Grove(Cheatham), 36.3267, -87.1911
+Beech Grove(Dyer), 36.1294, -88.8178
+Beech Grove(Grainger), 36.3669, -83.4697
+Beech Grove(Hawkins), 36.2919, -83.0092
+Beech Grove(Knox), 36.1453, -83.9144
+Beech Hill(Giles), 35.2297, -86.8892
+Beech Hill(Macon), 36.4711, -86.1064
+Beech Hill(Franklin), 35.2222, -86.2939
+Beech Springs, 35.9633, -83.6172
+Beechgrove, 35.6269, -86.2403
+Beechnut City, 36.5672, -82.3333
+Beechwood(Knox), 35.8694, -83.9706
+Beechwood(Bedford), 35.6514, -86.3381
+Beeler Mill, 36.3242, -83.6217
+Beersheba Springs, 35.4667, -85.6542
+Bel Air, 35.6269, -87.0453
+Bel Aire, 35.8500, -86.3833
+Bel-Air Estates, 36.5694, -87.4000
+Bel-Aire, 35.3608, -86.2372
+Bel-Aire Heights, 35.1986, -86.1047
+Belfast, 35.4208, -86.7025
+Belk, 35.8425, -85.6994
+Bell Bridge, 36.0172, -84.0503
+Bell Buckle, 35.5917, -86.3542
+Bell Campground, 36.0300, -84.0606
+Bell Town, 36.1128, -87.1581
+Bella Mara Estates, 35.7625, -84.7053
+Bella Vista Acres, 35.0242, -85.1611
+Belle Aire, 35.9333, -85.4667
+Belle Brook Estate, 36.5833, -82.1833
+Belle Eagle, 35.6853, -89.2297
+Belle Meade(Blount), 35.7406, -83.9672
+Belle Meade(Davidson), 36.0958, -86.8569
+Belle Meade(Hardin), 35.2186, -88.2264
+Belle-Aire, 35.8700, -84.1656
+Bellefounte, 35.2456, -84.7953
+Belleview, 35.0453, -86.5969
+Belleview Estates, 35.2797, -84.5481
+Belleville, 35.2728, -86.5539
+Bellevue, 36.0647, -86.9394
+Bellevue Estates, 35.3333, -84.5333
+Bells, 35.7111, -89.0875
+Bells Mill, 35.2908, -85.8794
+Bellsburg, 36.2758, -87.1889
+Belltown(Monroe), 35.4292, -84.2506
+Belltown(Polk), 35.0047, -84.3564
+Belltown Hill(Polk), 35.0250, -84.3322
+Belltown Mill(Monre), 35.4250, -84.2547
+Bellview(Bledsoe), 35.7461, -85.1778
+Bellview(Lincoln), 35.1500, -86.5833
+Bellwood, 36.2533, -86.1472
+Belmont(Coffee), 35.4214, -86.1128
+Belmont(Fayette), 35.3889, -89.4858
+Belmont(Jefferson), 36.0103, -83.3175
+Belmont(Anderson), 36.2456, -84.0308
+Belmont West, 35.9358, -84.1058
+Belvidere, 35.1292, -86.1867
+Belvins, 36.4614, -82.9361
+Bemis, 35.5761, -88.8214
+Ben Stockton, 36.4333, -84.9333
+Bending Chestnut, 35.9500, -86.8833
+Benhill, 35.8714, -86.7264
+Benjestown, 35.2517, -90.0553
+Benton, 35.1742, -84.6536
+Benton Community Hospital, 36.0550, -88.1078
+Benton Cut, 36.2483, -88.0336
+Benton Springs, 35.1467, -84.6214
+Benton Station, 35.1875, -84.6833
+Berclair, 35.1000, -89.9000
+Berea(Giles), 35.2583, -86.9683
+Berea(Warren), 35.8089, -85.7044
+Bergmantown, 35.3553, -85.7758
+Berkshire Wood, 35.9464, -84.0864
+Berlin, 35.5297, -86.8244
+Berry, 36.1756, -87.3869
+Berry Hill, 36.1169, -86.7664
+Berry's Chapel, 35.9833, -86.8667
+Bertha, 36.5667, -83.0500
+Bessie, 36.4881, -89.4994
+Bethany(Greene), 36.0869, -82.7233
+Bethany(Warren), 35.7064, -85.8542
+Bethel(Anderson), 36.1711, -84.0767
+Bethel(Cheatham), 36.3714, -87.1783
+Bethel(Dekalb), 35.8583, -85.8508
+Bethel(Giles), 35.0017, -87.0533
+Bethel(Carroll), 36.0356, -88.4486
+Bethel(Perry), 35.5883, -87.8436
+Bethel(Maury), 35.8014, -87.1183
+Bethel(Haywood), 35.7436, -89.2792
+Bethel Springs, 35.2336, -88.6064
+Bethesda(Greene), 36.2333, -82.6833
+Bethesda(White), 35.8222, -85.3425
+Bethesda(Williamson), 35.7611, -86.7931
+Bethlehem(Hardin), 35.2550, -88.3503
+Bethlehem(Henry), 36.4597, -88.2636
+Bethlehem(Cheatham), 36.3019, -87.0828
+Bethlehem(Monroe), 35.5167, -84.3667
+Bethlehem(Williamson), 36.0008, -86.8850
+Bethpage, 36.4817, -86.3119
+Betsy Willis, 35.4167, -85.9667
+Beulah, 36.1453, -83.1461
+Beverly, 36.0317, -83.9011
+Beverly Hills, 36.0500, -83.8833
+Beverly Hills Sanitarium, 36.0611, -83.8925
+Bible Hill, 35.7031, -88.1439
+Bidwell, 35.2753, -86.6283
+Big Barren Creek, 36.4167, -83.6833
+Big Boy Junction, 36.0361, -89.4997
+Big Cherokee, 36.2361, -82.4636
+Big Creek(Hancock), 36.4914, -83.3544
+Big Creek(Hawkins), 36.4736, -82.9433
+Big Creek(Monroe), 35.4642, -84.2992
+Big Ivy, 35.1175, -88.0506
+Big Lick, 35.8072, -85.0214
+Big Mountain, 36.0333, -84.3333
+Big Piney, 35.6875, -84.3333
+Big Ridge Park, 36.2500, -83.8000
+Big Rock, 36.5806, -87.7600
+Big Rock Ford, 35.4694, -87.8289
+Big Sandy(Benton), 36.2347, -88.0853
+Big Sandy(Washington), 36.3086, -82.5872
+Big Spring(Blount), 35.7667, -84.1333
+Big Spring(Meigs), 35.3956, -84.9000
+Big Spring(Carter), 36.3169, -82.2428
+Big Springs(Blount), 35.7283, -84.1014
+Big Springs(Hancock), 36.5889, -82.9239
+Big Springs(Rutherford), 35.7108, -86.2728
+Big Springs(Overton), 36.4350, -85.2661
+Big Springs(Madison), 35.4833, -88.7167
+Big War Creek, 36.4500, -83.2333
+Bigbyville, 35.5206, -87.0800
+Bilbrey, 36.1736, -85.3325
+Biltmore, 36.3722, -82.2258
+Binfield, 35.7050, -84.0744
+Bingham, 35.9300, -86.9683
+Binghamton, 35.1500, -89.9833
+Birchwood, 35.3625, -84.9922
+Bird Crossroads, 35.8167, -83.5500
+Bird Mill, 35.0997, -87.2994
+Birds Bower, 35.4617, -89.4192
+Birdsong Dock, 35.9692, -88.0467
+Birdsong Heights, 35.9792, -88.0492
+Birnam Wood, 35.1386, -85.3375
+Bishop, 36.0047, -89.3281
+Bitter End, 36.2117, -82.0403
+Bivens, 35.3869, -86.9522
+Black Center, 36.0708, -88.0872
+Black Creek, 36.3808, -84.6058
+Black Fox(Bladley), 35.1125, -84.9275
+Black Fox(Grainger), 36.2833, -83.6000
+Black Jack(Coffee), 35.4356, -86.1050
+Black Jack(Robertson), 36.6333, -86.5639
+Black Oak(Scott), 36.4900, -84.6067
+Black Oak(Knox), 36.0186, -83.9725
+Black Oak(White), 35.9953, -85.5158
+Blackman, 35.8753, -86.4983
+Blackwell, 36.2833, -83.5167
+Blackwell Crossing, 35.3964, -86.6811
+Blaine, 36.1542, -83.7042
+Blair, 35.9925, -84.4208
+Blair Gap, 36.4503, -82.6797
+Blakeville, 35.2594, -86.6753
+Blanche, 35.0431, -86.7544
+Blaney Forest, 35.0042, -85.2583
+Blanton Chapel, 35.4667, -86.0833
+Bledsoe(Sumner), 36.5156, -86.2656
+Bledsoe(Lincoln), 35.3356, -86.5781
+Blevins, 36.2328, -82.1558
+Block, 36.3419, -84.2547
+Block City, 36.5422, -82.6775
+Blockhouse, 35.7031, -83.9367
+Blondy, 35.5603, -87.5328
+Blooming Grove, 35.2081, -86.9719
+Bloomingdale, 36.5844, -82.4894
+Bloomington, 36.5803, -85.1928
+Bloomington Heights, 36.5622, -82.5428
+Bloomington Springs, 36.1964, -85.6203
+Blossom, 36.4611, -82.7511
+Blount Beach, 35.7833, -83.8958
+Blount County Health Department, 35.7542, -83.9589
+Blount Hills, 35.7667, -83.9667
+Blount Memorial Hospital, 35.7564, -83.9581
+Blountville, 36.5331, -82.3269
+Blowing Springs, 36.1350, -84.1511
+Blue Bank, 36.3517, -89.4250
+Blue Creek, 35.3347, -86.9194
+Blue Gem, 35.9964, -84.4528
+Blue Goose, 35.7033, -88.5767
+Blue Grass, 35.8647, -84.0597
+Blue Hill, 35.8103, -85.9131
+Blue Mill, 35.8561, -82.9953
+Blue Ridge, 36.5542, -82.2186
+Blue Sky, 35.7653, -87.8797
+Blue Spring(Carter), 36.3578, -82.1161
+Blue Spring(Hamilton), 35.2200, -85.0728
+Blue Springs(Bradley), 35.0842, -84.9089
+Blue Springs(Dekalb), 35.8792, -85.8444
+Blue Springs(Roane), 35.7419, -84.6672
+Blue Springs Resort, 35.7364, -84.6675
+Bluefields, 36.1500, -86.6833
+Bluewing, 35.7858, -85.9917
+Bluff City, 36.4742, -82.2611
+Bluff Creek, 36.2169, -85.9564
+Bluff Springs, 35.8186, -85.7619
+Bluffton, 35.8106, -83.1758
+Bluhmtown, 35.9039, -85.8797
+Blunts Landing, 35.6086, -88.0294
+Board Valley, 36.0403, -85.3753
+Boatland, 36.4333, -84.9333
+Bobs Landing, 35.4481, -88.0447
+Bobtown, 35.1850, -85.9158
+Bodenham, 35.2336, -87.1558
+Boggess Crossroad, 35.6017, -84.6714
+Bogota, 36.1639, -89.4383
+Bohannon Addition, 35.4317, -84.6028
+Bohannons Landing, 35.7292, -88.0344
+Bold Spring, 35.9669, -87.6792
+Boles, 36.6183, -85.6656
+Bolivar, 35.2561, -88.9878
+Bolivar Community Hospital, 35.2686, -88.9994
+Bolton, 35.3211, -89.7606
+Boma, 36.1269, -85.6825
+Bon Air(White), 35.9411, -85.3625
+Bon Air(Sumner), 36.5947, -86.3581
+Bon Aqua, 35.9533, -87.3269
+Bon Aqua Junction, 35.9278, -87.3108
+Bon De Croft, 35.9000, -85.3667
+Bond, 35.7242, -87.4006
+Bone Cave, 35.7750, -85.5850
+Bonham, 35.7206, -84.8964
+Bonicord, 35.9544, -89.3217
+Bonnertown, 35.0061, -87.2981
+Bonneville Estates, 35.9956, -84.0844
+Bonny Kate, 35.9333, -83.9000
+Bonsack, 36.2075, -85.1736
+Bonta Vista Estates, 36.0911, -83.9367
+Bonwood, 35.6500, -88.8833
+Boom, 36.5158, -85.1697
+Boomer, 35.8278, -82.9608
+Boone, 36.3781, -82.4375
+Boones Creek, 36.3922, -82.4117
+Booneville, 35.2742, -86.4644
+Boonshill, 35.2125, -86.7419
+Boothspoint, 36.1125, -89.6028
+Bordeaux, 36.1939, -86.8314
+Borden Village, 36.5358, -82.5414
+Boston, 35.8428, -87.0325
+Bottle Hollow, 35.4069, -86.3622
+Bowen, 36.2833, -83.5167
+Bowman, 35.9500, -85.0333
+Bowmantown, 36.2981, -82.5758
+Box Elder, 35.2536, -88.3094
+Boxwood Hills, 35.9006, -84.1347
+Boyce, 35.0769, -85.2572
+Boyd, 35.8458, -84.1769
+Boyds Creek, 35.9233, -83.6592
+Boydsville, 36.5019, -88.5231
+Boynton Valley, 35.5575, -86.1444
+Brace, 35.3725, -87.3047
+Brackentown, 36.5989, -86.3867
+Bradburn Hill, 36.1917, -82.8069
+Bradbury, 35.8703, -84.3900
+Braden, 35.3794, -89.5681
+Bradford, 36.0764, -88.8100
+Bradley County Health Department, 35.1550, -84.8672
+Bradley County Nursing Home, 35.1903, -84.8700
+Bradley Memorial Hospital, 35.1775, -84.8697
+Bradleytown, 36.0500, -89.4833
+Bradshaw, 35.1936, -86.8708
+Bradyville, 35.7397, -86.1656
+Braemar, 36.2819, -82.1550
+Brainerd, 35.0200, -85.2403
+Brainerd Hills, 35.0169, -85.1986
+Brakebill, 35.5167, -84.3667
+Branchville(Berford), 35.3828, -86.6133
+Branchville(Franklin), 35.0628, -86.2939
+Bransford, 36.5042, -86.2700
+Bratcher, 35.7000, -85.7667
+Bratchers Crossroads, 35.7694, -85.9117
+Brattontown, 36.5331, -86.0569
+Braxton, 35.8167, -86.0667
+Bray, 36.4233, -83.3278
+Brayton, 35.4822, -85.1833
+Braytown, 36.1581, -84.3733
+Brazil, 35.9175, -89.0625
+Breedenton, 35.5439, -84.8008
+Brentlawn, 36.5000, -86.8833
+Brentwood(Knox), 35.9561, -84.0953
+Brentwood(Williamson), 36.0331, -86.7828
+Brentwood Mall, 36.0333, -86.7833
+Brentwood Station, 36.0217, -86.7925
+Brevards Landing, 35.8308, -87.9708
+Brewer Addition, 35.4353, -84.5983
+Brewstertown, 36.3500, -84.5833
+Briar Thicket, 36.1097, -83.1286
+Briarwood(Coffee), 35.3764, -86.2131
+Briarwood(Montgomery), 36.5156, -87.3844
+Briceville, 36.1783, -84.1853
+Brick Church, 35.2000, -87.0333
+Brick Mill, 35.6569, -84.1033
+Bride, 35.6003, -89.7228
+Bridgeport, 35.9531, -83.1172
+Bridwell Heights, 36.5483, -82.4558
+Brier Hill, 35.3636, -87.3664
+Bright Glade Convalescent Center, 35.1161, -89.8903
+Bright Hope, 36.0953, -82.9714
+Brighton(Tipton), 35.4839, -89.7250
+Brighton(Lincoln), 35.0800, -86.4392
+Brims Corner, 35.8006, -89.1722
+Bristol, 36.5950, -82.1889
+Bristol Memorial Hospital, 36.5958, -82.2164
+Britton Ford(Bedford), 35.5900, -86.6228
+Britton Ford(Henry), 36.2500, -88.1500
+Brittontown, 36.2728, -82.7867
+Britts Landing, 35.7881, -87.9742
+Brittsville, 35.3533, -84.9078
+Broad Acres, 36.0317, -84.0478
+Broadmoor, 36.2056, -89.4611
+Broadview(Crockett), 35.8397, -89.2597
+Broadview(Franklin), 35.1858, -86.1994
+Broadview(Maury), 35.4931, -87.0981
+Broadway, 35.6500, -88.3833
+Brockdell, 35.5281, -85.3239
+Brodies Landing, 35.7164, -88.0372
+Bromley Ford, 35.1008, -87.5394
+Brookfield Acres, 36.0886, -83.8617
+Brooklin, 36.0503, -86.6147
+Brooks Ferry, 36.3500, -85.6500
+Brooks Ford, 36.5375, -83.1269
+Brookside, 36.2528, -84.3483
+Brookside Mill, 36.0156, -83.0975
+Brotherton, 36.1889, -85.3792
+Browder(Marion), 35.0667, -85.6500
+Browder(Loudon), 35.8000, -84.2667
+Brown Crossroads, 35.0642, -87.3914
+Brown Ellis, 35.8717, -84.5467
+Brown Mill, 35.0894, -86.2700
+Brownington, 35.2447, -86.2667
+Browningtown, 35.3500, -86.2000
+Browns(Cocke), 35.7847, -83.1139
+Browns(Macon), 36.4894, -85.9717
+Browns Mill, 35.9022, -86.2808
+Browns Shop, 35.3211, -86.7031
+Brownsport Landing, 35.5506, -87.9986
+Brownsville(Haywood), 35.5939, -89.2622
+Brownsville(Houston), 36.3600, -87.7225
+Browntown, 35.9592, -85.2050
+Broylesville, 36.2139, -82.6028
+Bruceton, 36.0381, -88.2444
+Bruceville, 36.0333, -89.3833
+Brundige, 36.4294, -88.6567
+Bruner Crossing, 35.2481, -86.1169
+Bruner Grove, 36.0750, -83.1161
+Brunswick, 35.2672, -89.7686
+Brush Creek(Sequatchie), 35.4114, -85.3847
+Brush Creek(Smith), 36.1172, -86.0278
+Brush Creek(Williamson), 36.0072, -87.0814
+Bruton Branch, 35.0758, -88.1814
+Bryan Hill, 35.4972, -85.0025
+Bryan Mill, 35.5664, -85.9378
+Bryant Station, 35.5117, -86.8894
+Bryson, 35.0986, -86.8617
+Bryson Mountain, 36.5658, -83.8125
+Brysonville, 35.8833, -86.1039
+Buchanan, 36.4333, -88.2000
+Buchanan Crossing, 35.1617, -86.5167
+Buchanan Landing, 36.4156, -88.1117
+Buck Lodge, 36.5833, -86.5167
+Buckeye, 36.4072, -84.2936
+Bucklick, 36.1672, -84.8589
+Buckner, 36.0047, -85.7514
+Bucks Mill, 34.9911, -86.5225
+Bucksnort, 35.8856, -87.6844
+Bucktown(Hardin), 35.2700, -88.1950
+Bucktown(Loudon), 35.7811, -84.2814
+Buena Vista, 35.9764, -88.2894
+Buffalo(Anderson), 36.1369, -84.3875
+Buffalo(Hickman), 35.6875, -87.4881
+Buffalo(Humphreys), 35.8856, -87.8067
+Buffalo(Sullivan), 36.4922, -82.3058
+Buffalo Springs, 36.2178, -83.5631
+Buffalo Valley(Lewis), 35.4536, -87.6133
+Buffalo Valley(Putnam), 36.1414, -85.7867
+Buffat Heights, 36.0144, -83.8792
+Bufords, 35.3319, -87.0256
+Bugscuffle, 35.4994, -86.3153
+Bugtussle, 36.6236, -85.8764
+Buladeen, 36.4597, -82.0186
+Bull Creek, 36.4167, -84.4833
+Bull Run, 36.2667, -87.0667
+Bullards Gap, 36.3500, -85.6500
+Bullet Creek, 35.2789, -84.4261
+Bullpen Landing, 35.3011, -90.1133
+Bulls Gap, 36.2569, -83.0861
+Bumpus Cove, 36.1542, -82.4875
+Bumpus Mills, 36.6047, -87.8375
+Bunch Ford, 35.4597, -87.8331
+Buncombe, 36.5117, -82.3172
+Bungalow Town, 35.7611, -83.9925
+Bunker Hill(Giles), 35.1394, -86.8764
+Bunker Hill(Rutherford), 35.7100, -86.5994
+Bunker Hill(Sullivan), 36.4197, -82.2492
+Buntontown, 36.2917, -81.9733
+Buntyn, 35.1167, -89.9500
+Burbank, 36.1486, -82.1019
+Burchfield Heights, 35.9883, -84.1825
+Burem, 36.4150, -82.9203
+Burgen, 35.7286, -86.1225
+Burger, 35.3989, -84.4442
+Burke, 35.7744, -85.0169
+Burlington, 35.9906, -83.8792
+Burlington Heights, 35.2042, -84.8611
+Burlison, 35.5569, -89.7789
+Burns, 36.0533, -87.3125
+Burnt Church, 35.2333, -88.2333
+Burristown, 36.3867, -85.5419
+Burrus Landing, 36.3667, -89.5047
+Burrville, 36.2939, -84.7517
+Burt, 35.7692, -86.1294
+Burton, 36.4000, -83.0000
+Burton Mill, 35.6708, -84.2694
+Burtons Landing, 35.6675, -88.0200
+Burwood, 35.8125, -86.9833
+Busby, 35.1067, -87.4097
+Bushtown, 35.0494, -85.2675
+Bussell Ford, 36.5489, -83.5822
+Busselltown, 35.7753, -84.2344
+Busseltown, 35.6725, -88.0356
+Busy Corner, 35.5283, -86.1583
+Butler, 36.3533, -82.0325
+Butlers Landing, 36.4897, -85.5617
+Bybee(Warren), 35.7000, -85.7667
+Bybee(Cocke), 36.0481, -83.1794
+Byington, 35.9681, -84.1183
+Byrdstown, 36.5744, -85.1289

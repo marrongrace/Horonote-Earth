@@ -1,0 +1,203 @@
+Tabernacle, 35.5225, -89.5769
+Tabor, 35.9500, -85.0333
+Tackett Creek, 36.5389, -84.0081
+Taft, 35.0206, -86.7181
+Takoma Adventist Hospital, 36.1517, -82.8458
+Talbott, 36.1525, -83.4153
+Tallassee, 35.5467, -84.0600
+Talley, 35.3564, -86.6833
+Tampico, 36.1964, -83.5619
+Tan Rara Oesta, 35.8828, -84.1139
+Tanglewood, 36.2753, -85.9878
+Tantallon, 35.1017, -85.9350
+Tara Estates, 35.3850, -86.1992
+Tariffville, 35.4867, -84.1786
+Tarkiln Ford, 35.8772, -85.2231
+Tarlton, 35.4931, -85.6531
+Tarpley, 35.1422, -86.9933
+Tarsus, 36.4236, -87.5392
+Tasso, 35.2117, -84.8042
+Tate, 35.9572, -88.4631
+Tate Springs, 36.3400, -83.3458
+Tatesville, 35.3667, -85.5611
+Tatumville, 36.0425, -89.1942
+Taylor Crossroads(Bedford), 35.6467, -86.5700
+Taylor Crossroads(Dickson), 36.2019, -87.4389
+Taylor Dental Clinic, 36.6297, -87.4581
+Taylor Hill, 35.4811, -85.0269
+Taylor Mill, 36.3142, -82.5703
+Taylors(Fayette), 35.2333, -89.3500
+Taylors(White), 36.0136, -85.3622
+Taylors Crossing, 35.5247, -88.2522
+Taylors Crossroads, 36.5106, -85.2525
+Taylorsville(Milson), 36.2756, -86.1997
+Taylorsville(Maury), 35.6358, -87.2742
+Taylortown(Franklin), 35.1467, -86.2231
+Taylortown(Humphreys), 35.9325, -87.7294
+Taylortown(Lincoln), 35.1992, -86.7544
+Tazewell, 36.4542, -83.5694
+Teachers College, 36.1500, -86.7833
+Teague, 35.4108, -88.9153
+Tekoa, 35.9878, -84.0419
+Telford, 36.2489, -82.5453
+Tellico Hills, 35.4642, -84.5869
+Tellico Plains, 35.3628, -84.2942
+Temperance Hall, 36.0839, -85.9008
+Temple Acres, 36.1003, -83.9253
+Temple Ford, 35.4978, -86.5269
+Templeton, 36.1567, -89.2289
+Templow, 36.4358, -86.2369
+Ten Mile, 35.6667, -84.6647
+Tennemo, 36.1608, -89.5689
+Tennemo Landing, 36.1594, -89.5864
+Tennessee Christian Medical Center, 36.2547, -86.6825
+Tennessee City, 36.0931, -87.5147
+Tennessee Hills, 36.5361, -82.2400
+Tennessee Psychiatric Hospital and Research Institute, 35.1450, -90.0319
+Tennessee Ridge, 36.3119, -87.7733
+Tennessee Tuberculosis Hospital, 35.0447, -85.2586
+Terrace View, 35.7508, -84.7256
+Terrell, 36.3850, -88.9439
+Terry, 35.9028, -88.5786
+Terry Creek, 36.4667, -84.2833
+Terry Estates, 35.1794, -87.0483
+Tharpe, 36.5736, -87.9344
+The Crossroads, 35.0522, -85.8417
+The Wye, 36.2147, -84.1661
+The Y, 36.3000, -82.3822
+Theodore, 35.5550, -87.5403
+Theta, 35.7786, -87.0503
+Thick, 35.6589, -86.7342
+Third Creek, 35.9703, -84.0033
+Thomas, 36.0836, -85.6453
+Thomas Addition, 36.5750, -82.5506
+Thomas Bridge, 36.4667, -82.2500
+Thomas Springs, 35.8458, -85.2139
+Thomasville, 36.4139, -87.1336
+Thompson Crossroads, 35.2619, -88.0492
+Thompson Mill, 36.5828, -83.3686
+Thompsons Crossroads, 36.1500, -87.5317
+Thompsons Station, 35.8019, -86.9114
+Thompsons Store, 36.6067, -85.4228
+Thorn Grove, 36.0044, -83.6933
+Thorn Hill, 36.3583, -83.4175
+Thornton, 35.8822, -84.1481
+Thornton Heights, 35.8667, -84.1333
+Three Churches, 35.1667, -87.7333
+Three Forks(Franklin), 35.0522, -86.1061
+Three Forks(Scott), 36.4500, -84.5700
+Three Oaks(Lawrence), 35.3656, -87.2722
+Three Oaks(Lincoln), 35.0367, -86.5411
+Three Point, 35.6925, -89.6997
+Three Points, 36.0633, -83.7711
+Three Rivers Community Hospital, 36.0758, -87.7922
+Three Springs, 36.2500, -83.2000
+Three Way, 35.8333, -88.9167
+Throckmorton, 36.4283, -87.6367
+Thula, 36.1636, -83.0897
+Thurman, 35.4253, -88.1986
+Thurman Addition, 35.8167, -83.5500
+Tibbs, 35.6986, -89.3469
+Tidwell, 36.0119, -87.3350
+Tiftonia, 35.0203, -85.3661
+Tiger Tail, 35.9361, -89.5797
+Tiger Valley, 36.2283, -82.1867
+Tigertown, 36.1956, -83.2794
+Tigrett, 35.9514, -89.2400
+Tilghman, 36.1508, -89.0875
+Timber Ridge, 36.1194, -82.9394
+Timbercrest, 35.9525, -84.0122
+Timberlake(Henderson), 35.7100, -88.3817
+Timberlake(Knox), 35.9119, -83.9656
+Timberlinks, 35.1300, -85.3469
+Timesville, 35.1550, -85.3311
+Timothy, 36.4892, -85.4069
+Tin Cup, 36.0456, -88.1006
+Tinch, 36.4333, -84.9333
+Tinsleys Bottom, 36.5500, -85.5000
+Tioga, 36.1278, -84.4050
+Tiprell, 36.5825, -83.6789
+Tipton(Knox), 35.9333, -83.9000
+Tipton(Tipton), 35.4136, -89.8197
+Tipton Oliver Place, 35.5883, -83.8128
+Tiptonville, 36.3783, -89.4719
+Tiptop, 35.6433, -85.2178
+Titus, 36.3917, -84.2792
+Tobaccoport, 36.6422, -87.8900
+Todd Town, 35.8869, -85.2228
+Tokona Hospital, 36.1517, -82.8458
+Tolley Town, 36.1906, -82.2181
+Tom Murray, 35.6500, -88.8833
+Tom Town, 35.8453, -83.0167
+Tomotla Ford, 35.5761, -84.1781
+Toomy, 36.4669, -84.5944
+Toone, 35.3522, -88.9525
+Top of the World Estates, 35.5500, -84.1000
+Topside, 35.8758, -83.9597
+Topsy, 35.4256, -87.7031
+Toqua, 35.5833, -84.2500
+Torbet, 35.3567, -85.6283
+Tottys, 35.7333, -87.2833
+Tottys Bend, 35.7844, -87.3689
+Toulon, 35.7383, -89.4156
+Towee, 35.1833, -84.5000
+Town Acres, 36.1589, -82.8086
+Town Creek, 36.4500, -83.9167
+Towne Hills, 35.1475, -85.2383
+Townsend, 35.6753, -83.7558
+Tracy City, 35.2603, -85.7361
+Trade, 36.3492, -81.7458
+Trails West, 35.9147, -84.0522
+Tranquillity, 35.5575, -84.6775
+Travisville, 36.5844, -84.9939
+Treadway, 36.4186, -83.2244
+Treeville, 36.0333, -84.0333
+Tremont, 35.6208, -83.6775
+Trent Valley, 36.4975, -83.1922
+Trenton, 35.9806, -88.9414
+Trentville, 36.0278, -83.7203
+Trevecca-College, 36.1500, -86.7500
+Trevilion, 36.5500, -84.0500
+Trezevant, 36.0114, -88.6228
+Trigg, 35.3117, -86.8519
+Trigonia, 35.6131, -84.1881
+Trimble, 36.2031, -89.1908
+Trinity(Humphreys), 36.1636, -87.8308
+Trinity(Williamson), 35.9103, -86.7539
+Trinity Hospital, 36.3197, -87.6889
+Triune, 35.8667, -86.7167
+Trotters Landing, 35.9908, -88.0017
+Trousdale(Cannon), 35.6694, -85.9389
+Trousdale(Sumner), 36.3975, -86.4022
+Troy, 36.3386, -89.1639
+Trundle Crossroad, 35.8864, -83.7353
+Tuckahoe, 36.0667, -83.6833
+Tucker Ford, 35.5692, -86.6264
+Tuckers Corner, 36.0050, -88.8456
+Tuckers Crossroads, 36.1989, -86.1739
+Tullahoma, 35.3619, -86.2094
+Tulu, 35.0628, -88.3939
+Tumbling, 36.2411, -88.5425
+Tupper Town, 36.0525, -84.3453
+Turkey Track, 35.3897, -87.5739
+Turkeyfoot, 35.1075, -85.1722
+Turley, 36.3000, -84.2167
+Turnbull, 36.0500, -87.3167
+Turner Ford, 36.1475, -84.9244
+Turner Landing, 35.4622, -88.0417
+Turners Station, 36.6103, -86.2683
+Turnersville, 36.4878, -87.0400
+Turnpike, 35.6000, -89.2667
+Turtletown, 35.1269, -84.3536
+Tusculum(Davidson), 36.0589, -86.7167
+Tusculum(Greene), 36.1750, -82.7589
+Tusculum College, 36.1667, -82.7667
+Twin Oak, 36.1500, -85.6333
+Twin Oaks, 36.5939, -81.9700
+Twinton, 36.2842, -85.1278
+Two Chestnut, 36.4469, -86.6169
+Twomey, 35.7661, -87.4642
+Tylersville, 36.0042, -89.5414
+Tyner, 35.0628, -85.1572
+Tyner Hills, 35.0575, -85.1500
+Tyson, 36.1428, -89.0703

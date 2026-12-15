@@ -1,0 +1,193 @@
+Daisy, 35.2478, -85.1864
+Dale Acres, 35.1236, -85.2458
+Dale Hollow, 36.5500, -85.5000
+Dalewood, 36.2056, -86.7158
+Dallas Crest, 35.0919, -85.2931
+Dallas Gardens, 35.2097, -85.1622
+Dallas Heights, 35.0861, -85.2961
+Dallas Hills, 35.2081, -85.1483
+Damascus, 36.4392, -81.9122
+Damon, 35.0114, -88.3292
+Dancyville, 35.4078, -89.2939
+Dandridge, 36.0153, -83.4150
+Daniels Landing, 35.8194, -87.9681
+Daniels Point Landing, 35.7744, -89.7975
+Dante, 36.0267, -83.9931
+Darden, 35.6381, -88.2169
+Darkey Springs, 35.8967, -85.5894
+Daus, 35.3144, -85.4342
+Davidson, 36.5681, -85.0225
+Davidson, 36.2775, -85.1050
+Davis, 35.7331, -84.2533
+Davis Chapel, 36.0000, -88.4167
+Davis Ford(Blount), 35.7778, -83.8539
+Davis Ford(Lewis), 35.4608, -87.5497
+Davis Springs, 36.1769, -82.2758
+Davy Crockett, 36.2167, -82.8000
+Daylight, 35.7458, -85.8575
+Days Crossroads, 36.5103, -85.9875
+Daysville, 35.8947, -84.7700
+Dayton, 35.4939, -85.0125
+Dayton Spur, 35.9600, -84.9922
+Daytona Hills, 35.1000, -85.2833
+De Kalb General Hospital, 35.9614, -85.8294
+De Lap, 36.3483, -84.1564
+De Rossett, 35.9506, -85.3089
+Dean, 36.3447, -84.3539
+Deanburg, 35.4122, -88.8058
+Deane Hill, 35.9292, -84.0194
+Deans, 35.7375, -87.4739
+DeArmond, 35.9681, -84.4833
+Deason, 35.6033, -86.4367
+Decatur, 35.5147, -84.7903
+Decatur County General Hospital, 35.6358, -88.1225
+Decatur Hills, 35.5314, -84.8003
+Decaturville, 35.5842, -88.1194
+Decherd, 35.2097, -86.0794
+Deep Springs(Anderson), 36.0833, -84.0500
+Deep Springs(Jefferson), 35.9903, -83.5167
+Deer Lodge, 36.2014, -84.7592
+Deerfield, 35.3028, -87.4750
+Deerfield Acres, 36.5433, -82.1628
+Deermont, 36.0261, -84.5889
+Defeated, 36.3264, -85.9083
+Del Rio, 35.9197, -83.0258
+Delano, 35.2650, -84.5533
+Delina, 35.2678, -86.7361
+Dellrose, 35.1131, -86.8014
+Dellwood, 35.7714, -83.9144
+Demory, 36.3364, -84.0661
+Denmark(Madison), 35.5328, -89.0039
+Denmark(Houston), 36.3383, -87.7292
+Dennis Cove, 36.2833, -82.1667
+Denny Seminary, 36.0833, -85.7333
+Densons Landing, 35.7653, -87.9847
+Denton, 35.8497, -83.1872
+Denton Crossroads, 36.5836, -85.6550
+Dentville, 35.2817, -84.6069
+Denver(Cannon), 35.8333, -86.1667
+Denver(Humphreys), 36.0469, -87.9208
+DePriest Bend, 35.7381, -87.8108
+DeRusk, 36.1153, -82.8694
+Desha, 36.4292, -86.3642
+Detroit, 35.5889, -89.8136
+Devonia, 36.1500, -84.3833
+Diagnostic Center Hospital, 35.0325, -85.2669
+Diana, 35.2839, -86.8556
+Dibrell, 35.8119, -85.7919
+Dickel, 35.3500, -86.2000
+Dickey Landing, 35.3931, -88.1639
+Dickson, 36.0769, -87.3878
+Dickson Town, 35.0464, -86.8789
+Difficult, 36.3692, -85.8922
+Dill, 35.6000, -85.1833
+Dilley, 36.5500, -83.9833
+Dillton, 35.8006, -86.3231
+Disco, 35.7858, -84.1583
+Dismal, 36.0000, -85.9667
+Disney, 36.2486, -84.1714
+Ditty, 36.0939, -85.5806
+Dixie, 36.4286, -89.2058
+Dixie Lee, 35.0433, -85.6861
+Dixie Lee Junction, 35.8606, -84.2258
+Dixie Mills, 35.6147, -88.1828
+Dixon Springs, 36.3589, -86.0525
+Dixonville, 35.4231, -89.9458
+Doaks Crossroads, 36.1089, -86.2436
+Dockery, 35.1172, -84.8900
+Doctors Hospital(Blount), 35.7556, -83.9683
+Doctors Hospital(Hamblen), 36.2144, -83.3036
+Doctors Hospital(Dekalb), 35.9578, -85.8144
+Doddsville, 36.3422, -87.2292
+Dodson(Roane), 35.8764, -84.6167
+Dodson(White), 35.8125, -85.3731
+Dodson Avenue Community Health Center, 35.0497, -85.2619
+Dodson Branch, 36.3125, -85.5322
+Dodson Estates, 36.2000, -86.6167
+Doeville, 36.3894, -81.9700
+Dog Hill, 35.8408, -89.2831
+Dogtown(Grundy), 35.3494, -85.6869
+Dogtown(Carter), 36.3325, -82.1450
+Dogwood(Roane), 35.7875, -84.4225
+Dogwood(Cumberland), 35.8306, -84.8114
+Dogwood Flat, 35.8428, -87.3472
+Dogwood Shores, 35.7592, -84.4394
+Dollar, 35.9100, -88.2600
+Dolomite, 36.3611, -87.6578
+Donegan Crossing, 36.0997, -87.4650
+Donelson, 36.1625, -86.6700
+Donelson Hospital, 36.1783, -86.6425
+Donnels Chapel, 35.8333, -86.1667
+Donoho, 36.3128, -85.8681
+Doran Addition, 36.5869, -82.5500
+Dortch Landing, 36.3961, -88.0092
+Dorton, 35.9528, -84.9561
+Doss Ford, 36.5864, -86.7367
+Dossett, 36.0625, -84.2247
+Dotson, 36.3356, -83.4972
+Dotson Branch, 36.1833, -85.4667
+Dotson's Camp Ground, 36.2833, -83.6000
+Dotsontown, 36.2383, -82.6656
+Dotsonville, 36.4825, -87.4864
+Double Bridges, 35.9050, -89.4536
+Double Springs(Rutherford), 35.8356, -86.3322
+Double Springs(Sullivan), 36.4347, -82.5650
+Double Springs(McMinn), 35.3211, -84.6347
+Double Springs(Putnam), 36.1711, -85.5975
+Double Top, 36.4861, -85.0567
+Douglas(Lincoln), 35.1483, -86.4908
+Douglas(Williamson), 35.8714, -86.8456
+Douglas Estates, 35.9989, -83.3611
+Dover, 36.4878, -87.8383
+Dover Landing, 36.4497, -88.0467
+Dowelltown, 36.0150, -85.9436
+Dowler Heights, 35.1814, -85.3406
+Downtown General Hospital, 35.0478, -85.3078
+Doyle, 35.8531, -85.5125
+Doyle Springs, 35.7675, -83.7236
+Drake Forest, 35.0322, -85.1414
+Drapers Crossroads, 36.5119, -85.9089
+Dresden, 36.2914, -88.7081
+Driftwood, 36.5833, -82.1833
+Drop, 35.9333, -85.4667
+Drummonds, 35.4633, -89.9100
+Dry Creek, 36.2067, -82.4353
+Dry Hill(Johnson), 36.3264, -81.9511
+Dry Hill(Lauderdale), 35.8381, -89.4806
+Dry Hill(Roane), 35.9100, -84.6547
+Duck Creek, 36.4911, -83.2233
+Duck River, 35.7333, -87.2833
+Ducktown(Polk), 35.0358, -84.3828
+Ducktown(Washington), 36.3358, -82.6292
+Dudney Hill, 36.3322, -85.6289
+Due West, 36.2667, -86.7167
+Duff, 36.4467, -84.0675
+Dukedom, 36.5022, -88.7150
+Dulaney, 36.1336, -82.9150
+Dull, 36.2056, -87.2853
+Dumplin, 36.0053, -83.5583
+Dumplin Mill, 35.9972, -83.5636
+Dunbar, 35.4589, -88.1444
+Duncan, 35.7986, -83.9647
+Duncan Hills, 35.0894, -85.3206
+Duncantown, 35.3253, -86.0406
+Duncanville, 35.4517, -86.8414
+Dunlap, 35.3714, -85.3906
+Dunn, 35.1942, -87.3400
+Dunn Creek, 35.8000, -83.3833
+Duo, 36.4831, -83.6317
+Duplex, 35.7469, -86.8372
+Duplex Mission, 35.7475, -86.8597
+DuPont, 35.8261, -83.7022
+DuPont Springs, 35.8083, -83.6797
+Durhamville, 35.6681, -89.4931
+Dutch, 36.2833, -83.6000
+Dutch Valley, 36.1144, -84.2086
+Dycus, 36.4000, -85.8000
+Dyer, 36.0667, -88.9939
+Dyersburg, 36.0344, -89.3856
+Dykes, 36.3653, -83.8328
+Dykes Crossroads, 35.9961, -85.0789
+Dykes Mill, 36.4381, -82.7031
+Dyllis, 35.9636, -84.4192
+Dyson Grove, 36.3333, -82.0000

@@ -1,0 +1,353 @@
+Wa-Ni Village, 36.2228, -83.4544
+Waco, 35.3758, -87.0319
+Waconda Point, 35.1344, -85.1331
+Wade, 35.9608, -86.4956
+Walden, 35.1647, -85.3014
+Walden Creek, 35.7872, -83.6267
+Waldens Ridge, 35.0167, -85.1833
+Waldensia, 35.9133, -84.7919
+Wales, 35.2489, -87.0828
+Walker, 35.0667, -90.0667
+Walker Ford(Bledsoe), 35.4814, -85.2808
+Walker Ford(Greene), 36.0644, -82.8828
+Walkers Landing, 35.8172, -87.9753
+Walkertown(Greene), 36.2597, -82.7567
+Walkertown(Hardin), 35.1853, -88.2433
+Wallace Acres, 35.4608, -86.7794
+Walland, 35.7281, -83.8133
+Walling, 35.8081, -85.5994
+Walnut Grove(Trousdale), 36.3897, -86.2417
+Walnut Grove(Bedford), 35.6817, -86.5428
+Walnut Grove(Campbell), 36.2969, -83.9928
+Walnut Grove(Franklin), 35.1086, -86.2389
+Walnut Grove(Gibson), 36.2000, -89.0167
+Walnut Grove(Hardin), 35.0400, -88.0511
+Walnut Grove(Johnson), 36.4378, -81.7542
+Walnut Grove(Meigs), 35.5356, -84.7400
+Walnut Grove(Sevier), 35.8828, -83.4697
+Walnut Grove(Sullivan), 36.4367, -82.2425
+Walnut Grove(Sumner), 36.4842, -86.6131
+Walnut Grove(Tipton), 35.5919, -89.7806
+Walnut Hill(Crockett), 35.7153, -89.0475
+Walnut Hill(Roane), 35.9506, -84.5339
+Walnut Hill(Sullivan), 36.5697, -82.2569
+Walnut Log, 36.4678, -89.3156
+Walnut Shade, 36.5744, -85.8300
+Walter Crossroad, 36.1167, -82.9667
+Walterhill, 35.9500, -86.3778
+Walts Landing, 35.3925, -90.0442
+Ware Branch, 35.2594, -85.0881
+Warren, 35.2383, -89.4428
+Warren County General Hospital, 35.7000, -85.7431
+Warrenburg, 36.1272, -83.0944
+Warrens Bluff, 35.6153, -88.3189
+Warrensburg, 36.1833, -82.9833
+Wartburg, 36.1047, -84.5972
+Wartrace, 35.5272, -86.3336
+Warwicktown, 36.2311, -83.8797
+Washburn, 36.2900, -83.5911
+Washington, 35.0167, -85.1833
+Washington College, 36.2167, -82.6333
+Washington Heights(Hamilton), 35.0875, -85.1708
+Washington Heights(Knox), 36.0136, -84.0736
+Washplace Ford, 35.5597, -87.8219
+Wasp, 35.8544, -82.9322
+Watauga, 36.3706, -82.2969
+Watauga Area Mental Health Center, 36.3469, -82.2197
+Watauga Flats, 36.3786, -82.3117
+Watauga Point, 36.3269, -82.2669
+Water Fork Mill, 36.1144, -82.7431
+Water Valley, 35.7411, -87.1894
+Waterloo, 36.3017, -85.4664
+Watertown(Blount), 35.7381, -83.7881
+Watertown(Wilson), 36.1003, -86.1319
+Waterville, 35.1075, -84.8639
+Watkins, 35.9239, -85.8550
+Watson(Cumberland), 35.9931, -84.8189
+Watson(Hickman), 35.7008, -87.4869
+Watt Heights, 35.2928, -84.7408
+Watts Bar Dam(Post Office), 35.6211, -84.7878
+Watts Bar Estates, 35.7369, -84.7197
+Waucheesi, 35.3572, -84.1758
+Waverly, 36.0839, -87.7947
+Waverly Hospital, 36.0758, -87.7922
+Waycross, 36.5931, -82.6486
+Wayland Springs, 35.0617, -87.5747
+Wayne County General Hospital, 35.3244, -87.7569
+Waynesboro, 35.3194, -87.7622
+Wayside, 35.7000, -85.7667
+Weakley, 35.2644, -87.1886
+Weakly, 35.2500, -87.3333
+Wear Valley, 35.7139, -83.6533
+Weathers Hospital, 35.0792, -87.4408
+Weaver, 36.5269, -82.1850
+Webber City, 35.3467, -87.2822
+Webbs Chapel, 35.9500, -85.8167
+Webbs Jungle, 35.6258, -86.2928
+Webbs Landing, 35.5964, -88.0222
+Webbtown, 36.5003, -85.9686
+Webster, 35.8689, -84.6333
+Wedgewood Hills, 35.9036, -84.0811
+Welch Camp, 36.2389, -84.3097
+Welch Crossroad, 36.3558, -83.8447
+Welchland, 35.6478, -85.5167
+Well Spring, 36.4500, -83.9167
+Wellsville, 35.6069, -84.0872
+Wellwood, 35.6158, -89.1078
+Wesleyanna, 35.3628, -84.5594
+West(Davidson), 36.1500, -86.8500
+West(Gibson), 35.8406, -88.7542
+West Bradley, 35.2167, -84.9333
+West Britts Landing, 35.7869, -87.9789
+West Chester, 35.4000, -88.6833
+West Cyruston, 35.1358, -86.7508
+West Emory, 35.8800, -84.0906
+West End(Bledsoe), 35.6186, -85.2031
+West End(Cocke), 35.9697, -83.2061
+West End Heights, 36.2153, -86.3192
+West Erin, 36.3000, -87.7500
+West Forest, 35.9472, -84.0517
+West Fork, 36.4000, -85.2333
+West Greene, 36.2167, -82.8000
+West Harpeth, 35.8425, -86.9000
+West Haven(Knox), 35.9739, -83.9797
+West Haven(Maury), 35.6058, -87.0756
+West Hills(Knox), 35.9372, -84.0244
+West Hills(Roane), 35.9250, -84.5656
+West Hima, 35.1886, -88.2425
+West Junction, 35.0661, -90.0967
+West Knoxville, 35.9703, -83.9553
+West Maryville, 35.7564, -83.9792
+West Meade(Maury), 35.6014, -87.0600
+West Meade(Coffee), 35.4711, -86.0714
+West Meade(Davidson), 36.1178, -86.8872
+West Mill, 35.9339, -85.1842
+West Miller Cove, 35.7333, -83.8167
+West Mousetail Landing, 35.6758, -88.0186
+West Myers, 35.9364, -83.0819
+West Nashville, 36.1500, -86.8500
+West Oneida, 36.5036, -84.5308
+West Ridge, 36.5508, -82.6467
+West Riverside, 35.6697, -85.7853
+West Robbins, 36.3581, -84.6117
+West Sandy Landing, 36.3231, -88.1222
+West Shiloh, 35.1486, -88.3833
+West Side Hospital, 36.1536, -86.8097
+West Springbrook, 35.7975, -83.9833
+West Union(Weakley), 36.2919, -88.6506
+West Union(Shelby), 35.3703, -89.9667
+West View(Hamilton), 35.0006, -85.1003
+West View(Knox), 35.9611, -83.9650
+West View Park, 36.5625, -82.5772
+Westavia Woods, 35.9458, -84.0372
+Westborough, 35.9436, -84.0558
+Westbourne, 36.4936, -84.0294
+Westel, 35.8631, -84.7553
+Western Mental Health Institute, 35.2747, -89.0267
+Western State Hospital, 35.2747, -89.0267
+Westlyn, 35.9147, -84.0283
+Westmoreland, 36.5619, -86.2481
+Westmoreland Heights, 35.9219, -84.0050
+Westover, 35.6108, -88.8767
+Westpoint, 35.1331, -87.5336
+Westport, 35.8964, -88.3172
+Westside, 35.1883, -87.2133
+Westside Heights, 35.3497, -86.2256
+Westwood(Maury), 35.5964, -87.0922
+Westwood(Coffee), 35.4703, -86.0958
+Westwood(Shelby), 35.0667, -90.0667
+Westwood Estates, 36.1167, -84.1381
+Westwood Gardens, 35.6300, -88.8297
+Westwood Hills, 35.7233, -83.9881
+Westwood Homes, 35.4875, -86.0625
+Wetmore, 35.2558, -84.5514
+Wheel, 35.4886, -86.6297
+Wheelerton, 35.0894, -86.8367
+Whispering Hills, 36.0567, -83.9950
+Whitaker, 35.4519, -86.6264
+White, 35.1000, -89.9000
+White Acres, 35.4525, -86.8186
+White Bluff, 36.1075, -87.2208
+White Bridge, 36.1167, -86.8667
+White City, 35.2472, -85.7028
+White County Community Hospital, 35.9264, -85.4597
+White Fern, 35.6397, -88.5953
+White Ford(Bedford), 35.5489, -86.6392
+White Ford(Morgan), 36.1294, -84.8028
+White Hill(Sumner), 36.4097, -86.6906
+White Hill(Van Buren), 35.6550, -85.5719
+White Hollow, 36.3467, -83.8953
+White Horn, 36.2844, -83.0561
+White House, 36.4703, -86.6514
+White Oak(Macon), 36.5992, -85.9864
+White Oak(Campbell), 36.5347, -84.0347
+White Oak(Hamilton), 35.0917, -85.3089
+White Oak(Morgan), 35.9833, -84.5500
+White Oak Flat, 36.2117, -87.2611
+White Oaks, 35.4611, -86.0619
+White Pine, 36.1075, -83.2869
+White Pine Ford, 36.0750, -85.0275
+White Rock, 36.2206, -82.1333
+White Schoolhouse Corners, 36.0333, -84.3333
+White Station, 35.1019, -89.8597
+White's Creek, 35.6833, -84.8667
+Whitehaven, 35.0272, -90.0292
+Whitehead, 35.4800, -86.7889
+Whitehead Hill, 36.2278, -82.1575
+Whitehouse, 35.9139, -87.6064
+Whiteleyville, 36.4453, -85.6719
+Whiteoak, 35.8383, -87.1536
+Whites Creek, 36.2658, -86.8308
+Whitesand, 36.0492, -82.8211
+Whitesburg, 36.2717, -83.1400
+Whiteside, 34.9872, -85.4978
+Whiteville, 35.3264, -89.1494
+Whitfield, 35.7831, -87.6189
+Whitleyville, 36.4500, -85.6667
+Whitlock, 36.3708, -88.3569
+Whitthorne, 35.9144, -88.6458
+Whittle Springs, 36.0175, -83.9158
+Whitwell, 35.2014, -85.5192
+Whitwell Medical Center, 35.1994, -85.5147
+Widow Town, 35.8167, -83.5500
+Wilbur, 36.3389, -82.1183
+Wilcox, 35.9356, -89.1542
+Wilder, 36.2661, -85.0906
+Wilder Chapel, 35.2167, -86.0833
+Wildersville, 35.7814, -88.3603
+Wildwood, 35.8036, -83.8714
+Wildwood Lake, 35.1500, -84.8667
+Wildwood Mill, 35.7344, -86.0050
+Wilhoite Mills, 35.5933, -86.6975
+Wilkerson, 36.5500, -83.9500
+Wilkinson Corner, 35.4522, -89.3183
+Wilkinstown, 35.6286, -88.1539
+Wilkinsville, 35.4031, -89.8967
+Willard, 36.4472, -86.1833
+Willardtown, 36.0247, -83.5792
+Willette, 36.4411, -85.8506
+William L Bork Memorial Hospital, 35.0564, -85.1342
+Williams(Lauderdale), 35.7500, -89.5333
+Williams(Macon), 36.5531, -86.0208
+Williams Crossroads, 36.0378, -85.7044
+Williams Mill, 36.4039, -83.5811
+Williams Springs, 36.3372, -83.5789
+Williamsburg, 35.3539, -84.5294
+Williamson County Memorial Hospital, 35.9158, -86.8842
+Williamson Medical Center, 35.9158, -86.8842
+Williamsport, 35.6867, -87.2194
+Willis(Haywood), 35.4786, -89.2772
+Willis(Hancock), 36.5858, -83.0169
+Willis Springs, 35.0094, -84.6869
+Williston, 35.1575, -89.3683
+Willow Grove(Bedford), 35.4275, -86.2944
+Willow Grove(Clay), 36.5869, -85.3422
+Wills, 36.5336, -81.7936
+Wilson Hill, 35.4156, -86.8650
+Wilson Station, 35.4167, -84.4833
+Wilsonville, 35.9731, -83.2389
+Wilton Springs, 35.8789, -83.1867
+Winchester, 35.1858, -86.1122
+Winchester Springs, 35.2461, -86.1775
+Windle, 36.3361, -85.3786
+Windletown, 36.2642, -85.1467
+Windrock, 36.0850, -84.3311
+Windrow, 35.7986, -86.5550
+Windsor Park, 35.9789, -84.0003
+Windy City, 35.7417, -88.9067
+Windy Hill, 36.5833, -82.1833
+Winesap, 35.7681, -85.1656
+Winfield, 36.5558, -84.4517
+Wingo, 36.0522, -88.5847
+Winklers Crossroads, 36.6058, -85.8419
+Winn Crossing, 35.6453, -86.6994
+Winn Springs, 35.0108, -88.2097
+Winner, 36.3969, -82.1092
+Winona, 36.3767, -84.4503
+Winslow, 35.9914, -84.4567
+Winton Town, 35.4731, -85.9164
+Wirmingham, 36.4847, -85.1886
+Withamtown, 36.5467, -86.3039
+Witt, 36.1500, -83.2831
+Wixtown, 36.5414, -86.1386
+Wolf Creek(Cocke), 35.9233, -82.9450
+Wolf Creek(Dekalb), 36.0833, -85.7333
+Wolf Creek(Lawrence), 35.0156, -87.5428
+Wolf Creek(Rhea), 35.6453, -84.8556
+Wolf River, 36.5500, -84.9667
+Wolverine, 36.3075, -89.1644
+Womack, 35.7517, -85.8247
+Wood, 35.5767, -84.4844
+Woodbine, 36.1203, -86.7433
+Woodbury, 35.8275, -86.0717
+Woodby Hill, 36.2011, -82.2406
+Woodcliff, 36.1500, -85.2667
+Wooddale, 36.0150, -83.7597
+Wooded Acres, 35.9767, -84.0292
+Woodfield Park, 35.9056, -83.8314
+Woodland, 35.5644, -89.0989
+Woodland Acres(Henry), 36.3356, -88.2550
+Woodland Acres(Knox), 35.9000, -84.0350
+Woodland Heights(Hamilton), 35.0728, -85.3256
+Woodland Heights(Hardin), 35.2406, -88.2442
+Woodland Heights(Hickman), 35.7561, -87.4778
+Woodland Mills, 36.4883, -89.1150
+Woodlawn(Cumberland), 35.9500, -85.0333
+Woodlawn(Greene), 36.3025, -82.8797
+Woodlawn(Loudon), 35.8000, -84.2667
+Woodlawn(Washington), 36.2731, -82.4592
+Woodlawn(Wayne), 35.1692, -87.7278
+Woodlawn(Montgomery), 36.5442, -87.5106
+Woodmore, 35.0369, -85.2244
+Woodridge Hospital, 36.3075, -82.3897
+Woodrow(Giles), 35.1667, -86.8333
+Woodrow(Sullivan), 36.5167, -82.4644
+Woods Ferry, 36.3833, -86.4333
+Woods Memorial Hospital, 35.3447, -84.5222
+Woods Valley, 36.3017, -87.4086
+Woodstock, 35.2731, -89.9822
+Woodville(Chester), 35.2597, -88.7553
+Woodville(Haywood), 35.7667, -89.4367
+Woody, 35.9500, -85.0333
+Wooldridge, 36.5767, -84.1839
+Woolworth, 36.2186, -87.7197
+Wrencoe, 36.1000, -86.7500
+Wright(Tipton), 35.4833, -89.7167
+Wright(Lake), 36.4372, -89.4186
+Wrigley, 35.9008, -87.3475
+Wyatt Landing, 35.3856, -88.1281
+Wyatt Village, 36.3222, -83.2822
+Wyatts Chapel, 36.4833, -87.8333
+Wyly, 36.0667, -88.1000
+Wynn, 36.4703, -84.0517
+Wynnburg, 36.3286, -89.4733
+Wyricktown, 36.0556, -83.7331
+Y Section, 36.3167, -82.3500
+Yager, 35.7314, -85.8144
+Yankeetown, 35.9883, -85.4231
+Yarbro Landing, 35.4797, -88.0019
+Yateston, 35.8872, -85.5933
+Yeary Mill, 36.5797, -83.4442
+Yell, 35.3692, -86.7869
+Yellow Creek, 36.2786, -87.5686
+Yellow Springs, 35.8108, -88.1231
+Yett Addition, 35.8167, -83.5500
+Yettland Park, 35.8764, -83.5786
+Yoakum Crossroad, 36.4986, -83.7756
+Yokley, 35.4158, -87.1086
+York Landing, 36.4592, -87.5289
+Yorkville, 36.0994, -89.1189
+Young Bend, 35.9208, -85.7272
+Youngs Crossing, 35.7394, -88.8475
+Youngville, 36.5853, -86.8258
+Yount Town, 36.4428, -83.2378
+Yukon, 35.0747, -86.6658
+Yum Yum, 35.3453, -89.3639
+Yuma, 35.8475, -88.3367
+Zacharytown, 36.1392, -83.7278
+Zack, 36.0667, -88.1000
+Zenith, 36.4275, -84.7369
+Zion, 35.5983, -87.1436
+Zion Grove, 35.8167, -83.5500
+Zion Hill(McMinn), 35.3981, -84.5211
+Zion Hill(Hawkins), 36.4769, -82.8769

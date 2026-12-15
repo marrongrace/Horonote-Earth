@@ -1,0 +1,119 @@
+Uceba, 35.8833, -83.7167
+Una, 36.0972, -86.6547
+Unaka Springs, 36.0975, -82.4417
+Underhill, 36.0333, -85.9000
+Underwood, 36.6108, -85.9869
+Unicoi, 36.1953, -82.3497
+Unicoi County Memorial Hospital, 36.1333, -82.4131
+Union(Haywood), 35.5847, -89.1194
+Union(Morgan), 36.0708, -84.4858
+Union(Warren), 35.7128, -85.7011
+Union(Roane), 35.9022, -84.4222
+Union Camp, 36.5333, -86.0333
+Union Central, 35.9644, -88.7864
+Union City, 36.4242, -89.0569
+Union Cross, 35.7597, -88.4547
+Union Grove(Blount), 35.7525, -84.0931
+Union Grove(McMinn), 35.5972, -84.5717
+Union Grove(Maury), 35.5989, -86.9553
+Union Grove(Sevier), 35.9439, -83.5411
+Union Heights, 36.1828, -83.2486
+Union Hill(Clay), 36.5514, -85.6961
+Union Hill(Davidson), 36.3342, -86.7792
+Union Hill(Lawrence), 35.0892, -87.3328
+Union Hill(Tipton), 35.4333, -89.7833
+Union Hill(Henderson), 35.5167, -88.3333
+Union McMinn, 35.5167, -84.5333
+Union Ridge, 35.5103, -86.2647
+Union Temple, 36.2981, -82.7356
+Union Valley, 35.9206, -83.7106
+Unionville(Bedford), 35.6217, -86.5925
+Unionville(Lake), 35.9517, -89.4361
+Unitia, 35.7514, -84.1736
+Unity(Decatur), 35.4114, -88.1564
+Unity(Overton), 36.4786, -85.3253
+University Hospital, 35.9406, -83.9433
+University Medical Center Hospital, 36.1953, -86.2739
+University of Memphis(Memphis State University), 35.1167, -89.9500
+University of Tennessee, 35.9500, -83.9333
+University of Tennessee Center for Health Sciences, 35.1389, -90.0317
+University of Tennessee Medical Center(Shelby), 35.1389, -90.0317
+University of Tennessee Medical Center(Knox), 35.9406, -83.9433
+University of Tennessee Medical Units, 35.1389, -90.0317
+University of Tennessee Memorial Hospital, 35.9406, -83.9433
+University of Tennessee Memorial Research and Isotropic Hosp, 35.9406, -83.9433
+University of Tennessee Memphis, 35.1389, -90.0317
+University of The South, 35.2000, -85.9167
+University View, 35.1931, -85.9372
+Upchurch, 36.2422, -82.7739
+Upland Sanitarium, 35.9764, -85.2028
+Uplands General Hospital, 35.9764, -85.2028
+Upper Big Bigby, 35.5000, -87.2000
+Upper Holly Creek, 35.1100, -87.6075
+Upper Mockeson, 35.0700, -87.3022
+Upper Shady, 36.5042, -81.9389
+Upper Shell Creek, 36.1675, -82.0317
+Upper Sinking, 35.6669, -87.6467
+Upper Windrock, 36.0919, -84.3408
+Uptonville, 35.4547, -88.9789
+Uptown, 35.9833, -83.9333
+Uptown Nashville, 36.1667, -86.7833
+Utah, 35.5903, -88.0583
+Vaden, 36.1000, -87.6333
+Valdeau, 35.0836, -85.3183
+Vale, 36.1067, -88.2589
+Valley Creek, 36.5719, -83.9119
+Valley Forge, 36.3064, -82.1933
+Valley Hills, 36.5833, -82.1833
+Valley Psychiatric Hospital, 35.0269, -85.1219
+Valley View(Anderson), 36.0833, -84.1333
+Valley View(Johnson), 36.4833, -81.8000
+Valley View Heights, 36.0281, -84.1578
+Valleybrook, 35.1556, -85.2133
+Valleyhome, 36.2167, -83.2833
+Valleyview(Hamilton), 35.0228, -85.1175
+Valleyview(Rutherford), 35.9725, -86.3233
+Van Benber Springs, 36.4500, -83.9167
+Van Blarcom, 36.1500, -86.8500
+Van Buren, 35.1314, -89.0753
+Van Dyke, 36.2214, -88.3011
+Van Hill, 36.3886, -82.8133
+Vance, 36.5222, -82.2131
+Vancel Mill, 36.5233, -83.6331
+Vandever, 35.8308, -85.0919
+Vanleer, 36.2350, -87.4439
+Vannatta, 35.6158, -86.4819
+Vanntown, 35.0089, -86.4561
+Vardy, 36.5333, -83.2167
+Vasper, 36.2711, -84.1950
+Vaughn's Gap, 36.1167, -86.8667
+Vaughns Grove, 36.0019, -88.8561
+Venable Spring, 35.6075, -86.7822
+Verdun, 36.4947, -84.5408
+Vernon, 35.8694, -87.4964
+Vernon Heights, 36.4956, -82.5667
+Verona, 35.5306, -86.7697
+Versailles, 35.7294, -86.5414
+Vervilla, 35.5956, -85.8714
+Vesta, 36.0650, -86.4133
+Vestal, 35.9269, -83.9222
+Viar, 36.0178, -89.3281
+Victoria, 35.1536, -85.5542
+Victory, 36.3908, -84.0089
+Vildo, 35.4056, -89.1036
+Village Green, 35.8842, -84.1675
+Vine, 36.0311, -86.3578
+Vine Ridge, 36.2606, -85.1189
+Vinegar Hill, 36.5511, -82.1031
+Vineyard Landing, 35.5922, -84.7931
+Vinta Mill, 35.0697, -86.9392
+Viola, 35.5383, -85.8592
+Virtue, 35.8564, -84.1786
+Vise, 35.5833, -88.1167
+Vise Landing, 35.5078, -87.9775
+Volunteer General Hospital, 36.3350, -88.8683
+Volunteer Heights, 35.9331, -85.0392
+Vonore, 35.5900, -84.2419
+Voorhies, 35.4492, -87.5611
+Vose, 35.7919, -83.9642
+Vulcan, 35.0067, -85.5300

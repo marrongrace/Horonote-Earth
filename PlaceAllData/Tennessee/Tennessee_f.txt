@@ -1,0 +1,225 @@
+Factory, 35.3167, -87.7667
+Fagin, 35.5547, -84.3186
+Fair Acres, 36.5461, -82.5331
+Fair Garden, 35.8167, -83.5500
+Fair Oaks, 35.9711, -84.0356
+Fair View, 36.4958, -87.8972
+Fairfax Heights, 35.1094, -85.2642
+Fairfield(Hickman), 35.8347, -87.4328
+Fairfield(Bedford), 35.5667, -86.2853
+Fairfield(Hamblen), 36.2167, -83.2833
+Fairfield(Sumner), 36.6197, -86.3456
+Fairfield Glade, 36.0003, -84.8864
+Fairgrounds, 35.4833, -86.4500
+Fairlane, 35.6269, -84.4547
+Fairlane Estates, 35.5039, -86.4789
+Fairmount(Hamilton), 35.1814, -85.3236
+Fairmount(Sullivan), 36.5850, -82.1711
+Fairview(Coffee), 35.4356, -86.2206
+Fairview(Grainger), 36.3842, -83.3592
+Fairview(Greene), 36.2219, -82.7614
+Fairview(Hamilton), 35.1344, -85.1867
+Fairview(Fentress), 36.4997, -85.0061
+Fairview(McMinn), 35.4547, -84.5606
+Fairview(Macon), 36.5111, -86.1781
+Fairview(Madison), 35.7636, -88.8411
+Fairview(Lawrence), 35.0422, -87.4553
+Fairview(Blount), 35.7153, -84.0094
+Fairview(Bradley), 35.2217, -84.8250
+Fairview(Carter), 36.1975, -82.2189
+Fairview(Clay), 36.5486, -85.3117
+Fairview(Sullivan), 36.4903, -82.3508
+Fairview(Warren), 35.6406, -85.7189
+Fairview(Washington), 36.3133, -82.5328
+Fairview(Wayne), 35.0442, -87.6758
+Fairview(Williamson), 35.9819, -87.1214
+Fairview(Marshall), 35.4386, -86.7992
+Fairview(Roane), 35.7961, -84.5694
+Fairview(Scott), 36.4167, -84.4833
+Fairview Heights(Jefferson), 35.9728, -83.5253
+Fairview Heights(Maury), 35.6214, -87.0406
+Faix, 36.5142, -85.1256
+Falcon, 35.1447, -88.6014
+Fall Branch, 36.4181, -82.6239
+Fall Creek, 35.5633, -86.5419
+Fall River, 35.1344, -87.2183
+Falling Water, 35.2031, -85.2536
+Falls Mill, 35.0986, -86.2614
+Fanchers Mills, 35.9992, -85.6161
+Fancy, 36.3664, -88.6544
+Farmer Mill, 36.2358, -81.9644
+Farmers Exchange, 35.5500, -87.5667
+Farmers Union Landing, 35.3631, -88.2047
+Farmers Valley, 35.4833, -87.8333
+Farmington, 35.5011, -86.7108
+Farner, 35.1542, -84.3153
+Farragut, 35.8844, -84.1536
+Farrar Hill, 35.5781, -86.1622
+Farris Chapel, 35.1833, -86.1167
+Farrport, 35.8206, -83.9789
+Faulkner Springs, 35.7172, -85.7617
+Faxon, 36.2553, -88.0019
+Fayette Corners, 35.3661, -89.2094
+Fayetteville, 35.1519, -86.5706
+Federal Reserve, 36.1500, -86.7833
+Felker, 35.0303, -84.8000
+Fennel Store, 36.1500, -83.7000
+Fentress County General Hospital, 36.4322, -84.9431
+Fernvale, 35.9544, -87.0792
+Fernwood, 36.1594, -83.3058
+Field Crest, 35.6047, -87.0850
+Fielden Store, 36.1000, -83.5500
+Fikes Mill, 35.6961, -87.2200
+Fincastle, 36.4097, -84.0478
+Findlay, 35.9578, -85.4797
+Finger, 35.3583, -88.5989
+Finley, 36.0358, -89.4797
+Finney Patch, 35.8639, -83.1364
+Fish Springs, 36.3172, -82.0586
+Fishers Landing, 35.5731, -88.0122
+Fisherville, 35.1592, -89.6636
+Fishery, 36.1333, -82.4167
+Fisk University, 36.1500, -86.7833
+Fitzhughs Landing, 36.4989, -87.8606
+Five Forks(Decatur), 35.6878, -88.1731
+Five Forks(Hardin), 35.3878, -88.2442
+Five Points(Madison), 35.5183, -88.6664
+Five Points(Giles), 35.1825, -86.9342
+Five Points(Lawrence), 35.0458, -87.3111
+Five Points(Rhea), 35.4447, -85.0175
+Flag Branch, 36.2167, -82.8000
+Flag Pond, 36.0153, -82.5572
+Flat Branch, 35.3067, -85.7081
+Flat Creek, 35.3911, -86.4083
+Flat Gap, 36.0622, -83.4778
+Flat Hollow, 36.4500, -83.9167
+Flat Rock, 36.2256, -86.1028
+Flat Rock Ford, 35.9692, -84.6708
+Flat Top, 35.3575, -85.2247
+Flat Woods, 35.4769, -87.8275
+Flatwood(Warren), 35.7839, -85.8969
+Flatwood(Tipton), 35.5500, -89.8000
+Flatwoods, 35.3006, -87.3506
+Flewellyn, 36.4814, -86.9744
+Flint Springs, 35.0344, -84.9061
+Flintville, 35.0625, -86.4197
+Flippin, 35.7872, -89.4928
+Floraton, 35.7922, -86.2569
+Florence, 35.9186, -86.4683
+Flourville, 36.3000, -82.4667
+Flowers, 36.0667, -88.1000
+Flowertown, 35.3939, -86.2422
+Fly, 35.7894, -87.1586
+Flynns Lick, 36.3264, -85.7136
+Fochee, 35.7333, -84.3500
+Foot of Island Forty Landing, 35.2539, -90.1014
+Forbus, 36.5528, -84.9917
+Ford, 35.8317, -84.2433
+Ford Crossing, 36.2725, -82.5044
+Fordtown(Campbell), 36.3656, -84.1186
+Fordtown(Sullivan), 36.4528, -82.5036
+Foree Clinic, 35.4425, -84.5947
+Foree Hospital, 35.4425, -84.5947
+Forest Chapel, 36.5667, -86.2500
+Forest Grove(Davidson), 36.3578, -86.8828
+Forest Grove(Meigs), 35.5167, -84.7833
+Forest Heights, 35.8275, -84.2358
+Forest Highlands, 35.1203, -85.2689
+Forest Hill(Humphreys), 36.1033, -87.7908
+Forest Hill(Shelby), 35.0631, -89.7592
+Forest Hill(Blount), 35.7028, -83.9664
+Forest Hills(Marshall), 35.4481, -86.8081
+Forest Hills(Sullivan), 36.5833, -82.1833
+Forest Hills(Bedford), 35.4811, -86.4217
+Forest Hills(Davidson), 36.0683, -86.8442
+Forest Hills(Knox), 35.9425, -83.9867
+Forest Home, 35.9758, -86.9269
+Forest Mill, 35.5158, -86.0369
+Forest Park, 35.1808, -85.2881
+Forge Ridge, 36.5728, -83.5803
+Fork Mountain, 36.1267, -84.4200
+Fork of Pike, 36.0000, -85.9667
+Fork Ridge, 36.5803, -83.7989
+Forked Deer, 35.7742, -89.3850
+Forks of River, 35.9597, -83.8378
+Forks of The River, 36.2167, -85.8500
+Forrest Hills, 35.6236, -87.0536
+Forrest Park, 35.3550, -86.1922
+Fort Campbell, 36.6000, -87.5500
+Fort Cheatham, 35.0122, -85.2756
+Fort Craig Hospital, 35.7603, -83.9667
+Fort Harry, 35.6386, -83.4744
+Fort Henry(, 36.5072, -88.0158
+Fort Loudon, 35.5958, -84.2064
+Fort Loudon Estates, 35.7814, -84.2319
+Fort Nashborough, 36.1631, -86.7753
+Fort Pillow, 35.6633, -89.7389
+Fort Robinson, 36.5550, -82.5903
+Fort Sanders Hospital, 35.9569, -83.9372
+Fort Sanders Regional Medical Center, 35.9569, -83.9372
+Forty Five, 35.0572, -89.3089
+Forty Forks, 35.2936, -88.5822
+Foster Crossroads, 36.5831, -84.5556
+Fosterville, 35.6550, -86.4031
+Foundry Hill, 36.4097, -88.3550
+Fountain City, 36.0319, -83.9375
+Fountain Head, 36.5508, -86.4950
+Fountain Heights, 35.5447, -86.9664
+Fountaincrest, 36.0742, -83.9417
+Four Points(Gibson), 36.1100, -88.8578
+Four Points(Jefferson), 36.0194, -83.6106
+Four Points(Lake), 35.9761, -89.3908
+Four Way, 35.4833, -86.4500
+Fourville, 36.3919, -82.3975
+Foust, 35.0161, -85.2889
+Fowler Grove, 36.0486, -83.1342
+Fowlers, 36.0667, -88.1000
+Fowlkes, 35.9706, -89.3861
+Fox Bluff, 36.3161, -87.1903
+Fox Fire, 35.8764, -84.0642
+Fox Hills, 35.8722, -83.9875
+Foxbranch, 36.5667, -83.0500
+Frankewing, 35.1925, -86.8511
+Frankfort, 36.1025, -84.8036
+Franklin, 35.9250, -86.8689
+Franklin County Hospital, 35.1756, -86.0897
+Fraterville, 36.1967, -84.1722
+Frayser, 35.2175, -90.0033
+Fredonia(Coffee), 35.5400, -86.1067
+Fredonia(Haywood), 35.4033, -89.4339
+Fredonia(Montgomery), 36.4397, -87.2186
+Fredonia(Sequatchie), 35.3992, -85.4322
+Free Hills, 36.5664, -85.4908
+Freeland, 36.4992, -88.1942
+Freemont, 35.3614, -85.7350
+Freeway, 36.0833, -83.9419
+Freewill, 36.2975, -85.5858
+Fremont, 36.4381, -89.1975
+French Broad, 35.9167, -83.0167
+Frettin, 35.0667, -88.8833
+Friends Station, 36.0947, -83.5792
+Friendship(Bledsoe), 35.6094, -85.0681
+Friendship(Crockett), 35.9089, -89.2453
+Friendship(Giles), 35.2328, -86.9156
+Friendship(Hawkins), 36.4458, -83.1719
+Friendship(Sullivan), 36.5458, -82.0164
+Friendsville, 35.7603, -84.1358
+Frierson Town, 35.5261, -87.1800
+Frisco, 36.5333, -82.6833
+Frog Jump, 35.9156, -89.0083
+Frog Pond(Dickson), 36.1261, -87.2297
+Frog Pond(Macon), 36.5464, -85.9700
+Front Street, 35.1333, -90.0500
+Frost, 36.0939, -84.2847
+Frost Bottom, 36.0889, -84.2814
+Frost Ford, 36.5308, -83.1506
+Fruit Valley, 35.7500, -86.5333
+Fruitland, 35.8933, -88.9319
+Fruitvale, 35.7467, -89.0306
+Fry, 36.2167, -83.2833
+Fugate Ford, 36.5478, -83.4119
+Fuller, 36.5231, -81.8081
+Fulton, 35.6119, -89.8825
+Furnace(Hickman), 35.8933, -87.6406
+Furnace(Johnson), 36.4833, -81.8000
+Furnace Landing, 35.3869, -88.0197

@@ -1,0 +1,284 @@
+Raccoon Valley, 36.2294, -83.8419
+Rader, 36.1708, -82.9319
+Radmoor, 35.0133, -85.1747
+Rafter, 35.3925, -84.1783
+Ragsdale, 35.5017, -86.0158
+Raines, 35.0333, -90.0500
+Raleigh, 35.2058, -89.9136
+Rally Hill, 35.6686, -86.8311
+Ralston, 36.3267, -88.8000
+Ramah, 35.0772, -87.3297
+Ramer, 35.0694, -88.6222
+Ramsey(Knox), 35.9772, -83.8444
+Ramsey(Shelby), 35.2983, -90.0417
+Randolph, 35.5164, -89.8886
+Range, 36.3667, -82.2833
+Range Turkeytown, 36.3689, -82.2656
+Ranger, 35.6500, -88.8833
+Rankin, 36.0522, -83.2153
+Rankin Cove, 35.0383, -85.5797
+Ransom Stand, 35.0311, -87.9617
+Rascal Town, 35.0072, -87.4422
+Rather, 35.0628, -89.3031
+Raulstontown, 35.0203, -85.7061
+Raus, 35.3956, -86.3292
+Raven Branch, 35.8514, -83.1008
+Ravenscroft, 35.9772, -85.2953
+Rayon City, 36.2700, -86.6650
+Rayon Terrace, 36.3333, -82.2167
+Rays, 36.2197, -85.3269
+Rays Chapel, 35.6333, -86.7000
+Raysville, 35.3303, -86.3164
+Readyville, 35.8281, -86.1747
+Reagan(McMinn), 35.5514, -84.5142
+Reagan(Henderson), 35.5217, -88.3425
+Rebel Acres, 35.1994, -87.0156
+Red Ash, 36.3133, -84.2367
+Red Bank(Hamilton), 35.1122, -85.2942
+Red Bank(Blount), 35.6433, -83.7683
+Red Bank Community Hospital, 35.1233, -85.3019
+Red Boiling Springs, 36.5333, -85.8500
+Red Hill(Bradley), 35.0750, -84.8811
+Red Hill(Marion), 35.2247, -85.5092
+Red Hill(Lawrence), 35.3058, -87.4156
+Red Hill(Claiborne), 36.5083, -83.7294
+Red Hill(Coffee), 35.4667, -86.0833
+Red Hill(Fentress), 36.5461, -85.0342
+Red House, 36.1500, -83.7000
+Red Oak, 35.2439, -86.8089
+Red Row, 35.5261, -87.1936
+Red Sulphur Springs, 35.0069, -88.2375
+Red Walnut, 35.4692, -88.1769
+Redstone, 36.5833, -82.1833
+Redwine, 36.0942, -83.1931
+Reed Spring, 35.6667, -84.4000
+Reeders Crossing, 36.0653, -87.2767
+Reeds Store, 35.8000, -86.6667
+Reedtown, 35.9667, -83.1833
+Reel Cove, 35.2000, -85.5167
+Reesetown, 35.0617, -84.3531
+Reeves, 36.3136, -82.4244
+Regional Hospital of Jackson, 35.6542, -88.8258
+Regional Medical Center at Memphis, 35.1411, -90.0314
+Rehoboth, 36.0322, -89.2556
+Reidtown, 35.9806, -83.2797
+Reliance(Polk), 35.1869, -84.4992
+Reliance(Claiborne), 36.5739, -83.8067
+Remy, 36.4858, -84.0522
+Rennbore, 35.9294, -84.1211
+Reubensville, 36.5914, -86.5925
+Reverie, 35.5333, -90.0000
+Revilo, 35.1394, -87.2686
+Rhea County Health Clinic, 35.6914, -84.8569
+Rhea County Hospital, 35.5150, -84.9972
+Rheatown, 36.2311, -82.6958
+Rhyan Springs, 36.4633, -85.2378
+Rialto, 35.6239, -89.6072
+Rice Bend, 36.0167, -82.5500
+Riceville, 35.3847, -84.6931
+Rich, 35.3872, -87.1236
+Rich Acres, 36.3167, -82.3500
+Rich Creek, 35.5672, -86.7003
+Richard City, 34.9942, -85.7250
+Richardson, 35.4333, -89.7833
+Richardson Cove, 35.8158, -83.4336
+Richardsons, 35.5114, -89.9400
+Richardsons Landing, 35.5156, -89.9361
+Richland(Davidson), 36.1539, -86.8578
+Richland(Grainger), 36.1375, -83.6656
+Richmond, 35.3856, -86.5919
+Richs Crossing, 35.0411, -86.3025
+Richville, 36.5622, -85.6058
+Richwood, 36.0333, -89.3833
+Richwoods, 36.0064, -89.5061
+Rickman, 36.2625, -85.3756
+Riddle Store, 35.6000, -84.4667
+Riddles Store, 35.6092, -84.5422
+Riddleton, 36.3214, -86.0181
+Ridenour, 36.2264, -83.9528
+Ridge, 36.4500, -83.5667
+Ridge Lake North, 35.1433, -85.1928
+Ridgedale(Cumberland), 35.9333, -85.4667
+Ridgedale(Hamilton), 35.0219, -85.2697
+Ridgedale(Sullivan), 36.5833, -82.1833
+Ridgedale(Knox), 35.9842, -84.0286
+Ridgefields, 36.5453, -82.6022
+Ridgely, 36.2633, -89.4878
+Ridgeside(Shepherd Hills), 35.0325, -85.2525
+Ridgetop(Lewis), 35.6000, -87.3000
+Ridgetop(Robertson), 36.3950, -86.7794
+Ridgeview, 36.2014, -83.3383
+Ridgeview Heights, 36.1022, -83.8403
+Ridgeview Psychiatric Hospital, 36.0256, -84.2433
+Ridgeville, 35.2733, -86.3000
+Ridgewood, 36.2553, -84.1819
+Ridgewood Acres, 35.0528, -85.2447
+Ridley, 35.5517, -87.1911
+Riggs Crossroads, 35.7133, -86.6978
+Right, 35.3167, -88.3500
+Riley, 36.5411, -83.4319
+Rinda, 36.1500, -88.8000
+Ringgold, 36.5939, -87.4181
+Rinnie, 36.1486, -85.0344
+Riovista, 36.3347, -82.2617
+Ripley, 35.7453, -89.5297
+Ripley Clinic, 35.7439, -89.5394
+Ritchie, 36.4500, -83.5667
+Ritta, 36.0572, -83.8669
+Riva Lake Camp, 35.1833, -86.1167
+River Heights(Hardin), 35.2200, -88.3131
+River Heights(Maury), 35.6356, -87.0372
+River Hill(Unicoi), 36.1075, -82.4517
+River Hill(White), 35.8228, -85.4342
+River Hills, 35.0911, -85.2850
+River Oaks, 35.1175, -85.1392
+River Park Hospital, 35.6983, -85.7408
+River View, 36.5417, -83.6328
+Riverchase Hospital, 35.1233, -85.3019
+Riverdale, 35.9642, -83.7636
+Rivermont, 35.1014, -85.2725
+Riversburg, 35.2697, -87.0439
+Riverside(Maury), 35.6236, -87.0267
+Riverside(Chelby), 35.1167, -89.9833
+Riverside(Sullivan), 36.4864, -82.1972
+Riverside(Lewis), 35.4492, -87.5975
+Riverside(Coffee), 35.4667, -86.0833
+Riverside(Davidson), 36.2167, -86.8333
+Riverside Hospital, 36.2025, -86.7958
+Riverside Park, 35.0689, -85.2675
+Riverton, 36.4503, -85.0872
+Riverview(Grainger), 36.2867, -83.3681
+Riverview(Hamilton), 35.0689, -85.2844
+Riverview(Sullivan), 36.5369, -82.5553
+Riverview(Unicoi), 36.1225, -82.4444
+Riverview(Van Buren), 35.6903, -85.5781
+Rives, 36.3556, -89.0481
+Roan Hill, 36.3050, -82.3458
+Roan Mountain, 36.1961, -82.0706
+Roaring Springs, 36.2964, -82.7775
+Roark Cove, 35.2469, -85.9303
+Robbins(Scott), 36.3533, -84.5894
+Robbins(Pickett), 36.5667, -85.1333
+Roberts(Madison), 35.6761, -88.9953
+Roberts(Putnam), 36.1139, -85.6900
+Roberts Ford, 36.2381, -84.3331
+Robertson, 35.2656, -88.7186
+Robertson Fork, 35.3833, -87.0000
+Robinson Crossroads, 35.9492, -84.1589
+Robinson Landing, 35.5264, -84.8831
+Robinson Mill, 35.7228, -84.3225
+Robison, 35.9950, -88.2319
+Roby, 35.4653, -88.4008
+Rock Bridge, 36.5139, -86.3833
+Rock City(Sullivan), 36.5675, -82.4358
+Rock City(Smith), 36.2631, -86.0531
+Rock Creek(Marshall), 35.5167, -86.7333
+Rock Creek(Pickett), 36.4333, -84.9333
+Rock Creek(Unicoi), 36.1589, -82.4036
+Rock Haven, 36.3414, -83.3872
+Rock Hill(Hancock), 36.5667, -83.0500
+Rock Hill(Sullivan), 36.4097, -82.2725
+Rock Hill(Henderson), 35.6239, -88.3219
+Rock House, 36.3689, -86.1014
+Rock Island, 35.7922, -85.6133
+Rock Springs(Dyer), 36.0322, -89.2794
+Rock Springs(Dickson), 36.3125, -87.2708
+Rock Springs(Sullivan), 36.4653, -82.5542
+Rock Springs(Henderson), 35.7978, -88.4458
+Rock Springs(Rutherford), 35.9833, -86.5167
+Rockdale(Maury), 35.4711, -87.2564
+Rockdale(Rutherford), 36.0631, -86.4647
+Rockford, 35.8275, -83.9408
+Rockland, 36.3011, -86.6419
+Rockledge, 35.1478, -85.9675
+Rockport, 35.9419, -88.0175
+Rockport Landing, 35.9431, -88.0133
+Rockvale, 35.7572, -86.5314
+Rockville, 35.6003, -84.3683
+Rockwood, 35.8656, -84.6850
+Rockwood Hill, 36.1283, -82.8606
+Rocky Branch, 35.7408, -83.8411
+Rocky Ford, 36.3586, -84.2028
+Rocky Fork(Rutherford), 35.9833, -86.5167
+Rocky Fork(Unicoi), 36.0350, -82.5522
+Rocky Grove, 35.8167, -83.2500
+Rocky Hill, 35.9028, -84.0214
+Rocky Mound, 36.6075, -86.1658
+Rocky Point, 36.1833, -85.4667
+Rocky Ridge, 36.4433, -85.1928
+Rocky Spring, 35.4889, -84.3378
+Rocky Springs, 36.4469, -82.3694
+Roddy, 35.7717, -84.7739
+Rodemer, 35.8956, -87.4197
+Roe, 36.1825, -83.3036
+Roe Junction, 36.1739, -83.3072
+RoEllen, 36.0236, -89.2814
+Rogana, 36.4450, -86.3336
+Rogers, 35.9947, -84.7642
+Rogers Creek, 35.5028, -84.6917
+Rogers Springs, 35.0500, -88.9756
+Rogersville, 36.4072, -83.0056
+Rolling Acres, 36.1500, -83.4167
+Rolling Brook, 35.1847, -84.8128
+Rolling Fields, 35.6081, -87.0592
+Rolling Hills(Marshall), 35.4411, -86.8153
+Rolling Hills(Hamblen), 36.1936, -83.2867
+Rollingwood, 35.0519, -85.2236
+Rome, 36.2619, -86.0717
+Romeo, 36.2911, -82.9358
+Roneys Store, 36.3892, -89.2942
+Rose Creek, 35.2053, -88.6969
+Rose Hill(Madison), 35.6500, -88.8833
+Rose Hill(Union), 36.3067, -83.7603
+Rose Valley, 36.5000, -87.7000
+Rosedale, 36.1719, -84.3489
+Rosemark, 35.3625, -89.7722
+Roseville, 35.4578, -86.3017
+Roslin, 36.2231, -84.9258
+Ross Camp Ground, 36.5333, -82.6833
+Rosser, 36.0308, -88.3536
+Rossview, 36.5606, -87.2350
+Rossville, 35.0483, -89.5425
+Rossville Junction, 35.0417, -89.5436
+Rotherwood Heights, 36.5569, -82.6200
+Rotherwood Hills, 36.5442, -82.6203
+Rough Point, 36.3603, -85.7364
+Round Pond, 36.4567, -87.3778
+Round Top, 36.0047, -86.0447
+Routon, 36.2294, -88.3722
+Rover, 35.6731, -86.5967
+Rowland, 35.7458, -85.6828
+Roy, 35.5131, -88.7869
+Royal, 35.4833, -86.4500
+Royal Blue, 36.3822, -84.2606
+Royal Oaks(Coffee), 35.4517, -86.0897
+Royal Oaks(Maury), 35.6367, -87.0461
+Royer Estates, 35.8500, -86.3833
+Rozells Mill, 35.0192, -86.5253
+Ruby Falls, 35.0189, -85.3394
+Rucker, 35.7525, -86.3878
+Rudderville, 35.8406, -86.7411
+Rudolph, 35.7036, -89.2506
+Rugby, 36.3603, -84.7008
+Ruppertown, 35.4239, -87.5942
+Rural Hill, 36.0672, -86.6311
+Rural Vale, 35.3117, -84.3597
+Rushy Springs, 36.1239, -83.3614
+Ruskin, 36.1608, -87.5192
+Russel Fork, 36.4500, -84.0667
+Russell Crossroad, 36.0997, -82.9275
+Russell Crossroads, 35.6131, -88.5683
+Russell Fork, 36.4589, -84.0519
+Russell Hill, 36.4317, -85.8972
+Russell Mill, 36.4469, -83.8644
+Russellville, 36.2586, -83.1953
+Rutherford, 36.1275, -88.9858
+Rutherford County Hospital, 35.8486, -86.3814
+Ruthledge Ford, 35.3061, -85.9433
+Ruthledge Hill, 35.3086, -85.9411
+Ruthton, 36.5475, -82.1269
+Ruthville, 36.4386, -88.7969
+Rutledge, 36.2808, -83.5150
+Rutledge Falls, 35.4203, -86.1361
+Rutledge Hills, 35.4167, -85.9667
+Ryall Springs, 35.0047, -85.1153
