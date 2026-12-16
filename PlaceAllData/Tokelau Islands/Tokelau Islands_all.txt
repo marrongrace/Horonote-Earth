@@ -1,0 +1,8 @@
+Atafu Island, -8.5500, -172.5000
+Fakaofo Island, -9.3667, -171.2333
+Manihiki Island, -10.4000, -161.0167
+Nassau Island, -11.5500, -165.4167
+Nukunonu Island, -9.2000, -171.9000
+Penrhyn Island, -9.0000, -158.0000
+Pukapuka, -10.8833, -165.8167
+Tongareva Island(Penrhyn), -9.0000, -158.0000
