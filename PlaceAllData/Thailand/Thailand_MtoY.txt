@@ -1,0 +1,162 @@
+Mae Hong Son, 19.2667, 97.9333
+Mae Ramat, 16.9667, 98.5167
+Mae Rim, 18.9000, 98.9500
+Mae Sariang, 18.1667, 97.9333
+Mae Sot, 16.7167, 98.5667
+Mae Tha, 18.4667, 99.1333
+Maha Sarakham, 16.1833, 103.3000
+Makham, 12.6667, 102.2000
+Muang Sam Sip, 15.5167, 104.7333
+Mukdahan, 16.5333, 104.7167
+Na Noi, 18.3167, 100.7167
+Na Thawi, 6.7500, 100.7000
+Nakhon Nayok, 14.2000, 101.2167
+Nakhon Pathom, 13.8167, 100.0500
+Nakhon Phanom, 17.4000, 104.7833
+Nakhon Ratchasima, 14.9667, 102.1167
+Nakhon Sawan, 15.6833, 100.1167
+Nakhon Si Thammarat, 8.4333, 99.9667
+Nakhon Thai, 17.1167, 100.8333
+Nam Pat, 17.7167, 100.6833
+Nam Phong, 16.7000, 102.8667
+Nam Tok, 14.2333, 99.0667
+Nan, 18.7833, 100.7833
+Nang Rong, 14.6333, 102.8000
+Narathiwat, 6.4333, 101.8333
+Ngao, 18.7667, 99.9833
+Non Thai, 15.2000, 102.3167
+Nong Bua Lamphu, 17.1833, 102.4167
+Nong Han, 17.3500, 103.1167
+Nong Khai, 17.8667, 102.7333
+Nonthaburi, 13.8333, 100.4833
+Pai, 19.3167, 98.4500
+Pak Kret, 13.9167, 100.5000
+Pak Phanang, 8.3500, 100.2000
+Pak Phayun, 7.3500, 100.3167
+Pak Thong Chai, 14.7167, 102.0167
+Pathiu, 10.7000, 99.3167
+Pathum Thani, 14.0167, 100.5333
+Pattani, 6.8667, 101.2667
+Phan, 19.4667, 99.7167
+Phan Thong, 13.4667, 101.1000
+Phanat Nikhom, 13.4500, 101.1833
+Phangnga, 8.4667, 98.5333
+Phanom Thuan, 14.1167, 99.7000
+Phasi Charoen, 13.7167, 100.4333
+Phato, 9.8000, 98.8000
+Phatthalung, 7.6167, 100.0833
+Phayao, 19.1667, 99.9167
+Phet Buri, 13.1000, 99.9500
+Phetchabun, 16.4167, 101.1333
+Phibun Mangsahan, 15.2333, 105.2333
+Phichai, 17.2833, 100.0833
+Phichit, 16.4333, 100.3667
+Phimai, 15.2167, 102.5000
+Phitsanulok, 16.8333, 100.2500
+Phon, 15.8167, 102.6000
+Phon Phisai, 18.0167, 103.0833
+Phra Nakhon Si Ayutthaya, 14.3500, 100.5500
+Phra Phutthabat, 14.7167, 100.8000
+Phra Pradaeng, 13.6667, 100.5333
+Phrae, 18.1500, 100.1333
+Phran Kratai, 16.6667, 99.6000
+Phrao, 19.3667, 99.2167
+Phrom Phiram, 17.0333, 100.2000
+Phuket, 7.8833, 98.4000
+Phutthaisong, 15.5333, 103.0167
+Pong, 19.1667, 100.2833
+Prachantakham, 14.0667, 101.5167
+Prachin Buri, 14.0500, 101.3667
+Prachuap Khiri Khan, 11.8167, 99.8000
+Prakhon Chai, 14.6167, 103.0833
+Pran Buri, 12.3833, 99.9167
+Rangae, 6.2833, 101.7333
+Ranong, 9.9667, 98.6333
+Ranot, 7.7667, 100.3167
+Rasi Salai, 15.3333, 104.1500
+Rat Burana, 13.6833, 100.5000
+Rat Buri, 13.5333, 99.8167
+Rattanaburi, 15.3167, 103.8500
+Rattaphum, 7.1333, 100.2667
+Rayong, 12.6667, 101.2833
+Roi Et, 16.0500, 103.6667
+Sa, 18.5667, 100.7500
+Sa Kaeo, 13.8167, 102.0667
+Sadao, 6.6333, 100.4333
+Sai Buri, 6.7000, 101.6167
+Sai Yok, 14.1167, 99.1333
+Sakon Nakhon, 17.1667, 104.1500
+Sam Ngao, 17.2500, 99.0167
+Samut Prakan, 13.6000, 100.6000
+Samut Sakhon, 13.5333, 100.2833
+Samut Songkhram, 13.4000, 100.0000
+Sangkhai, 14.6500, 103.8667
+Sangkhla, 15.1167, 98.4667
+Sara Buri, 14.5333, 100.9167
+Saraphi, 18.7167, 99.0500
+Sattahip, 12.6667, 100.9000
+Satun, 6.6167, 100.0667
+Sawankhalok, 17.3167, 99.8333
+Sawi, 10.2333, 99.1167
+Selaphum, 16.0333, 103.9500
+Si Chon, 9.0000, 99.9000
+Si Khiu, 14.8833, 101.7333
+Si Prachan, 14.6167, 100.1500
+Si Racha, 13.1667, 100.9333
+Si Satchanalai, 17.5167, 99.7667
+Sikao, 7.5667, 99.3500
+Sing Buri, 14.8833, 100.4167
+Sisaket, 15.1167, 104.3333
+Song, 18.4667, 100.1833
+Song Phi Nong, 14.2167, 100.0500
+Songkhla, 7.2000, 100.6000
+Sop Prap, 17.8833, 99.3333
+Sukhothai, 17.0167, 99.8167
+Sung Noen, 14.9000, 101.8333
+Sungai Kolok, 6.0333, 101.9667
+Suphan Buri, 14.4667, 100.1167
+Surat Thani(Ban Don), 9.1333, 99.3167
+Surin, 14.8833, 103.4833
+Suwannaphum, 15.5500, 103.7833
+Ta Khli, 15.2500, 100.3500
+Tak, 16.8667, 99.1333
+Tak Bai, 6.2667, 102.0500
+Takua Pa, 8.8833, 98.3500
+Taling Chan, 13.7667, 100.4500
+Taphan Hin, 16.2167, 100.4333
+Tha Li, 17.6167, 101.4167
+Tha Pla, 17.8000, 100.5333
+Tha Sala, 8.6667, 99.9333
+Tha Tako, 15.6333, 100.4833
+Tha Tum, 15.3167, 103.6833
+Tha Uthen, 17.5667, 104.6000
+Thai Muang, 8.4000, 98.2667
+Thalang, 8.0167, 98.3167
+That Phanom, 16.9500, 104.7333
+Thepha, 6.8667, 100.9667
+Thoen, 17.6000, 99.2000
+Thon Buri, 13.7167, 100.4833
+Thong Pha Phum, 14.7333, 98.6333
+Thun Chang, 19.4167, 100.8833
+Thung Song, 8.1500, 99.6833
+Thung Wa, 7.1000, 99.7667
+Trang, 7.5500, 99.6000
+Trat, 12.2333, 102.5000
+U Thong, 14.3667, 99.9000
+Ubon Ratchathani, 15.2333, 104.9000
+Udon Thani, 17.4333, 102.7667
+Uthai Thani, 15.3667, 100.0500
+Uthumphon Phisai, 15.0833, 104.1333
+Uttaradit, 17.6333, 100.1000
+Wang Chin, 17.8833, 99.6167
+Wang Noi, 14.2167, 100.7333
+Wang Saphung, 17.3000, 101.7667
+Wang Thong, 16.8333, 100.4333
+Wanon Niwat, 17.6333, 103.7667
+Warin Chamrap, 15.2000, 104.8833
+Wiang Pa Pao, 19.3667, 99.5000
+Wiang Phan, 20.4333, 99.8833
+Wichian Buri, 15.6500, 101.1167
+Yala, 6.5500, 101.3000
+Yaring, 6.8667, 101.3667
+Yasothon, 15.7500, 104.1333

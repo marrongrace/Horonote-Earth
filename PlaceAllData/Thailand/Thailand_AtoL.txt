@@ -1,0 +1,169 @@
+Amnat Charoen, 15.8500, 104.6333
+Ang Thong, 14.5833, 100.4500
+Ao Luk, 8.3833, 98.7167
+Aranyaprathet, 13.6833, 102.5000
+Bacho, 6.6167, 101.6500
+Ban Aen, 18.0333, 98.6167
+Ban Baen Phichit, 13.8333, 100.6667
+Ban Bang Chan, 13.8167, 100.7000
+Ban Bang O, 13.8833, 100.6000
+Ban Bang Phli Yai, 13.6000, 100.7000
+Ban Bang Phraek, 13.8833, 100.4333
+Ban Bang Pu, 13.5167, 100.6500
+Ban Bua Chum, 15.2500, 101.2000
+Ban Bung Fang Nok, 13.8000, 100.7167
+Ban Bung Na Rang, 16.1833, 100.1500
+Ban Dan, 15.3167, 105.5000
+Ban Dan Lan Hoi, 17.0000, 99.5833
+Ban Don > Surat Thani, 9.1333, 99.3167
+Ban Don Muang, 13.9167, 100.6000
+Ban Ha Yaek Pak Kret, 13.9000, 100.5167
+Ban Hom, 15.5500, 98.7667
+Ban Hong, 18.3000, 98.8333
+Ban Hua Lamphu Thong, 13.5333, 100.6333
+Ban Huai Yang, 11.6000, 99.6667
+Ban Kaeng Khoi, 14.5833, 101.0167
+Ban Kai Kiang, 14.9500, 99.2000
+Ban Khan Na Yao, 13.7833, 100.6833
+Ban Khlong Bua Loi, 13.6833, 100.6833
+Ban Khlong Kua, 6.9500, 100.1333
+Ban Khlong Samrong, 13.6500, 100.6000
+Ban Khlong Song, 13.8500, 100.7167
+Ban Khok Bao Sao, 13.8667, 100.6500
+Ban Khuan Mao, 7.9667, 99.6167
+Ban Kota Baru, 6.4500, 101.3500
+Ban Krang, 12.8667, 99.3000
+Ban Kruat, 14.4167, 103.1167
+Ban Kum Daeng, 13.8833, 100.6000
+Ban Laem Sing, 13.5000, 100.5667
+Ban Lat Phrao, 13.7833, 100.6000
+Ban Le Kathe, 15.8167, 98.8833
+Ban Luk Kho, 13.5667, 100.4500
+Ban Mae La Luang, 18.5333, 97.9333
+Ban Mae Mo, 18.2500, 99.7000
+Ban Muang Yot, 19.3667, 100.5667
+Ban Na Kha, 9.4333, 98.4667
+Ban Na San, 8.8000, 99.3667
+Ban Nam Chan, 18.0167, 103.8833
+Ban Nam Thaeng, 15.5667, 105.5000
+Ban Nong Lumphuk, 14.6667, 102.7167
+Ban Nong Takhian, 13.1333, 101.4000
+Ban O Pao, 13.8333, 100.6333
+Ban Pak Bong, 18.5333, 98.9333
+Ban Pak Chan, 10.5333, 98.8500
+Ban Pak Nam, 10.4333, 99.2500
+Ban Pak Phraek, 8.2167, 100.2000
+Ban Phai(Udon Thani), 17.5500, 103.0000
+Ban Phai(Khon Kaen), 16.0667, 102.7333
+Ban Phe, 12.6333, 101.4333
+Ban Pho, 13.6000, 101.0833
+Ban Phraek Kasa, 13.5667, 100.6333
+Ban Pong, 13.8167, 99.8833
+Ban Rai, 15.0833, 99.5167
+Ban Ron Phibun, 8.1500, 99.8500
+Ban Saen To, 16.0833, 99.8500
+Ban Sakhla, 13.5333, 100.5000
+Ban Salik, 18.5000, 100.7500
+Ban Sam Phan, 8.5500, 99.1500
+Ban Samrong, 14.3833, 102.8333
+Ban Song Kong, 13.8833, 100.5667
+Ban Sop Huai Hai, 19.5500, 98.0833
+Ban Sum Sui, 14.4667, 99.0833
+Ban Takhlo, 15.4500, 100.7333
+Ban Tamru, 13.5167, 100.6833
+Ban Tao Pun, 13.8833, 100.6833
+Ban Tong Khop, 17.0667, 104.2667
+Ban Ya Plong, 8.8833, 98.5833
+Bang Kapi, 13.7667, 100.6500
+Bang Khen, 13.8667, 100.6000
+Bang Khun Thian, 13.7000, 100.4667
+Bang Krathum, 16.5667, 100.3000
+Bang Kruai, 13.8000, 100.4833
+Bang Lamung, 12.9667, 100.9000
+Bang Mun Nak, 16.0333, 100.3833
+Bang Pa In, 14.2333, 100.5833
+Bang Saphan, 11.2000, 99.5167
+Banphot Phisai, 15.9333, 99.9833
+Betong, 5.7500, 101.0833
+Bo Phloi, 14.3167, 99.5167
+Borabu, 16.0333, 103.1167
+Bua Yai, 15.5833, 102.4167
+Bung Kan, 18.3833, 103.6167
+Buriram, 15.0000, 103.1167
+Cha-am, 12.8000, 99.9667
+Chachoengsao, 13.7000, 101.0833
+Chae Hom, 18.7167, 99.5833
+Chai Badan, 15.0667, 101.0833
+Chainat, 15.1833, 100.1333
+Chaiya, 9.3833, 99.2333
+Chaiyaphum, 15.8000, 102.0333
+Chakkarat, 15.0000, 102.2667
+Chana, 6.9167, 100.7333
+Chanthaburi, 12.6000, 102.1500
+Chaturat, 15.5667, 101.8500
+Chawang, 8.4167, 99.5000
+Chiang Dao, 19.3667, 98.9667
+Chiang Kham, 19.5333, 100.3000
+Chiang Khan, 17.8667, 101.6000
+Chiang Khian, 19.6167, 100.0000
+Chiang Mai, 18.7833, 98.9833
+Chiang Rai, 19.9000, 99.8333
+Chiang Saen, 20.2667, 100.0833
+Chom Thong, 18.4167, 98.6833
+Chon Buri, 13.3667, 100.9833
+Chon Daen, 16.1833, 100.8500
+Chum Phae, 16.5333, 102.1000
+Chum Saeng, 15.9000, 100.3167
+Chumphon, 10.5000, 99.1667
+Chumphon Buri, 15.3500, 103.4000
+Dan Sai, 17.2833, 101.1500
+Den Chai, 17.9833, 100.0667
+Det Udom, 14.9000, 105.0833
+Fang, 19.9167, 99.2167
+Hat Yai, 7.0167, 100.4667
+Hot, 18.1000, 98.6000
+Hua Hin, 12.5667, 99.9667
+Hua Sai, 8.0333, 100.3000
+Huai Yot, 7.7500, 99.6167
+Kabin Buri, 13.9833, 101.7167
+Kalasin, 16.4833, 103.5000
+Kamphaeng Phet, 16.4667, 99.5000
+Kanchanaburi, 14.0167, 99.5333
+Kanchanadit, 9.1667, 99.4667
+Kantang, 7.4167, 99.5167
+Kantharalak, 14.6500, 104.6500
+Kapoe, 9.5833, 98.6667
+Kaset Sombun, 16.2833, 101.9500
+Khao Saming, 12.3500, 102.4500
+Khao Yoi, 13.2333, 99.8333
+Khemmarat, 16.0500, 105.2167
+Khiri Mat, 16.8333, 99.8000
+Khlong Khlung, 16.2000, 99.7167
+Khlong Thom, 7.9333, 99.1500
+Khlong Yai, 11.7667, 102.9000
+Khlung, 12.4500, 102.2333
+Khok Kloi, 8.2833, 98.3167
+Khok Pho, 6.7167, 101.1000
+Khok Samrong, 15.0667, 100.7333
+Khon Kaen, 16.4333, 102.8333
+Khu Khan, 14.7000, 104.2000
+Khun Yuam, 18.8167, 97.9500
+Klaeng, 12.7833, 101.6500
+Ko Kha, 18.1833, 99.4000
+Kosum Phisai, 16.2167, 103.0167
+Krabi, 8.0667, 98.9167
+Krung Thep(Bangkok), 13.7500, 100.5167
+Kuchinarai, 16.5333, 104.0667
+Kumphawapi, 17.1167, 103.0167
+Laem Ngop, 12.1667, 102.4333
+Lampang, 18.3000, 99.5167
+Lamphun, 18.5833, 99.0167
+Lang Suan, 9.9500, 99.0667
+Lap Lae, 17.6500, 100.0333
+Laun, 10.1167, 98.7667
+Li, 17.8000, 98.9500
+Loei, 17.4833, 101.5833
+Lom Kao, 16.8833, 101.2333
+Lom Sak, 16.7833, 101.2500
+Long, 18.0833, 99.8333
+Lop Buri, 14.8000, 100.6167
