@@ -1,0 +1,138 @@
+Ariana, 36.8667, 10.2000
+Aïn Djelloula, 35.8000, 9.8500
+Aïn Draham, 36.7833, 8.7000
+Bechater, 37.3000, 9.7500
+Ben Gardane, 33.1333, 11.2167
+Ben Ghardane, 33.1333, 11.2167
+Binzert(Bizerte), 37.2833, 9.8667
+Bordj Sidi Toui, 32.7333, 11.3667
+Bou Arada, 36.3333, 9.6333
+Bou Ficha, 36.3000, 10.4833
+Bou Hadjar, 35.7000, 10.8000
+Bou Salem, 36.6000, 8.9833
+Béja, 36.7333, 9.1833
+Carthage, 36.8500, 10.3500
+Cekhira, 34.2833, 10.1000
+Chebba, 35.2333, 10.0333
+Crétéville, 36.6667, 10.3333
+Dahmani, 35.9447, 8.8325
+Dehibat, 32.0167, 10.7000
+Djebel Abiod, 36.9667, 9.0833
+Djebeniana, 35.0333, 10.9167
+Djebibina, 36.1167, 10.1000
+Djemmal, 35.6333, 10.7667
+Djenein, 31.7333, 10.1500
+Djeradou, 36.2500, 10.3833
+Djerba, 32.8833, 10.8667
+Douz, 33.4667, 9.0167
+Ebba Ksour, 35.9500, 8.8333
+El Alia, 37.1667, 10.0500
+El Aroussa, 36.3667, 9.4667
+El Djem, 35.3000, 10.7167
+El Fahs, 36.3667, 9.9167
+El Haouaria, 37.0500, 11.0333
+El Jem, 35.3000, 10.7167
+El Kairouan, 35.6833, 10.1167
+El Kantara, 33.6833, 10.9167
+El Kasserine, 35.1833, 8.8000
+El Kef, 36.1833, 8.7167
+El Krib, 36.3167, 9.1500
+El Maharès, 34.5333, 10.5000
+El Mahdia, 35.5000, 11.0667
+El Metlaoui, 34.3333, 8.4000
+El Moknine, 35.6333, 10.9000
+Ellès, 35.9500, 9.1000
+Enfida, 36.1167, 10.3833
+Es-Sekhira, 34.2833, 10.1000
+Ferryville > Menzel Bourguiba, 37.1667, 9.8000
+Fondouk el Aouareb, 35.5667, 9.7667
+Fériana, 34.9500, 8.5667
+Gabès, 33.8833, 10.1167
+Gafour, 36.3000, 9.3167
+Gafsa, 34.4167, 8.8000
+Ghardimaou, 36.4333, 8.4500
+Graïba, 34.5000, 10.2167
+Grombalia, 36.6000, 10.5000
+Hadjeb el Aïoun, 35.4000, 9.5500
+Haffouz, 35.6333, 9.6833
+Hammam Lif, 36.7333, 10.3333
+Hammamet, 36.4000, 10.6167
+Haïdra, 35.5667, 8.4500
+Hergla, 36.0333, 10.5167
+Houmet Essouq, 33.8747, 10.8592
+Jebeniana, 35.0333, 10.9167
+Jemmal, 35.6333, 10.7667
+Jendouba(Souk el Arba), 36.5000, 8.7833
+Kaala Djerda, 35.6333, 8.6000
+Kalaa Kebira, 35.8667, 10.5333
+Kalaa Srira, 35.8167, 10.5500
+Kebili, 33.7000, 8.9667
+Kesra, 35.8167, 9.3667
+Korba, 36.5833, 10.8667
+Korbous, 36.8167, 10.5833
+Ksar Hellal, 35.6500, 10.9000
+Ksar Rhilane, 33.0000, 9.6333
+Ksour Essaf, 35.4167, 11.0000
+Kélibia, 36.8500, 11.1000
+La Goulette, 36.8167, 10.3000
+La Marsa, 36.8833, 10.3333
+La Smala des Souassi, 35.3500, 10.5500
+Mabeul, 36.4500, 10.7667
+Mahdia, 35.5000, 11.0667
+Mahrès, 34.5333, 10.5000
+Maktar, 35.8500, 9.2000
+Makthar, 35.8500, 9.2000
+Manouba, 36.8333, 10.1000
+Mateur, 37.0500, 9.6667
+Matmata, 33.5500, 9.9667
+Medjez el Bab, 36.6500, 9.6167
+Mejez el Bab, 36.6500, 9.6167
+Menzel Bou Zelfa, 36.6833, 10.6000
+Menzel Bourguiba, 37.1667, 9.8000
+Menzel Djemil, 37.2333, 9.9167
+Menzel Temime, 36.7833, 10.9833
+Metlaoui, 34.3333, 8.4000
+Moknine, 35.6333, 10.9000
+Monastir, 35.7833, 10.8333
+Msaken, 35.7333, 10.5833
+Médenine, 33.3500, 10.5000
+Nabeul, 36.4500, 10.7333
+Nebeur, 36.2833, 8.7833
+Nefta, 33.8667, 7.5500
+Oued Meliz, 36.4500, 8.5667
+Oued Zarga, 36.6667, 9.4167
+Porto Farina, 37.1667, 10.2000
+Protville, 36.9000, 10.0167
+Ras Djebel, 37.2167, 10.1500
+Remada, 32.3167, 10.4000
+Robâa Oued Yahia, 36.0833, 9.5833
+Sakiet Sidi Youssef, 36.2167, 8.3667
+Sbeïtla, 35.2333, 9.1333
+Sbiba, 35.5500, 9.0833
+Sers(Le Sers), 36.0667, 9.0333
+Sfax, 34.7333, 10.7667
+Sidi Ali Ben Nasrallah, 35.2500, 9.8333
+Sidi Bou Zid, 35.0333, 9.5000
+Sidi Daoud, 37.0000, 10.9167
+Siliana, 36.0833, 9.3667
+Soliman, 36.7000, 10.5000
+Souk el Arba > Jendouba, 36.5000, 8.7833
+Sousse, 35.8167, 10.6333
+Tabarka, 36.9500, 8.7500
+Tadjerouine, 35.9000, 8.5667
+Takrouna, 36.1500, 10.3333
+Tameghza, 34.3833, 7.9500
+Tamerza, 34.3833, 7.9500
+Tataouine, 32.9333, 10.4500
+Testour, 36.5500, 9.4500
+Thala, 35.5833, 8.6667
+Tozeur, 33.9167, 8.1333
+Tunis, 36.8000, 10.1833
+Tébourba, 36.8167, 9.8500
+Téboursouk, 36.4667, 9.2500
+Utique, 37.0500, 10.0500
+Zaghouan, 36.4000, 10.1500
+Zaouiet Azmour, 36.9167, 11.0167
+Zaouiet el Mgaïz, 36.9333, 10.8333
+Zarzis, 33.5000, 11.1167
+Zriba, 36.3333, 10.2667
