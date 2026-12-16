@@ -1,0 +1,230 @@
+Naaman, 32.9536, -96.6269
+Naclina, 31.3736, -94.4525
+Nacogdoches, 31.6033, -94.6553
+Nada, 29.4047, -96.3861
+Nadeau, 29.3842, -94.9444
+Nancy, 31.1056, -94.4306
+Napier, 30.4836, -95.0058
+Naples, 33.2031, -94.6800
+Narcisso, 34.0003, -100.4731
+Naruna, 30.9886, -98.3172
+Nash(Ellis), 32.2656, -96.8125
+Nash(Bowie), 33.4422, -94.1306
+Nassau Bay, 29.7833, -95.3833
+Nat, 31.7133, -94.8264
+Natalia, 29.1894, -98.8622
+Natural Bridge Caverns, 29.5000, -98.4167
+Navarro, 31.9983, -96.3781
+Navarro Mills, 31.9578, -96.6819
+Navasota, 30.3878, -96.0875
+Navidad, 29.0653, -96.7689
+Navo, 33.2206, -96.9297
+Nazareth, 34.5442, -102.1022
+Neale, 31.5228, -97.0239
+Neals Valley, 32.3333, -96.6333
+Necessity, 32.6483, -98.7747
+Nechanitz, 30.0456, -96.8267
+Neches, 31.8667, -95.4956
+Neches Indian Village, 31.6500, -95.0667
+Neches Junction, 29.9167, -93.9333
+Nederland, 29.9742, -93.9922
+Needmore(Terry), 33.3267, -102.3261
+Needmore(Bailey), 34.0331, -102.7369
+Needmore(Delta), 33.3236, -95.8394
+Needmore(San Augustine), 31.1322, -94.0533
+Needville, 29.3992, -95.8375
+Negley, 33.7600, -95.0850
+Negro Crossing, 31.3536, -100.5364
+Neinda, 32.7967, -100.0925
+Nell, 28.7108, -98.0714
+Nelleva, 30.4544, -96.1861
+Nelson, 32.3136, -96.8567
+Nelson City, 29.8772, -98.7950
+Nelsonville, 29.9764, -96.4031
+Nelta, 33.3022, -95.4764
+Nemo, 32.2597, -97.6517
+Nena, 32.3269, -96.8556
+Neri, 32.3636, -97.7747
+Nesbit, 31.0981, -96.5967
+Nesbitt(Harrison), 32.5936, -94.4539
+Nesbitt(Robertson), 31.1667, -96.6833
+Neuville, 31.6781, -94.1422
+Nevada, 33.0422, -96.3736
+New Baden, 31.0508, -96.4289
+New Berlin, 29.4639, -98.1008
+New Birthright, 33.2722, -95.5842
+New Blox, 30.9819, -93.9864
+New Boston, 33.4597, -94.4153
+New Braunfels, 29.7028, -98.1242
+New Bremen, 29.9239, -96.4044
+New Caney, 30.1550, -95.2111
+New Clarkson, 31.0058, -96.9053
+New Colony(Bell), 30.9619, -97.1628
+New Colony(Cass), 33.0478, -94.2989
+New Corn Hill, 30.7694, -97.5872
+New Davy, 29.0556, -97.6125
+New Deal, 33.7372, -101.8361
+New Fountain, 29.3864, -99.0597
+New Harmony(Shelby), 31.7667, -93.8667
+New Harmony(Smith), 32.4142, -95.4658
+New Harp, 33.4525, -97.5725
+New Hebron, 32.3500, -94.1000
+New Home, 33.3264, -101.9117
+New Hope(Rusk), 32.3436, -94.7708
+New Hope(San Jacinto), 30.3000, -95.1167
+New Hope(Bowie), 33.4422, -94.7033
+New Hope(Cherokee), 31.9233, -95.3083
+New Hope(Collin), 33.2100, -96.5650
+New Hope(Dallas), 32.8139, -96.5956
+New Hope(Denton), 33.2344, -96.9883
+New Hope(Franklin), 33.0181, -95.1689
+New Hope(Henderson), 32.2506, -95.5961
+New Hope(Lones), 32.8683, -99.7992
+New Hope(Limestone), 31.4111, -96.2811
+New Hope(Smith), 32.1711, -95.3144
+New Hope(Wood), 32.6564, -95.4181
+New Katy, 30.3469, -97.5247
+New Liberty, 33.1717, -94.2569
+New London, 32.2386, -94.9403
+New Lynn, 33.2114, -101.6650
+New Mesquite, 33.1167, -96.4333
+New Mine, 33.0000, -94.9667
+New Mobeetie, 35.5319, -100.4411
+New Moore, 33.0219, -102.0322
+New Mountain, 32.8286, -94.8103
+New Prospect, 32.2014, -94.7344
+New Salem(Palo Pinto), 32.6169, -98.0983
+New Salem(Rusk), 31.9414, -94.9594
+New Summerfield, 31.9806, -95.0936
+New Sweden, 30.4083, -97.5128
+New Taiton, 29.3092, -96.3414
+New Ulm, 29.8919, -96.4900
+New Waverly, 30.5375, -95.4831
+New Wehdem, 30.1667, -96.4000
+New Willard, 30.7967, -94.8928
+New York, 32.1678, -95.6689
+Newark, 33.0011, -97.4842
+Newark Beach, 32.9944, -97.5092
+Newburg, 31.9000, -98.6000
+Newby, 31.3600, -96.1781
+Newcastle, 33.1939, -98.7383
+Newgulf, 29.2550, -95.8997
+Newgulf Junction, 29.2339, -95.9194
+Newlin, 34.5897, -100.4439
+Newman, 31.8667, -106.4333
+Newport(Clay), 33.4678, -98.0161
+Newport(Harris), 29.9000, -95.0667
+Newsome, 32.9772, -95.1386
+Newt, 33.8386, -95.8986
+Newton, 30.8483, -93.7572
+Newton Memorial Hospital, 30.8547, -96.9806
+Newtonville, 29.6519, -97.1947
+Neylandville, 33.1994, -96.0031
+Niblock, 31.1411, -99.3917
+Nicholas, 30.7822, -96.5944
+Nickel, 29.5553, -97.2186
+Nickel Creek, 32.4167, -104.2333
+Nickleberry(Nickelberry), 33.1467, -94.5200
+Niederwald, 30.0092, -97.7278
+Nightingale Hospital, 29.2014, -96.2664
+Nigton, 31.2167, -94.9667
+Nile, 30.6167, -97.2000
+Nimitz, 29.5500, -98.5167
+Nimrod, 32.2722, -99.0522
+Nineteen Mile Crossing, 29.3978, -100.0017
+Nineveh, 31.3833, -95.8058
+Nix, 31.0667, -98.1833
+Nixon, 29.2672, -97.7642
+Noack, 30.5575, -97.3042
+Nobility, 33.3758, -96.3661
+Noble, 33.5519, -95.7939
+Nockenut, 29.3461, -97.9114
+Nocona, 33.7867, -97.7256
+Noelke, 31.1486, -100.9292
+Nogalus, 31.2553, -95.0881
+Nolan, 32.2736, -100.2422
+Nolanville, 31.0786, -97.6053
+Nolte, 29.5744, -98.0308
+Nome, 30.0356, -94.4242
+Nona, 30.3333, -94.2917
+Noodle, 32.6022, -100.0517
+Noonan, 29.2689, -98.9017
+Noonday(Harrison), 32.5539, -94.5881
+Noonday(Smith), 32.2356, -95.4058
+Nopal(De Witt), 29.1314, -97.5775
+Nopal(Presidio), 30.2881, -103.9261
+Nordheim, 28.9208, -97.6094
+Noria Willie, 27.0853, -98.1269
+Norias, 26.7897, -97.7758
+Normandy, 28.9100, -100.5975
+Normangee, 31.0294, -96.1144
+Normanna, 28.5294, -97.7819
+Normans Crossing, 30.4911, -97.4897
+Norrick, 35.2128, -100.1361
+Norse, 31.7833, -97.5833
+North Abilene, 32.5447, -99.7692
+North Amarillo, 35.2333, -101.8000
+North Austin, 30.3000, -97.7167
+North Beach, 27.8208, -97.3900
+North Broadway, 29.5500, -98.4833
+North Cedar, 31.2167, -94.9667
+North Cleveland, 30.3500, -95.1000
+North College, 33.5667, -101.8667
+North Cowden, 32.0044, -102.5125
+North Elm, 30.9322, -97.0481
+North Georgetown, 30.6472, -97.6769
+North Groesbeck, 34.4181, -99.8414
+North Houston, 29.9253, -95.5150
+North Houston Heights, 29.8667, -95.3333
+North Jefferson, 32.7667, -94.3500
+North Jim Hogg, 27.2333, -98.7500
+North Loop, 29.5278, -98.4592
+North Oaks, 30.3667, -97.6833
+North Pitchfork Corner Windmill, 33.5656, -100.6303
+North Port Arthur, 29.9167, -93.9333
+North Prairie, 31.3417, -97.0833
+North Randall, 35.1000, -101.8667
+North Richland Hills, 32.8342, -97.2286
+North River, 34.6667, -100.2000
+North Rusk, 31.8000, -95.1500
+North Salem, 31.3142, -96.0736
+North San Pedro, 27.8000, -97.6833
+North Shadydale, 29.8447, -95.3108
+North Shepherd, 29.7833, -95.3833
+North Sherman, 33.6333, -96.6000
+North Sherman Junction, 33.6619, -96.5903
+North Shore, 30.0264, -95.2231
+North Shore Acres, 30.4150, -97.9625
+North Shore Hospital, 29.7717, -95.2144
+North Texarkana, 33.4333, -94.0667
+North Uvalde, 29.2167, -99.7833
+North Vidor, 30.1500, -94.0167
+North Zulch, 30.9175, -96.1081
+Northaven, 32.8833, -96.8500
+Northcrest, 31.6333, -97.1000
+Northcrest Estates, 28.8000, -96.9833
+Northeast Baptist Hospital, 29.5197, -98.4286
+Northfield, 34.2872, -100.5983
+Northgate, 28.8000, -96.9833
+Northlake, 33.1333, -97.2667
+Northline Terrace, 29.8333, -95.3833
+Northrup, 30.1003, -96.9700
+Northside, 34.3047, -99.2975
+Northwest(Tarrant), 32.8833, -97.4833
+Northwest(Travis), 30.3333, -97.7333
+Northwest Texas Hospital, 35.2103, -101.8600
+Norton, 31.8708, -100.1258
+Norwood, 31.4050, -94.2119
+Notla, 36.4000, -100.8000
+Notrees, 31.9172, -102.7553
+Nottawa, 29.5389, -96.1486
+Novice(Coleman), 31.9894, -99.6233
+Novice(Lamar), 33.7881, -95.3847
+Novohrad, 29.6056, -97.0486
+Noxville, 30.3897, -99.4669
+Nueces, 27.8139, -97.4617
+Nugent, 32.6939, -99.6672
+Nunnelee, 33.6164, -96.2214
+Nursery, 28.9233, -97.0983
+Nuway, 31.9372, -106.5972
+Nye, 27.5594, -99.5067

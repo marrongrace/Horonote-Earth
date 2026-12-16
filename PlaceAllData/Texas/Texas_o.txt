@@ -1,0 +1,195 @@
+O'Brien, 33.3800, -99.8433
+O'Conner Clinic, 28.8903, -99.0936
+O'Donnell, 32.9636, -101.8322
+O'Donnell Place, 28.4458, -97.3322
+O'Farrell, 33.1244, -94.3206
+O'Quinn, 29.8217, -96.9728
+Oak Cliff, 32.7392, -96.8108
+Oak Crest Manor Nursing Home, 30.3297, -97.6192
+Oak Dale, 32.2167, -98.2167
+Oak Flat(Angelina), 31.2742, -94.5144
+Oak Flat(Nacogdoches), 31.8022, -94.7953
+Oak Flats, 31.9472, -94.7667
+Oak Forest, 29.4986, -97.5844
+Oak Grove(Bowie), 33.5361, -94.6878
+Oak Grove(Cass), 33.0625, -94.2050
+Oak Grove(Ellis), 32.2592, -96.5833
+Oak Grove(Hopkins), 33.3056, -95.5550
+Oak Grove(San Jacinto), 30.4403, -95.2150
+Oak Grove(Tarrant), 32.5794, -97.2922
+Oak Grove(Wood), 32.8214, -95.3447
+Oak Hill(Johnson), 32.3347, -97.3697
+Oak Hill(Rusk), 32.2739, -94.6947
+Oak Hill(Travis), 30.2353, -97.8597
+Oak Hill(Jasper), 30.7989, -94.1128
+Oak Hills Haven, 29.5014, -98.5742
+Oak Island(Bexar), 29.2275, -98.5594
+Oak Island(Chambers), 29.6611, -94.6894
+Oak Knoll, 32.8000, -97.2500
+Oak Lake, 31.6000, -97.1000
+Oak Park, 30.0500, -99.1500
+Oak Place Hospital, 29.7514, -95.3783
+Oak Ridge(Kaufman), 32.7500, -96.4833
+Oak Ridge(Nacogdoches), 31.6667, -94.6333
+Oak Ridge(Parker), 32.7500, -97.7167
+Oak Ridge(Bowie), 33.5000, -94.6167
+Oak Village, 28.7189, -97.1500
+Oakalla, 30.9861, -97.9250
+Oakdale(Hopkins), 33.2819, -95.5169
+Oakdale(Franklin), 33.2733, -95.3031
+Oakhurst, 30.7369, -95.3158
+Oakland(Jack), 33.4189, -98.2900
+Oakland(Orange), 30.1000, -93.7667
+Oakland(Rusk), 32.1500, -94.8000
+Oakland(Van Zandt), 32.5711, -95.7553
+Oakland(Colorado), 29.6014, -96.8297
+Oakland(Fannin), 33.6708, -96.1550
+Oakland(Brazoria), 28.9917, -95.4436
+Oakland(Cherokee), 31.8142, -95.2192
+Oakland Estates, 29.5375, -98.5997
+Oakridge Sanitarium, 30.2331, -97.7656
+Oaks(Tarrant), 32.7833, -97.4000
+Oaks(Bee), 28.6086, -98.0314
+Oakville, 28.4489, -98.1017
+Oakwood, 31.5847, -95.8489
+Oates Prairie, 29.7967, -95.2422
+Oatmeal, 30.6967, -98.0942
+Oberly Crossing, 29.9197, -98.5875
+Obregon, 31.7219, -99.2322
+Ocaw, 31.6231, -97.0778
+Ocee, 31.5558, -97.3553
+Ochoa, 29.6669, -104.5003
+Ocker, 31.0706, -97.1433
+Odds, 31.4089, -96.7156
+Odell, 34.3458, -99.4186
+Odem, 27.9503, -97.5819
+Odessa, 31.8456, -102.3672
+Odlaw, 29.2350, -100.1681
+Odom, 32.3781, -96.0311
+Oenaville, 31.1275, -97.2281
+Ogburn, 32.8400, -95.2222
+Ogden(Baylor), 33.5081, -99.2142
+Ogden(Foard), 34.0908, -100.1231
+Ogden(Comal), 29.6342, -98.2583
+Ogg, 34.8353, -101.8897
+Oglesby, 31.4183, -97.5069
+Ohio, 31.5392, -98.0858
+Oil City, 35.7469, -101.5131
+Oilla, 30.0975, -93.8908
+Oilton, 27.4656, -98.9739
+Ojo de Angua, 27.4644, -97.4217
+Ojuelas, 27.4333, -99.0000
+Oklahoma, 30.1553, -95.5936
+Oklahoma Flat, 33.7861, -102.4006
+Oklahoma Lane, 34.3833, -103.0333
+Oklaunion, 34.1294, -99.1425
+Okra, 32.2667, -98.8333
+Ola, 32.5753, -96.1753
+Olcott, 29.5947, -95.1706
+Old Beekley Place, 30.2275, -103.2242
+Old Boston, 33.4039, -94.4161
+Old Brazoria, 29.0553, -95.5650
+Old Burk Place, 31.3969, -101.0483
+Old Caseyville Crossing, 33.0128, -98.6136
+Old Christian Place, 31.5406, -104.2803
+Old Corbett Place, 30.0250, -103.0436
+Old Davy, 29.0833, -97.6269
+Old Diana, 32.7406, -94.7431
+Old Dime Box, 30.3769, -96.8628
+Old Edith Lochausen Place, 30.1150, -103.0889
+Old Elwood, 31.0717, -95.8028
+Old Farm Crossing(Ford), 35.5214, -102.5994
+Old Flatonia, 29.6628, -97.0906
+Old Freitag Place, 31.4558, -101.0944
+Old Glory, 33.1297, -100.0556
+Old House Place, 31.2194, -103.9769
+Old Houston Place, 32.0211, -101.7028
+Old Junction School, 30.2433, -98.6061
+Old Larissa, 32.1333, -95.3167
+Old Laurel, 30.4500, -93.9500
+Old London, 32.2267, -94.9444
+Old Mobeetie, 35.5167, -100.4333
+Old Moulton, 29.5878, -97.1764
+Old Ocean, 29.0797, -95.7494
+Old Oscar Nance Place, 30.4833, -103.1919
+Old Parker Place, 30.4883, -103.2111
+Old Patterson Place, 31.0383, -105.3422
+Old Place Windmill, 30.9072, -103.8361
+Old Place Windmills, 32.1742, -102.5333
+Old Reed Place, 30.0819, -103.1264
+Old River, 30.5000, -96.4500
+Old River Terrace, 29.7667, -95.1500
+Old Round Rock(vacated), 30.5144, -97.6814
+Old Saint Marys, 28.1017, -97.2086
+Old Salem(Bowie), 33.4514, -94.5269
+Old Salem(Newton), 30.6167, -93.8833
+Old Santa Elena, 26.7222, -98.4761
+Old Union(Bowie), 33.3397, -94.4656
+Old Union(Limestone), 31.4086, -96.4161
+Old Union(Tarrant), 32.9258, -97.1269
+Old Union(Titus), 33.1875, -94.9136
+Old Waverly, 30.5289, -95.3525
+Olden, 32.4189, -98.7506
+Oldenburg, 29.9764, -96.7647
+Oldham, 32.8725, -96.8808
+Oletha, 31.3583, -96.4128
+Olfen, 31.6094, -99.9603
+Olin, 31.8772, -98.1067
+Olivia, 28.6383, -96.4553
+Ollie, 30.7903, -94.7800
+Olmito, 26.0214, -97.5339
+Olmos(Bee), 28.2414, -97.8181
+Olmos(Guadalupe), 29.4406, -98.0336
+Olmos(Starr), 26.3592, -98.7825
+Olmos Park, 29.4786, -98.4872
+Olney, 33.3706, -98.7525
+Olton, 34.1833, -102.1342
+Omaha, 33.1806, -94.7439
+Omen, 32.2172, -95.1039
+Onalaska, 30.8056, -95.1161
+Onion Creek, 32.2242, -96.6214
+Opdyke, 33.5931, -102.2750
+Opelika, 32.2969, -95.6742
+Oplin, 32.1386, -99.5583
+Ora, 31.2772, -94.4275
+Oran, 32.9625, -98.1594
+Orange, 30.0928, -93.7364
+Orange Grove, 27.9564, -97.9367
+Orangedale, 28.4392, -97.8258
+Orangefield, 30.0747, -93.8556
+Orangeville, 33.4783, -96.3394
+Orchard, 29.6039, -95.9694
+Ore City, 32.8000, -94.7206
+Orelia, 28.6861, -98.8481
+Orient(Noran), 32.5103, -100.4050
+Orient(Tom Green), 31.6500, -100.3333
+Orla, 31.8250, -103.9083
+Orme, 32.7167, -97.1000
+Orozimbo, 29.2533, -95.5769
+Orrs, 32.8425, -94.5244
+Ort, 31.2967, -104.3558
+Orton Hill(reduced usage), 31.5967, -94.6378
+Orvil, 27.6392, -99.4858
+Osage, 31.5244, -97.5644
+Oscar, 31.0506, -97.2619
+Osceola, 32.1306, -97.2269
+Osman, 29.8908, -101.6522
+Otey, 29.2856, -95.5453
+Otis Chalk, 32.1167, -101.3667
+Ottine, 29.5978, -97.5839
+Otto, 31.4489, -96.8086
+Our Lady of Mount Carmel Hospital, 30.2261, -97.7561
+Ovalo, 32.1728, -99.8075
+Overcup Landing, 33.2378, -94.3661
+Overland, 33.1553, -95.7472
+Overton, 32.2744, -94.9783
+Ovilla, 32.5264, -96.8861
+Owens(Brown), 31.8478, -98.9256
+Owens(Crosby), 33.5583, -101.3525
+Owensville, 31.0728, -96.5192
+Owentown, 32.4356, -95.1956
+Owl Creek, 31.2272, -97.5114
+Owlett Green, 32.5019, -95.6636
+Oxford, 30.6039, -98.7039
+Oyster Creek, 29.0028, -95.3317
+Ozona, 30.7100, -101.2003

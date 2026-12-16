@@ -1,0 +1,349 @@
+Rabb, 27.8003, -97.7500
+Rabbs, 29.4500, -96.9333
+Rabbs Prairie, 29.9633, -96.8903
+Raccoon Bend, 30.0117, -96.1328
+Racetrack, 33.3667, -95.6833
+Rachal, 26.8897, -98.1350
+Radio Junction, 31.0767, -98.1683
+Radium, 32.8292, -99.9950
+Ragtown(Lamar), 33.8392, -95.7475
+Ragtown(Shelby), 31.6700, -93.8894
+Rainbow, 32.2653, -97.7139
+Raisin, 28.7419, -97.1194
+Raleigh, 32.0089, -96.6986
+Ralls, 33.6742, -101.3872
+Ramah, 31.9500, -94.2500
+Rambo, 32.9178, -94.0911
+Ramireno, 27.0067, -99.3844
+Ramirez, 27.3453, -98.4094
+Ramona, 26.1667, -97.9833
+Ramsdell, 35.1917, -100.4406
+Ramsey, 29.6536, -96.4011
+Ranchito, 26.0253, -97.6300
+Rancho Allegre Addition, 27.7500, -98.0833
+Rancho Viejo, 27.3167, -98.6833
+Rand, 32.5389, -96.1761
+Randado, 27.0803, -98.8781
+Randolph, 33.4839, -96.2522
+Randolph Air Force Base, 29.5333, -98.3167
+Ranger, 32.4697, -98.6786
+Rangerville, 26.0894, -97.7483
+Rankin(Ellis), 32.2056, -96.7064
+Rankin(Upton), 31.2225, -101.9375
+Ratama, 28.6667, -99.1667
+Ratcliff(Houston), 31.3914, -95.1394
+Ratcliff(Starr), 26.2819, -98.6264
+Ratcliff(San Augustine), 31.5333, -94.1167
+Ratibor, 31.0872, -97.2122
+Ratler, 31.3811, -98.7689
+Rattan, 33.4153, -95.7817
+Rattlesnake Crossing, 30.2464, -94.5472
+Ravenna, 33.6728, -96.2414
+Rawlins, 32.8381, -96.7364
+Ray Point, 28.5139, -98.0881
+Rayburn, 30.4133, -94.9242
+Rayford, 30.1272, -95.4278
+Rayland, 34.0644, -99.4814
+Raymond, 33.8781, -98.3961
+Raymondville, 26.4833, -97.7833
+Rayner Junction, 29.5533, -96.3286
+Raywood, 30.0417, -94.6719
+Razor, 33.8819, -95.6408
+Reagan, 31.2181, -96.7822
+Reagan Wells, 29.5386, -99.8367
+Reagor Springs, 32.3286, -96.7606
+Realitos, 27.4444, -98.5281
+Reavilon, 33.1569, -96.0967
+Red Bird, 32.6500, -96.9333
+Red Bird Addition, 32.6686, -96.9183
+Red Bluff(Harris), 29.6106, -94.9908
+Red Bluff(Reeves), 31.8947, -103.9169
+Red Bluff Crossing(Lampasas), 31.2122, -98.5661
+Red Bluff Crossing(Stonewall), 32.9897, -100.3594
+Red Bluff General Hospital, 29.6789, -95.1489
+Red Branch(Grayson), 33.8125, -96.8978
+Red Branch(Trinity), 31.0681, -95.4058
+Red Cut Heights, 33.4333, -94.0667
+Red Fish Cove, 29.0994, -95.1081
+Red Gate, 26.4964, -98.1336
+Red Hill(Hill), 32.0964, -97.3367
+Red Hill(Limestone), 31.4872, -96.5128
+Red Hill(Cass), 33.1231, -94.3711
+Red Lake, 31.6706, -95.9553
+Red Level, 32.3400, -94.9678
+Red Mud, 33.4267, -100.9989
+Red Oak(Ellis), 32.5175, -96.8042
+Red Oak(Caufman), 32.5833, -96.2833
+Red Ranger, 31.0064, -97.1800
+Red Rock, 29.9594, -97.4458
+Red Springs(Baylor), 33.6128, -99.4117
+Red Springs(Bowie), 33.4058, -94.1931
+Red Springs(Smith), 32.5319, -95.2706
+Red Top, 33.2256, -98.5683
+Redbank, 33.5258, -94.2586
+Redfield, 31.6794, -94.6647
+Redford, 29.4497, -104.1889
+Redland(Angelina), 31.4042, -94.7211
+Redland(Van Zandt), 32.3767, -95.4983
+Redland(Leon), 31.2444, -96.0314
+Redlawn, 31.6858, -95.0961
+Redlick, 33.4647, -94.1708
+Redmond Terrace, 30.6167, -96.3333
+Redtown, 31.4156, -94.9389
+Redwater, 33.3581, -94.2542
+Redwood, 29.8100, -97.9111
+Reeds Settlement, 33.7036, -94.9264
+Reedville, 29.8794, -97.8461
+Reese(Lubbock), 33.6000, -102.0333
+Reese(Orange), 30.2011, -93.7514
+Reese(Cherokee), 32.0231, -95.3919
+Reese Air Force Base, 33.5833, -101.8500
+Reese Village, 33.5947, -102.0217
+Refuge, 31.5011, -95.4008
+Refugio, 28.3050, -97.2750
+Regency, 31.4203, -98.8506
+Rehburg, 30.2544, -96.5622
+Rehm, 35.9664, -102.6442
+Rehobeth, 32.1500, -94.3333
+Reilly Springs, 33.0058, -95.5450
+Reinhardt, 32.8350, -96.6889
+Rek Hill, 29.9322, -96.6400
+Reklaw, 31.8625, -94.9875
+Relampago, 26.0847, -97.9183
+Reliance, 30.7431, -96.2389
+Remolino, 26.3867, -98.9072
+Rendon, 32.5761, -97.2411
+Renner, 32.9903, -96.7739
+Reno(Parker), 32.9442, -97.5769
+Reno(Lamar), 33.6631, -95.4622
+Retreat(Hill), 32.1344, -97.4739
+Retreat(Navarro), 32.0339, -96.4742
+Retta, 32.5522, -97.2353
+Rexville, 29.7261, -96.2131
+Reyes, 27.8389, -98.4272
+Reynard, 31.4103, -95.6544
+Reynolds, 32.8428, -100.2347
+Reynolds Crossing, 33.0356, -99.3228
+Rhea, 34.6711, -102.9486
+Rhea Mills, 33.2622, -96.7328
+Rhineland, 33.5297, -99.6547
+Rhode Island, 31.8153, -96.2311
+Rhome, 33.0533, -97.4717
+Rhonesboro, 32.7544, -95.1406
+Ricardo, 27.4211, -97.8508
+Rice(Smith), 32.3333, -95.3000
+Rice(Navarro), 32.2436, -96.4983
+Rices Crossing, 30.4794, -97.4581
+Rices Crossing School, 30.4944, -97.4550
+Richards, 30.5375, -95.8392
+Richards Hospital, 30.6592, -97.0031
+Richardson, 32.9481, -96.7294
+Richardson Heights Village, 32.9500, -96.7333
+Richland(Navarro), 31.9267, -96.4292
+Richland(Rains), 32.9333, -95.8667
+Richland Hills, 32.8158, -97.2278
+Richland Park, 32.8167, -97.2000
+Richland Springs, 31.2694, -98.9447
+Richmond, 29.5819, -95.7606
+Richwood, 29.0558, -95.4097
+Richwood Village, 29.0333, -95.4000
+Rickels, 33.1833, -97.8286
+Riderville, 32.1931, -94.3814
+Ridge(Robertson), 31.1500, -96.3167
+Ridge(Mills), 31.5667, -98.6667
+Ridgecrest(Brazos), 30.6667, -96.3667
+Ridgecrest(Orange), 30.1658, -93.7481
+Ridgeheights, 31.9533, -102.0622
+Ridgeway, 33.1803, -95.7692
+Ridings, 33.6994, -96.1842
+Ridout, 29.0822, -98.1411
+Riesel, 31.4747, -96.9231
+Riggs Ford, 31.2178, -97.6544
+Rincon, 26.5142, -98.5925
+Ringgold, 33.8203, -97.9433
+Rio Farms, 26.3000, -97.9667
+Rio Frio, 29.6358, -99.7364
+Rio Grande City, 26.3794, -98.8200
+Rio Hondo, 26.2350, -97.5817
+Rio Pecos, 31.0833, -102.3500
+Rio Rico, 26.0558, -97.8897
+Rio Vista, 32.2333, -97.3742
+Riomedina, 29.4394, -98.8839
+Rios, 27.4514, -98.2647
+Rising Star, 32.0958, -98.9633
+Rita, 30.6867, -96.6086
+Ritchie, 31.4792, -97.2264
+River Creek Acres, 28.2983, -98.0469
+River Hill, 32.1500, -94.3333
+River Hills, 30.3389, -97.8492
+River Oaks(Tarrant), 32.7769, -97.3942
+River Oaks(Harris), 30.1833, -95.7000
+River Oaks(Dallas), 32.6258, -96.9125
+River Spur, 28.6606, -99.8028
+River Terrace, 30.0997, -95.1458
+Riverbottom, 30.7500, -95.2167
+Riverby, 33.8442, -95.9294
+Riverdale, 28.6728, -97.5433
+Riverside(Tarrant), 32.7833, -97.3000
+Riverside(Walker), 30.8528, -95.4033
+Riverside Crest, 30.0164, -95.2369
+Riverside General Hospital, 29.7308, -95.3606
+Riverside Terrace, 29.7083, -95.3567
+Riverton, 31.7533, -103.7711
+Riviera, 27.2983, -97.8147
+Riviera Beach, 27.3000, -97.8167
+Roach, 33.0694, -94.2717
+Roane, 32.1739, -96.3800
+Roanoke, 33.0039, -97.2256
+Roans Prairie, 30.5842, -95.9436
+Roaring Springs, 33.8994, -100.8567
+Robards, 29.5364, -98.5383
+Robberson, 26.6511, -98.5878
+Robbins, 31.2553, -96.1225
+Robert Lee, 31.8922, -100.4844
+Robertson(Crosby), 33.5642, -101.5133
+Robertson(Jasper), 30.2931, -93.9094
+Robinson, 31.4675, -97.1144
+Robinson Arms Landing, 31.9639, -103.9617
+Robstown, 27.7900, -97.6686
+Robstown Riverside Hospital, 27.8547, -97.6350
+Roby, 32.7447, -100.3772
+Roch, 32.0239, -98.4547
+Rochelle, 31.2244, -99.2108
+Rochester, 33.3158, -99.8556
+Rock Creek(Briscoe), 34.4633, -101.4344
+Rock Creek(McLennan), 31.6669, -97.2414
+Rock Crossing, 33.9811, -99.1489
+Rock Hill(Cherokee), 31.9728, -95.0228
+Rock Hill(Wood), 32.8000, -95.4500
+Rock Island(Marion), 32.8633, -94.6636
+Rock Island(Polk), 31.0000, -94.8333
+Rock Island(Colorado), 29.5308, -96.5750
+Rock Island(Liberty), 30.0686, -94.7008
+Rock Island(Walker), 30.1725, -96.1250
+Rock Springs(Franklin), 32.9747, -95.2553
+Rock Springs(Bosque), 31.6858, -97.4164
+Rock Springs(Marion), 32.7911, -94.5350
+Rockdale(Hopkins), 33.1131, -95.6372
+Rockdale(Milam), 30.6553, -97.0011
+Rockett, 32.4697, -96.7636
+Rockford, 33.4878, -95.4506
+Rockglen General Hospital, 29.7722, -95.1931
+Rockhill, 33.2039, -96.8022
+Rockhouse, 29.8833, -96.4833
+Rockland, 31.0150, -94.3814
+Rockledge, 35.1753, -100.8189
+Rockne, 29.9956, -97.4308
+Rockport, 28.0203, -97.0542
+Rocksprings, 30.0156, -100.2050
+Rockwall, 32.9311, -96.4594
+Rockwell, 33.5911, -95.5494
+Rockwood, 31.5008, -99.3731
+Rocky Branch, 33.1114, -94.6978
+Rocky Creek, 30.2533, -98.5267
+Rocky Hill(Gillespie), 30.2244, -98.7933
+Rocky Hill(Falls), 31.3475, -96.9483
+Rocky Mound, 33.0189, -95.0219
+Roddy, 32.4172, -96.0356
+Rodet, 32.3892, -100.8061
+Rodney, 31.8217, -96.6114
+Roganville, 30.8000, -93.9033
+Rogers(Taylor), 32.1742, -99.6850
+Rogers(Bell), 30.9314, -97.2264
+Rogers(Fannin), 33.5417, -96.2472
+Rogers Hill, 31.7311, -97.1986
+Rogerslacy, 26.2769, -97.8772
+Roland, 33.2783, -96.6492
+Rolla, 34.8053, -100.3103
+Rolling Hills, 32.9500, -95.9333
+Rolling Oaks, 32.7167, -96.0000
+Rollingwood, 30.2767, -97.7908
+Rollover, 29.5058, -94.5067
+Roma, 26.4000, -99.0833
+Roma-Los Saenz, 26.4047, -99.0156
+Romayor, 30.4511, -94.8431
+Romero, 35.7275, -102.9308
+Romney, 32.2414, -98.9575
+Rooneys Place, 29.0956, -103.0683
+Roosevelt(Lubbock), 33.5814, -101.6739
+Roosevelt(Kimble), 30.4908, -100.0547
+Ropesville, 33.4133, -102.1539
+Rosalie, 33.4764, -95.1781
+Rosanky, 29.9292, -97.2933
+Roscoe, 32.4458, -100.5383
+Rose City, 30.1025, -94.0517
+Rose Hill(San Jacinto), 30.5811, -95.0936
+Rose Hill(Dallas), 32.8531, -96.5858
+Rose Hill(Harris), 30.0706, -95.7033
+Rose Hill Acres, 30.2000, -94.2000
+Rosebud, 31.0728, -96.9783
+Rosedale(Jefferson), 30.1347, -94.1644
+Rosedale(Falls), 31.2167, -96.7833
+Rosedale Acres, 30.1503, -94.1864
+Rosenberg, 29.5569, -95.8083
+Rosenfeld, 30.1033, -102.7517
+Rosenthal, 31.4172, -97.0992
+Rosevine, 31.4203, -93.9750
+Rosewood, 32.7503, -95.0808
+Rosewood General Hospital, 29.7381, -95.5222
+Rosharon, 29.3519, -95.4600
+Rosita(Starr), 26.3994, -98.9275
+Rosita(Duval), 27.7861, -98.4303
+Ross(Brazoria), 29.0508, -95.4211
+Ross(McLennan), 31.7183, -97.1189
+Ross City, 32.2333, -101.4667
+Rosser, 32.4625, -96.4531
+Rosslyn, 29.8353, -95.4792
+Rosston, 33.4833, -97.4419
+Rossville, 29.0911, -98.6803
+Roswell, 31.7833, -97.5833
+Rotan, 32.8519, -100.4653
+Rotherwood, 30.0831, -95.4964
+Rough Creek Crossing, 31.1300, -98.5447
+Round Mott, 29.2289, -96.4592
+Round Mountain, 30.4314, -98.3444
+Round Prairie(Navarro), 32.0353, -96.1781
+Round Prairie(Robertson), 31.2958, -96.3642
+Round Rock, 30.5081, -97.6786
+Round Timber, 33.4358, -99.0703
+Round Top, 30.0650, -96.6958
+Roundup, 33.7667, -102.1000
+Rowden, 32.2039, -99.3436
+Rowena, 31.6469, -100.0458
+Rowland, 33.9461, -97.6875
+Rowlett, 32.9028, -96.5636
+Roxton, 33.5461, -95.7256
+Roy, 34.4664, -102.2133
+Roy Miller, 27.7833, -97.4333
+Roy Royall, 29.8667, -95.3333
+Royal Lane, 32.9000, -96.8000
+Royalty, 31.3722, -102.8667
+Royder, 30.5275, -96.3047
+Royse City, 32.9750, -96.3322
+Royston, 32.8117, -100.2981
+Roznov, 29.9842, -96.7081
+Rubboard Crossing, 29.6983, -101.0067
+Rucker, 32.1650, -98.6025
+Rudolph, 26.6853, -97.7686
+Rugby, 33.4956, -95.2669
+Rugeley, 28.9603, -95.8228
+Ruhff, 30.2739, -93.7325
+Ruidosa, 29.9828, -104.6789
+Rule, 33.1844, -99.8933
+Rumley, 31.1728, -98.0678
+Runge, 28.8831, -97.7128
+Rural Shade, 32.0500, -96.1392
+Rush Prairie, 32.0833, -96.8000
+Rushing, 31.8000, -96.4667
+Rusk, 31.7958, -95.1500
+Rusk State Hospital, 31.8067, -95.1575
+Russell, 31.3772, -95.8500
+Russell Crossing, 30.6722, -97.7503
+Russellville, 33.9203, -100.6892
+Russeltown, 26.0825, -97.5817
+Rutersville, 29.9475, -96.7969
+Rutland, 31.1875, -94.7939
+Rye(Liberty), 30.4525, -94.7686
+Rye(Robertson), 30.7292, -96.4900
+Rylie, 32.6906, -96.6372
+Rymers, 28.8561, -95.9414

@@ -1,0 +1,289 @@
+A Sherton, 28.4417, -99.7600
+Abbott, 31.8847, -97.0731
+Abell City, 31.2500, -102.6583
+Abell Clinic, 33.5958, -101.7947
+Abercrombie(Brazoria), 29.0319, -95.7531
+Abercrombie(Travis), 30.3386, -97.7253
+Aberdeen, 35.0378, -100.1489
+Aberfoyle, 33.3050, -96.0250
+Abernathy, 33.8322, -101.8425
+Abilene, 32.4486, -99.7328
+Abilene Christian College, 32.4667, -99.7333
+Abilene State Hospital, 32.4181, -99.7169
+Abington, 34.5444, -100.2069
+Ables Springs, 32.7500, -96.4833
+Abner, 32.6278, -96.1914
+Abram, 26.1994, -98.4108
+Acacia Lake, 25.9167, -97.4833
+Academy, 30.9808, -97.3414
+Acala, 31.3339, -105.9139
+Acampo, 32.7128, -99.4433
+Ace, 30.5361, -94.8242
+Ackerly, 32.5264, -101.7156
+Acme, 34.3167, -99.8236
+Acton, 32.4467, -97.6900
+Acuff, 33.5950, -101.6197
+Acworth, 33.7742, -94.9494
+Ad Hall, 30.8500, -96.9833
+Adair, 32.9628, -102.2542
+Adams(Lamar), 33.7047, -95.4878
+Adams(Schleicher), 30.9344, -100.2644
+Adams Gardens, 26.1833, -97.6500
+Adamsville, 31.3011, -98.1686
+Addicks, 29.7822, -95.6422
+Addielou, 33.8147, -95.2164
+Addison, 32.9617, -96.8289
+Addran, 33.2942, -95.6028
+Adel, 29.3494, -97.1728
+Adell, 32.8844, -97.9219
+Adina, 30.4214, -97.1722
+Adkins, 29.3928, -98.2369
+Admiral, 32.2964, -99.2975
+Adobe Crossing, 31.0528, -102.3069
+Adrian, 35.2747, -102.6647
+Adsul, 30.6428, -93.8428
+Advance, 32.9411, -97.9269
+Ady, 35.4856, -102.1319
+Aero Vista, 31.8242, -106.3881
+Afton, 33.7628, -100.8164
+Agnes, 32.9792, -97.7883
+Agua Dulce, 27.7814, -97.9083
+Agua Nueva, 26.9014, -98.6000
+Aguilares, 27.4483, -99.0869
+Aiken(Floyd), 34.1422, -101.5253
+Aiken(Shelby), 31.6897, -94.3319
+Aikin Grove, 33.5556, -95.0483
+Air, 30.7500, -99.2333
+Air Terminal, 32.0000, -102.0833
+Airlawn, 32.8333, -96.8333
+Airport City, 29.5328, -98.3011
+Airville, 31.0769, -97.1633
+Alabama Creek, 31.0500, -95.1333
+Alamo, 26.1833, -98.1228
+Alamo Alto, 31.4500, -106.0833
+Alamo Heights, 29.4847, -98.4656
+Alamo Village, 29.4278, -100.3947
+Alanreed, 35.2125, -100.7339
+Alazan, 31.6667, -94.6333
+Alba, 32.7928, -95.6342
+Albany, 32.7233, -99.2969
+Albert, 30.1936, -98.6014
+Albert Thomas, 29.7833, -95.3833
+Albion, 33.8589, -95.0306
+Alco, 31.3519, -94.5703
+Alcoa, 30.5642, -97.0664
+Alderbranch, 31.6886, -95.4578
+Aldine, 29.9322, -95.3800
+Aldine Estates, 29.9167, -95.3333
+Aldine Gardens, 29.9167, -95.3333
+Aldine Meadows, 29.9167, -95.3333
+Aledo, 32.6958, -97.6019
+Alejandrenas, 26.7769, -99.1400
+Aleman, 31.6322, -98.0419
+Alexander, 32.0589, -98.2058
+Alexander Hospital, 32.7378, -96.2783
+Alexanders Store, 31.7667, -93.8667
+Aley, 32.4333, -96.0833
+Alfalfa, 31.7553, -106.3811
+Alfred, 27.8803, -97.9844
+Algerita, 31.2278, -98.8528
+Algoa, 29.4022, -95.1692
+Alice, 27.7519, -98.0694
+Alice Rural, 27.6833, -98.0833
+Alief, 29.7108, -95.5961
+All Saints Hospital, 32.7297, -97.3431
+Allamoore, 31.0781, -105.0031
+Allen, 33.1031, -96.6703
+Allen Hospital, 30.7544, -98.2278
+Allen Point, 33.6447, -95.9075
+Allendale(Harris), 29.6939, -95.2461
+Allendale(Wichita), 33.8575, -98.5933
+Allenfarm, 30.3992, -96.2436
+Allenhurst, 29.0092, -95.8444
+Allens Chapel, 33.5667, -96.0000
+Allens Point, 33.5833, -95.9000
+Alleyton, 29.7064, -96.4861
+Allison(Hood), 32.5403, -97.9622
+Allison(Wheeler), 35.6058, -100.1003
+Allison(Wise), 33.2664, -97.4264
+Allmon, 33.8814, -101.5128
+Allred, 32.9861, -102.8875
+Alma, 32.2853, -96.5458
+Almeda, 29.6039, -95.4169
+Almeda Plaza, 29.6342, -95.4183
+Almira, 33.1000, -94.4453
+Almont, 33.5000, -94.6167
+Aloe, 28.7664, -97.0758
+Alpine, 30.3583, -103.6606
+Alsa(Ynino), 32.8183, -96.0336
+Alsdorf, 32.4050, -96.5356
+Alta Loma, 29.3700, -95.0808
+Altair, 29.5711, -96.4539
+Alto, 31.6503, -95.0725
+Alto Bonito, 26.3072, -98.6400
+Alto Colorado, 27.1564, -98.1267
+Alto Springs, 31.2858, -96.6703
+Altoga, 33.2497, -96.4892
+Alton, 26.2869, -98.3131
+Altuda, 30.3019, -103.4575
+Alum, 29.2950, -97.9644
+Alum Creek, 30.0675, -97.2172
+Alvarado, 32.4064, -97.2114
+Alvery Junction, 31.4814, -100.4169
+Alvin, 29.4236, -95.2439
+Alvord, 33.3583, -97.6944
+Amanda, 29.3717, -100.6575
+Amarillo, 35.2219, -101.8308
+Amarillo Osteopathic Hospital, 35.2044, -101.8464
+Ambia, 33.5928, -95.6589
+Ambrose, 33.6906, -96.3850
+Amelia, 30.0697, -94.1908
+Ames(Coryell), 31.5208, -97.7792
+Ames(Liberty), 30.0536, -94.7433
+Amherst(Lamar), 33.7278, -95.4792
+Amherst(Lamb), 34.0103, -102.4150
+Amistad, 29.3500, -100.8333
+Amistad Acres, 29.5150, -101.1669
+Amistad Village, 29.4611, -101.0286
+Amity, 32.0592, -98.8833
+Ammans Crossing, 29.8947, -98.6708
+Ammansville, 29.7889, -96.8583
+Amphion, 28.9983, -98.6353
+Amy, 33.3667, -95.6833
+Anacacho, 29.1908, -100.3003
+Anadarko, 31.9281, -94.8761
+Anahuac, 29.7728, -94.6825
+Anarene, 33.4850, -98.6658
+Anchor, 29.1500, -95.4500
+Anchorage, 29.0672, -98.7056
+Ander, 28.8575, -97.3419
+Anderson, 30.4869, -95.9867
+Anderson Ways, 29.2606, -94.9061
+Andice, 30.7819, -97.8519
+Andrews, 32.3186, -102.5453
+Angel City, 28.7164, -97.5408
+Angeles, 31.9014, -103.9619
+Angelo State University, 31.4667, -100.4500
+Angler, 32.5939, -95.2533
+Angleton, 29.1692, -95.4317
+Angleton South, 29.1500, -95.4500
+Angus, 32.0061, -96.4328
+Anhalt, 29.7939, -98.4753
+Anna, 33.3489, -96.5483
+Annarose, 28.3333, -98.1167
+Annaville, 27.8383, -97.5828
+Anneta, 32.7147, -97.6758
+Anneville, 33.1169, -97.5717
+Annona, 33.5806, -94.9153
+Ansley Place, 30.2433, -103.1381
+Anson, 32.7564, -99.8958
+Anson Jones, 29.7833, -95.3667
+Antelope, 33.4417, -98.3694
+Antelope Crossing, 31.2467, -97.8717
+Anthony(El Paso), 31.9992, -106.6050
+Anthony(Fannin), 33.6767, -96.3731
+Antioch(Brown), 31.7744, -98.7772
+Antioch(Cass), 33.1853, -94.2556
+Antioch(Henderson), 32.2322, -95.5639
+Antioch(Johnson), 32.3128, -97.1978
+Antioch(Madison), 31.0672, -95.7111
+Antioch(Delta), 33.3778, -95.8003
+Antioch(Smith), 32.2019, -95.2586
+Antioch(Shelby), 31.8542, -94.0769
+Anton, 33.8111, -102.1633
+Apolonia, 30.4931, -95.9097
+Appelt Hill, 29.5181, -96.9086
+Apple Springs, 31.2233, -94.9661
+Appleby, 31.7161, -94.6047
+Aquilla, 31.8514, -97.2178
+Arah, 32.7581, -101.1347
+Aransas Pass, 27.9092, -97.1497
+Arbala, 32.9875, -95.6531
+Arbor(Houston), 31.2942, -95.2944
+Arbor(Panola), 32.2533, -94.5139
+Arcade, 31.8028, -102.4456
+Arcadia(Shelby), 31.7631, -94.3403
+Arcadia(Galveston), 29.3831, -95.1200
+Arcadia Park, 32.7494, -96.9103
+Archer City, 33.5956, -98.6253
+Arcola, 29.4958, -95.4656
+Arcola Junction, 29.5028, -95.4622
+Arden, 31.4436, -100.7667
+Ardis Heights, 33.1392, -96.0728
+Argenta, 28.1697, -97.8469
+Argo, 33.2550, -94.8947
+Argyle, 33.1211, -97.1831
+Ariola, 30.3667, -94.3167
+Arispe, 31.1511, -105.2744
+Arizona, 30.7894, -95.4678
+Arkansas City, 26.6611, -98.4339
+Arlam, 31.8761, -94.5339
+Arlie, 34.7178, -100.0906
+Arlington, 32.7356, -97.1078
+Arlington Downs, 32.7167, -97.1000
+Arlington Heights(Nueces), 27.8347, -97.5664
+Arlington Heights(Tarrant), 32.7333, -97.3833
+Armstrong(Fayette), 29.7236, -97.2094
+Armstrong(Kenedy), 26.9242, -97.7911
+Armstrong Landing, 33.2272, -94.2786
+Arneckeville, 28.9922, -97.2719
+Arnett(Coryell), 31.4450, -97.8911
+Arnett(Hockley), 33.4925, -102.2914
+Arney, 34.6872, -102.1025
+Arno, 31.6631, -103.6356
+Arnold, 33.2697, -96.3308
+Arp, 32.2253, -95.0575
+Arroyo, 26.1833, -97.6500
+Art, 30.7333, -99.1167
+Artesia Wells, 28.2797, -99.2842
+Arthur City, 33.8703, -95.5061
+Arvana, 32.8097, -101.9144
+Asa, 31.4142, -97.0539
+Ash(Henderson), 32.2000, -95.8500
+Ash(Houston), 31.1950, -95.6919
+Ashby, 28.7000, -96.2167
+Ashland, 32.6906, -94.7042
+Ashmore, 32.9153, -102.2781
+Ashtola, 35.0064, -101.0431
+Ashwood, 29.1039, -95.8711
+Ashworth, 32.5833, -96.2833
+Asia, 31.0000, -94.8333
+Askew, 33.0667, -95.4667
+Aspermont, 33.1333, -100.2269
+Astin, 30.7067, -96.5631
+Astrodome, 29.7000, -95.4167
+Atascosa, 29.2667, -98.7317
+Atascosito Crossing(Historical), 29.6619, -96.4503
+Atco, 31.4797, -97.2450
+Ater, 31.5231, -97.8608
+Athens, 32.2047, -95.8553
+Atlanta, 33.1136, -94.1642
+Atlas, 33.5686, -95.6167
+Atlee, 28.0333, -99.3500
+Atoy, 31.7739, -95.0131
+Atreco, 29.9794, -93.8825
+Attoyac, 31.5586, -94.3578
+Atwell, 32.2611, -99.1339
+Aubrey, 33.3042, -96.9858
+Auburn, 32.2972, -97.0769
+Audelia, 32.9092, -96.7169
+Augusta, 31.5314, -95.3306
+Augustus, 33.1306, -101.2992
+Aurora, 33.0606, -97.5031
+Austin, 30.2669, -97.7428
+Austin State Hospital, 30.3097, -97.7358
+Austin-Travis County Tuberculosis Sanatorium, 30.2822, -97.6683
+Austonio, 31.1856, -95.6383
+Austwell, 28.3900, -96.8419
+Authon, 32.8683, -97.9436
+Avalon, 32.2053, -96.7897
+Avant Prairie, 31.6094, -96.1806
+Avenger Village, 32.4594, -100.4553
+Avery, 33.5519, -94.7808
+Avinger, 32.8997, -94.5561
+Avoca, 32.8656, -99.7156
+Avonak, 30.0944, -95.5067
+Avondale(Cameron), 26.2242, -97.7153
+Avondale(Tarrant), 32.9678, -97.4203
+Axtell, 31.6581, -96.9711
+Azle, 32.8950, -97.5456

@@ -1,0 +1,453 @@
+Waco, 31.5492, -97.1464
+Wadsworth, 28.8322, -95.9347
+Waelder, 29.7000, -97.3000
+Wagner, 33.1878, -96.2150
+Wainwright, 29.4500, -98.4500
+Waka, 36.2817, -101.0472
+Wake, 33.7825, -101.0942
+Wake Village, 33.4267, -94.1061
+Wakefield, 31.0986, -94.8350
+Waketon, 33.0500, -97.0500
+Walburg, 30.7367, -97.5800
+Walcott, 34.9306, -102.8147
+Walda, 30.8722, -94.8622
+Waldeck, 30.0633, -96.7925
+Walden, 30.0350, -94.1494
+Walden Woods, 30.0942, -95.1722
+Waldon Place Windmill, 32.3339, -102.4556
+Waldrip, 31.4425, -99.4228
+Walhalla, 30.0231, -96.7592
+Walker Crossing, 31.4344, -99.3619
+Walker Place, 30.2083, -103.1511
+Walker Village, 31.1358, -97.7242
+Walkers Mill, 32.5892, -94.5531
+Walkerton, 30.5328, -97.8350
+Wall, 31.3739, -100.3072
+Wallace, 32.5467, -95.9403
+Wallace Chapel, 33.0000, -94.9667
+Waller, 30.0564, -95.9267
+Wallis, 29.6311, -96.0650
+Wallisville, 29.8353, -94.7417
+Walnut Forest, 30.3828, -97.6714
+Walnut Grove(Collin), 33.1333, -96.6167
+Walnut Grove(Kendall), 29.8681, -98.7344
+Walnut Grove(Panola), 32.2314, -94.3367
+Walnut Grove(Smith), 32.1764, -95.2556
+Walnut Ridge, 33.7292, -95.3689
+Walnut Springs(Bosque), 32.0575, -97.7492
+Walnut Springs(Ellis), 32.5219, -96.5547
+Walston Springs, 31.7667, -95.6333
+Walton(Van Zandt), 32.2000, -95.8500
+Walton(Cass), 32.9383, -94.0467
+Walton(Clay), 33.8353, -98.0958
+Waltonia, 30.0672, -99.2933
+Wamba, 33.5058, -94.1286
+Wampler, 32.7772, -97.7353
+Waneta, 31.5678, -95.3500
+Waples, 32.4836, -97.7200
+Ward(Anderson), 31.9069, -95.8044
+Ward(Ellis), 32.4642, -97.0272
+Ward Prairie, 31.7633, -96.1381
+Ward Spring, 30.4567, -97.6392
+Warda, 30.0550, -96.9136
+Wardlaw, 31.5464, -97.0644
+Wards Creek, 33.3500, -94.5167
+Ware, 36.1847, -102.7097
+Waresville, 29.6047, -99.5219
+Warfield, 31.9208, -102.2183
+Waring, 29.9506, -98.8028
+Warlock, 32.8392, -94.6239
+Warners Landing Campgrounds, 32.8711, -94.6844
+Warren, 30.6144, -94.4083
+Warren City, 32.5547, -94.8958
+Warren Springs, 33.0622, -94.3764
+Warrenton, 30.0172, -96.7317
+Warsaw, 32.5500, -96.4200
+Warsaw Center, 32.5544, -96.4153
+Warwick, 30.2031, -103.1069
+Washburn, 35.1767, -101.5728
+Washington, 30.3250, -96.1564
+Waskom, 32.4786, -94.0594
+Wasson, 34.2214, -101.7583
+Wastella, 32.5103, -100.6492
+Watauga, 32.8578, -97.2544
+Water Valley, 31.6675, -100.7167
+Waterloo(Grayson), 33.7500, -96.5667
+Waterloo(Williamson), 30.6386, -97.3881
+Waterman, 31.8000, -94.1833
+Waters Bluff, 32.5022, -95.1189
+Waters Park, 30.4178, -97.7050
+Waterwood, 30.7333, -95.3167
+Watkins, 32.5394, -96.0275
+Watson(Burnet), 30.9342, -98.0142
+Watson(Comanche), 31.8703, -98.7272
+Watsonville, 32.6147, -97.1322
+Watt, 31.6436, -96.8586
+Watterson, 29.9889, -97.3875
+Watts, 29.7567, -97.5669
+Waukegan, 30.3097, -95.3392
+Waverly, 30.5333, -95.4833
+Waxahachie, 32.3864, -96.8481
+Wayland, 32.6094, -98.8278
+Wayside(Armstrong), 34.7928, -101.5467
+Wayside(Lynn), 33.3167, -101.7333
+Wealthy, 31.0244, -96.1794
+Weatherford, 32.7592, -97.7969
+Weatherford Junction, 32.3500, -97.3833
+Weaver, 33.1681, -95.4081
+Webb(Webb), 27.7922, -99.4225
+Webb(Tarrant), 32.6325, -97.0739
+Webb Air Force Base, 32.2333, -101.4667
+Webb Village, 32.2194, -101.4975
+Webberville, 30.2308, -97.5164
+Webbville, 32.0300, -99.2764
+Webster(Harris), 29.5375, -95.1181
+Webster(Wood), 32.9264, -95.3247
+Weches, 31.5439, -95.2275
+Wedgewood, 32.6667, -97.3667
+Weedhaven, 28.7236, -96.4533
+Weeks Settlement, 31.0856, -93.8381
+Weeping Mary, 31.5967, -95.1594
+Weesatche, 28.8469, -97.4478
+Wehdem, 30.0711, -96.3875
+Weiland, 33.0144, -96.0639
+Weimar, 29.7028, -96.7803
+Weinert(Haskell), 33.3225, -99.6722
+Weinert(Guadalupe), 29.6983, -97.8664
+Weir(Hopkins), 33.3056, -95.5847
+Weir(Williamson), 30.6736, -97.5844
+Weirville, 33.1333, -95.6000
+Welch, 32.9264, -102.1267
+Welcome, 29.9667, -96.5000
+Welcome Valley, 32.2006, -98.1500
+Welder, 29.6931, -97.2989
+Weldon, 31.0214, -95.5711
+Welfare, 29.8000, -98.7500
+Wellborn, 30.5350, -96.3014
+Wellington, 34.8561, -100.2133
+Wellman, 33.0483, -102.4275
+Wells(Cherokee), 31.4883, -94.9397
+Wells(Lynn), 32.9667, -101.8333
+Wells Creek, 31.7981, -95.5550
+Wendt, 29.9061, -96.8997
+Wentworth, 32.5731, -95.8056
+Wesco, 35.4333, -100.7628
+Weser, 28.8650, -97.3672
+Weslaco, 26.1592, -97.9906
+Weslaco Farm Labor Center, 26.1667, -97.9833
+Wesley, 30.0700, -96.5017
+Wesley Grove, 30.6167, -95.8833
+West, 31.8022, -97.0914
+West Austin, 30.2833, -97.7667
+West Baytown, 29.7667, -95.0000
+West Bluff, 30.1761, -93.7067
+West Brazos, 30.6500, -96.4833
+West Carlisle, 33.5833, -101.9667
+West Cliff, 31.1150, -97.5161
+West Columbia, 29.1436, -95.6450
+West Crockett, 30.7833, -101.6500
+West Delta, 33.3281, -95.7839
+West End(Austin), 29.9667, -96.4667
+West End(Wharton), 29.1833, -96.2833
+West End Place, 33.5756, -101.9497
+West Glaveston, 29.3000, -94.8333
+West Lake Hills, 30.2978, -97.8017
+West Midway, 33.1372, -95.0947
+West Mineola, 32.6714, -95.5189
+West Mountain, 32.6167, -94.9167
+West New Hope, 33.2172, -95.0919
+West Oakland, 30.0533, -94.1219
+West Odessa, 31.8667, -102.3667
+West Orange, 30.0819, -93.7581
+West Payne, 29.1833, -96.2833
+West Point(Fayette), 29.9436, -97.0367
+West Point(Lynn), 33.1667, -102.0494
+West Port Arthur, 29.8508, -93.9769
+West Saint Paul, 28.1011, -97.6372
+West Side, 30.1000, -94.1500
+West Sinton, 28.0289, -97.6728
+West Sweden, 31.1911, -99.4436
+West Tawakoni, 32.8936, -96.0292
+West Tempe, 30.7572, -95.0408
+West Temple, 30.7167, -94.9333
+West Terrell, 30.1167, -102.3833
+West Texarkana, 33.4333, -94.0667
+West Texas, 34.9833, -101.9167
+West Texas Hospital, 33.5856, -101.8486
+West University Place, 29.7178, -95.4336
+West Vernon, 34.1500, -99.3000
+Westbrook(Jack), 33.0711, -97.9394
+Westbrook(Mitchell), 32.3553, -101.0133
+Westbrook(Wood), 32.9250, -95.2447
+Westbury, 30.1019, -94.3094
+Westbury Hospital, 29.6514, -95.4778
+Westcott, 30.4128, -95.0478
+Westfield(Harris), 30.0197, -95.4019
+Westfield(Wharton), 29.1833, -96.2833
+Westfield Estates, 29.8747, -95.3539
+Westgate, 29.9667, -95.7000
+Westhaven, 29.8656, -98.2775
+Westheimer, 29.7333, -95.5333
+Westhoff, 29.1947, -97.4708
+Westlake, 32.9911, -97.1947
+Westland, 32.7244, -97.4947
+Westlawn, 30.1000, -93.7667
+Westminster, 33.3625, -96.4617
+Weston, 33.3489, -96.6692
+Westover(Baylor), 33.4972, -99.0175
+Westover(Ector), 31.8667, -102.3667
+Westover Hills, 32.7447, -97.4133
+Westphalia, 31.1189, -97.1150
+Westview, 31.5333, -97.1833
+Westville, 31.0722, -95.1886
+Westway(Deaf Smith), 34.8239, -102.5458
+Westway(El Paso), 31.9167, -106.6000
+Westwood Park(Harris), 29.6678, -95.4428
+Westwood Park(Dallas), 32.7017, -96.8778
+Westwood Village, 29.4094, -98.6325
+Westworth, 32.7572, -97.4106
+Westworth Village, 32.7833, -97.4000
+Wetmore, 29.5642, -98.4189
+Wetsel, 33.1294, -96.6442
+Whaley, 33.4636, -94.3350
+Whaley Corner, 29.4458, -95.6739
+Wharton, 29.3114, -96.1025
+Whatley, 33.4897, -94.0469
+Wheatland(Hardeman), 34.3111, -99.8969
+Wheatland(Tarrant), 32.6158, -97.5394
+Wheatland Retreat Hospital, 32.6481, -96.8261
+Wheeler, 35.4453, -100.2706
+Wheeler Springs, 31.3767, -95.6464
+Wheelock, 30.8975, -96.3897
+Whiskey Ford, 30.0714, -94.4406
+Whispering Oaks, 32.9500, -95.9333
+Whispering Pines, 31.7767, -94.5197
+White City(San Augustine), 31.2508, -94.2031
+White City(Wilbarger), 34.2800, -99.3447
+White Deer, 35.4353, -101.1725
+White Hall(Bell), 31.2192, -97.4294
+White Hall(Jackson), 29.0097, -96.4133
+White Mound, 33.5167, -96.5100
+White Oak(Gregg), 32.5278, -94.8611
+White Oak(Marion), 32.8706, -94.4097
+White Oak Junction, 33.1467, -95.4569
+White Oak Springs, 33.1508, -95.0717
+White Oaks, 29.7833, -95.3833
+White Rock(Red River), 33.6575, -94.9239
+White Rock(Dallas), 32.8753, -96.6803
+White Rock(Hunt), 33.2689, -96.1189
+White Rock(San Augustine), 31.5569, -94.0344
+White Rock(Robertson), 31.2197, -96.5547
+White Settlement, 32.7594, -97.4581
+White Shed, 33.6325, -96.1653
+White Stone, 30.5206, -97.8300
+Whiteface, 33.6000, -102.6133
+Whiteflat, 34.1000, -100.8833
+Whitehall, 30.3022, -95.9733
+Whitehead, 32.8681, -96.2600
+Whitehouse, 32.2267, -95.2253
+Whiteland, 31.1642, -99.5056
+Whiterock, 33.5619, -96.4708
+Whites Ranch, 29.7833, -94.3833
+Whitesboro, 33.6561, -96.9067
+Whitestar, 34.2333, -100.9833
+Whiteway, 31.6428, -97.9714
+Whitewright, 33.5128, -96.3922
+Whitharral, 33.7375, -102.3267
+Whitman, 30.1667, -96.4000
+Whitney(Briscoe), 34.3503, -101.3300
+Whitney(Hill), 31.9517, -97.3211
+Whiton, 32.4825, -95.9950
+Whitsett, 28.6339, -98.2717
+Whitson, 31.3336, -97.4403
+Whitt, 32.9561, -98.0186
+Whitton, 32.5500, -95.8667
+Whon, 31.4903, -99.3058
+Wichita Falls, 33.9136, -98.4931
+Wichita Falls State Hospital, 33.8456, -98.5242
+Wichita Valley Farms, 31.5500, -97.1333
+Wicker, 30.5383, -96.3106
+Wickett, 31.5700, -103.0006
+Wied, 29.4386, -97.0558
+Wiedeville, 30.2192, -96.3400
+Wieland, 33.1333, -96.1167
+Wiergate, 30.9994, -93.7075
+Wiggins(Cass), 33.0167, -94.2000
+Wiggins(McLennan), 31.7611, -97.1578
+Wigginsville, 30.2581, -95.3369
+Wilco, 36.0264, -102.2928
+Wilcox, 30.4458, -96.3792
+Wild Horse, 31.0500, -104.8333
+Wild Hurst, 31.5233, -95.0181
+Wild Peach, 29.0333, -95.5667
+Wilderville, 31.1044, -96.8828
+Wildorado, 35.2094, -102.2000
+Wildwood, 30.5000, -94.4000
+Wilford Hall Hospital, 29.3997, -98.6203
+Wilford Hall U S A F Hospital, 29.3833, -98.6000
+Wilhelm, 35.5283, -101.5886
+Wilkins, 32.5575, -95.0089
+Wilkinson, 33.3483, -94.9514
+Willacy County Housing Authority, 26.4833, -97.7833
+Willamar, 26.4553, -97.6186
+William Beaumont General Hospital, 31.7833, -106.4167
+William Penn, 30.3150, -96.2819
+William Rice, 29.7167, -95.4167
+William Spear Addition, 32.3333, -95.3000
+Williams(Brown), 32.0211, -99.0181
+Williams(Hardeman), 34.4611, -99.8939
+Williams(Liberty), 30.2892, -95.1200
+Williamsburg(Lamar), 33.6667, -95.5167
+Williamsburg(Lavaca), 29.3892, -96.9589
+Williamson, 30.2258, -97.8222
+Willis, 30.4247, -95.4797
+Willman, 29.9328, -97.2600
+Willow, 30.1017, -95.5378
+Willow City, 30.4006, -98.7011
+Willow Creek, 31.2861, -96.4361
+Willow Grove(Shelby), 31.9667, -94.0500
+Willow Grove(McLennan), 31.5500, -97.2956
+Willow Oak, 32.7333, -94.9500
+Willow Park, 32.7333, -97.6333
+Willow Point, 33.1150, -97.9133
+Willow Springs(Fayette), 29.9664, -96.5986
+Willow Springs(Rains), 32.8164, -95.7506
+Willow Springs(San Jacinto), 30.6644, -95.2228
+Willowview, 34.3583, -99.7050
+Wills Point, 32.7092, -96.0081
+Wilmer, 32.5889, -96.6850
+Wilmeth, 31.9781, -100.1200
+Wilsey, 34.4508, -102.9550
+Wilson(Caufman), 32.6825, -96.2917
+Wilson(Comanche), 31.9314, -98.2667
+Wilson(Lynn), 33.3169, -101.7236
+Wilson(Dickens), 31.0178, -97.0642
+Wilson Hospital, 27.7489, -97.3864
+Wilson Place, 30.4028, -100.0858
+Wimberley, 29.9972, -98.0983
+Wimberly Place, 35.3406, -102.6822
+Winchell, 31.4719, -99.1606
+Winchester(Fayette), 30.0092, -97.0136
+Winchester(Harris), 29.6150, -95.4694
+Windcrest, 29.5153, -98.3800
+Windom, 33.5653, -95.9989
+Windsor, 31.5219, -97.3417
+Windthorst, 33.5761, -98.4364
+Windy Hill, 36.1211, -102.9592
+Winedale, 30.0869, -96.6406
+Winfield, 33.1672, -95.1117
+Winfree(Chambers), 29.8794, -94.8200
+Winfree(Orange), 30.1000, -93.7667
+Wingate, 32.0439, -100.1097
+Wink, 31.7511, -103.1594
+Winkler, 31.9381, -96.2086
+Winnie, 29.8200, -94.3839
+Winningkoff, 33.1111, -96.5633
+Winnsboro, 32.9572, -95.2900
+Winona, 32.4894, -95.1669
+Winscott, 32.5561, -97.5489
+Winslow, 31.9958, -97.1239
+Winter Haven, 28.6194, -99.8572
+Winterfield, 33.0744, -95.3647
+Wintermute Memorial Hospital, 33.3289, -95.7833
+Winters, 31.9564, -99.9619
+Wise, 32.5133, -96.0350
+Witco, 31.1561, -101.3444
+Withers, 29.3500, -98.5783
+Witting, 29.5100, -97.0556
+Wizard Wells, 33.2003, -97.9700
+Woden, 31.5031, -94.5264
+Wolf Creek, 30.6456, -95.1422
+Wolf Flat, 34.4000, -100.9000
+Wolfe City, 33.3706, -96.0686
+Wolfforth, 33.5058, -102.0086
+Wolters Village, 32.8239, -98.0664
+Womack, 31.8369, -97.4958
+Wood Springs, 32.4747, -95.4047
+Woodbine, 33.6106, -97.0153
+Woodbranch, 30.1833, -95.1833
+Woodburn Place, 34.7189, -101.1242
+Woodbury, 32.0494, -97.2306
+Woodcrest Acres, 30.2283, -94.1797
+Woodlake, 31.0286, -95.0328
+Woodlake Park, 33.6994, -96.5586
+Woodland(Bell), 31.1311, -97.4892
+Woodland(Red River), 33.8069, -95.2736
+Woodland Heights, 31.6778, -98.9644
+Woodland Hills(Dallas), 32.6278, -96.8703
+Woodland Hills(Hill), 31.9019, -97.3336
+Woodlawn(Angelina), 31.3658, -94.7831
+Woodlawn(Harrison), 32.6681, -94.3456
+Woodlawn Hospital(Dallas), 32.8039, -96.8144
+Woodlawn Hospital(Bexar), 29.4522, -98.5131
+Woodley, 32.5667, -94.4167
+Woodrow(Lubbock), 33.4467, -101.8436
+Woodrow(Hill), 32.1481, -97.3164
+Woods, 31.9500, -94.2500
+Woodsboro, 28.2381, -97.3197
+Woodson(Liberty), 30.0722, -94.6742
+Woodson(Throckmorton), 33.0147, -99.0539
+Woodsons, 29.0061, -103.2944
+Woodstock, 33.5581, -94.4628
+Woodville, 30.7750, -94.4153
+Woodward, 28.5333, -99.3206
+Woodway, 31.5058, -97.2047
+Woody Acres, 29.7833, -95.3833
+Woosley, 32.9333, -95.8667
+Worley Hospital, 35.5364, -100.9653
+Worsham, 31.3628, -103.5297
+Wortham, 31.7878, -96.4622
+Worthing, 29.4131, -97.0147
+Wright(Hale), 34.2519, -101.8283
+Wright(Parker), 32.8506, -97.7331
+Wright City, 32.1969, -94.9864
+Wrightsboro, 29.3736, -97.5647
+Wuthrich Hill, 30.6258, -97.3603
+Wylie(Collin), 33.0150, -96.5386
+Wylie(Taylor), 32.3728, -99.7750
+Yale, 33.1833, -95.2167
+Yancey(Hunt), 33.1333, -96.1167
+Yancey(Medina), 29.1392, -99.1447
+Yantis, 32.9303, -95.5747
+Yarboro, 30.3367, -95.9553
+Yard, 31.8333, -95.8333
+Yarnall, 35.2106, -101.5381
+Yarrelton, 30.9506, -97.0797
+Yates, 30.5878, -99.5931
+Yellow Mound, 32.4000, -98.8167
+Yellowpine, 31.2592, -93.8244
+Yescas, 26.1333, -97.6333
+Yetes, 31.9500, -97.3167
+Yoakum, 29.2875, -97.1517
+Yokum, 29.1608, -97.5631
+Yorktown, 28.9808, -97.5025
+Youens, 30.3153, -95.3744
+Yougeen, 28.3233, -97.7044
+Young, 31.8419, -96.0797
+Youngblood Place(reduced usage), 30.3225, -103.1661
+Youngsport, 30.9572, -97.7189
+Yowell, 33.3453, -95.8600
+Ysleta, 31.6983, -106.3244
+Yturria, 26.5681, -97.7706
+Yucote Acres, 33.0997, -96.4786
+Zabcikville, 31.0450, -97.1664
+Zacha Junction, 32.8647, -96.6689
+Zapata, 26.9069, -99.2711
+Zavalla, 31.1583, -94.4261
+Zella, 28.5628, -98.7928
+Zephyr, 31.6758, -98.7944
+Ziler, 32.2736, -101.4044
+Zion Grove, 31.8747, -94.7825
+Zion Hill, 30.8353, -93.9714
+Zionsville, 30.1667, -96.4000
+Zionville, 30.2017, -96.4911
+Zipp, 29.5594, -98.0161
+Zipp City, 32.7667, -96.6167
+Zipperlandville, 31.0686, -97.0550
+Zipperlenville, 31.0667, -96.9667
+Zita, 35.1314, -101.8539
+Zorn, 29.7528, -97.9478
+Zuehl, 29.4853, -98.1658
+Zummo, 30.0406, -94.0686
+Zunkerville, 28.7089, -97.9914
+Zybach, 35.5833, -100.2833

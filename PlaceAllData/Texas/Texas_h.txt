@@ -1,0 +1,411 @@
+Haby Crossing, 29.3283, -99.9469
+Hacienda Heights, 31.7428, -106.3531
+Hackberry(Lavaca), 29.5781, -96.8794
+Hackberry(Bexar), 29.4000, -98.4667
+Hackberry(Cottle), 33.9322, -100.1472
+Hackberry(Edwards), 29.9272, -100.0122
+Hackberry(Garza), 33.2869, -101.5558
+Hackberry Crossing, 30.2186, -101.6569
+Haeckerville, 29.5617, -98.2169
+Hagansport, 33.3414, -95.2492
+Hagerville, 31.3444, -95.0811
+Hahn, 29.2811, -96.3967
+Haid, 29.2167, -96.0333
+Hail, 33.5008, -96.0572
+Hainesville, 32.7175, -95.3642
+Halbert, 31.7667, -93.8667
+Hale Center, 34.0642, -101.8433
+Halesboro, 33.4619, -95.3031
+Halfway, 34.1881, -101.9519
+Hall(Marion), 32.8189, -94.3286
+Hall(San Saba), 31.2850, -99.0514
+Hallettsville, 29.4436, -96.9408
+Hallmark Crossing, 31.0856, -98.0511
+Halls Bluff, 31.3544, -95.6572
+Halls Store, 32.3667, -94.0500
+Hallsburg, 31.5386, -96.9558
+Hallsville, 32.5042, -94.5739
+Halsell, 33.7194, -98.3444
+Halsted, 29.9072, -96.7814
+Haltom City, 32.7994, -97.2689
+Hamby, 32.5186, -99.6308
+Hamilton, 31.7036, -98.1236
+Hamilton Hospital, 33.3692, -98.7631
+Hamlin, 32.8847, -100.1261
+Hammetts Crossing, 30.3400, -98.1378
+Hammond, 31.0950, -96.7136
+Hamon, 29.3956, -97.3667
+Hampton, 30.9333, -94.6000
+Hamrick, 31.8583, -99.4797
+Hamshire, 29.8614, -94.3122
+Hancock, 32.8189, -101.8628
+Handley, 32.7325, -97.2178
+Handy, 30.6500, -97.0000
+Hanger, 33.7111, -96.7575
+Hankamer, 29.8581, -94.6267
+Hannibal, 32.3736, -98.3353
+Hanover, 30.8036, -96.8214
+Hansford, 36.2014, -101.3017
+Hanson, 31.9667, -94.0500
+Happy, 34.7436, -101.8542
+Happy Hill, 32.4686, -97.2364
+Happy Hollow, 29.6217, -99.7533
+Happy Union, 34.0208, -101.6961
+Happy Valley(Nacogdoches), 31.8361, -94.7825
+Happy Valley(Tyler), 32.1325, -100.1089
+Harbin, 32.1167, -98.2731
+Harbor Grove, 33.1125, -97.0503
+Hardin, 30.1522, -94.7389
+Hardin-Simmons, 32.4667, -99.7333
+Hardy, 33.5764, -97.5203
+Hardy Heights, 29.8833, -95.3672
+Hare, 30.6708, -97.2728
+Hargill, 26.4422, -98.0136
+Harker Heights, 31.0833, -97.6500
+Harkeyville, 31.2106, -98.7853
+Harlandale, 29.3500, -98.4833
+Harlem, 29.5989, -95.7125
+Harleton, 32.6764, -94.5744
+Harlingen, 26.1903, -97.6958
+Harmaston, 29.9775, -95.1589
+Harmon, 33.5206, -95.8219
+Harmony(Parker), 32.6950, -97.7961
+Harmony(Rusk), 32.2667, -94.9833
+Harmony(San Augustine), 31.6164, -94.1844
+Harmony(Kent), 33.0406, -100.5622
+Harmony(Anderson), 31.7581, -95.7936
+Harmony(Burleson), 30.4486, -96.6567
+Harmony(Henderson), 32.3144, -96.2661
+Harmony(Walker), 30.7328, -95.4767
+Harmony(Karnes), 29.0514, -97.8183
+Harmony(Hopkins), 33.0044, -95.3453
+Harmony Hill, 32.3167, -94.5167
+Harper, 30.2997, -99.2439
+Harpers Crossing, 33.3108, -95.6472
+Harpersville, 32.6000, -98.9339
+Harrells, 30.6653, -93.8306
+Harriet, 31.5469, -100.3183
+Harris Hospital, 32.7369, -97.3394
+Harrisburg(Harris), 29.7181, -95.2794
+Harrisburg(Jasper), 31.0117, -93.8897
+Harrisdale, 31.8667, -102.3667
+Harrison, 31.5225, -96.9986
+Harrold, 34.0806, -99.0319
+Hart, 34.3850, -102.1153
+Hart Camp, 33.9167, -102.3333
+Hart Spur, 32.8333, -97.1667
+Hartburg, 30.2575, -93.7644
+Hartex, 33.8206, -98.6769
+Hartland, 26.8244, -98.1472
+Hartley, 35.8856, -102.3964
+Hartman, 33.3783, -94.1683
+Harts Bluff, 33.3972, -94.9558
+Hartzo, 32.7667, -94.3500
+Harvard, 33.0597, -94.9681
+Harvest Heights, 29.8500, -95.4500
+Harvey, 30.6547, -96.2750
+Harwood, 29.6656, -97.5050
+Hasima, 29.0281, -95.7742
+Haskell, 33.1575, -99.7333
+Haslam, 31.9672, -94.0269
+Haslet, 32.9747, -97.3475
+Hasse, 31.9364, -98.4883
+Hastings, 29.5086, -95.2514
+Hatchel, 31.8500, -99.9489
+Hatchetville, 33.2594, -95.5294
+Hathaway, 30.1275, -94.4817
+Havana, 26.2447, -98.5092
+Hawdon, 29.4786, -95.4722
+Hawkins, 32.5883, -95.2039
+Hawkinsville, 28.8875, -95.6694
+Hawley, 32.6119, -99.8139
+Hawthorne(Shelby), 31.6047, -94.0297
+Hawthorne(Walker), 30.5344, -95.3950
+Hawthorne Place, 29.8569, -95.3644
+Hay City, 30.0472, -97.9881
+Hayden, 32.7167, -96.0000
+Hayford Crossing, 33.0597, -99.3567
+Haymond, 30.1436, -103.0189
+Haynesville(Punkin Center), 34.0914, -98.9156
+Hays Crossing, 31.4700, -99.4333
+Hays Spring, 31.4706, -95.5317
+Hayward Junction, 31.5889, -94.6489
+Hazeldell, 31.8814, -98.3317
+Headsville, 31.2611, -96.4956
+Heafer, 29.3433, -98.5839
+Heaker, 29.6425, -95.4692
+Heakers, 29.6333, -95.4989
+Heald, 35.2333, -100.6000
+Hearne, 30.8783, -96.5928
+Heath, 32.8364, -96.4747
+Heaton, 35.5481, -100.8083
+Hebbronville, 27.3064, -98.6781
+Hebert, 29.9853, -94.0617
+Hebron, 33.0264, -96.8633
+Heckville, 33.7547, -101.6647
+Hedley, 34.8669, -100.6600
+Hedwig Village, 29.7772, -95.5169
+Hedwigs Hill, 30.6656, -99.1117
+Hefner, 33.5331, -99.5331
+Hegar, 30.1158, -95.8275
+Heidelberg, 26.1967, -97.8800
+Heidenheimer, 31.0181, -97.3025
+Heights, 29.3886, -94.9303
+Heights Hospital, 29.8033, -95.4039
+Helbig, 30.1297, -94.1422
+Heldnfelt, 28.1331, -97.8583
+Helena, 28.9536, -97.8231
+Helmic, 31.1806, -94.9864
+Helms, 29.6503, -96.5028
+Helotes, 29.5778, -98.6894
+Helotes Park Estates, 29.6167, -98.6833
+Helotes Ranch Acres, 29.6167, -98.6833
+Hemming, 33.4314, -97.0856
+Hemphill, 31.3406, -93.8467
+Hempstead, 30.0972, -96.0781
+Henderson, 32.1531, -94.7992
+Hendrick Memorial Hospital, 32.4722, -99.7333
+Hendrix, 33.0217, -96.2347
+Henkhaus, 29.5103, -97.1522
+Henly, 30.1944, -98.2106
+Hennessey, 29.7847, -95.5439
+Henning, 31.8333, -94.5000
+Henrietta, 33.8172, -98.1950
+Henrys Chapel, 32.1333, -95.1167
+Herbert, 29.5892, -95.5936
+Hereford, 34.8150, -102.3972
+Heritage Hills, 30.3667, -97.6833
+Herman, 33.1672, -97.5322
+Hermann Hospital, 29.7128, -95.3956
+Hermits Cove, 32.8994, -95.8853
+Hermleigh, 32.6350, -100.7589
+Hermosa, 31.3764, -103.6411
+Herndon, 32.4819, -100.2133
+Herring(Anderson), 31.7589, -95.4008
+Herring(Tom Green), 31.4667, -100.4500
+Herty, 31.3561, -94.6831
+Hester, 32.1000, -96.5167
+Hewitt, 31.4622, -97.1956
+Hext, 30.8689, -99.5283
+Heyser, 28.5856, -96.8358
+Hickey, 32.0942, -94.8722
+Hickmuntown, 30.3833, -97.7500
+Hickory Creek(Hunt), 33.3653, -96.1567
+Hickory Creek(Denton), 33.1222, -97.0428
+Hickory Grove, 33.1167, -97.0333
+Hickory Hill, 32.9364, -95.0122
+Hickory Ridge, 31.2125, -93.6419
+Hicks, 30.5403, -96.9886
+Hicks Crossing, 31.1669, -98.5053
+Hicksbaugh, 30.5617, -94.3500
+Hickston, 29.6028, -97.2747
+Hico, 31.9828, -98.0333
+Hidalgo, 26.1000, -98.2628
+Hidden Acres, 28.1150, -97.8572
+Hidden Echo, 30.0536, -95.1192
+Hidden Hill, 33.1122, -97.0617
+Hidden Valley, 29.8500, -95.4500
+Hideaway Hill, 28.1867, -97.8933
+Higginbotham, 32.9011, -102.9917
+Higgins(Jefferson), 30.0578, -94.0853
+Higgins(Lipscomb), 36.1197, -100.0239
+High, 33.6122, -95.7469
+High Hill, 29.7178, -96.9269
+High Island, 29.5667, -94.3933
+High Valley, 31.0825, -98.5358
+Highbank, 31.1697, -96.8333
+Highland(Erath), 32.1547, -98.4456
+Highland(Johnson), 32.1719, -97.5494
+Highland(McLennan), 31.5344, -97.3514
+Highland(Dallas), 32.8767, -96.9150
+Highland Acres(Hunt), 32.9500, -95.9333
+Highland Acres(Grayson), 33.7667, -96.6667
+Highland Acres(Harris), 29.8500, -95.4500
+Highland Addition(Harris), 29.8500, -95.4500
+Highland Addition(Parker), 32.9667, -97.6833
+Highland Bayou, 29.3500, -95.0167
+Highland Estates, 28.8000, -96.9833
+Highland General Hospital, 35.5467, -100.9708
+Highland Heights, 29.8633, -95.4278
+Highland Hills, 29.3667, -98.4500
+Highland Park, 32.8333, -96.8000
+Highland Village(Denton), 33.0917, -97.0464
+Highland Village(Harris), 29.7500, -95.4833
+Highland Waters, 29.7514, -99.1356
+Highlands, 29.8186, -95.0558
+Hightower, 30.3914, -94.9719
+Hiland Shores, 33.7667, -96.6667
+Hilburn, 34.3656, -102.0900
+Hilda, 30.5867, -99.1142
+Hilda Siding, 29.5881, -98.0703
+Hilger, 33.6219, -96.0967
+Hill, 30.1167, -97.3167
+Hill City, 32.3078, -97.8483
+Hill Country Village, 29.5822, -98.4906
+Hill Crest, 30.6667, -96.3667
+Hillard, 35.6058, -101.4117
+Hillcrest(Brazoria), 29.3833, -95.2167
+Hillcrest(Colorado), 29.7486, -96.6008
+Hillcrest Memorial Hospital, 31.5592, -97.1739
+Hillebrandt, 29.9331, -94.1131
+Hillister, 30.6675, -94.3811
+Hillje, 29.1486, -96.3431
+Hills, 30.2167, -97.1167
+Hillsboro, 32.0108, -97.1297
+Hillshire, 29.7906, -95.4889
+Hillside Gardens, 29.9167, -95.3333
+Hilltop, 30.3975, -98.9683
+Hilltop Lakes, 31.0792, -96.2036
+Hilshire Village, 29.7833, -95.4833
+Hilton, 33.5706, -96.6206
+Hinckley, 33.6667, -95.5167
+Hindes, 28.7167, -98.7900
+Hindman, 32.8861, -101.8778
+Hines, 34.1500, -99.3000
+Hinkles Ferry, 29.0333, -95.5667
+Hiram, 32.6433, -96.1081
+Hitchcock, 29.3481, -95.0158
+Hitchland, 36.4989, -101.3181
+Hitson, 32.8944, -100.2114
+Hix, 30.6978, -96.6619
+Hoard, 32.6414, -95.3872
+Hoban, 31.1942, -103.5756
+Hobbs(Bell), 31.0519, -97.4392
+Hobbs(Fisher), 32.7814, -100.5914
+Hobby, 29.5856, -95.4917
+Hobson, 28.9572, -97.9850
+Hochheim, 29.3122, -97.2914
+Hockley, 30.0267, -95.8442
+Hockley Mine, 30.0333, -95.8500
+Hodges, 32.5892, -99.8686
+Hodgson, 33.4719, -94.6858
+Hoefer, 29.6019, -96.2425
+Hoen, 31.7814, -96.9853
+Hogansville, 32.8750, -95.6692
+Hogeye, 33.2969, -96.1631
+Hogg(Burleson), 30.4353, -96.7983
+Hogg(Robertson), 31.1436, -96.6875
+Hogpen Crossing, 30.0569, -94.5114
+Holcombs Store, 31.8000, -95.1500
+Holden, 31.6531, -96.4472
+Holder, 31.9128, -98.9786
+Holiday, 33.0500, -97.0500
+Holiday Beach, 28.1686, -97.0100
+Holiday Estates, 32.7167, -96.0000
+Holiday Hills, 32.9500, -95.9333
+Holland, 30.8781, -97.4014
+Holland Quarters, 32.1689, -94.4258
+Hollicott Crossing, 35.5328, -102.3792
+Holliday, 33.8161, -98.6947
+Hollis, 31.0167, -95.9167
+Holly, 31.1297, -95.3369
+Holly Grove, 30.5183, -94.7075
+Holly Springs(Van Zandt), 32.4344, -95.7761
+Holly Springs(Camp), 32.9256, -94.8158
+Holly Springs(Jasper), 30.8969, -93.8839
+Holly Springs(Nacogdoches), 31.7542, -94.5806
+Hollywood, 29.9500, -93.9833
+Hollywood Park, 29.6003, -98.4869
+Holman, 29.7961, -96.7961
+Holt(San Saba), 31.3725, -99.0306
+Holt(Hutchinson), 36.0222, -101.2297
+Holy Cross Hospital, 30.2817, -97.7128
+Homer, 31.2889, -94.6381
+Homer Junction, 31.1647, -99.5097
+Hondo, 29.3472, -99.1411
+Honea, 30.3183, -95.5994
+Honey Creek, 29.8050, -98.5008
+Honey Grove, 33.5833, -95.9097
+Honey Island, 30.3953, -94.4406
+Hood, 33.5428, -97.3489
+Hooks, 33.4661, -94.2883
+Hoot, 33.3292, -94.0483
+Hoot and Holler Crossing, 33.9547, -99.2394
+Hoover(Lamar), 33.5853, -95.3392
+Hoover(Gray), 35.5939, -100.8503
+Hoovers Valley, 30.7667, -98.2333
+Hope, 29.2164, -96.9975
+Hopewell(Houston), 31.2583, -95.3617
+Hopewell(Franklin), 33.1183, -95.1556
+Hopewell(Leon), 31.3442, -95.8211
+Horizon City, 31.6925, -106.2069
+Horn Hill, 31.5689, -96.6333
+Hornsby, 30.2472, -97.5831
+Hornsby Bend, 30.2667, -97.7000
+Horsehead Crossing, 31.2353, -102.4833
+Hortense, 30.8458, -94.7042
+Horton(Delta), 33.2622, -95.8206
+Horton(Jasper), 31.0703, -93.9628
+Horton(Panola), 32.3000, -94.1667
+Hoskins, 29.0094, -95.3842
+Hospital in the Pines, 32.9658, -94.7106
+Hostyn, 29.8456, -96.9194
+Hot Springs, 29.1819, -102.9917
+Hot Wells, 29.9567, -95.6817
+Hotel Dieu Hospital, 30.0728, -94.0900
+Houmont Park, 29.8422, -95.2061
+House Crossing, 31.1856, -97.8086
+Houston, 29.7631, -95.3631
+Houston Heights, 29.7978, -95.3978
+Hovey, 30.6108, -103.3669
+Howard, 32.2906, -96.7708
+Howards, 30.7486, -93.7839
+Howardwick, 35.0372, -100.9064
+Howe, 33.5086, -96.6119
+Howellville, 29.7167, -95.5833
+Howland, 33.5331, -95.6386
+Howth, 30.1686, -96.0650
+Hoxie, 30.6542, -97.3458
+Hoyt, 32.7833, -95.6333
+Hoyte, 30.7847, -96.9153
+Hub, 34.6333, -102.7167
+Hubbard(Bowie), 33.4664, -94.6383
+Hubbard(Hill), 31.8483, -96.7969
+Huber, 31.8261, -94.3206
+Hubert, 27.9778, -97.7053
+Huckabay, 32.3447, -98.2981
+Hudd, 32.9264, -100.6794
+Hudson(Angelina), 31.3167, -94.8333
+Hudson(Harris), 29.9022, -95.5022
+Hudson Chapel, 31.7314, -95.1528
+Hudsonville, 33.7108, -96.0397
+Huff Creek, 30.9369, -93.8875
+Huffins, 32.9992, -94.1356
+Huffman, 30.0269, -95.0856
+Hufsmith, 30.1219, -95.5964
+Huggins, 33.8361, -98.0700
+Hughes, 28.7514, -96.9711
+Hughes Springs, 32.9983, -94.6306
+Hulen Park, 29.3833, -94.9500
+Hull, 30.1461, -94.6422
+Hulldale, 31.0214, -100.5431
+Hulver, 34.5272, -100.5153
+Humble(Hopkins), 33.0167, -95.3672
+Humble(Harris), 29.9986, -95.2619
+Humble Camp, 29.5983, -95.1856
+Humble Government Wells Camp, 27.8833, -98.6167
+Humble Heights, 29.9333, -95.2833
+Hume, 31.9444, -95.3325
+Hungerford, 29.3989, -96.0767
+Hunt(Hunt), 33.1333, -96.1167
+Hunt(Kerr), 30.0667, -99.3333
+Hunt Crossing, 30.6903, -97.8125
+Hunter, 29.8069, -98.0233
+Hunters Creek Village, 29.7703, -95.4953
+Huntington, 31.2775, -94.5764
+Huntoon, 36.4558, -100.6306
+Huntsville, 30.7233, -95.5506
+Hurlwood, 33.5767, -102.0375
+Hurnville, 33.9586, -98.1692
+Huron, 32.0397, -97.3597
+Hurst, 32.8233, -97.1703
+Hurst Springs, 31.7833, -97.5833
+Hurstown, 31.6969, -94.0289
+Hutchins, 32.6492, -96.7128
+Hutto, 30.5425, -97.5464
+Huxley, 31.7622, -93.8769
+Hyatt, 30.5753, -94.4022
+Hye, 30.2422, -98.5697
+Hylton, 32.1281, -100.2025
+Hyman, 32.1381, -101.1347
+Hynds City, 33.9117, -97.7214

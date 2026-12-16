@@ -1,0 +1,279 @@
+Fabens, 31.5022, -106.1581
+Fada, 32.6103, -95.2947
+Fair Oaks, 31.4867, -96.3072
+Fair Park, 32.7833, -96.7667
+Fair Play, 32.1469, -94.5311
+Fairbanks, 29.8525, -95.5242
+Fairchilds, 29.4311, -95.7800
+Fairdale, 31.2303, -93.6617
+Fairfield, 31.7244, -96.1650
+Fairland, 30.6439, -98.2844
+Fairlie, 33.3133, -95.9581
+Fairmont, 34.2531, -101.0594
+Fairmount, 31.1967, -93.7331
+Fairview(Bosque), 31.6500, -97.4667
+Fairview(Brazos), 30.6519, -96.4350
+Fairview(Collin), 33.1578, -96.6314
+Fairview(Gaines), 32.6967, -102.5361
+Fairview(Hamilton), 31.4872, -98.2197
+Fairview(Cass), 32.9464, -94.3781
+Fairview(Armstrong), 35.1036, -101.5414
+Fairview(Bailey), 34.1022, -102.6169
+Fairview(Howard), 32.3558, -101.5186
+Fairview(Rusk), 31.8667, -94.9833
+Fairview(Harris), 29.7500, -95.4000
+Fairview(Hood), 32.5147, -97.8014
+Fairview(Wise), 33.0192, -97.5456
+Fairview(San Saba), 31.2825, -98.7581
+Fairview(Wilson), 29.1122, -98.3228
+Fairy, 31.8458, -97.9822
+Faker, 33.0000, -94.9667
+Falcon, 26.6378, -99.0953
+Falcon Heights, 26.5586, -99.1228
+Falcon Lake, 26.8714, -99.2553
+Falcon Mesa, 26.8725, -99.2892
+Falcon Shores, 26.8956, -99.2531
+Falcon Village, 26.5611, -99.1342
+Falfurrias, 27.2267, -98.1439
+Fall Creek, 32.3978, -97.6511
+Fallon, 31.5808, -96.4061
+Falls City, 28.9825, -98.0172
+Famuliner, 33.6803, -102.8656
+Fannett, 29.9258, -94.2506
+Fannin, 28.6953, -97.2356
+Fargo, 34.2947, -99.2772
+Farmer(Crosby), 33.7833, -101.4567
+Farmer(Young), 33.3464, -98.5547
+Farmers Branch, 32.9264, -96.8958
+Farmers Valley, 34.1500, -99.3000
+Farmersville, 33.1633, -96.3597
+Farmington, 33.4689, -96.6450
+Farnsworth, 36.3211, -100.9658
+Farrar, 31.4567, -96.2806
+Farrsville, 30.9833, -93.8072
+Farwell, 30.2500, -103.2500
+Fashing, 28.7922, -98.1394
+Fate, 32.9414, -96.3811
+Faubion Crossing, 31.3906, -98.1897
+Faught, 33.7372, -95.4206
+Faulkner, 33.8589, -95.3400
+Fawil, 30.7261, -93.7075
+Fayburg, 33.2692, -96.3875
+Fayetteville, 29.9056, -96.6725
+Fays Corner, 26.0939, -98.1994
+Faysville, 26.4167, -98.1333
+Fedor, 30.3158, -97.0525
+Felicia, 30.0239, -94.5078
+Fellowship, 31.9378, -94.0317
+Fentress, 29.7558, -97.7761
+Fergus, 33.1333, -96.1167
+Ferguson, 31.0358, -94.1392
+Ferguson Crossing, 30.6075, -96.1814
+Ferris, 32.5339, -96.6653
+Fetzer, 30.2411, -95.8175
+Field Creek, 30.9014, -98.9447
+Fieldton, 34.0392, -102.2228
+Fife, 31.3903, -99.3842
+Figridge, 29.7628, -94.3767
+Files Valley, 32.2225, -97.0767
+Fincastle, 32.1292, -95.5675
+Fink, 33.8036, -96.6769
+Finlay, 31.2586, -105.6294
+Finley, 33.7461, -96.1858
+Finney(Hale), 34.2775, -101.7158
+Finney(King), 33.7814, -100.3794
+First Crossing(Comal), 29.7650, -98.1414
+First Crossing(Uvalde), 29.4950, -99.7106
+Fischer, 29.9767, -98.2656
+Fish Branch, 30.5000, -95.0000
+Fisher, 32.7936, -100.3894
+Fisk, 31.6708, -99.4889
+Fisk Crossing, 31.5939, -98.8217
+Fitze, 31.7856, -94.5342
+Fitzhugh, 30.2450, -98.0269
+Five Points(Ellis), 32.2781, -96.9011
+Five Points(Nueces), 27.8556, -97.6294
+Fivemile, 32.6311, -101.8892
+Fivemile Crossing, 30.9128, -99.7083
+Flag Springs, 33.5164, -96.0114
+Flagg, 34.4261, -102.4094
+Flamingo Bay, 29.5667, -95.0167
+Flanagan, 32.3167, -94.5167
+Flat, 31.3086, -97.6297
+Flat Fork, 31.8808, -94.2108
+Flat Prairie, 33.4625, -95.9781
+Flat Rock, 31.2258, -101.8489
+Flat Top, 33.0244, -100.0975
+Flatonia, 29.6875, -97.1083
+Flatrock Crossing(Ford), 29.5725, -99.4019
+Flatrock Ford, 30.0703, -97.8906
+Flats, 32.8383, -95.8825
+Flatwood, 32.4500, -95.7000
+Fleming, 31.8131, -98.4722
+Fletcher, 30.2656, -94.1889
+Flint, 32.2039, -95.3483
+Flint Creek, 33.1000, -98.5833
+Flo, 31.4181, -95.9128
+Flomot, 34.2269, -100.9886
+Flora, 33.2544, -95.4331
+Florence, 30.8411, -97.7933
+Florence Hill, 32.6731, -97.0150
+Floresville, 29.1333, -98.1558
+Florey, 32.4528, -102.5894
+Flour Bluff, 27.6736, -97.2786
+Flour Bluff Junction, 27.7850, -97.4925
+Flow Hospital, 33.2194, -97.1458
+Flowella, 27.2161, -98.0642
+Flower Grove, 32.4992, -101.8853
+Flower Hill, 29.9650, -97.1314
+Flower Mound, 33.0144, -97.0967
+Floy, 29.7828, -97.0989
+Floyd, 33.1486, -96.2447
+Floydada, 33.9844, -101.3372
+Flugrath, 30.1028, -98.5194
+Fluvanna, 32.8856, -101.1483
+Flynn, 31.1508, -96.1242
+Foard City, 33.8808, -99.7994
+Fodice, 31.1728, -95.3017
+Follett, 36.4339, -100.1411
+Folley, 34.2925, -100.9375
+Folsom(Potter), 35.2358, -101.7053
+Folsom(Shelby), 31.8519, -94.2606
+Foncine, 33.1333, -96.6167
+Fondren, 29.5333, -95.1167
+Foot, 33.1333, -96.6167
+Forbes, 30.5092, -93.9272
+Ford Oaks, 30.1728, -97.8319
+Fords Corner, 31.4817, -94.0058
+Fords Prairie, 29.8958, -97.1600
+Fordtran, 29.0669, -97.0083
+Forest, 31.5167, -95.0167
+Forest Chapel, 33.8650, -95.6169
+Forest Cove, 29.9333, -95.2833
+Forest Glade, 31.6306, -96.5217
+Forest Grove(Collin), 33.1200, -96.6089
+Forest Grove(Henderson), 32.3000, -95.4833
+Forest Heights, 30.2381, -93.7586
+Forest Hill(Lamar), 33.5833, -95.9000
+Forest Hill(Tarrant), 32.6719, -97.2689
+Forest Hill(Wood), 32.8364, -95.4178
+Forest Hills, 32.3333, -95.3000
+Forestburg, 33.5331, -97.5564
+Forney, 32.7481, -96.4717
+Forreston, 32.2561, -96.8650
+Forsan, 32.1097, -101.3658
+Fort Belknap Park, 33.2000, -98.7333
+Fort Bliss, 31.8000, -106.4167
+Fort Chadbourne, 32.0006, -100.2892
+Fort Clark Springs, 29.3058, -100.4217
+Fort Crockett, 29.2717, -94.8156
+Fort Davis, 30.5881, -103.8942
+Fort Gates, 31.3903, -97.6842
+Fort Griffin, 32.9319, -99.2297
+Fort Hancock, 31.2983, -105.8447
+Fort Hood, 31.1333, -97.7500
+Fort Inge, 29.1775, -99.7642
+Fort Lancaster, 30.6667, -101.6956
+Fort McIntosh, 27.5075, -99.5214
+Fort McKavett, 30.8269, -100.1064
+Fort Parker, 31.5636, -96.5469
+Fort Quitman, 31.0625, -105.5833
+Fort Ringgold, 26.3833, -98.8167
+Fort Sam Houston, 29.4500, -98.4500
+Fort Spunky, 32.3253, -97.6447
+Fort Stockton, 30.8939, -102.8789
+Fort Travis, 29.3633, -94.7575
+Fort Wolters, 32.8333, -98.0667
+Fort Worth, 32.7253, -97.3206
+Foster(Fort Bend), 29.6503, -95.8319
+Foster(Terry), 33.0650, -102.2908
+Foster Place, 29.6942, -95.3517
+Foster Store, 30.5333, -96.7000
+Fosterville, 32.0106, -95.6144
+Fostoria, 30.3261, -95.1661
+Fouke, 32.6278, -95.2739
+Fountain, 30.6722, -96.4836
+Four Corner Windmill(Reagan), 31.2919, -101.5994
+Four Corner Windmill(Crockett), 30.6269, -101.5633
+Four Corners(Brazoria), 29.0333, -95.5667
+Four Corners(Cameron), 25.9203, -97.4661
+Four Corners(Montgomery), 30.3167, -95.4667
+Four Points, 30.4036, -97.8533
+Four Way, 35.6833, -102.3333
+Fourmile Crossing(Brewster), 30.2056, -103.1803
+Fourmile Crossing(Menard), 30.9139, -99.8525
+Fourth Crossing, 29.8425, -98.1675
+Fowlerton, 28.4653, -98.8106
+Fowlkes, 33.9933, -98.8342
+Fox, 32.7719, -97.9042
+Frame, 33.8147, -98.2214
+Frame Switch, 30.5667, -97.4167
+Francis, 30.0894, -93.7764
+Francitas, 28.8594, -96.3383
+Frankel City, 32.3842, -102.7817
+Frankell, 32.6242, -98.7181
+Franklin, 31.0258, -96.4850
+Franklin Center, 32.7297, -101.0311
+Frankston, 32.0525, -95.5061
+Frankston Lake, 32.0500, -95.5000
+Fratt, 29.5172, -98.3967
+Fred, 30.5764, -94.1761
+Fredericksburg, 30.2750, -98.8717
+Fredonia(Mason), 30.9319, -99.1131
+Fredonia(Gregg), 32.4036, -94.7958
+Fredonia Hill, 31.5922, -94.6644
+Freedom, 31.5500, -97.1333
+Freeland, 32.1969, -97.5661
+Freemound, 33.5606, -97.4761
+Freeneytown, 31.9514, -94.8681
+Freeport, 28.9539, -95.3594
+Freer, 27.8825, -98.6175
+Freestone, 31.5422, -96.2478
+Freeway Oaks, 29.7833, -95.3833
+Freiheit, 29.7169, -98.0686
+Frelsburg, 29.8708, -96.5464
+Frenstat, 30.3972, -96.6531
+Fresenius, 30.3756, -94.2372
+Fresno, 29.5386, -95.4472
+Freyburg, 29.7575, -96.9664
+Friars, 32.2317, -94.9042
+Friday, 31.1081, -95.2619
+Friendly Corner, 29.4972, -98.1950
+Friendship(Smith), 32.4900, -95.0222
+Friendship(Dawson), 32.6328, -102.0314
+Friendship(Trinity), 31.2267, -95.1886
+Friendship(Upshur), 32.7806, -94.8950
+Friendship(Williamson), 30.7139, -97.3300
+Friendship(Leon), 31.2944, -96.1089
+Friendship(Delta), 33.3131, -95.7456
+Friendship(Jasper), 30.7817, -93.8739
+Friendship(Lamb), 33.9875, -102.5733
+Friendswood, 29.5292, -95.2008
+Frio Town, 29.0192, -99.3025
+Friona, 34.6417, -102.7236
+Frisco, 33.1506, -96.8233
+Fritch, 35.6397, -101.6028
+Frog, 32.7183, -96.1400
+Frog Hop, 33.5103, -95.5375
+Frognot, 33.3036, -96.3594
+Front, 32.3000, -94.1667
+Fronton, 26.4067, -99.0836
+Frosa, 31.6272, -96.6972
+Frost, 32.0800, -96.8064
+Fruitdale, 32.7069, -96.7689
+Fruitland, 33.5017, -97.7953
+Fruitvale, 32.6831, -95.8031
+Frydek, 29.7531, -96.0881
+Fulbright, 33.5483, -95.2508
+Fulda, 33.6872, -99.0228
+Fuller, 35.2414, -100.0814
+Fuller Springs, 30.2500, -95.5333
+Fullerville, 32.9253, -101.0650
+Fulshear, 29.6897, -95.8994
+Fulton, 28.0611, -97.0408
+Fulton Beach, 28.0667, -97.0333
+Funston, 32.7514, -99.7997
+Fuqua, 30.4469, -94.7361
+Furguson, 34.1286, -101.7483
+Furney Richardson, 31.6333, -96.2833
+Fussel, 31.9667, -94.8167

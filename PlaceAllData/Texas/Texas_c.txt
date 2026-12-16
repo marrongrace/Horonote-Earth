@@ -1,0 +1,637 @@
+Cactus(Moore), 36.0528, -101.9122
+Cactus(Webb), 27.9067, -99.3936
+Caddo, 29.2925, -97.9028
+Caddo Mills, 33.0656, -96.2275
+Cadiz, 28.4269, -97.9392
+Caesar, 28.6553, -97.8981
+Cain City, 30.1969, -98.8125
+Calallen, 27.8672, -97.6228
+Calaveras, 29.2219, -98.2597
+Calder Highlands, 30.0967, -94.1442
+Calder Terrace, 30.0889, -94.1575
+Caldwell(Burleson), 30.5311, -96.6928
+Caldwell(Lubbock), 33.7658, -101.9572
+Caldwell Crossing, 31.6239, -97.3344
+Caldwood, 30.0769, -94.1572
+Caldwood Acres, 30.0614, -94.1536
+Caledonia, 31.9239, -94.5267
+Calf Creek, 30.9786, -99.4686
+Calgary, 31.6172, -94.1192
+Calgary Woods, 29.8633, -95.3144
+Calina, 31.7564, -96.6997
+Call, 30.5833, -93.8000
+Call Junction, 30.5922, -93.9156
+Callaghan, 27.8764, -99.4003
+Callan, 31.0583, -99.6914
+Calliham, 28.4803, -98.3500
+Callisburg, 33.6978, -97.0086
+Calvary, 32.7578, -95.5269
+Calvary Church, 31.4328, -97.7828
+Calvert, 30.9778, -96.6736
+Calvert Junction, 30.9419, -96.7372
+Calvin, 30.1167, -97.3167
+Camden, 30.9169, -94.7342
+Cameron, 30.8531, -96.9767
+Camey, 33.0833, -96.8558
+Camilla, 30.5994, -95.0578
+Camp Alzafar, 29.8000, -98.7500
+Camp Bullis, 29.3833, -98.6000
+Camp Dallas, 33.1397, -96.9886
+Camp Hulen, 28.7064, -96.2431
+Camp Providence, 30.7167, -94.9333
+Camp Ruby, 30.7167, -94.9333
+Camp San Saba, 31.0000, -99.2667
+Camp Scenic, 30.0667, -99.2333
+Camp Springs, 32.6333, -100.7667
+Camp Stanley, 29.4333, -98.5000
+Camp Stewart, 30.0667, -99.3333
+Camp Verde, 29.9000, -99.1000
+Camp Willow, 29.6656, -98.0683
+Camp Wood, 29.6692, -100.0119
+Campbell, 33.1481, -95.9511
+Campbell Memorial Hospital, 32.7661, -97.7964
+Campbellton, 28.7472, -98.3022
+Campo Alto, 26.2047, -98.1261
+Camps, 32.4500, -94.7333
+Campti, 31.8261, -94.0400
+Cana, 32.5744, -96.0144
+Canaan, 33.5544, -96.4014
+Canada Verde, 29.1333, -98.1500
+Canadian, 35.9128, -100.3817
+Canadian River Breaks, 35.2833, -101.8667
+Canary, 30.9933, -96.1781
+Candelaria, 30.1383, -104.6825
+Cane Junction, 29.1744, -95.9986
+Caney(Hopkins), 33.1333, -95.6000
+Caney(Matagorda), 28.9633, -95.8544
+Caney(Red River), 33.6708, -94.8817
+Caney City, 32.2253, -96.0328
+Cannon, 33.4386, -96.4836
+Canton, 32.5564, -95.8631
+Cantu, 26.3156, -98.3083
+Canutillo, 31.9114, -106.5997
+Canyon(), 34.9803, -101.9183
+Canyon,() 33.5928, -101.7311
+Canyon City, 29.8736, -98.1875
+Canyon Creek, 32.9500, -96.7333
+Canyon Creek Square, 32.9500, -96.7333
+Canyon Lake, 29.7000, -98.1333
+Canyon Lake Forest, 29.8617, -98.2628
+Canyon Springs, 29.8725, -98.2872
+Canyon Valley, 33.4011, -101.3347
+Cap Rock, 33.4833, -101.4000
+Capitol, 30.2833, -97.7333
+Capitola, 32.6222, -100.4922
+Caplen, 29.4994, -94.5231
+Capps Corner, 33.8022, -97.5075
+Caps, 32.3731, -99.8467
+Caradan, 31.5536, -98.4769
+Carancahua, 28.6964, -96.3894
+Carbon, 32.2706, -98.8283
+Carbondale, 33.3150, -94.4411
+Cardiff, 29.7858, -95.9058
+Cardinal, 32.2000, -95.8500
+Carey, 34.4711, -100.3253
+Carey Estates, 29.5667, -95.0167
+Cargray, 35.5167, -101.1750
+Carlisle(Lubbock), 33.5778, -101.9767
+Carlisle(Trinity), 30.8736, -95.2067
+Carlos, 30.5944, -96.0778
+Carlsbad, 31.6053, -100.6431
+Carlson, 30.4275, -97.4517
+Carlton, 31.9181, -98.1717
+Carmine, 30.1492, -96.6858
+Carmona, 30.9900, -94.9564
+Carnes, 34.3994, -99.7378
+Caro, 31.7550, -94.7056
+Carolina, 30.7936, -95.3967
+Carpenter, 29.3781, -98.1844
+Carpenters Bluff, 33.7544, -96.4128
+Carr, 28.7356, -96.7547
+Carretas Crossing, 26.0194, -97.2917
+Carricitos, 26.0450, -97.7094
+Carrizo Springs, 28.5217, -99.8603
+Carroll, 32.4772, -95.5200
+Carrollton, 32.9536, -96.8900
+Carson, 33.7019, -96.0056
+Carswell Air Force Base, 32.7500, -97.4333
+Carta Valley, 29.7933, -100.6744
+Carter(Denton), 33.1903, -97.1014
+Carter(Parker), 32.9067, -97.7411
+Carterville(Cass), 33.0692, -94.4719
+Carterville(Harrison), 32.6011, -94.5858
+Carthage, 32.1572, -94.3372
+Cartwright(kaufman), 32.6592, -96.2714
+Cartwright(Wood), 32.8719, -95.3711
+Casa Blanca, 28.0006, -97.9036
+Casa de Peidras, 29.8533, -101.9161
+Casa de Piedra, 29.1014, -103.0542
+Casa Piedra, 29.7383, -104.0536
+Casey, 31.5833, -106.2333
+Cash, 32.9944, -96.1078
+Cason, 33.0386, -94.8147
+Cass, 33.1950, -94.0631
+Castell, 30.7008, -98.9561
+Castle Hill Estates, 32.8672, -97.5156
+Castle Hills, 29.5231, -98.5161
+Castolon, 29.1331, -103.5139
+Castor, 31.3689, -98.5100
+Castroville, 29.3556, -98.8783
+Cat Spring, 29.8453, -96.3256
+Catarina, 28.3453, -99.6131
+Causey Place, 30.2222, -103.1064
+Cave Springs, 32.5667, -94.4167
+Caves Spring, 32.9667, -94.3992
+Caviness, 33.7578, -95.6131
+Cavitt, 31.3756, -97.5183
+Cawthon, 30.4183, -96.2428
+Cayote, 31.7686, -97.4572
+Cayuga, 31.9569, -95.9744
+Cedar Creek(Bastrop), 30.0869, -97.5006
+Cedar Creek(Waller), 30.1944, -96.0600
+Cedar Grove, 31.3847, -94.7328
+Cedar Hill(Dallas), 32.5883, -96.9558
+Cedar Hill(Froyd), 34.1433, -101.2039
+Cedar Lake, 28.9008, -95.6367
+Cedar Mills, 33.8286, -96.8194
+Cedar Park, 30.5050, -97.8200
+Cedar Point(Chambers), 29.7667, -95.0000
+Cedar Point(Nacogdoches), 31.7047, -94.4864
+Cedar Springs(Falls), 31.1778, -96.9192
+Cedar Springs(Upshur), 32.8689, -94.7344
+Cedar Valley, 30.2222, -97.9556
+Cedarvale, 32.5697, -96.0914
+Cedarview, 32.5797, -96.9664
+Cee Vee, 34.2167, -100.4500
+Cego, 31.2450, -97.1622
+Cele, 30.4411, -97.5222
+Celeste, 33.2942, -96.1944
+Celina, 33.3244, -96.7842
+Center(Shelby), 31.7953, -94.1789
+Center(Limestone), 31.5333, -96.5333
+Center City, 31.4703, -98.4086
+Center Grove, 33.1286, -94.8381
+Center Line, 30.3500, -96.5333
+Center Mill, 32.5539, -97.7642
+Center Plains, 34.3728, -101.8853
+Center Point(Camp), 33.0000, -94.9667
+Center Point(Ellis), 32.1833, -96.8833
+Center Point(Howard), 32.2333, -101.4667
+Center Point(Hunt), 33.1333, -96.1167
+Center Point(Kerr), 29.9439, -99.0361
+Center Point(Panola), 32.3167, -94.5167
+Center Point(Tarrant), 32.9353, -97.5428
+Centerview, 31.2667, -95.9833
+Centerville(Dallas), 32.8775, -96.6200
+Centerville(Leon), 31.2578, -95.9781
+Centerville(Trinity), 31.1803, -95.0428
+Centex, 29.9019, -97.9144
+Central(Angelina), 31.4272, -94.8083
+Central(Tarrant), 32.7500, -97.3333
+Central Gardens, 29.9953, -94.0139
+Central Heights(Jefferson), 29.9500, -93.9833
+Central Heights(Nacogdoches), 31.7050, -94.6767
+Central Park, 29.7500, -95.3167
+Centralia, 31.2578, -95.0397
+Cereal, 34.2025, -101.5214
+Cerebral Palsy Treatment Center, 33.5622, -101.8508
+Cestohowa, 29.0097, -97.9344
+Chaffee Village, 31.1294, -97.7614
+Chaffin Crossing, 31.4558, -99.3986
+Chaffin Place, 29.9808, -104.4572
+Chalk, 33.8783, -100.2231
+Chalk Bluff, 31.5667, -97.1667
+Chalk Hill, 32.3528, -94.6508
+Chalk Mountain, 32.1542, -97.9106
+Chalmers, 29.0708, -95.9614
+Chalybeate, 32.9667, -95.2833
+Chamberlin, 36.1486, -102.3839
+Chambers Memorial Hospital, 29.7517, -94.6856
+Chambersville, 33.3061, -96.6356
+Chambliss, 33.2947, -96.4950
+Champion, 32.3586, -100.6200
+Chance, 30.3500, -96.5333
+Chancellor, 30.6925, -103.1736
+Chandler, 32.3078, -95.4797
+Chaney, 32.3650, -98.6203
+Channelview, 29.7758, -95.1144
+Channelwood, 29.7667, -95.1500
+Channey Crossing, 30.7203, -96.1675
+Channing, 35.6836, -102.3297
+Chapel Hill, 32.3111, -95.1917
+Chapin, 32.5378, -97.6753
+Chapman, 32.1497, -94.6331
+Chapman Ranch, 27.5833, -97.4500
+Chappel, 31.0556, -98.5706
+Chappell Hill, 30.1425, -96.2567
+Charco, 28.7403, -97.6153
+Charleston(Delta), 33.3864, -95.5336
+Charleston(Dallas), 32.7667, -96.6167
+Charlie, 34.0961, -98.3153
+Charlotte, 28.8617, -98.7061
+Chase, 28.3667, -97.6667
+Chase Field, 28.3833, -97.7000
+Chat, 32.0167, -97.1167
+Chatfield, 32.2414, -96.4072
+Chatt, 31.9436, -97.0894
+Cheapside, 29.2781, -97.4028
+Cheek, 29.9833, -94.2025
+Chenango, 29.2539, -95.4586
+Cheneyboro, 31.9575, -96.3483
+Cherokee(San Saba), 30.9822, -98.7072
+Cherokee(Tyler), 30.8611, -94.4897
+Cherokee Landing, 32.0622, -95.4281
+Cherry Mountain, 30.3825, -98.9231
+Cherry Spring, 30.4831, -99.0089
+Chester, 30.9261, -94.5964
+Chesterville, 29.6097, -96.2072
+Cheyenne, 31.9833, -103.1333
+Chico, 33.2958, -97.7986
+Chicota, 33.8689, -95.5708
+Chief, 32.5833, -96.2833
+Chihuahua, 26.2247, -98.4133
+Childress, 34.4264, -100.2036
+Chillicothe, 34.2564, -99.5164
+Chilton, 31.2800, -97.0639
+Chimney Marine Hospital, 29.2897, -94.8144
+China, 30.0478, -94.3356
+China Creek, 31.2589, -98.7894
+China Grove(Bexar), 29.3886, -98.3486
+China Grove(Brazoria), 29.3125, -95.4564
+China Grove(Scurry), 32.5300, -100.8169
+China Springs, 31.6522, -97.3075
+Chinati, 29.5500, -104.3833
+Chinquapin, 28.7575, -95.7736
+Chinquapin, 31.4028, -94.0992
+Chinquapin Landing, 28.7492, -95.7661
+Chipley, 28.7864, -97.0356
+Chireno, 31.4992, -94.3517
+Chisholm, 32.8381, -96.3714
+Chispa, 30.7444, -104.6969
+Chita, 30.9364, -95.2081
+Choate, 28.7644, -97.7428
+Chocolate Bayou, 29.4000, -95.2333
+Chocolate Springs, 29.3044, -95.2619
+Choice, 31.6994, -94.1453
+Chriesman, 30.5992, -96.7706
+Christine, 28.7889, -98.4969
+Christoval, 31.1933, -100.4983
+Chub, 32.0239, -102.0189
+Chuckville, 32.0992, -98.8997
+Chumley, 31.5103, -94.0006
+Chunky, 35.3994, -101.8403
+Church Hill, 32.1500, -94.8000
+Churchill Bridge, 29.0333, -95.5667
+Cibolo, 29.5614, -98.2267
+Cielo Vista, 31.7878, -106.3800
+Cima, 30.9400, -94.4017
+Cipres, 26.6886, -98.3197
+Circle(Cherokee), 31.8011, -95.0086
+Circle(Lamb), 34.1833, -102.2333
+Circle Back, 34.0667, -102.5333
+Circleville, 30.6372, -97.4353
+Cisco, 32.3881, -98.9789
+Cistern, 29.8156, -97.2183
+Citrus City, 26.3261, -98.3850
+City Tubercular Hospital, 29.7583, -95.4031
+City, Arroyo, 26.3328, -97.4392
+City-by-the-Sea, 27.9514, -97.1047
+Clairemont, 33.1664, -100.7522
+Clairette, 32.0392, -98.1186
+Clara, 33.9500, -98.6667
+Clardy, 33.5258, -95.4319
+Clarendon, 34.9378, -100.8878
+Clareville, 28.3222, -97.8708
+Clark, 30.3919, -94.7661
+Clarks, 28.6167, -96.6333
+Clarkson, 30.9950, -96.9247
+Clarksville, 33.6106, -95.0525
+Clarksville City, 32.5294, -94.9028
+Clarktown, 31.1719, -93.7636
+Clarkwood, 27.7842, -97.5394
+Claude, 35.1117, -101.3628
+Clauene, 33.4617, -102.3756
+Clawson, 31.4006, -94.7925
+Clay, 30.3892, -96.3433
+Clays Corner, 34.3858, -102.7161
+Clayton(Jefferson), 29.9500, -93.9833
+Clayton(Panola), 32.0981, -94.4747
+Claytonville(Swisher), 34.3753, -101.5744
+Claytonville(Fisher), 32.6150, -100.5256
+Clear Creek, 35.9394, -100.3256
+Clear Lake, 33.0781, -96.4950
+Clear Lake City, 29.5500, -95.1167
+Clear Lake Shores, 29.5472, -95.0319
+Clear Springs(Guadalupe), 29.6758, -98.0594
+Clear Springs(Nacogdoches), 31.4672, -94.3869
+Clearview, 30.0425, -97.3353
+Clearwater, 33.0000, -95.2011
+Clearwater Cove, 28.0900, -97.8675
+Cleburne, 32.3475, -97.3864
+Clegg, 28.1225, -98.2650
+Clemons, 29.8425, -96.0408
+Clemville, 28.9958, -96.1408
+Cleo, 30.6036, -99.8747
+Cleta, 34.9253, -101.9261
+Cleveland(Liberty), 30.3411, -95.0853
+Cleveland(Coleman), 31.6767, -99.2533
+Clever Creek, 31.2000, -100.5000
+Click, 30.5631, -98.5736
+Cliffside, 35.2650, -101.9322
+Clifton(Bosque), 31.7822, -97.5764
+Clifton(Van Zandt), 32.7167, -96.0000
+Clifton Beach, 29.5111, -94.9769
+Climax(Collin), 33.2047, -96.4494
+Climax(Nacogdches), 31.4886, -94.6931
+Cline, 29.2431, -100.0825
+Clint, 31.5922, -106.2236
+Clinton(De Witt), 29.1000, -97.2833
+Clinton(Hunt), 33.1033, -96.2356
+Clinton Park, 29.7403, -95.2572
+Clodine, 29.7072, -95.6878
+Cloptins Crossing, 29.9803, -98.1153
+Close City, 33.2108, -101.4867
+Cloudy, 32.7333, -96.9833
+Cloverleaf, 29.7781, -95.1717
+Clower, 32.5428, -95.6944
+Club Lake Estates, 32.3333, -95.3000
+Club of Christ Hospital, 32.4406, -94.3472
+Clute, 29.0244, -95.3986
+Clutter Point, 33.5081, -96.0933
+Clyde, 32.4058, -99.4933
+Coady, 29.7842, -95.0161
+Coahoma, 32.2964, -101.3058
+Coal Mine, 29.2264, -98.8119
+Coalville, 32.5756, -98.3319
+Cobb, 32.7142, -96.1000
+Coble, 33.5950, -102.5025
+Coburn, 36.0664, -100.1531
+Cochran, 30.0286, -96.1292
+Cockrell Hill, 32.7361, -96.8867
+Codman, 35.6400, -100.7531
+Coesfield, 33.8183, -97.0317
+Coffee City, 32.1158, -95.4992
+Coffeeville, 32.8292, -94.7575
+Cofferville, 34.0108, -102.3253
+Coit, 31.3831, -96.6711
+Coke, 32.9250, -95.4350
+Colaboz, 26.1333, -97.6333
+Cold Springs, 31.2417, -97.6164
+Coldhill, 32.3333, -95.3000
+Coldspring, 30.5922, -95.1292
+Coldwater, 36.4553, -102.6292
+Cole, 32.7006, -96.9206
+Coleman, 31.8272, -99.4261
+Coletoville, 28.7592, -97.1458
+Coleyville, 34.2339, -100.3789
+Colfax, 32.5103, -95.7325
+Colita, 30.8836, -95.0094
+Collado, 30.9481, -104.8864
+College Hill, 33.4156, -94.6128
+College Station, 30.6278, -96.3342
+Collegeport, 28.7250, -96.1747
+Colleyville, 32.8808, -97.1547
+Collier, 31.1675, -103.5831
+Collin, 33.1986, -96.8161
+Collins, 31.0011, -93.9744
+Collins Memorial Hospital, 33.2156, -96.6267
+Collinsville, 33.5614, -96.9108
+Colmesneil, 30.9078, -94.4219
+Cologne, 28.7053, -97.1814
+Colonial, 31.5500, -97.1667
+Colonial Hospital, 32.7400, -96.2814
+Colony, 29.7689, -97.1786
+Colorado, 29.9856, -97.1339
+Colorado City, 32.3881, -100.8642
+Colquitt, 32.7953, -96.3572
+Coltexo, 35.4333, -100.8000
+Colton, 30.1494, -97.6969
+Columbia Heights, 29.3697, -98.5264
+Columbus, 29.7064, -96.5394
+Comal, 29.6453, -98.2233
+Comanche, 31.8972, -98.6033
+Comanche Crossing, 29.5733, -97.2708
+Combes, 26.2483, -97.7336
+Combine, 32.5883, -96.5083
+Cometa, 28.6644, -100.0189
+Comfort, 29.9675, -98.9047
+Commerce, 33.2469, -95.8997
+Como, 33.0606, -95.4719
+Comptons, 29.0886, -103.0811
+Comstock, 29.6842, -101.1731
+Comyn, 32.0728, -98.4700
+Concan, 29.4950, -99.7122
+Concepcion, 27.3961, -98.3575
+Concho, 31.5367, -99.8111
+Concord(Freestone), 31.5247, -96.0567
+Concord(Cherokee), 32.0700, -95.0461
+Concord(Angelina), 31.1233, -94.2525
+Concord(Upshur), 32.8253, -94.9106
+Concord(Hunt), 33.1144, -96.1558
+Concord(Leon), 31.2567, -96.1442
+Concord(Rusk), 31.9164, -94.5883
+Concordia, 27.6022, -97.7067
+Concrete, 29.2381, -97.2928
+Cone, 33.7972, -101.3872
+Conlen, 36.2353, -102.2369
+Connell, 30.1014, -93.9944
+Connor, 30.9647, -95.8125
+Conoley, 30.5581, -97.1706
+Conquista Crossing, 28.9425, -98.0569
+Conroe, 30.3117, -95.4558
+Content, 31.9833, -99.6333
+Converse, 29.5178, -98.3158
+Conway, 35.2078, -101.3808
+Coody Crossing, 33.1006, -99.4711
+Cook, 33.6119, -97.1275
+Cook Memorial Hospital, 32.7469, -97.3392
+Cooks Point, 30.6167, -96.6167
+Cooks Store, 31.8333, -95.8333
+Cookville, 33.1856, -94.8542
+Cool, 32.8000, -98.0008
+Coolidge, 31.7539, -96.6497
+Coon Memorial Hospital, 36.0517, -102.5200
+Cooper, 33.3733, -95.6881
+Cooper Creek, 33.2403, -97.0811
+Copano Village, 28.0878, -97.0581
+Copeland, 32.2397, -95.2717
+Copeville, 33.0794, -96.4153
+Coppell, 32.9544, -97.0147
+Copper Canyon, 33.1167, -97.1833
+Copperas Cove, 31.1239, -97.9028
+Corbet, 32.0064, -96.5367
+Corbyn, 29.6486, -98.2347
+Cordele, 29.1347, -96.6297
+Corinth(Denton), 33.1539, -97.0644
+Corinth(Jones), 32.8542, -99.8689
+Corinth(Leon), 31.3728, -96.0028
+Corinth(Montague), 33.8447, -97.5217
+Corinth(Van Zandt), 32.6833, -95.7167
+Corlena, 36.3203, -102.9389
+Corley, 33.3261, -94.3942
+Corn Hill, 30.8067, -97.6147
+Corner School, 31.4797, -96.8433
+Corner Windmill(Brewster), 29.6514, -103.0794
+Corner Windmill(Culberson), 31.0644, -104.8700
+Corner Windmill(King), 33.6189, -100.5117
+Corner Windmill(Midland), 31.8336, -102.1539
+Corner Windmill(Oldham), 35.5561, -102.8353
+Corner Windmill(Jeff Davis), 30.8603, -103.7489
+Corner Windmill(Val Verde), 30.1597, -100.9192
+Cornersville, 32.9667, -95.2833
+Cornett, 33.1294, -94.5744
+Cornudas, 31.7797, -105.4706
+Coronado, 31.7333, -106.3500
+Coronado Hills, 31.8281, -106.5269
+Corpus Christi, 27.8003, -97.3961
+Corpus Christi West, 27.8500, -97.7500
+Corral City, 33.1167, -97.1833
+Corrigan, 30.9967, -94.8269
+Corry, 34.0267, -102.1008
+Corsicana, 32.0953, -96.4686
+Corsicana Junction, 32.1000, -96.5167
+Coryell, 31.5461, -97.6181
+Cost, 29.4372, -97.5286
+Cotton(Grimes), 30.8314, -95.8944
+Cotton(Fannin), 33.5833, -96.1833
+Cotton Center(Fannin), 33.5097, -96.1217
+Cotton Center(Hale), 33.9931, -101.9925
+Cotton Flat, 31.9289, -102.0594
+Cotton Gin, 31.6808, -96.3603
+Cotton Mill, 33.7500, -96.5667
+Cotton Patch, 28.9839, -97.6161
+Cottondale, 33.0658, -97.7044
+Cottonwood(Upshur), 32.2058, -99.2042
+Cottonwood(Brazos), 30.8286, -96.3339
+Cottonwood(Erath), 32.0892, -98.2894
+Cottonwood(Liberty), 29.9169, -94.5161
+Cottonwood(McLennan), 31.8272, -97.0414
+Cottonwood(Madison), 30.9131, -96.0028
+Cotulla, 28.4367, -99.2347
+Coughlin, 30.1867, -93.8578
+Coughran, 28.9442, -98.4133
+Country Campus, 30.7167, -95.5500
+Country Club Estates, 31.8667, -102.3667
+Country Club Terrace, 28.8000, -96.9833
+County Line(Camp), 33.0000, -94.9667
+County Line(Nacogdches), 31.7217, -94.9372
+County Line(Hale), 33.6833, -102.0000
+Coupland, 30.4597, -97.3883
+Courchesne, 31.7939, -106.5317
+Courtney(Martin), 32.1467, -101.9056
+Courtney(Grimes), 30.2669, -96.0597
+Cove(Chambers), 29.7667, -95.0000
+Cove(Orange), 30.0700, -93.7400
+Cove City, 30.0667, -93.7500
+Cove Springs, 32.0097, -95.3461
+Covington, 32.1783, -97.2578
+Cowden Place, 31.7258, -102.8033
+Cowley, 33.0097, -96.7736
+Cox, 32.7333, -94.9500
+Coxville, 30.4014, -97.6789
+Coy City, 28.8244, -98.0400
+Coyanosa, 31.2428, -103.0642
+Coymack, 31.1800, -96.8422
+Coyote Corner, 32.1069, -102.7239
+Coyote Place, 31.7461, -105.8553
+Cozart, 32.3853, -99.9628
+Cozy Corner, 29.8594, -96.8472
+Crabapple, 30.4428, -98.8372
+Crabb, 29.5381, -95.7097
+Crabbs Prairie, 30.7539, -95.6489
+Craft, 31.9181, -95.2353
+Crafton, 33.3692, -97.9056
+Craig, 32.1500, -94.8000
+Crandall, 32.6278, -96.4556
+Crane, 31.3972, -102.3497
+Cranell, 28.1678, -97.3925
+Cranes Mill, 29.9206, -98.2900
+Cranfills Gap, 31.7736, -97.8256
+Crawford, 31.5342, -97.4428
+Creagleville, 32.6833, -95.7167
+Creath, 31.4478, -95.2231
+Crecy, 31.2011, -95.0550
+Creechville, 32.3425, -96.5289
+Creedmoor, 30.0897, -97.7336
+Crescent, 29.3167, -96.1000
+Crescent Center, 27.8794, -97.3219
+Crescent Heights, 32.2000, -95.8500
+Cresson, 32.5325, -97.6175
+Cresthaven, 29.5167, -98.5167
+Crestwood, 31.8667, -102.3667
+Crews, 31.9667, -99.9667
+Crimcrest, 32.1500, -94.8172
+Cripple Childrens Hospital, 31.5581, -97.1547
+Crisp, 32.3978, -96.5808
+Crockett, 31.3181, -95.4564
+Crockett Heights, 30.7031, -101.1144
+Cronin, 31.6761, -95.6164
+Crosby, 29.9117, -95.0619
+Crosbyton, 33.6600, -101.2375
+Cross(McMullen), 28.9167, -98.5500
+Cross(Grimes), 30.8100, -96.1028
+Cross Cut, 32.0336, -99.1322
+Cross Plains, 32.1261, -99.1650
+Cross Road, 33.6994, -95.2731
+Cross Roads(Comanche), 31.9500, -98.7333
+Cross Roads(Fisher), 32.7986, -100.5081
+Cross Roads(Henderson), 32.0489, -95.9672
+Cross Roads(Leon), 31.0833, -95.9239
+Cross Roads(Rusk), 32.3311, -94.7922
+Cross Roads(Denton), 33.3000, -96.9833
+Crossroad Store, 31.7339, -97.6650
+Crossroads(Camp), 32.9319, -94.9608
+Crossroads(Delta), 33.4456, -95.7050
+Crossroads(Harrison), 32.4483, -94.2375
+Crossroads(Milam), 30.9642, -96.7911
+Crossroads(Reagan), 31.5650, -101.6069
+Crossroads Community Center, 33.0728, -94.5817
+Crossroads School(Abandoned), 31.6558, -100.1089
+Croton, 33.6758, -100.7475
+Crow(Hidalgo), 26.2461, -98.5192
+Crow(Wood), 32.6156, -95.3094
+Crowell, 33.9839, -99.7244
+Crowley, 32.5789, -97.3622
+Crown, 28.9411, -98.7397
+Crowther, 28.5883, -98.3917
+Crume Gin, 34.2725, -101.5197
+Crusher, 31.0669, -104.9619
+Cruz Calle, 27.3867, -98.2703
+Cryer Creek, 32.1292, -96.6567
+Crystal Beach, 29.4569, -94.6394
+Crystal City, 28.6772, -99.8278
+Crystal Falls, 32.8956, -98.9000
+Crystal Lake, 31.7667, -95.6333
+Cuadrilla, 31.5331, -106.2000
+Cuatro Caminos, 30.8558, -103.5933
+Cuba, 32.3139, -97.2689
+Cude Crossing Windmill, 28.8789, -99.2050
+Cuero, 29.0936, -97.2889
+Cuevitas(Hidalgo), 26.2625, -98.5778
+Cuevitas(Jim Hogg), 26.8256, -98.8611
+Culleoka, 33.1311, -96.4917
+Cumby, 33.1372, -95.8392
+Cummins Crossing, 30.8022, -97.1647
+Cundiff, 33.3167, -97.9981
+Cuney, 32.0319, -95.4172
+Cunningham, 33.4264, -95.3572
+Currie, 31.8636, -96.4433
+Curry Crossing, 31.2028, -97.6372
+Curtis, 30.9211, -94.0644
+Curvitas, 26.2333, -98.5667
+Cushing, 31.8144, -94.8403
+Cusseta, 33.1622, -94.4572
+Custer City, 33.6828, -97.0497
+Cut, 31.2167, -95.4833
+Cut and Shoot, 30.3167, -95.4667
+Cutbert, 32.4814, -101.0317
+Cuthand, 33.4675, -95.0553
+Cuthbert, 32.4000, -100.8667
+Cuyler, 35.3892, -101.2725
+Cyclone, 31.0275, -97.1506
+Cypress(Harris), 29.9689, -95.6969
+Cypress(Franklin), 33.0439, -95.2689
+Cypress Bend, 29.8500, -95.5000
+Cypress Creek, 30.0172, -98.9767
+Cypress Creek Estates, 29.9667, -95.7000
+Cypress Mill, 30.3808, -98.2503

@@ -1,0 +1,321 @@
+Iago, 29.2778, -95.9636
+Iatan, 32.3667, -101.0167
+Ida, 33.5750, -96.4897
+Idalou, 33.6664, -101.6825
+Idlewild, 32.7333, -96.9833
+Idyle Hour Acres, 30.4261, -97.6747
+Iglehart, 30.2586, -97.7067
+Ike(Ellis), 32.4036, -96.7700
+Ike(Live Oak), 28.3911, -98.1542
+Illinois Bend, 33.8817, -97.4869
+Impact, 32.5000, -99.7500
+Imperial, 31.2728, -102.6922
+Inadale, 32.5408, -100.6828
+Inari, 28.5139, -97.0539
+Independence, 30.3192, -96.3464
+India, 32.5250, -96.6158
+Indian Creek, 31.5231, -98.9797
+Indian Gap, 31.6628, -98.4131
+Indian Hills, 31.0328, -93.7592
+Indian Hot Springs, 30.8261, -105.3169
+Indian Rock, 32.7333, -94.9500
+Indianola, 28.5117, -96.4872
+Indio, 29.7175, -104.5372
+Industrial, 32.7833, -96.8167
+Industry, 29.9722, -96.5019
+Inez, 28.9036, -96.7878
+Ingleside, 27.8775, -97.2114
+Ingleside-on-the-Bay, 27.8292, -97.2231
+Ingram, 30.0772, -99.2400
+Inks Lake Village, 30.7500, -98.4167
+Inwood, 32.9306, -96.8214
+Iola, 30.7717, -96.0747
+Iona, 32.6811, -97.5539
+Iowa Colony, 29.4822, -95.4153
+Iowa Park, 33.9514, -98.6683
+Ira, 32.5819, -101.0017
+Iraan, 30.9139, -101.8975
+Irby, 33.1797, -99.5222
+Iredell, 31.9850, -97.8717
+Ireland, 31.5667, -97.9650
+Irene, 31.9919, -96.8711
+Ironton, 31.9189, -95.3733
+Irving, 32.8139, -96.9486
+Irvington, 29.8333, -95.3833
+Irwin, 36.1917, -102.3114
+Iser, 31.3708, -105.9222
+Isla(Sabine), 31.4333, -93.8500
+Isla(EL Paso), 31.4872, -106.2058
+Island(Madison), 31.0333, -95.7500
+Island(Galveston), 29.3000, -94.8333
+Islitas, 27.6669, -99.6528
+Italy, 32.1839, -96.8844
+Itasca, 32.1594, -97.1497
+Iuka, 29.0456, -98.7381
+Ivan, 32.8744, -98.7331
+Ivanhoe, 33.7131, -96.1436
+Iverson, 32.1167, -96.9500
+Izoro, 31.2942, -98.0753
+J and E Junction, 30.6689, -93.8894
+J and L Ranchland, 29.9333, -95.2833
+J Frank Dobie, 29.4000, -98.4167
+Jacinto City, 29.7672, -95.2336
+Jacksboro, 33.2183, -98.1583
+Jackson(Van Zandt), 32.4814, -95.9294
+Jackson(Marion), 32.7361, -94.5811
+Jackson(Shelby), 31.9339, -94.0597
+Jackson Crossing, 31.2483, -97.8375
+Jacksonville, 31.9636, -95.2703
+Jacobia, 33.2200, -96.0542
+Jacobs, 32.2667, -94.9833
+Jagoe, 33.1736, -97.1489
+Jamaica Beach, 29.3000, -94.8333
+James(Upshur), 32.6933, -94.7428
+James(Houston), 31.3667, -95.1833
+James(Shelby), 31.8592, -94.1156
+James Moody, 28.8000, -96.9833
+Jamestown(Newton), 30.9228, -93.8261
+Jamestown(Smith), 32.5858, -95.5842
+Jappa, 30.7500, -98.0500
+Jardin, 33.3294, -95.9181
+Jarrell, 30.8247, -97.6042
+Jarvis, 31.7550, -95.4447
+Jarvis College, 32.5833, -95.2000
+Jasper, 30.9200, -93.9964
+Jasper Heights, 32.5456, -94.3239
+Java, 31.7842, -95.3200
+Jay Ray, 29.6669, -96.4297
+Jayell, 32.3861, -99.3233
+Jayton, 33.2481, -100.5733
+Jean, 33.2961, -98.6161
+Jeanetta, 29.7206, -95.5258
+Jeans, 31.0167, -94.3833
+Jeddo, 29.8086, -97.3144
+Jefferson, 32.7572, -94.3450
+Jefferson Davis Hospital, 29.7603, -95.3839
+Jenkins(Madison), 30.9750, -95.8589
+Jenkins(Morris), 32.9761, -94.7183
+Jennings, 33.5797, -95.4661
+Jensen Drive, 29.8000, -95.3333
+Jentsch Acres, 29.6931, -98.1575
+Jericho(Donley), 35.1731, -100.9078
+Jericho(Shelby), 31.7058, -94.2378
+Jermyn, 33.2642, -98.3881
+Jersey Village, 29.8875, -95.5628
+Jester, 31.9500, -96.6167
+Jewell, 31.5028, -97.1958
+Jewett, 31.3614, -96.1439
+Jiba, 32.5153, -96.2758
+Jim Ned, 32.1667, -99.8333
+Jinks Branch, 30.6344, -97.8911
+Joaquin, 31.9656, -94.0536
+Joe, 33.7994, -96.5303
+Joe Pool, 32.7167, -96.8500
+Joel, 34.8606, -102.3011
+John Allen, 29.7833, -95.4000
+John Foster, 29.7000, -95.2000
+Johnfarris, 34.2200, -101.2108
+Johnson(Montgomery), 30.2003, -95.4619
+Johnson(Terry), 33.2267, -102.4631
+Johnson City, 30.2767, -98.4117
+Johnson Space Center, 29.5667, -95.0833
+Johnsons Station, 32.6919, -97.1278
+Johnstone, 29.3811, -100.7586
+Johnstown(Montgomery), 30.3167, -95.4667
+Johnstown(Van Zandt), 32.7167, -96.0000
+Johnsue, 29.7858, -95.8764
+Johnsville, 32.1458, -98.0258
+Johntown, 33.4228, -95.1694
+Joiner, 29.8886, -96.7903
+Joinerville, 32.1778, -94.9006
+Joliet, 29.7692, -97.6789
+Jolly, 33.8639, -98.3492
+Jollyville, 30.4425, -97.7747
+Jonah, 30.6378, -97.5406
+Jones, 32.6083, -95.6742
+Jones Creek(Brazoria), 28.9683, -95.4550
+Jones Creek(Wharton), 29.2867, -96.3125
+Jones Hospital, 33.6378, -96.6239
+Jones Prairie, 30.9628, -96.8347
+Jonesboro, 31.6144, -97.8764
+Jonestown, 30.4953, -97.9231
+Jonesville, 32.4978, -94.1108
+Joplin, 33.0936, -97.9944
+Joppa, 30.8253, -98.0314
+Jordan, 29.9406, -97.3544
+Jordans Store, 31.7667, -93.8667
+Josephine, 33.0611, -96.3069
+Joshua, 32.4614, -97.3878
+Josselet, 33.2347, -99.7039
+Josserand, 31.0350, -95.0894
+Jot 'Em Down, 33.4167, -95.9333
+Jourdanton, 28.9178, -98.5461
+Joy(Clay), 33.5761, -98.2156
+Joy(Smith), 32.5667, -94.9167
+Jozye, 31.0167, -95.9167
+Jubilee Springs, 31.1767, -97.4989
+Jud, 33.2822, -99.9581
+Judkins, 31.7175, -102.6322
+Judson, 32.5825, -94.7533
+Juilliard, 35.3186, -101.8092
+Julian, 26.7950, -97.9550
+Juliff, 29.4500, -95.4753
+Jumbo, 34.7039, -102.2817
+Junction, 30.4892, -99.7717
+Junction Windmill, 30.2694, -99.7000
+Juno, 30.1517, -101.1150
+Jupiter Pharmacy, 32.9500, -96.7333
+Justiceburg, 33.0428, -101.2025
+Justin, 33.0847, -97.2958
+Kadane Corner, 33.8578, -98.8383
+Kaffir, 34.6333, -101.8203
+Kalgary, 33.4089, -101.1481
+Kamay, 33.8578, -98.8078
+Kamey, 28.6358, -96.7431
+Kanawha, 33.8614, -95.2528
+Kane, 26.2089, -98.2667
+Karen, 30.2561, -95.7014
+Karnack, 32.6678, -94.1703
+Karnes City, 28.8847, -97.9006
+Karon, 28.4786, -98.0019
+Katemcy, 30.9125, -99.2536
+Katy, 29.7856, -95.8242
+Kaufman, 32.5889, -96.3086
+Kay Bee Heights, 31.1183, -97.8311
+Kayare, 26.1833, -97.6500
+Kearny, 28.3417, -99.5358
+Keechi, 31.5167, -95.9531
+Keefer, 30.1797, -95.1983
+Keeler, 32.5378, -97.3675
+Keelersville, 30.7358, -97.5181
+Keenan, 30.3208, -95.6453
+Keene, 32.3967, -97.3236
+Keeter, 33.0344, -97.6128
+Keightley Hospital, 29.6067, -95.4389
+Keith, 30.6450, -96.1011
+Keithton, 30.8661, -93.9233
+Kelland Heights, 29.4036, -98.6472
+Keller, 32.9344, -97.2514
+Keller Corner, 25.9167, -97.4833
+Kellerville, 35.3717, -100.5025
+Kellogg, 33.2092, -96.1508
+Kelly, 33.3625, -96.6186
+Kelly Air Force Base, 29.3833, -98.5833
+Kellyville, 32.7792, -94.4092
+Kelsay(Jim Hogg), 26.9500, -98.1333
+Kelsay(Starr), 26.3414, -98.7397
+Kelsey, 32.7317, -95.0494
+Kelton, 35.4008, -100.1125
+Keltys, 31.3614, -94.7508
+Kemah, 29.5425, -95.0203
+Kemp, 32.4425, -96.2297
+Kempner, 31.0808, -98.0022
+Kendalia, 29.9689, -98.5219
+Kendleton, 29.4506, -95.9944
+Kenedy, 28.8189, -97.8483
+Kenefick, 30.1089, -94.8581
+Kennard, 31.3594, -95.1831
+Kennedale, 32.6467, -97.2256
+Kennedy Shores, 25.9167, -97.4833
+Kennemer Crossing, 33.4542, -95.5314
+Kenney, 30.0475, -96.3267
+Kensing, 33.4058, -95.4314
+Kent, 31.0692, -104.2167
+Kentucky Town, 33.5217, -96.4386
+Kentwood Manor, 29.5989, -98.4617
+Kenwood, 32.7119, -96.9036
+Kenwood Place, 29.9167, -95.3333
+Keokuk, 32.5108, -94.5017
+Kerens, 32.1331, -96.2275
+Kermit, 31.8575, -103.0922
+Kerrick, 36.4956, -102.2422
+Kerrville, 30.0472, -99.1400
+Kersting Hospital, 30.0689, -94.7983
+Kevin, 30.3000, -95.1167
+Key, 32.7333, -101.8000
+Keys Crossing, 31.4789, -99.0253
+Kickapoo, 32.0500, -95.5000
+Kildare, 32.9431, -94.2481
+Kildare Junction, 32.9083, -94.1883
+Kilgore(Goliad), 28.7694, -97.2964
+Kilgore(Gregg), 32.3861, -94.8756
+Killeen, 31.1169, -97.7275
+Kilman Hospital, 32.1700, -96.0147
+Kilowatt, 30.1000, -93.7667
+Kimball(Hansford), 36.3281, -101.2733
+Kimball(Bosque), 32.0667, -97.5000
+Kimble Hospital, 30.4978, -99.7797
+Kimbro, 30.3500, -97.5500
+Kinard Estates, 30.1742, -93.7903
+Kincheonville, 30.2033, -97.8347
+King(Red River), 33.5833, -94.9167
+King(Coryell), 31.3794, -97.9144
+King(Hartley), 35.9044, -102.7186
+King City, 30.3000, -95.1167
+Kingola, 34.1333, -99.1500
+Kings Village, 30.4356, -97.6892
+Kingsbury, 29.6478, -97.8278
+Kingsland, 30.6581, -98.4403
+Kingsley, 32.9000, -96.6167
+Kingsmill, 35.4883, -101.0592
+Kingsmill Camp, 35.4986, -101.0422
+Kingston, 33.2528, -96.1764
+Kingsville, 27.5156, -97.8558
+Kingsville Station, 27.5000, -97.8167
+Kingswood, 32.5714, -96.9744
+Kingwood, 30.0333, -95.2500
+Kinkler, 29.5339, -96.8989
+Kinsloe, 32.4336, -94.8242
+Kinwood, 29.9117, -95.3022
+Kiomatia, 33.8892, -95.2228
+Kirby, 29.4631, -98.3853
+Kirbyville, 30.6603, -93.8925
+Kirk, 31.5869, -96.7278
+Kirkland, 34.3792, -100.0611
+Kirkpatrick Addition, 32.3333, -95.3000
+Kirtley, 29.9669, -97.0975
+Kirvin, 31.7664, -96.3300
+Kitalou, 33.6547, -101.7267
+Kitchenville, 30.2333, -97.7833
+Kittrell, 30.9500, -95.3833
+Kleberg, 32.6714, -96.6156
+Klein, 30.0475, -95.5322
+Klondike(Dawson), 32.5589, -101.9567
+Klondike(Delta), 33.3297, -95.7578
+Klump, 30.1203, -96.4906
+Knapp, 32.6514, -101.1181
+Knickerbocker, 31.2664, -100.6228
+Knight Crossing, 31.4319, -99.3406
+Knights Bluff Landing, 33.2389, -94.2553
+Knippa, 29.2950, -99.6369
+Knob Hill, 32.2589, -98.1428
+Knoblaw, 35.5497, -102.8947
+Knolle, 27.9739, -97.8242
+Knott, 32.4025, -101.6408
+Knox City, 33.4181, -99.8186
+Knoxville, 30.3000, -99.2500
+Koerth, 29.3089, -96.9964
+Kohrville, 30.0119, -95.5853
+Kokernot, 29.4428, -97.2664
+Kokomo, 32.2828, -98.7047
+Komensky, 29.5719, -97.0458
+Koockville, 30.7569, -99.2497
+Koppe, 30.5722, -96.3261
+Kopperl, 32.0697, -97.5036
+Kosciusko, 29.1053, -97.9503
+Kosmos, 27.9414, -97.1158
+Kosse, 31.3075, -96.6317
+Kossuth, 31.7422, -95.4986
+Kountze, 30.3714, -94.3122
+Kovar, 29.9017, -97.2136
+Krebsville, 29.9903, -96.5844
+Krem, 32.9000, -96.6167
+Kress, 34.3664, -101.7481
+Kreutzberg, 29.8633, -98.6750
+Kriebaum Place, 30.2089, -103.0869
+Krugerville, 33.3000, -96.9833
+Krum, 33.2614, -97.2378
+Kubala Store, 29.0692, -97.4908
+Kurten, 30.7869, -96.2639
+Kyle, 29.9889, -97.8769
+Kyote, 29.0264, -98.7897

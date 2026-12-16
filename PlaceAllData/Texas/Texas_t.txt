@@ -1,0 +1,251 @@
+T and P Hospital, 32.5475, -94.3825
+T C U, 32.7333, -97.3333
+T W U, 33.2167, -97.1333
+Tabor, 30.7956, -96.3708
+Tacoma, 32.1500, -94.3333
+Tacubaya, 26.9197, -98.2742
+Tadmor, 31.4289, -95.1756
+Taft, 27.9786, -97.3983
+Taft Southwest, 27.9833, -97.4000
+Tahoka, 33.1667, -101.7933
+Taiton, 29.1833, -96.2833
+Talbert Crossing, 34.3494, -99.7803
+Talco, 33.3625, -95.1044
+Talley, 28.9831, -103.1836
+Talpa, 31.7764, -99.7092
+Talty, 32.6831, -96.3853
+Tam Anne, 34.5308, -102.5189
+Tamberg, 29.9092, -96.7192
+Tamega, 30.7500, -98.0500
+Tamina, 30.1783, -95.4414
+Tanglewood, 30.4975, -96.9861
+Tankersley, 31.3494, -100.6431
+Tanner Settlement, 30.2092, -94.7036
+Tarkington Prairie, 30.3000, -95.1167
+Tarleton, 32.2167, -98.2167
+Tarpley, 29.6569, -99.2761
+Tarrant, 32.8167, -97.0769
+Tarver, 31.9500, -97.3167
+Tarzan, 32.3053, -101.9747
+Tascosa, 35.5111, -102.2508
+Tate Springs, 32.6811, -97.1931
+Tatsie, 30.7933, -96.6019
+Tatsie Crossing, 30.8008, -96.6064
+Tatum, 32.3158, -94.5164
+Tavener, 29.5400, -95.9892
+Taylor, 30.5706, -97.4092
+Taylor Hospital, 33.5900, -101.8697
+Taylor Lake Village, 29.5833, -95.0500
+Taylor Town, 33.4564, -95.4500
+Taylorsville, 29.8958, -97.4978
+Taylorville, 33.4167, -96.0500
+Tazewell, 33.0567, -95.6197
+Teague, 31.6269, -96.2836
+Teaselville, 32.1478, -95.4044
+Tech, 33.5667, -101.8667
+Tecifie, 32.5086, -100.3233
+Tecula, 32.0197, -95.2092
+Tehuacana, 31.7411, -96.5467
+Telegraph, 30.3272, -99.9058
+Telephone, 33.7811, -96.0178
+Telferner, 28.8486, -96.8903
+Telico, 32.3719, -96.5122
+Tell, 34.3758, -100.3944
+Temco, 30.3597, -94.0667
+Temple, 31.0981, -97.3425
+Tenaha, 31.9436, -94.2439
+Teneryville, 32.5372, -94.8078
+Tenmile, 32.5978, -101.9150
+Tenmile Crossing(Brown), 31.6422, -98.8772
+Tenmile Crossing(Menard), 30.8836, -99.6297
+Tenneryville, 32.4500, -94.7333
+Tennessee Colony, 31.8353, -95.8386
+Tennyson, 31.7417, -100.2858
+Terlingua, 29.3214, -103.6156
+Terlingua Abaja, 29.1933, -103.6069
+Terrace Gardens Nursing Home, 31.9933, -102.1094
+Terrell, 32.7358, -96.2750
+Terrell Hills, 29.4747, -98.4506
+Terrell Wells, 29.3394, -98.5156
+Terry, 30.0994, -93.9325
+Terrys Chapel, 31.0667, -96.9667
+Terryville, 29.1897, -97.0708
+Tesco, 32.4944, -100.2428
+Tesnus, 30.1181, -102.8975
+Texarkana, 33.4250, -94.0475
+Texas City, 29.3836, -94.9025
+Texas City Junction, 29.3494, -94.9392
+Texas City Terminal Junction, 29.3303, -94.9656
+Texas Elks Hospital, 29.5950, -97.5822
+Texas Medical Center, 29.7094, -95.4011
+Texhoma, 36.4981, -101.7825
+Texla, 30.2200, -93.8808
+Texline, 36.3778, -103.0236
+Texon, 31.2247, -101.6892
+Texroy, 35.6344, -101.2958
+Thalia, 33.9847, -99.5375
+Thayer, 26.1500, -97.9167
+The Colony, 33.0833, -96.8667
+The Crossroads, 30.7472, -97.1319
+The Grove, 31.2731, -97.5250
+The Heights, 29.4000, -95.2333
+The Johns Clinic, 30.5717, -97.4169
+The Johns Hospital, 30.5747, -97.4100
+The Knobbs, 30.2833, -97.2500
+The Meadows, 29.6333, -95.5500
+Thedford, 32.4844, -95.3964
+Thelma(Limestone), 31.5831, -96.6108
+Thelma(Bexar), 29.2139, -98.5014
+Theon, 30.7628, -97.5969
+Thermo, 33.1022, -95.5158
+Thicket, 30.3956, -94.6300
+Third Crossing(Comal), 29.8031, -98.1633
+Third Crossing(Uvalde), 29.5361, -99.7131
+Thomas, 32.8608, -95.0672
+Thomas Crossing, 31.3719, -94.5283
+Thomaston, 28.9972, -97.1547
+Thompson, 29.8500, -95.5000
+Thompson Grove, 36.4144, -102.8039
+Thompsons, 29.4975, -95.5847
+Thompsonville(Gonzales), 29.7025, -97.3817
+Thompsonville(Jim Hogg), 27.2053, -98.9400
+Thorn Hill, 29.7431, -98.0989
+Thornberry, 34.0581, -98.3889
+Thorndale, 30.6136, -97.2053
+Thorne, 33.6333, -96.7864
+Thornton, 31.4108, -96.5719
+Thorntonville, 31.5828, -102.9203
+Thorp Spring, 32.4739, -97.8264
+Thrall, 30.5903, -97.2967
+Three Corner Windmill, 31.6353, -103.0597
+Three Leagues, 32.4956, -101.9717
+Three Oaks, 28.9764, -98.1669
+Three Points, 30.4514, -97.6619
+Three Rivers, 28.4600, -98.1822
+Three States, 33.0192, -94.0425
+Thrift, 34.1261, -98.6217
+Thrifty, 31.8108, -99.1317
+Throckmorton, 33.1786, -99.1772
+Thurber, 32.5072, -98.4169
+Tidehaven, 28.9000, -96.1500
+Tidelands General Hospital, 29.7739, -95.1450
+Tidwell, 33.2094, -96.1011
+Tidwell Prairie, 31.0897, -96.6572
+Tiffin, 32.4964, -98.6628
+Tigertown, 33.7136, -95.8042
+Tigerville, 30.7025, -95.0736
+Tigua, 31.7417, -106.3636
+Tilden, 28.4617, -98.5489
+Tilmon, 29.7975, -97.5531
+Timber Cove, 29.5667, -95.0167
+Timberlake, 29.9667, -95.7000
+Timberlane Acres, 30.0878, -95.2386
+Timesville, 31.5258, -95.7839
+Timothy, 32.2333, -96.4167
+Timpson, 31.9036, -94.3950
+Tin Top(Hood), 32.5975, -97.8128
+Tin Top(Matagorda), 28.7842, -96.1239
+Tinaja, 29.7386, -102.8806
+Tioga, 33.4667, -96.9181
+Tira, 33.3264, -95.5744
+Tivoli, 28.4550, -96.8878
+Tivydale, 30.2506, -99.0992
+Tobe Hahn, 30.1000, -94.1500
+Toco, 33.6333, -95.7000
+Tod, 29.5667, -95.0167
+Todd, 30.2678, -95.8394
+Todd City, 31.9189, -95.4775
+Todville, 29.5664, -95.0133
+Togo, 29.9503, -97.2189
+Tokio, 33.1814, -102.2747
+Toland, 32.4494, -100.1497
+Tolar, 32.3889, -97.9203
+Tolbert, 34.2192, -99.3961
+Toledo, 31.1742, -93.5611
+Tolosa, 32.3706, -96.2403
+Toluca, 26.0706, -97.9439
+Tom Bean, 33.5200, -96.4836
+Tomball, 30.0969, -95.6158
+Tomlinson Hill, 31.2656, -96.9878
+Tool, 32.4333, -96.0833
+Topsey, 31.2189, -97.9847
+Torian, 27.7144, -98.0764
+Tornillo, 31.4453, -106.0878
+Toto, 32.9667, -97.8667
+Tours, 31.7597, -97.0375
+Tow, 30.8833, -98.4722
+Town Bluff, 30.7833, -94.4167
+Town Hall, 32.7667, -96.6167
+Toyah, 31.3147, -103.7928
+Toyahvale, 30.9442, -103.7889
+Tracy, 30.7417, -97.0969
+Trading Post, 30.3047, -97.9356
+Trammells, 29.5344, -95.5372
+Travis, 31.1353, -97.0025
+Travis Peak, 30.5833, -98.3333
+Trawick, 31.7708, -94.7431
+Treichel, 30.0814, -95.6514
+Trent, 32.4894, -100.1261
+Trenton, 33.4306, -96.3383
+Tres Papalotes, 29.4567, -103.7756
+Trevat, 31.1197, -94.9461
+Tri Cities, 32.2000, -95.8500
+Triangle, 31.2814, -96.9897
+Tribune, 33.5983, -96.5903
+Trickham, 31.5875, -99.2303
+Trinidad, 32.1439, -96.0908
+Trinity, 30.9450, -95.3753
+Trinity Mills, 32.9814, -96.9272
+Trinity Park, 33.0878, -96.5417
+Trio, 29.4022, -99.5581
+Tripp, 32.7947, -96.5603
+Tropical Acres, 28.8000, -96.9833
+Troup, 32.1444, -95.1203
+Trout Creek, 30.6172, -93.8092
+Troy, 31.2067, -97.3025
+Truby, 32.6453, -99.9250
+Truce, 33.4131, -98.0306
+True, 33.2797, -98.7283
+Trumbull, 32.4903, -96.6653
+Truscott, 33.7542, -99.8108
+Tubbs Corner, 31.3825, -102.6167
+Tucker, 31.6733, -95.7478
+Tuckers Corner, 33.4272, -94.7089
+Tuff, 29.7689, -99.4033
+Tulane, 30.0956, -93.8386
+Tuleta, 28.5706, -97.7969
+Tulia, 34.5358, -101.7581
+Tulip, 33.8081, -96.1311
+Tulsita, 28.6428, -97.8158
+Tundra, 32.4639, -95.8803
+Tunis, 30.5447, -96.5269
+Tupelo, 32.2500, -96.5000
+Turcotte, 27.0069, -97.7950
+Turkey, 34.3925, -100.8972
+Turkey Creek, 32.9550, -94.5719
+Turkey Hollow, 30.4822, -97.7425
+Turlington, 31.6947, -96.0542
+Turnbaugh Corner, 31.9797, -102.6822
+Turnersville(Travis), 30.0925, -97.7808
+Turnersville(Coryell), 31.6172, -97.7386
+Turnertown(Selman City P O), 32.1897, -94.9494
+Turney, 31.9089, -95.1950
+Turtle Bayou, 29.7667, -94.7000
+Tuscola, 32.2094, -99.7964
+Tuxedo, 32.9328, -99.9514
+Twentymile Crossing, 30.9122, -99.4922
+Twichell, 36.4375, -100.7286
+Twin City, 33.7033, -96.5700
+Twin Grove, 36.3286, -100.4378
+Twin Mill, 35.9558, -102.8083
+Twin Mountains, 33.1094, -98.5825
+Twin Sisters, 30.0025, -98.4050
+Twitchell, 36.4000, -100.8000
+Twitty, 35.3139, -100.2358
+Two F Crossing, 33.3050, -100.0189
+Tye, 32.4575, -99.8711
+Tyler, 32.3511, -95.3008
+Tylers Bluff, 33.7000, -97.5167
+Tynan, 28.1692, -97.7572
+Type, 30.3500, -97.3667
+Tyson, 31.7986, -97.2392

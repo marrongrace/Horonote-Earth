@@ -1,0 +1,550 @@
+B U, 31.5167, -97.1333
+Back, 35.3647, -100.6094
+Bacliff, 29.5067, -94.9922
+Bacon, 33.9933, -98.5450
+Bader, 29.3714, -98.9544
+Badger, 31.7289, -102.6139
+Bagby, 33.4844, -95.9192
+Bagwell, 33.6619, -95.1606
+Bahia Mar, 26.0833, -97.1333
+Bailey, 33.4319, -96.1656
+Bailey Prairie, 29.1517, -95.5086
+Baileyboro, 34.0267, -102.8192
+Baileyville, 31.0525, -96.8283
+Bainer, 33.8611, -102.2394
+Bainville, 28.7453, -97.9325
+Baird, 32.3939, -99.3939
+Baker(Cottle), 34.2014, -100.1108
+Baker(Parker), 32.5794, -97.7269
+Bakers Crossing, 29.9619, -101.1475
+Bakersfield, 30.8911, -102.2975
+Balch Springs, 32.7286, -96.6225
+Balcones Heights, 29.4878, -98.5514
+Bald Hill, 31.2394, -94.6447
+Bald Prairie, 31.2233, -96.4325
+Baldridge, 31.0278, -102.6200
+Baldwin, 32.7058, -94.2342
+Ballard Crossing, 31.5397, -98.0883
+Ballinger, 31.7381, -99.9469
+Balm, 33.7467, -96.9764
+Balmorhea, 30.9842, -103.7442
+Balsora, 33.1161, -97.8517
+Bammel, 30.0067, -95.4633
+Banana Junction, 31.5667, -97.1667
+Bancroft, 30.1111, -93.7989
+Bandera, 29.7264, -99.0733
+Bandera Falls, 29.6769, -98.9631
+Bangs, 31.7169, -99.1322
+Bankersmith, 30.1256, -98.8211
+Bannas Junction, 31.6031, -97.1944
+Banquete, 27.8058, -97.7958
+Barado, 30.6239, -95.4794
+Barbarosa, 29.7011, -98.0028
+Barclay, 31.0764, -97.1092
+Bardwell, 32.2689, -96.6958
+Barker, 29.7842, -95.6847
+Barkman, 33.5253, -94.2442
+Barksdale, 29.7250, -100.0336
+Barnes, 30.8931, -94.6967
+Barnhart, 31.1278, -101.1703
+Barnum, 30.9447, -94.6725
+Barrett, 29.8797, -95.0628
+Barry, 32.0992, -96.6358
+Barstow, 31.4611, -103.3933
+Bartholomew Crossing, 33.0522, -99.3264
+Bartlett, 30.7947, -97.4253
+Bartley Woods, 33.4889, -96.0269
+Barton, 30.9197, -96.7114
+Bartons Chapel, 33.2167, -98.1667
+Bartonville, 33.0731, -97.1314
+Barwise, 33.9972, -101.5261
+Bascom, 32.3228, -95.2172
+Basin Junction, 29.3342, -103.2561
+Basin Springs, 33.7267, -96.8367
+Bassett, 33.3167, -94.5608
+Bastrop, 30.1103, -97.3150
+Bastrop Bayou, 29.1500, -95.4500
+Bastrop Beach, 29.1117, -95.3722
+Bateman, 29.9511, -97.4750
+Batesville, 28.9508, -99.6175
+Bath, 30.5944, -95.6236
+Batson, 30.2492, -94.6069
+Battle, 31.5525, -96.8892
+Bautista, 35.7200, -102.0244
+Baxter, 32.1683, -95.7489
+Bay City, 28.9825, -95.9692
+Bay Harbor, 29.1272, -95.0683
+Bay Oaks, 29.6500, -95.0167
+Bay Plaza, 29.7667, -95.0000
+Baylor Hospital, 32.7897, -96.7800
+Bayou, 31.3500, -93.8500
+Bayou Chantilly, 29.4500, -95.0500
+Bayside, 28.0936, -97.2144
+Bayside Terrace, 29.6269, -95.0136
+Baytown, 29.7353, -94.9772
+Bayview(Galveston), 29.5147, -95.0042
+Bayview(Cameron), 26.1283, -97.3981
+Baywood, 29.5667, -95.0167
+Bazette, 32.1833, -96.2719
+Beach, 30.3197, -95.4211
+Beach City, 29.6622, -94.8900
+Beacon, 31.1825, -96.8114
+Beacon Hill, 29.4667, -98.5333
+Beadle, 28.9000, -96.0500
+Bear Creek(Cass), 32.9297, -94.4503
+Bear Creek(San Jacinto), 30.4492, -95.2208
+Bear Grass, 31.3667, -96.1500
+Beard, 29.6772, -96.2508
+Beasley, 29.4972, -95.9178
+Beasley Crossing, 31.4561, -99.1083
+Beattie, 32.0381, -98.6922
+Beatty Place, 30.3692, -103.3353
+Beaukiss, 30.4428, -97.2442
+Beaumont, 30.0858, -94.1017
+Beaumont Army Hospital, 31.8219, -106.4531
+Beaumont Place, 29.8369, -95.1994
+Beauxart Gardens, 29.9606, -94.0347
+Beaverdam, 33.6364, -94.6711
+Bebe, 29.4150, -97.6369
+Beck, 33.9564, -102.5364
+Becker, 32.4928, -96.2067
+Beckmann, 29.6092, -98.6019
+Beckville, 32.2428, -94.4553
+Becton, 33.7836, -101.6472
+Bedford, 32.8439, -97.1428
+Bedias, 30.7756, -95.9492
+Bee Cave, 30.3083, -97.9447
+Bee House, 31.4000, -98.0833
+Beech Grove, 30.8558, -94.1211
+Beeville, 28.4006, -97.7481
+Behring Store, 29.5833, -97.9667
+Bel Air, 32.5183, -94.3733
+Belcherville, 33.8025, -97.8319
+Belco, 31.1358, -97.3392
+Belding, 30.7911, -103.0247
+Belen, 31.6858, -106.3119
+Belfalls, 31.1731, -97.2033
+Belgrade, 30.6856, -93.6633
+Belk, 33.8450, -95.7147
+Bell Branch, 32.2433, -96.9253
+Bell Place Windmill, 30.6197, -104.4897
+Bellaire, 29.7056, -95.4586
+Bellaire Junction, 29.7269, -95.4475
+Bellaire West, 29.6964, -95.5750
+Bellco, 35.3806, -100.5089
+Belle Plain(Callahan), 32.3108, -99.3606
+Belle Plain(Moore), 35.8667, -101.9667
+Bellevue, 33.6364, -98.0136
+Bellmead, 31.5939, -97.1086
+Bells, 33.6103, -96.4106
+Bellview, 32.7825, -95.6975
+Bellville, 29.9500, -96.2569
+Belmena, 30.9086, -96.9083
+Belmont, 29.5231, -97.6836
+Belott, 31.4306, -95.3058
+Belt Junction, 32.7000, -97.3533
+Belton, 31.0558, -97.4642
+Ben, 32.6800, -95.5411
+Ben Arnold, 30.9636, -96.9878
+Ben Bolt, 27.6472, -98.0811
+Ben Franklin, 33.4767, -95.7686
+Ben Hur, 31.5103, -96.7275
+Ben Wheeler, 32.4458, -95.7036
+Benavides, 27.5986, -98.4078
+Benbrook, 32.6731, -97.4603
+Benchley, 30.7483, -96.4583
+Bend, 31.1000, -98.5167
+Bendetsen, 30.3233, -95.0994
+Benge Corner, 31.7139, -102.0094
+Benjamin, 33.5839, -99.7919
+Bennett, 32.7189, -98.0475
+Bennett Place, 30.2242, -103.0686
+Benoit, 31.7828, -99.8286
+Benonine, 35.2269, -100.0142
+Bentonville, 27.7756, -97.9578
+Berclair, 28.5306, -97.5908
+Berea(Marion), 32.8061, -94.4019
+Berea(Houston), 31.3342, -95.3111
+Berger, 31.1636, -97.3194
+Bergheim, 29.8272, -98.5750
+Bergs Mill, 29.3353, -98.4528
+Bergstrom Air Force Base, 30.2167, -97.6667
+Bering, 30.8833, -94.8639
+Berlin, 30.1711, -96.4456
+Bernardo, 29.7606, -96.3919
+Bernecker, 32.5608, -100.5619
+Bernstein, 36.3942, -101.3567
+Berryville, 32.0883, -95.4717
+Bertram, 30.7436, -98.0553
+Bess, 28.3333, -98.1167
+Bessie Heights, 30.0450, -93.9194
+Bessmay, 30.4625, -93.9531
+Best, 31.2244, -101.6208
+Bethania Hospital, 33.9028, -98.5014
+Bethany, 32.3667, -94.0500
+Bethard, 32.9036, -96.6911
+Bethel(Dallas), 32.9600, -96.9764
+Bethel(Anderson), 31.9200, -95.9200
+Bethel(Parker), 32.6961, -97.8225
+Bethel(Runnels), 31.6514, -99.9083
+Bethel(Ellis), 32.4000, -96.8333
+Bethel(Hopkins), 33.0786, -95.4089
+Bethel(Upshur), 32.6925, -94.7636
+Bethlehem(Hill), 31.9500, -97.3167
+Bethlehem(Upshur), 32.6578, -94.7939
+Bethlehem(Cass), 33.1489, -94.5122
+Betner, 33.6667, -95.5167
+Bettie, 32.8083, -94.9611
+Bettis, 33.7461, -96.1433
+Beulah(Limestone), 31.4575, -96.5517
+Beulah(Angelina), 31.1853, -94.6683
+Beverly, 31.5333, -97.1500
+Beverly Hills(McLennan), 31.5214, -97.1536
+Beverly Hills(Collin), 33.0692, -96.4894
+Beversville, 30.4667, -97.4000
+Bevil Oaks, 30.1500, -94.2667
+Bexar, 29.2253, -98.6875
+Beyer Crossing, 30.9014, -99.9150
+Beyersville, 30.5097, -97.3294
+Bi-Stone, 31.6861, -96.4225
+Biardstown, 33.5386, -95.5053
+Big Bend National Park, 29.2667, -103.2833
+Big Hill, 31.4675, -96.6733
+Big Lake, 31.1914, -101.4600
+Big Rock, 32.3592, -95.9408
+Big Sandy, 32.5836, -95.1086
+Big Spring, 32.2503, -101.4783
+Big Spring State Hospital, 32.2699, -101.4988
+Big Springs, 32.0672, -94.9672
+Big Square, 34.3847, -102.4692
+Big Wells, 28.5731, -99.5683
+Bigby Corner, 31.7069, -101.6511
+Bigfoot, 29.0467, -98.8664
+Biggers, 33.1547, -96.5469
+Biggs, 31.8333, -106.3833
+Biggs Field, 31.8333, -106.3833
+Billington, 31.6667, -96.9667
+Biloxi, 30.7333, -93.6500
+Birch, 30.3817, -96.6769
+Birdville, 32.8000, -97.2500
+Birome, 31.8131, -96.9625
+Birthright, 33.2722, -95.5647
+Biry, 29.2206, -99.0178
+Bisbee, 32.6089, -97.1839
+Bishop, 27.5858, -97.7989
+Bivins, 33.0194, -94.1989
+Bixby, 26.1514, -97.8533
+Black, 34.6825, -102.6089
+Black Ankle, 31.5236, -94.0044
+Black Bass, 26.8775, -99.2547
+Black Flat, 33.6967, -98.8394
+Black Hill, 28.9944, -98.3244
+Black Jack, 30.8883, -96.5281
+Black Oak, 32.9722, -95.4306
+Blackberry, 30.3978, -95.8567
+Blackfoot, 31.9461, -95.8350
+Blackjack(Cherokee), 32.0508, -95.1042
+Blackjack(Sabine), 31.1628, -93.9322
+Blackland(McLennan), 31.4789, -96.8861
+Blackland(Rockwall), 32.8994, -96.3494
+Blackwell, 32.0867, -100.3172
+Blackwell Crossing, 31.8547, -99.1956
+Blair, 32.4214, -100.0597
+Blakeney, 33.8653, -95.0844
+Blanchard, 30.7367, -95.0553
+Blanco, 30.0978, -98.4211
+Blanconia, 28.3983, -97.4119
+Bland(Orange), 30.0914, -93.7572
+Bland(Bell), 31.2128, -97.5142
+Bland Lake, 31.5900, -94.1114
+Blanket, 31.8239, -98.7867
+Blanket Springs, 31.5861, -98.7792
+Blanks, 29.8833, -97.6667
+Blanton(Hill), 32.1067, -97.3161
+Blanton(Runnels), 31.8214, -99.8706
+Bleakwood, 30.6922, -93.8222
+Bledsoe, 33.6192, -103.0208
+Bleiblerville, 30.0078, -96.4472
+Blessing, 28.8711, -96.2178
+Blevins, 31.2231, -97.2083
+Blewett, 29.1847, -100.0303
+Blix, 31.2628, -94.8669
+Blocker, 32.5667, -94.4167
+Blodgett, 33.0683, -95.1086
+Bloomburg, 33.1378, -94.0572
+Bloomdale, 33.2472, -96.6792
+Bloomfield, 33.4444, -97.0153
+Blooming Grove, 32.0919, -96.7156
+Bloomington, 28.6475, -96.8922
+Blossom, 33.6614, -95.3856
+Blowout, 30.4469, -98.5772
+Blox, 30.9739, -93.9750
+Blue, 30.3917, -97.1472
+Blue Haven Estates, 32.7167, -96.0000
+Blue Mound, 32.8564, -97.3386
+Blue Ridge(Collin), 33.2978, -96.4014
+Blue Ridge(Falls), 31.2761, -96.7411
+Blue Springs, 31.2764, -94.0739
+Blue Water Key, 32.3000, -95.4833
+Bluegrove, 33.6739, -98.2297
+Bluetown, 26.0739, -97.8228
+Bluett, 33.1575, -97.4381
+Bluff Dale, 32.3508, -98.0211
+Bluff Springs(Parker), 32.7667, -97.4667
+Bluff Springs(Travis), 30.1575, -97.7686
+Bluff View, 31.7200, -99.0081
+Bluffton, 30.8206, -98.4911
+Blum, 32.1425, -97.3969
+Blumenthal, 30.2217, -98.7414
+Bluntzer, 27.8969, -97.7828
+Bob Harris, 29.7000, -95.2000
+Bobville, 30.3478, -95.7825
+Bobwyn, 32.6536, -96.5992
+Boca Chica, 25.9167, -97.4833
+Boden, 35.3992, -102.0633
+Boedecker Junction, 29.4789, -96.3592
+Boerne, 29.7944, -98.7317
+Bogata, 33.4706, -95.2136
+Bogus Springs, 33.0167, -94.2000
+Bois d'Arc, 31.7667, -95.6333
+Boise, 35.2144, -102.8592
+Boldtville, 29.3633, -98.3606
+Boles Home, 32.9472, -96.1022
+Bolin, 36.1394, -102.6347
+Boling, 29.2642, -95.9436
+Bolivar, 33.3583, -97.2450
+Bolivar Peninsula, 29.4167, -94.6333
+Bomarton, 33.5075, -99.4258
+Bon Ami, 30.7133, -93.8825
+Bon Wier, 30.7397, -93.6431
+Bona, 33.7114, -96.4747
+Bonanza(Hopkins), 32.9808, -95.7203
+Bonanza(Montgomery), 30.3833, -95.7000
+Bonham, 33.5772, -96.1781
+Bonita, 33.7589, -97.5942
+Bonita Junction, 31.6494, -94.6633
+Bonner, 26.2000, -98.2500
+Bonnerville, 31.8406, -96.1692
+Bonney, 29.3164, -95.4478
+Bonnie View, 28.1675, -97.2997
+Bono, 32.3236, -97.5042
+Bonus, 29.4514, -96.2806
+Booker, 36.4533, -100.5369
+Boone, 34.2447, -101.8117
+Boonsville, 33.0683, -97.8631
+Boonville, 30.6706, -96.3244
+Booth, 29.5297, -95.6497
+Boothe, 33.9750, -101.2014
+Bootleg, 34.8289, -102.8136
+Boquillas Crossing, 29.1886, -102.9450
+Bor-ley Heights, 30.1639, -94.1875
+Boracho, 31.0772, -104.3881
+Borden, 29.6911, -96.7017
+Borderland, 31.8833, -106.5953
+Bordersville, 30.0011, -95.2936
+Borger, 35.6678, -101.3969
+Borrachio, 29.7311, -104.5433
+Bosque, 31.8547, -97.6036
+Bosqueville, 31.6089, -97.1950
+Boss, 32.5556, -97.5078
+Bostick, 32.3872, -95.2719
+Boston, 33.4414, -94.4194
+Botines, 27.7561, -99.4375
+Bouchard, 32.9069, -96.7592
+Bounce, 31.9525, -102.1592
+Bovina, 34.5136, -102.8825
+Bowers City, 35.4189, -100.9167
+Bowie, 33.5589, -97.8483
+Bowser, 31.4056, -98.9619
+Box Canyon Estates, 29.5283, -101.1675
+Box Church, 31.5333, -96.5333
+Box Quarter, 30.9833, -96.6833
+Boxelder, 33.4797, -94.8817
+Boxwood, 32.7836, -94.7547
+Boyce, 32.3781, -96.7375
+Boyd(Fannin), 33.6519, -96.1794
+Boyd(Wise), 33.0786, -97.5650
+Boyd Lodge, 32.5833, -101.0000
+Boydston, 35.1828, -101.0081
+Boynton, 31.2356, -94.4294
+Boys Ranch, 35.5333, -102.2500
+Boz, 32.3081, -96.9289
+Bozar, 31.4667, -98.5667
+Brachfield, 32.0458, -94.6483
+Bracken, 29.6097, -98.3208
+Brackenridge Hospital, 30.2742, -97.7319
+Brackettville, 29.3103, -100.4175
+Brad, 32.7517, -98.5075
+Bradford, 31.9886, -95.7664
+Bradshaw, 32.0983, -99.8975
+Brady(McCulloh), 31.1350, -99.3347
+Brady(Shelby), 31.6650, -94.2036
+Bragg, 30.4189, -94.5642
+Branch, 33.1333, -96.6167
+Branchville, 30.8842, -96.7636
+Brand, 32.7922, -100.9603
+Brandon, 32.0456, -96.9603
+Branom, 33.1981, -95.8153
+Bransford, 32.8997, -97.1681
+Branton, 32.1000, -98.9667
+Brashear, 33.1186, -95.7333
+Brazoria, 29.0442, -95.5689
+Brazos, 32.6614, -98.1217
+Brazos Point, 32.1869, -97.6189
+Brazosport, 29.0000, -95.3500
+Breckenridge, 32.7556, -98.9019
+Bremond, 31.1650, -96.6767
+Brenham, 30.1667, -96.3975
+Brentwood Manor, 28.8000, -96.9833
+Breslau, 29.5228, -96.9964
+Brewster Memorial Hospital, 30.3669, -103.6567
+Briar, 32.9950, -97.5425
+Briargrove, 29.7458, -95.4894
+Briaroaks, 32.5500, -97.3333
+Briary, 31.0444, -96.8917
+Brice, 34.7056, -100.8958
+Brickel, 36.2875, -102.1481
+Bridge City, 30.0206, -93.8456
+Bridgeport, 33.2100, -97.7544
+Briggs, 30.8894, -97.9247
+Bright Star, 32.8328, -95.6742
+Brinker, 33.1272, -95.4922
+Briscoe, 35.5836, -100.2894
+Bristol, 32.4614, -96.5697
+Britton, 32.5483, -97.0675
+Britton Davis, 31.8603, -106.4219
+Broaddus, 31.3067, -94.2689
+Broadview, 33.6367, -101.9275
+Broadway(Crosby), 33.7036, -101.0722
+Broadway(Lamar), 33.5203, -95.5733
+Broadway Junction, 33.5225, -95.5894
+Brock, 32.6761, -97.9406
+Brock Junction, 32.7028, -97.9564
+Brogado, 30.9833, -103.7333
+Bronco, 33.2569, -103.0586
+Bronson, 31.3439, -94.0133
+Bronte, 31.8872, -100.2914
+Brook Hollow, 32.8167, -96.8500
+Brooke Army Medical Center, 29.4582, -98.4492
+Brookeland, 31.1525, -93.9933
+Brookesmith, 31.5503, -99.1183
+Brookhaven(Bell), 31.1803, -97.6258
+Brookhaven(Harris), 29.6747, -95.3628
+Brooks Air Force Base, 29.3500, -98.4333
+Brooks Crossing, 31.1161, -98.0550
+Brookshire, 29.7858, -95.9508
+Brookside, 29.6000, -95.3167
+Brookside Village, 29.5833, -95.3333
+Brookston, 33.6231, -95.6992
+Broome, 31.7594, -100.8369
+Brotherton, 33.5761, -96.1092
+Brown, 32.4258, -101.7367
+Brown Hill, 29.7689, -97.3147
+Browndell, 31.1089, -93.9628
+Brownfeld Corner, 31.9836, -105.1286
+Brownfield, 33.1811, -102.2739
+Browning, 32.3836, -95.0839
+Brownlee, 32.4158, -100.6347
+Brownsboro(Henderson), 32.3022, -95.6133
+Brownsboro(Caldwell), 29.7836, -97.6089
+Brownsville, 25.9014, -97.4972
+Brownwood(Brown), 31.7092, -98.9908
+Brownwood(Orange), 30.1142, -93.7350
+Broyles, 31.7667, -95.6333
+Bruceville, 31.3192, -97.2364
+Brumley, 32.8794, -95.0147
+Brundage, 28.5667, -99.6667
+Bruner, 30.0886, -93.7539
+Bruni, 27.4258, -98.8406
+Brunswick, 31.5817, -95.0617
+Brushie Prairie, 31.9942, -96.7550
+Brushy(Hood), 32.3864, -97.8267
+Brushy(Cherokee), 32.0928, -95.1464
+Brushy Creek, 31.9575, -95.6147
+Bryan(Brazos), 30.6742, -96.3697
+Bryan(Wise), 33.0986, -97.4181
+Bryans Mill, 33.2350, -94.4978
+Bryarly, 33.7464, -94.8906
+Bryden, 36.0233, -101.9547
+Bryson, 33.1611, -98.3853
+Buchanan Dam, 30.7397, -98.4308
+Buck, 30.7167, -94.9333
+Buck Hollow, 30.4900, -100.0203
+Buckeye, 28.8953, -96.0478
+Buckholts, 30.8728, -97.1247
+Buckhorn(Newton), 30.7664, -93.6814
+Buckhorn(Austin), 30.0383, -96.1997
+Buckingham, 32.9364, -96.7247
+Buckner(Collin), 33.2175, -96.6633
+Buckner(Parker), 32.5897, -97.9022
+Buda, 30.0850, -97.8400
+Buena Vista(Pecos), 31.2111, -102.6403
+Buena Vista(Bexar), 29.2711, -98.4611
+Buena Vista(Cameron), 26.2447, -97.3486
+Buena Vista(El Paso), 31.8083, -106.5394
+Buenos, 33.2992, -101.4872
+Buenos Aires, 29.0850, -103.4686
+Buffalo(Henderson), 32.2722, -96.2797
+Buffalo(Leon), 31.4636, -96.0578
+Buffalo(Coleman), 31.7906, -99.2075
+Buffalo(Mills), 31.4814, -98.8975
+Buffalo Gap(Taylor), 32.2792, -99.8297
+Buffalo Gap(Travis), 30.3806, -97.9517
+Buffalo Springs(Clay), 33.5564, -98.1394
+Buffalo Springs(Dallam), 36.4867, -102.7589
+Buford(El Paso), 31.6489, -106.2775
+Buford(Mitchell), 32.4614, -100.8564
+Bug Tussle, 33.4836, -95.9433
+Bula, 33.9114, -102.6375
+Bulah, 31.6853, -95.2167
+Bulcher, 33.8003, -97.4294
+Bullard, 32.1397, -95.3200
+Bullock, 32.5156, -98.6864
+Bulverde, 29.7436, -98.4528
+Buna, 30.4328, -93.9622
+Bunavista, 35.6536, -101.4469
+Buncomb, 32.1500, -94.3333
+Bundy Crossing, 30.9242, -96.2042
+Bunger, 33.0136, -98.5936
+Bunker Hill(Dallam), 36.1264, -102.8739
+Bunker Hill(Harris), 29.7833, -95.5333
+Bunker Hill(Lamar), 33.8306, -95.7708
+Bunker Hill(Jasper), 30.3969, -93.9425
+Bunker Hill Village, 29.7672, -95.5297
+Bunyan, 32.1689, -98.3647
+Burbank Gardens, 32.7333, -96.9833
+Burchard Place, 31.5042, -103.8561
+Burford, 32.7858, -94.3831
+Burgess, 30.9333, -97.2333
+Burkburnett, 34.0978, -98.5703
+Burke, 31.2317, -94.7683
+Burkett, 31.9958, -99.2253
+Burkeville, 30.9997, -93.6678
+Burleigh, 29.9194, -96.1500
+Burleson, 32.5419, -97.3206
+Burlington, 31.0150, -96.9964
+Burnell, 28.6806, -97.8325
+Burnet, 30.7581, -98.2281
+Burnett, 33.5556, -96.0289
+Burns, 33.5181, -94.2889
+Burns City, 33.5125, -97.0372
+Burns Hospital, 29.0992, -97.2850
+Burr, 29.3078, -96.0072
+Burrantown, 31.4925, -95.2047
+Burris, 33.5247, -101.7792
+Burrow, 32.9833, -96.3333
+Burton(Johnson), 32.2933, -97.4442
+Burton(Washington), 30.1819, -96.5953
+Busby, 32.6228, -100.4206
+Bushland, 35.1919, -102.0642
+Bustamante, 27.0006, -99.1117
+Busterville, 33.4167, -102.1500
+Butler(Bastrop), 30.3206, -97.2964
+Butler(Freestone), 31.6636, -95.9233
+Buzzard Peak Crossing, 33.0350, -99.3589
+Byers, 34.0681, -98.1903
+Bynum, 31.9717, -97.0028
+Byrd, 32.2106, -96.6661
+Byrds, 31.9133, -99.0417
+Byrdtown, 33.6122, -95.3647
+Byrne, 31.3181, -100.4767

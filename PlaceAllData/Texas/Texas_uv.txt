@@ -1,0 +1,157 @@
+Uhland, 29.9575, -97.7858
+Umbarger, 34.9544, -102.1050
+Uncertain, 32.7119, -94.1211
+Underwood, 33.9858, -101.8431
+Union(Dawson), 32.6736, -102.0636
+Union(Franklin), 33.1344, -95.2736
+Union(Lubbock), 33.4139, -101.7725
+Union(Brazos), 30.8631, -96.3100
+Union(Terry), 33.0364, -102.2214
+Union(Wilson), 29.3200, -97.8444
+Union(Scurry), 32.7289, -100.9972
+Union Bower, 32.8500, -96.9667
+Union Center, 32.1706, -98.9603
+Union Grove(Upshur), 32.5711, -94.9203
+Union Grove(Knox), 33.4233, -99.8683
+Union Grove(Bell), 31.0003, -97.6017
+Union High, 31.9000, -96.7167
+Union Hill(Denton), 33.4017, -97.1319
+Union Hill(Bosque), 32.0667, -97.5000
+Union Hill(Bell), 31.1731, -97.5458
+Union Hill(Fannin), 33.4642, -96.2806
+Union Hill(Upshur), 32.8142, -94.9803
+Union Hill(Washington), 30.2028, -96.6133
+Union Springs, 31.6667, -94.6333
+Union Valley(Hunt), 32.9272, -96.2508
+Union Valley(Kaufman), 32.6972, -96.3003
+Union Valley(Wilson), 29.2667, -97.7667
+Unity(Lamar), 33.7653, -95.7542
+Unity(Wilson), 29.1972, -98.0536
+Universal City, 29.5478, -98.2908
+University, 30.2833, -97.7333
+University Hill, 33.1833, -97.0667
+University of Dallas, 32.8500, -96.9667
+University of Texas at El Paso, 31.7833, -106.5000
+University Park(Wichita), 33.8667, -98.5500
+University Park(Bexar), 29.4667, -98.5833
+University Park(Dallas), 32.8500, -96.8000
+Upper Meyersville, 28.9192, -97.3461
+Upshaw, 31.6667, -94.8833
+Upton, 30.0111, -97.2639
+Urbana, 30.5603, -94.9567
+Urebeno, 26.9456, -99.3144
+Utley, 30.1817, -97.4206
+Utopia, 29.6150, -99.5267
+Uvalde, 29.2094, -99.7858
+Vahlsing, 28.1236, -97.7997
+Vair, 31.2808, -94.9133
+Val Verde(Hidalgo), 26.1758, -98.0808
+Val Verde(Milam), 30.8342, -97.2475
+Val Verde Memorial Hospital, 29.3750, -100.8917
+Valdasta, 33.2939, -96.4708
+Valdina Farms, 29.4942, -99.3803
+Valentine, 30.5872, -104.4961
+Valera, 31.7528, -99.5469
+Valley Baptist Hospital, 26.1747, -97.6706
+Valley Farms, 32.3078, -96.4053
+Valley Grove, 31.8789, -94.8083
+Valley Hi, 29.3733, -98.6392
+Valley Junction, 30.8417, -96.6375
+Valley Lodge, 29.6833, -95.9667
+Valley Mills, 31.6592, -97.4719
+Valley Ridge, 32.5872, -97.2414
+Valley Spring, 30.8592, -98.8169
+Valley View(Cooke), 33.4881, -97.1647
+Valley View(De Witt), 29.1000, -97.2833
+Valley View(McLennan), 31.6308, -97.2442
+Valley View(Mitchell), 32.4939, -100.7756
+Valley View(Montague), 33.9456, -97.6697
+Valley View(Runnels), 31.7500, -99.9500
+Valley View(Upshur), 32.7333, -94.9500
+Valley View(Wichita), 33.8731, -98.7628
+Valley View(Comal), 29.7725, -98.2753
+Valley Wells, 28.4806, -99.5089
+Valleycreek, 33.4167, -96.0500
+Van, 32.5247, -95.6369
+Van Alstyne, 33.4214, -96.5769
+Van Horn, 31.0397, -104.8303
+Van Pelt, 29.1333, -95.4308
+Van Raub, 29.7294, -98.6556
+Van Vleck, 29.0175, -95.8892
+Vance, 29.8156, -100.0133
+Vancourt, 31.3428, -100.1767
+Vandalia, 33.6717, -95.0156
+Vandenburg, 29.3500, -99.1333
+Vanderbilt, 28.8228, -96.6172
+Vanderpool, 29.7450, -99.5547
+Vandyke, 31.9722, -98.5606
+Vanetia, 31.2333, -96.2667
+Varisco, 30.6422, -96.5425
+Vasco, 33.4150, -95.4950
+Vashti, 33.5556, -98.0406
+Vattmanville, 27.3319, -97.7519
+Vaughan, 31.9144, -97.1733
+Veal Station, 32.9667, -97.6833
+Vealmoor, 32.5206, -101.5700
+Vega, 35.2428, -102.4278
+Velasco Heights, 28.9828, -95.3708
+Vemo, 31.5500, -97.0847
+Venable, 31.4639, -94.0894
+Venadito, 26.0522, -97.7689
+Venetia, 31.1467, -96.2644
+Ventura, 30.1914, -95.6600
+Venus, 32.4333, -97.1022
+Vera, 33.6333, -99.5658
+Vera Cruz, 27.4414, -98.2644
+Verbena, 33.2747, -101.1953
+Verdi, 29.0497, -98.3992
+Verhalen, 31.1264, -103.5931
+Verhelle, 29.0439, -97.1928
+Veribest, 31.4764, -100.2592
+Vernon, 34.1544, -99.2647
+Vernon State Hospital, 34.0789, -99.2911
+Verona, 33.2533, -96.4353
+Vesrue, 31.9033, -103.1161
+Vessey, 33.7208, -94.9667
+Veterans Administration, 31.1000, -97.3500
+Viboras, 26.7169, -98.8269
+Vick, 31.3408, -100.0917
+Vickery, 32.9000, -96.7333
+Victor(Erath), 32.2025, -98.4994
+Victor(Harris), 29.9269, -95.2108
+Victoria(Victoria), 28.8050, -97.0033
+Victoria(Limestone), 31.5978, -96.7764
+Victory, 32.7981, -94.5686
+Victory City, 33.4650, -94.2367
+Victory Gardens, 30.1000, -93.7667
+Vidauri, 28.4364, -97.1367
+Vidor, 30.1314, -94.0153
+Vienna, 29.3781, -96.7922
+View, 32.3428, -99.8844
+Vigo Park, 34.6525, -101.4956
+Vilas, 30.8408, -97.3033
+Villa, 31.6150, -98.7356
+Villa Cavazos, 26.0178, -97.6081
+Villa Nueva, 25.9506, -97.5558
+Villa Siesta Retirement Village, 30.3722, -97.6708
+Village(Midland), 32.0000, -102.0833
+Village(Dallas), 32.8333, -96.7833
+Village Mills, 30.4936, -94.3972
+Villareales, 26.3833, -98.8167
+Vincent, 32.4817, -101.2253
+Vinegarone, 29.9489, -100.7606
+Vineyard, 33.1667, -97.9833
+Vinson, 30.2181, -97.7808
+Vinton, 31.9511, -106.6019
+Viola, 27.8419, -97.5233
+Violet, 27.7833, -97.5950
+Virginia Point, 29.3053, -94.8975
+Vista, 31.5247, -98.2119
+Vistula, 31.1044, -95.6367
+Viterbo, 29.9556, -94.0428
+Voca, 31.0108, -99.1842
+Volente, 30.4336, -97.9033
+Von Ormy, 29.2889, -98.6442
+Voss, 31.6208, -99.5614
+Votaw, 30.4353, -94.6731
+Voth, 30.1750, -94.2017

@@ -1,0 +1,471 @@
+La Aura Crossing, 26.0256, -97.3228
+La Bahia, 30.1442, -96.6367
+La Belle, 29.8794, -94.1608
+La Blanca, 26.2925, -98.0375
+La Casa, 32.6008, -98.6892
+La Casita, 26.3233, -98.7150
+La Cerda, 31.4378, -94.3972
+La Coste, 29.3106, -98.8097
+La Cour, 30.0667, -94.8000
+La Feria, 26.1586, -97.8236
+La Fruta, 28.0406, -97.8592
+La Gloria(Starr), 26.7197, -98.5211
+La Gloria(Jim Wells), 27.2811, -98.1331
+La Grange, 29.9053, -96.8764
+La Grulla(Grulla PO), 26.2692, -98.6469
+La Guna, 31.7892, -106.5222
+La India, 27.1717, -98.1275
+La Isla, 31.5000, -106.2000
+La Joya, 26.2467, -98.4811
+La Junta(Parker), 32.9197, -97.5994
+La Junta(Presidio), 29.5936, -104.4106
+La Leona, 26.2675, -97.4586
+La Marque, 29.3833, -94.9667
+La Paloma, 26.0456, -97.6672
+La Para, 28.3667, -97.9539
+La Parita, 28.8469, -98.5931
+La Parra Landing, 27.2550, -97.6403
+La Penusca, 26.0775, -97.4942
+La Porte, 29.6656, -95.0192
+La Pryor, 28.9408, -99.8494
+La Puerta, 26.3442, -98.7447
+La Reforma, 26.6853, -98.3742
+La Salle, 28.7914, -96.6689
+La Tijera, 26.1667, -98.0500
+La Tuna, 31.9808, -106.5900
+La Vernia, 29.3561, -98.1153
+La Villa, 26.2983, -97.9283
+La Ward, 28.8436, -96.4639
+Laban, 29.6847, -96.4692
+Labatt, 29.1333, -98.1500
+Laceola, 30.9717, -95.9867
+Lackland, 29.3833, -98.6167
+Lackland Air Force Base, 29.3833, -98.6000
+Lackland City, 29.3889, -98.6458
+Lackland Heights, 29.4050, -98.6547
+Lackland Terrace, 29.4114, -98.6425
+Lacy, 31.0500, -95.1333
+Lacy-Lakeview, 31.6292, -97.1025
+Lacyville, 31.5050, -94.6069
+Ladonia, 33.4247, -95.9461
+LaFayette, 32.8983, -94.8558
+Lafitte, 29.6619, -96.2625
+Lagarto, 28.1192, -97.9553
+Lago Vista, 30.4600, -97.9881
+Laguna, 29.4189, -100.0053
+Laguna Heights, 26.0797, -97.2536
+Laguna Park, 31.8592, -97.3794
+Laguna Seca, 26.4953, -98.1942
+Laguna Vista, 26.1006, -97.2900
+Lahey, 33.1228, -102.3339
+Laird Hill, 32.3531, -94.9053
+Laird Memorial Hospital, 32.3736, -94.8678
+Lajitas, 29.2614, -103.7761
+Lake, 33.2167, -97.7667
+Lake Alaska, 29.1500, -95.4500
+Lake Barbara, 29.0250, -95.3892
+Lake Brownwood, 31.8356, -99.0075
+Lake Cherokee, 32.1500, -94.8000
+Lake Corsicana, 32.1000, -96.5167
+Lake Creek(Delta), 33.4472, -95.5878
+Lake Creek(McLennan), 31.5092, -96.9503
+Lake Crest Estates, 32.8614, -97.4133
+Lake Cypress, 29.9667, -95.7000
+Lake Dallas, 33.1192, -97.0253
+Lake Estates, 30.3833, -95.7000
+Lake Forest, 32.9508, -97.5186
+Lake Halbert, 32.1000, -96.5167
+Lake Hills, 29.5842, -98.9486
+Lake Jackson, 29.0336, -95.4342
+Lake Jackson Farms, 29.0575, -95.4714
+Lake Kiowa, 33.6333, -97.1333
+Lake Medina Highlands, 29.5678, -98.9569
+Lake Placid, 29.5833, -97.9667
+Lake Shore, 31.8297, -99.0906
+Lake Shore Estates, 32.6308, -97.4844
+Lake Tanglewood, 35.1833, -101.8500
+Lake Thomas, 32.5833, -101.0000
+Lake Victor, 30.9089, -98.1931
+Lake View(Rusk), 32.1636, -94.8044
+Lake View(Val Verde), 29.4550, -100.9442
+Lake Worth, 32.8047, -97.4447
+Lake Worth Village, 32.8000, -97.4500
+Lakefront Lodge, 26.8828, -99.2728
+Lakeland, 30.3167, -95.4667
+Lakeland Heights, 32.7228, -96.9817
+Lakeland Hills, 30.2667, -97.8000
+Lakeland Park, 30.3833, -97.7500
+Lakenon, 32.0519, -97.0242
+Lakeport, 32.4000, -94.7000
+Lakeshore Gardens, 28.1292, -97.8694
+Lakeside(Colorado), 29.5647, -96.3286
+Lakeside(El Paso), 31.7469, -106.3978
+Lakeside(Tarrant), 32.8167, -97.4667
+Lakeside(Galveston), 29.5522, -95.0589
+Lakeside City, 33.8667, -98.5500
+Lakeside Hieghts, 30.6667, -98.4333
+Lakeside Village, 32.0208, -97.4936
+Laketon, 35.5436, -100.6325
+Lakeview(Jefferson), 29.9133, -93.8983
+Lakeview(Linn), 33.3264, -102.0500
+Lakeview(McLennan), 31.6000, -97.1000
+Lakeview(Orange), 30.2200, -94.1083
+Lakeview(Bell), 31.0500, -97.4667
+Lakeview(Dallas), 32.7103, -96.9850
+Lakeview(Floyd), 33.8767, -101.2569
+Lakeview(Hall), 34.6747, -100.6989
+Lakeview(Swisher), 34.5294, -101.9197
+Lakeview Assembly, 31.6583, -95.6858
+Lakeview Estates, 32.7167, -96.0000
+Lakeway, 30.3678, -97.9914
+Lakewood(Orange), 30.1283, -93.9778
+Lakewood(Dallas), 32.8167, -96.7500
+Lakewood(Harris), 29.7667, -95.0000
+Lakewood Harbor, 31.9036, -97.4194
+Lakewood Heights(San Patricio), 28.1025, -97.8631
+Lakewood Heights(Harris), 30.0219, -95.1142
+Laman, 32.9850, -94.6544
+Lamar(Aransas), 28.1392, -97.0053
+Lamar(Shelby), 31.7797, -94.2556
+Lamar Park, 27.7333, -97.4000
+Lamar Tech, 30.0500, -94.1000
+Lamar Terrace, 29.7314, -95.4681
+Lamasco, 33.6950, -96.0664
+Lamesa, 32.7375, -101.9506
+Lamkin, 31.8231, -98.2639
+Lamont, 30.6572, -94.9517
+Lampasas, 31.0636, -98.1814
+Lanark, 33.1819, -94.1492
+Lancaster, 32.5919, -96.7558
+Landa Park Highlands, 29.7194, -98.1397
+Landergin, 35.2694, -102.5575
+Landrum, 26.0436, -97.6983
+Lane, 33.3019, -96.2622
+Lane City, 29.2158, -96.0261
+Lane Prairie, 32.3500, -97.3833
+Lanely, 31.6006, -96.0597
+Laneport, 30.6906, -97.2786
+Laneville, 31.9742, -94.8136
+Langtry, 29.8167, -101.5667
+Lanham, 31.7525, -97.9522
+Lanier, 32.9353, -94.3736
+Lanius, 32.5186, -99.7442
+Lannius, 33.6081, -96.0558
+Lansing, 32.5078, -94.6261
+Lantana, 26.1928, -97.5786
+Lapham, 29.5500, -98.5167
+Laredo, 27.5061, -99.5072
+Lariat, 34.3303, -102.9075
+Larissa, 32.0558, -95.3247
+Lark, 35.2075, -101.2397
+Larue, 32.1167, -95.6744
+Las Flores, 28.6969, -98.9411
+Las Gallinas, 29.1122, -98.4883
+Las Lulas, 30.0258, -104.6953
+Las Milpas, 26.1181, -98.1992
+Las Palmas, 26.9522, -99.2747
+Las Rusias, 26.0536, -97.7572
+Las Tiendas, 27.9025, -99.6392
+Las Vegas, 28.5478, -99.4894
+Las Yescas, 26.2225, -97.5056
+LaSalle, 31.5331, -96.4186
+Lasara, 26.4644, -97.9108
+Lasca, 31.2344, -105.4744
+Lassater, 32.8339, -94.5025
+Latch, 32.6967, -95.0689
+Latex, 32.3500, -94.1000
+Latexo, 31.3950, -95.4739
+Latium, 30.0803, -96.5603
+Lauback, 29.6281, -97.9400
+Laughlin, 29.3500, -100.7667
+Laughlin Air Force Base, 29.3500, -100.8333
+Laurel Heights, 29.4500, -98.5000
+Laurel Hill, 30.6028, -95.2131
+Laureles, 26.1089, -97.4939
+Lautz, 36.1872, -102.0314
+Lavender, 31.5344, -96.6556
+Lavon, 33.0275, -96.4339
+Lavon Beach Estates, 33.1139, -96.4497
+Lavon Lake Lodges, 33.0378, -96.5022
+Lavon Shores Estates, 33.1061, -96.4786
+Law, 30.6667, -96.3667
+Lawn, 32.1347, -99.7494
+Lawrence, 32.7422, -96.3425
+Lawrence Springs, 32.6425, -95.7872
+Lawson, 32.7022, -96.5647
+Lawson Crossing, 30.1308, -94.0881
+Lawsonville, 31.9353, -94.6006
+Lazare, 34.2831, -99.9972
+Lazbuddie, 34.3931, -102.6108
+Le Tourneau, 32.4500, -94.7333
+Le Verte, 30.5294, -93.9275
+Leaday, 31.5678, -99.6728
+League City, 29.5072, -95.0947
+Leagueville, 32.2308, -95.6550
+Leakey, 29.7286, -99.7611
+Leal, 28.9139, -98.3600
+Leander, 30.5786, -97.8528
+Leary, 33.4600, -94.2075
+Lebanon(Johnson), 32.3686, -97.4467
+Lebanon(Collin), 33.1131, -96.8053
+Lebanon(Hill), 31.8103, -97.2703
+Ledbetter, 30.1506, -96.7911
+Ledbetter Hills, 32.6922, -96.9258
+Lee, 35.3000, -101.4967
+Lee Spring, 32.2125, -95.3717
+Leedale, 30.9864, -97.1978
+Lees, 32.0761, -101.4864
+Leesburg, 32.9875, -95.0836
+Leesville, 29.4067, -97.7447
+Lefman, 29.2625, -96.0547
+Lefors, 35.4364, -100.8053
+Leggett, 30.8178, -94.8703
+Leggett Memorial Hospital, 30.3419, -95.0844
+Legion, 30.0228, -99.1161
+Lehman, 33.6217, -102.7981
+Leigh, 32.6044, -94.1314
+Lela, 35.2275, -100.3425
+Lelavale, 30.4033, -94.4839
+Lelia Lake, 34.9011, -100.7703
+Leming, 29.0728, -98.4839
+Lemley, 32.8175, -97.8794
+Lemonville, 30.2142, -93.8456
+Lena, 29.8850, -97.0350
+Lenorah, 32.3044, -101.8758
+Lenox, 30.2364, -103.3783
+Lenz, 28.7903, -97.9767
+Leo(Cooke), 33.4528, -97.3944
+Leo(Lee), 30.3658, -96.9847
+Leon Junction, 31.3408, -97.5939
+Leon Springs, 29.6647, -98.6289
+Leon Valley, 29.4950, -98.6183
+Leona, 31.1544, -95.9689
+Leonard, 33.3794, -96.2472
+Leonidas, 30.3156, -95.5336
+Leroy, 31.7314, -97.0175
+Lesley, 34.6769, -100.8156
+Levelland, 33.5872, -102.3775
+Leveretts Chapel, 32.2667, -94.9833
+Levi, 31.3769, -97.1219
+Levinson, 31.0989, -104.1175
+Levita, 31.5147, -97.8878
+Lewisville(Denton), 33.0461, -96.9939
+Lewisville(Waller), 30.0686, -96.1139
+Lewisville Valley, 33.0500, -97.0500
+Lexington, 30.4189, -97.0114
+Libby, 31.6667, -94.6333
+Liberty(Cass), 32.8844, -94.4481
+Liberty(Coleman), 31.7281, -99.2308
+Liberty(Hopkins), 33.0206, -95.6628
+Liberty(Nacogdoches), 31.7358, -94.9008
+Liberty(Liberty), 30.0578, -94.7953
+Liberty(Lubbock), 33.6939, -101.7667
+Liberty(Milam), 30.7769, -96.8519
+Liberty(Newton), 30.9231, -93.7225
+Liberty(Red River), 33.6131, -95.2314
+Liberty(Rusk), 32.2167, -94.6092
+Liberty City, 32.4453, -94.9483
+Liberty Grove(Delta), 33.3311, -95.6969
+Liberty Grove(Dallas), 32.9578, -96.5278
+Liberty Hill(Milam), 30.6736, -97.1431
+Liberty Hill(San Jacinto), 30.5147, -95.1433
+Liberty Hill(Titus), 33.2261, -94.9000
+Liberty Hill(Hill), 31.9500, -97.3167
+Liberty Hill(Williamson), 30.6647, -97.9222
+Lider, 34.1758, -101.6236
+Liggett, 32.8500, -96.9667
+Lightner, 31.1261, -99.6169
+Lilac, 30.6167, -97.2000
+Lilbert, 31.7333, -94.9000
+Lillard, 30.3550, -94.1181
+Lillian, 32.5064, -97.1872
+Lilly, 34.8500, -100.1667
+Lily Island, 30.9039, -94.7094
+Lime City, 31.3944, -97.5269
+Limestone, 31.6419, -96.3961
+Lincoln, 30.2872, -96.9631
+Lincoln Park, 33.3000, -96.9833
+Linda Vista, 26.8819, -99.2794
+Lindale, 32.5156, -95.4092
+Lindberg, 32.6822, -97.2142
+Linden, 33.0122, -94.3653
+Lindenau, 29.1175, -97.3706
+Lindsay, 33.6358, -97.2225
+Lingleville, 32.2444, -98.3772
+Link Five, 29.7042, -95.0947
+Linkwood Estates, 32.7333, -97.5167
+Linn, 26.5597, -98.1217
+Linn Flat, 31.7897, -94.7317
+Linwood, 31.6642, -94.9903
+Lipan, 32.5183, -98.0456
+Lipscomb, 36.2333, -100.2706
+Lissie, 29.5558, -96.2250
+Littig, 30.3194, -97.4492
+Little Cypress, 30.1644, -93.7558
+Little Elm(Denton), 33.1625, -96.9372
+Little Elm(Limestone), 31.4389, -96.7069
+Little Hope, 32.7794, -95.2567
+Little Mexico, 30.9000, -102.8833
+Little New York, 29.5508, -97.3064
+Little Ridge, 33.0628, -96.4544
+Little River, 30.9886, -97.3658
+Little York Hospital, 29.8711, -95.3419
+Littlefield, 33.9172, -102.3244
+Live Oak(Bexar), 29.5650, -98.3361
+Live Oak(Concho), 31.1389, -99.9292
+Live Oak Resorts, 32.0103, -97.3622
+Lively(Kaufman), 32.4097, -96.3231
+Lively(Baylor), 33.5953, -99.1794
+Liveoak, 32.5167, -98.0500
+Liverpool, 29.2947, -95.2786
+Livingston, 30.7108, -94.9328
+Llano, 30.7592, -98.6747
+Lobo, 30.8139, -104.7525
+Lochridge, 29.3528, -95.5308
+Locker(San Saba), 31.3772, -98.8967
+Locker(Reeves), 31.3794, -103.5256
+Lockett, 34.0811, -99.3775
+Lockettville, 33.3917, -102.3172
+Lockhart, 29.8847, -97.6697
+Lockney, 34.1244, -101.4411
+Lockwood Hospital, 29.8058, -95.3178
+Loco, 34.7175, -100.1522
+Locust, 33.7972, -96.7722
+Locust Grove, 36.1142, -100.3664
+Lodi, 32.8761, -94.2794
+Lodwick, 32.7667, -94.3500
+Loeb, 30.1944, -94.1928
+Loebau, 30.2875, -96.9050
+Logan, 32.0783, -94.0536
+Lohn, 31.3236, -99.4097
+Loire, 29.1097, -98.3953
+Lois(Cooke), 33.4561, -97.2200
+Lois(Harris), 29.8328, -95.5036
+Lolaville, 33.0972, -96.8050
+Lolita, 28.8392, -96.5422
+Loma, 30.6803, -95.8092
+Loma Alta(McMullen), 28.1206, -98.5147
+Loma Alta(Val Verde), 29.9178, -100.7742
+Loma Pelona, 29.5353, -104.3036
+Loma Terrace, 31.7314, -106.3314
+Loma Vista(Wilson), 29.0211, -98.2461
+Loma Vista(Zavala), 28.9500, -99.6167
+Lomax(Howard), 32.1164, -101.6397
+Lomax(Harris), 29.6803, -95.0653
+Lometa, 31.2169, -98.3931
+Lomo Alta, 28.4667, -98.5500
+London, 30.6767, -99.5761
+Lone Camp, 32.6792, -98.2683
+Lone Cedar, 32.1486, -96.7511
+Lone Elm, 32.4000, -96.8333
+Lone Grove, 30.8125, -98.5753
+Lone Mountain, 32.7333, -94.9500
+Lone Oak(Cherokee), 31.7394, -95.1983
+Lone Oak(Bexar), 29.3667, -98.2444
+Lone Oak(Navarro), 32.1186, -96.7594
+Lone Oak(Colorado), 29.9014, -96.5817
+Lone Oak(Hunt), 32.9967, -95.9400
+Lone Oak(Lamar), 33.4861, -95.3256
+Lone Pine(Anderson), 31.7667, -95.6333
+Lone Pine(Upshur), 32.8444, -94.9067
+Lone Star(Bell), 31.1028, -97.6986
+Lone Star(Cherokee), 31.9533, -95.0378
+Lone Star(Floyd), 34.2742, -101.4158
+Lone Star(Red River), 33.5622, -95.1558
+Lone Star(Titus), 33.2339, -94.8294
+Lone Star(Morris), 32.9439, -94.7069
+Lone Willow, 32.2686, -97.4744
+Long Branch(Panola), 32.0728, -94.5678
+Long Branch(Eastland), 32.2667, -98.8333
+Long Branch(Falls), 31.2586, -96.6947
+Long Crossing, 29.4822, -99.5497
+Long Hollow, 31.2933, -96.2653
+Long Lake, 31.6494, -95.7808
+Long Mott, 28.4822, -96.7603
+Long Point(Harrison), 32.7000, -94.1167
+Long Point(Fort Bend), 29.3906, -95.7328
+Longfellow, 30.1617, -102.6381
+Longhorn, 29.5308, -98.4019
+Longpoint, 30.2364, -96.5278
+Longview, 32.5006, -94.7403
+Longview Heights, 32.5058, -94.6794
+Longworth, 32.6503, -100.3453
+Looneyville, 31.7631, -94.8442
+Loop, 32.9153, -102.4156
+Lopeno, 26.7111, -99.1097
+Lopezville, 26.2378, -98.1594
+Lora, 35.7408, -100.5572
+Loraine, 32.4111, -100.7119
+Lorena, 31.3864, -97.2153
+Lorenzo, 33.6706, -101.5347
+Los Angeles(Hidalgo), 26.5778, -98.1394
+Los Angeles(La Salle), 28.4656, -99.0000
+Los Barreras, 26.3864, -98.9203
+Los Coyotes, 26.4167, -97.8000
+Los Cuates, 26.0806, -97.4964
+Los Ebanos, 26.2431, -98.5614
+Los Fresnos, 26.0714, -97.4761
+Los Garzas, 26.3636, -98.8933
+Los Indios, 26.0489, -97.7447
+Los Jardines, 29.4167, -98.5667
+Los Lomas, 28.1375, -97.8878
+Los Ojuelos, 27.4028, -98.9961
+Los Saenz, 26.4000, -99.0000
+Los Velas, 26.3378, -98.7808
+Losoya, 29.2333, -98.4561
+Lost Creek Place, 29.6089, -100.1792
+Lott, 31.2033, -97.0364
+Lotta, 32.5781, -94.1039
+Louetta, 30.0064, -95.5608
+Louis Granger Place, 30.1486, -103.1811
+Louise, 29.1111, -96.4031
+Love, 32.9706, -94.6086
+Love Chapel, 33.0000, -94.6333
+Lovelace, 32.0889, -97.1283
+Lovelady, 31.1267, -95.4453
+Lovell Lake, 29.9422, -94.1256
+Loving, 33.2642, -98.5103
+Lowake, 31.5661, -100.0756
+Lowe, 32.1958, -100.8383
+Lowry Crossing, 33.1333, -96.6167
+Loy Place(Abandoned), 29.7931, -103.6664
+Loyal Valley, 30.5756, -99.0075
+Loyola Beach, 27.3333, -97.6944
+Lozano, 26.1889, -97.5408
+Lozier, 29.9350, -101.8200
+Lubbock, 33.5778, -101.8547
+Lucas(Collin), 33.0842, -96.5764
+Lucas(Jefferson), 29.9981, -94.0689
+Luckenbach, 30.1789, -98.7575
+Lucky Ridge, 33.0361, -97.6681
+Lueders, 32.8014, -99.6186
+Luella, 33.5694, -96.5508
+Lufkin, 31.3381, -94.7289
+Lufkin Junction, 32.3333, -95.3000
+Luke Wilson, 33.7178, -98.5500
+Luling, 29.6803, -97.6472
+Lull(Hidalgo), 26.3419, -98.1642
+Lull(Val Verde), 29.7528, -101.2928
+Lumberton, 30.2531, -94.1897
+Lumkins, 32.2436, -96.8642
+Lums Chapel, 33.8333, -102.3333
+Luna, 31.5522, -96.2172
+Lunas, 29.2153, -103.5344
+Lund, 30.4064, -97.3961
+Lusk, 32.9708, -99.0317
+Luther, 32.4436, -101.4564
+Lutie, 35.0231, -100.2222
+Luxello, 29.6014, -98.3139
+Lyday Crossing, 33.4633, -95.8775
+Lydia, 33.4461, -94.7544
+Lyford, 26.4119, -97.7894
+Lynchburg, 29.7869, -95.0553
+Lynchburg Landing, 29.7656, -95.0778
+Lyncrest, 29.8667, -95.3333
+Lyndon B Johnson Space Center, 29.5667, -95.0833
+Lynn Grove, 30.2850, -96.0308
+Lyons, 30.3861, -96.5631
+Lyra, 32.5553, -98.4686
+Lytle(Tarrant), 32.6411, -97.3325
+Lytle(Atascosa), 29.2331, -98.7961
+Lytton Springs, 30.0044, -97.6122

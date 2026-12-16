@@ -1,0 +1,304 @@
+Gadston, 33.4808, -95.5872
+Gage Corner Windmill, 33.6714, -100.4994
+Gageby, 35.6197, -100.3397
+Gail, 32.7703, -101.4450
+Gainesmore, 28.9175, -95.6908
+Gainesville(Llano), 30.6775, -98.5211
+Gainesville(Cooke), 33.6258, -97.1331
+Gainesville(Harrison), 32.6164, -94.3192
+Galena Park, 29.7333, -95.2333
+Galilee(Smith), 32.2661, -95.4283
+Galilee(Walker), 30.6967, -95.6394
+Gallatin, 31.8908, -95.1453
+Gallaway, 31.9667, -93.9500
+Galle, 29.7381, -97.9139
+Galloway(Jefferson), 29.9722, -94.2136
+Galloway(Cass), 33.0356, -94.1878
+Galveston, 29.3000, -94.8000
+Galveston County Memorial Hospital, 29.3936, -94.9853
+Galveston Island, 29.2333, -94.9333
+Gamblin, 32.8914, -95.5828
+Ganado, 29.0403, -96.5133
+Gandy, 30.7186, -98.2314
+Gannon, 32.5567, -100.4831
+Gano, 30.6167, -97.2000
+Garceno, 26.4061, -98.9392
+Garciasville, 26.3189, -98.6936
+Garden Acres, 32.5944, -97.3022
+Garden City(Glasscock), 31.8639, -101.4808
+Garden City(Harris), 29.8500, -95.4500
+Garden Ridge, 29.5000, -98.4167
+Garden Valley(Childress), 34.3833, -100.0667
+Garden Valley(Smith), 32.5167, -95.4167
+Garden Villas, 28.8000, -96.9833
+Gardendale(Ector), 32.0203, -102.3797
+Gardendale(La Salle), 28.5167, -99.2158
+Gardendale(Nueces), 27.7047, -97.3808
+Garfield(Travis), 30.1872, -97.5575
+Garfield(De Witt), 29.0422, -97.6517
+Garland(Bowie), 33.5164, -94.6692
+Garland(Dallas), 32.9125, -96.6386
+Garner, 32.8331, -97.9850
+Garrett, 32.3633, -96.6544
+Garretts Bluff, 33.8714, -95.7206
+Garrison, 31.8242, -94.4908
+Garth, 29.7667, -95.0000
+Gartman View, 31.9414, -98.5711
+Garvin, 33.0833, -97.5667
+Garwood, 29.4494, -96.3967
+Gary(Montgomery), 30.3272, -95.7239
+Gary(Panola), 32.0286, -94.3708
+Garza Crossing, 29.2831, -98.6136
+Garza Memorial Hospital, 33.1872, -101.3850
+Gasco, 32.6500, -96.9333
+Gasoline, 34.3667, -101.0500
+Gaston Hospital, 32.7911, -96.7800
+Gastonia, 32.6117, -96.4022
+Gatesville, 31.4350, -97.7436
+Gatewood, 29.9167, -95.3333
+Gause, 30.7850, -96.7211
+Gay Hill(Fayette), 29.8864, -96.7603
+Gay Hill(Washington), 30.2717, -96.4939
+Gaylord, 36.4417, -100.4403
+Gem, 35.7853, -100.1231
+Geneva, 31.4769, -93.9172
+Genoa, 29.6231, -95.1969
+Gentry, 35.2961, -101.9919
+Gentry Crossing, 33.0558, -99.3406
+Gentrys Mill, 31.7919, -98.2253
+George, 30.9717, -96.1089
+George West, 28.3322, -98.1172
+Georges Creek, 32.2939, -97.6375
+Georgetown, 30.6325, -97.6769
+Georgia, 33.7539, -95.8311
+Gerald, 31.5500, -97.1500
+Germania, 32.0647, -101.9397
+Geronimo, 29.6628, -97.9667
+Gethsemane, 32.8025, -94.1092
+Gholson, 31.7008, -97.2161
+Gibtown, 33.0319, -97.9481
+Giddings, 30.1825, -96.9361
+Gifford, 32.8978, -96.7656
+Gilbert, 30.2500, -95.5333
+Gilbert Landing, 29.7997, -95.0558
+Gilbreth, 32.8961, -95.5594
+Gilburg, 30.1436, -94.1703
+Gilchrist, 29.5122, -94.4889
+Giles, 34.8189, -100.5856
+Gill, 32.3928, -94.3408
+Gillett, 29.1281, -97.7847
+Gilliland, 33.7314, -99.6831
+Gillis, 33.0261, -94.7639
+Gilmer(Orange), 30.1000, -93.7667
+Gilmer(Upshur), 32.7286, -94.9422
+Gilpin, 33.4150, -100.7161
+Gilson Groves, 28.2692, -99.7553
+Ginger, 32.8497, -95.7194
+Ginsite, 33.9478, -100.3608
+Girard, 33.3622, -100.6625
+Girvin, 31.0628, -102.3881
+Gist, 30.2742, -93.9056
+Givens, 33.6933, -95.5050
+Glad Tidings, 30.3667, -94.3167
+Gladewater, 32.5364, -94.9425
+Gladewater Park, 32.5114, -94.9769
+Gladwater, 33.2444, -94.9456
+Gladys(Jefferson), 30.0017, -94.0717
+Gladys(Montague), 33.6175, -97.5164
+Glass, 32.0500, -97.7500
+Glaze City, 29.4069, -97.2883
+Glazier, 36.0114, -100.2633
+Glecker, 29.6833, -96.9000
+Glen Cove(Galveston), 29.5483, -95.0483
+Glen Cove(Coleman), 31.8658, -99.6372
+Glen Flora, 29.3472, -96.1931
+Glen Hill, 32.8947, -96.4742
+Glen Rose, 32.2344, -97.7550
+Glencrest, 32.7000, -97.2667
+Glendale, 31.0156, -95.3008
+Glenfawn, 31.9136, -94.8567
+Glenn, 33.7808, -100.8467
+Glenn Heights, 32.6167, -96.8500
+Glenrio, 35.1786, -103.0419
+Glenwood, 32.6408, -94.8439
+Glidden, 29.7006, -96.5861
+Globe, 33.7447, -95.7053
+Glory, 33.5333, -95.5392
+Gluck, 35.3658, -101.8122
+Gober(Bell), 31.0983, -97.3686
+Gober(Fannin), 33.4689, -96.0883
+Godley, 32.4489, -97.5264
+Goforth, 30.0217, -97.7931
+Gold, 30.2833, -98.8667
+Golden, 32.7294, -95.5628
+Golden Acres, 29.6706, -95.1528
+Goldfinch, 28.8586, -98.8731
+Goldsboro, 32.0600, -99.6808
+Goldsmith, 31.9806, -102.6147
+Goldthwaite, 31.4497, -98.5706
+Golfcrest, 29.6911, -95.2986
+Goliad, 28.6681, -97.3881
+Golinda, 31.3775, -97.0825
+Golly, 28.9433, -97.2614
+Gomez, 33.1817, -102.3775
+Gonzales, 29.5014, -97.4522
+Goober Hill, 31.6514, -93.9308
+Good Hope(Shelby), 31.8000, -94.1833
+Good Hope(Lavaca), 29.4519, -96.8994
+Good Shepherd Hospital, 32.5008, -94.7306
+Good Springs, 32.0561, -94.9106
+Goodfellow Air Force Base, 31.4667, -100.4500
+Goodland(Robertson), 30.8819, -96.6678
+Goodland(Cochran), 33.8728, -102.9756
+Goodlett, 34.3350, -99.8797
+Goodlow Park, 32.1153, -96.2181
+Goodnight(Armstrong), 35.0344, -101.1858
+Goodnight(Navarro), 32.1217, -96.1594
+Goodnight Hospital, 33.5628, -101.8733
+Goodrich, 30.6053, -94.9464
+Goodville, 31.2000, -97.0333
+Goodwill(Burleson), 30.6414, -96.6269
+Goodwill(Washington), 30.2419, -96.1847
+Goodwin, 31.4258, -94.2703
+Gordon(Lynn), 33.2000, -101.3833
+Gordon(Palo Pinto), 32.5483, -98.3689
+Gordon Junction, 32.5344, -98.3178
+Gordonville, 33.7956, -96.8528
+Gore Landing, 30.4106, -94.1194
+Goree, 33.4672, -99.5242
+Gorman, 32.2136, -98.6703
+Goshen(Parker), 32.9608, -97.7464
+Goshen(Walker), 30.7167, -95.5500
+Gospel Hill, 30.8289, -95.3550
+Gossett, 32.4333, -96.0833
+Gough, 33.3439, -95.8003
+Gould, 32.0556, -95.1506
+Gouldbusk, 31.5547, -99.4764
+Gover, 33.7358, -96.4239
+Gozar, 31.2133, -103.9281
+Graball, 30.2650, -96.1342
+Grace Hospital, 29.4217, -98.5286
+Graceton, 32.7144, -94.7889
+Grady(Liberty), 30.3411, -95.1014
+Grady(Martin), 32.3067, -101.9300
+Graford, 32.9375, -98.2467
+Graham(Garza), 33.1506, -101.4692
+Graham(Young), 33.1069, -98.5892
+Graham Chapel, 33.2000, -101.3833
+Granbury, 32.4419, -97.7939
+Grand Bluff, 32.2717, -94.3431
+Grand Lake, 30.3167, -95.4667
+Grand Prairie, 32.7458, -96.9975
+Grand Saline, 32.6733, -95.7092
+Grandfalls, 31.3392, -102.8514
+Grandview(Bowie), 33.4333, -94.0667
+Grandview(Dawson), 32.9100, -101.9972
+Grandview(Johnson), 32.2703, -97.1789
+Grandview Hospital, 26.2881, -98.1672
+Grange Hall, 32.5667, -94.4167
+Granger, 30.7175, -97.4425
+Grangerland, 30.2525, -95.3292
+Granite Shoals, 30.5833, -98.4000
+Granite Shoals Lake Shores, 30.6667, -98.4333
+Granjeno, 26.1344, -98.3044
+Granville, 31.2811, -94.8411
+Grapeland, 31.4917, -95.4783
+Grapetown, 30.1472, -98.8181
+Grapevine, 32.9342, -97.0778
+Grass Pond Colony, 29.2511, -98.1292
+Grassland, 33.2000, -101.3833
+Gratis, 30.1489, -93.8297
+Gravel Slough, 32.5333, -96.6667
+Gray, 32.7875, -94.0733
+Gray Crossing, 29.1700, -97.9947
+Gray Mule, 34.2889, -101.0939
+Grayback, 33.9906, -99.1739
+Grayburg, 30.1208, -94.4111
+Grays Chapel, 31.7667, -95.6333
+Grays Prairie, 32.4719, -96.3492
+Graytown, 29.2078, -98.3206
+Great Southwest, 32.7500, -97.1000
+Green, 28.7386, -97.8722
+Green Acres, 32.3333, -95.3000
+Green Hill, 33.2481, -94.9958
+Green Hospital, 29.4311, -98.5025
+Green Lake, 28.5292, -96.7933
+Green Valley, 33.3133, -97.0639
+Greenfield Acres, 31.8667, -102.3667
+Greenock, 31.7661, -97.3453
+Greens Bayou, 29.7656, -95.2061
+Greens Bluff, 31.8700, -95.9692
+Greens Crossing, 30.8356, -97.9014
+Greenshores, 30.3397, -97.8169
+Greenview, 33.0222, -95.7167
+Greenview Hills, 32.8500, -96.9667
+Greenville, 33.1333, -96.1167
+Greenvine, 30.1147, -96.5581
+Greenwood(Hopkins), 33.1025, -95.3228
+Greenwood(Wise), 33.3808, -97.4742
+Greenwood(Midland), 32.0275, -101.8953
+Greenwood(Parker), 32.7522, -97.8603
+Greenwood(Red River), 33.8117, -94.9833
+Greenwood Village, 29.8822, -95.3350
+Gregg, 30.3500, -97.5500
+Greggton, 32.4981, -94.7931
+Gregory, 27.9219, -97.2897
+Gresham, 32.2292, -95.3492
+Grey Forest, 29.6153, -98.6806
+Gribble, 32.9003, -96.9103
+Grice, 32.8061, -95.1189
+Griffin, 32.0381, -95.0753
+Griffing, 29.9167, -93.9333
+Griffing Park, 29.9175, -93.9242
+Griffith(Cochran), 33.7581, -103.0192
+Griffith(Ellis), 32.3692, -97.0781
+Grigsby, 31.6550, -94.3914
+Grimes, 32.4589, -100.1783
+Grindstone, 31.7333, -96.1667
+Grisham, 34.3339, -102.0169
+Grisham Pumping Station, 31.4511, -104.1978
+Grit(Mason), 30.7833, -99.3167
+Grit(Rains), 32.7833, -95.6333
+Groceville, 30.3408, -95.3339
+Groesbeck, 31.5242, -96.5336
+Groom, 35.2036, -101.1064
+Grossville, 30.6839, -99.2011
+Grosvenor, 31.8822, -99.1497
+Groves, 29.9481, -93.9169
+Groveton, 31.0547, -95.1256
+Grow, 33.8097, -100.2983
+Grub Hill, 32.0861, -97.2789
+Grubbe, 32.9633, -95.5992
+Gruenau, 29.0706, -97.5672
+Gruene, 29.7381, -98.1036
+Gruhlkey, 35.2653, -102.7436
+Grulla, 26.2667, -98.6500
+Gruver, 36.2650, -101.4058
+Guadalupe, 28.7517, -96.9225
+Guadalupe Heights, 29.9961, -99.0997
+Guadalupe Valley Hospital, 29.5792, -97.9633
+Guajillo, 27.7500, -98.0833
+Guda, 31.3586, -97.0325
+Gude, 31.7561, -96.4686
+Guerra, 26.8828, -98.8933
+Guffey, 30.0186, -94.0819
+Guilbeau, 29.4000, -98.5000
+Guild, 30.9558, -102.8750
+Gulf, 28.7211, -95.8917
+Gulf Camp, 31.5833, -102.8833
+Gulf Hill, 28.7569, -95.9297
+Gulf Park, 28.9608, -95.4136
+Gullway General Hospital, 29.6939, -95.3156
+Gum Springs(Cass), 33.1494, -94.3606
+Gum Springs(Harrison), 32.4597, -94.6764
+Gum Springs(Rusk), 32.0817, -94.9269
+Gun Barrel City, 32.3344, -96.1511
+Gunsight, 32.5414, -98.8708
+Gunter(Wood), 32.8686, -95.6294
+Gunter(Collin), 33.4478, -96.7472
+Gus, 30.4553, -96.8575
+Gustine, 31.8450, -98.4025
+Guthrie, 33.6206, -100.3225
+Guy, 29.3439, -95.7828
+Guys Store, 31.2667, -95.9833
+Gwinns Crossing(Historical), 29.5397, -96.4708

@@ -1,0 +1,246 @@
+Eagle Acres, 32.9858, -97.5186
+Eagle Flat, 31.1097, -105.1322
+Eagle Ford, 32.7847, -96.9006
+Eagle Lake, 29.5894, -96.3333
+Eagle Mountain, 32.8167, -97.4000
+Eagle Mountain Acres, 32.6500, -97.2333
+Eagle Pass, 28.7089, -100.4992
+Earle, 29.2631, -98.4906
+Earls, 32.7356, -97.7428
+Early, 31.7419, -98.9453
+Earlywine, 30.2164, -96.3072
+Earth, 34.2331, -102.4103
+East Afton, 33.7481, -100.7425
+East Austin, 30.2667, -97.7000
+East Bernard, 29.5308, -96.0708
+East Bexar, 29.4500, -98.3167
+East Caney, 33.1317, -95.4567
+East Central, 31.6500, -106.2500
+East Columbia, 29.1411, -95.6156
+East Crockett, 30.7667, -101.2000
+East Delta, 33.3933, -95.5128
+East Direct, 33.7667, -95.6500
+East Ector, 31.9000, -102.4000
+East Grand, 32.7833, -96.7500
+East Grayson, 33.6667, -96.4333
+East Hamilton, 31.5958, -93.8417
+East Haven, 29.6397, -95.2522
+East Houston, 29.8294, -95.2697
+East Liberty, 31.6678, -94.0328
+East Mayfield, 31.3500, -93.8500
+East Mountain, 32.5936, -94.8553
+East Oak Cliff, 32.7333, -96.8167
+East Point, 32.8311, -95.2975
+East River, 30.3000, -95.1167
+East Side(Dawson), 32.7333, -101.9667
+East Side(Panola), 32.3000, -94.1667
+East Stamford, 33.0000, -99.7000
+East Sweden, 31.1672, -99.2558
+East Tawakoni, 32.8842, -95.9289
+East Tempe, 30.7167, -94.9333
+East Terrell, 30.2333, -102.0000
+East Texas Tuberculosis Hospital, 32.4256, -95.2128
+East Tom Green, 31.4500, -100.2500
+East View, 32.3667, -94.8667
+East Waco, 31.5569, -97.0967
+Easter, 34.6456, -102.3964
+Easterly, 31.1053, -96.3839
+Eastex Oaks Village, 29.9333, -95.2833
+Eastgate, 30.0500, -94.8833
+Eastland, 32.4014, -98.8172
+Easton, 32.3872, -94.5828
+Eastvale, 33.0500, -97.0500
+Eastwood, 29.7167, -95.3167
+Eaton, 30.9728, -96.3394
+Ebenezer(Jasper), 31.0378, -94.1608
+Ebenezer(Camp), 32.9719, -94.8808
+Ebony, 31.5025, -98.8975
+Echo(Coleman), 31.9281, -99.3175
+Echo(Orange), 30.1525, -93.7322
+Echols, 31.6858, -96.6372
+Eckert, 30.4142, -98.7364
+Ecleto, 29.0461, -97.7511
+Eclipse, 30.7525, -93.9778
+Ector, 33.5772, -96.2731
+Edcouch, 26.2936, -97.9603
+Eddy, 31.2944, -97.2519
+Eden, 31.2161, -99.8453
+Ederville, 32.7572, -97.2106
+Edgar, 29.2050, -97.2339
+Edge, 30.8833, -96.3000
+Edgecliff, 32.6667, -97.3500
+Edgecliff Village, 32.6575, -97.3425
+Edgewater Beach, 30.4031, -97.9986
+Edgewood, 32.6981, -95.8850
+Edgeworth, 30.9514, -97.1403
+Edgeworth Place, 29.8850, -95.3083
+Edhube, 33.5264, -96.2175
+Edinburg, 26.3014, -98.1631
+Edith, 31.9033, -100.6103
+Edmonson, 34.2825, -101.8997
+Edna, 28.9783, -96.6458
+Edna Hill, 31.9564, -98.3300
+Edom, 32.3722, -95.6086
+Edroy, 27.9733, -97.6758
+Edwards, 33.8261, -98.0306
+Edwards Place, 30.4025, -103.4169
+Egan, 32.4528, -97.2994
+Egypt(Montgomery), 30.2208, -95.5614
+Egypt(Wharton), 29.4047, -96.2367
+Eichelberger Crossing, 31.6167, -97.3078
+Eight Mile, 32.5667, -94.4167
+El Bernardo, 29.0400, -95.6525
+El Calaboz, 26.0308, -97.6478
+El Campo, 29.1964, -96.2694
+El Carro, 27.9100, -98.1614
+El Centro, 26.6833, -98.4167
+El Gato, 26.1536, -98.0992
+El Indio, 28.5117, -100.3108
+El Jardin, 25.9167, -97.4833
+El Jardin Del Mar, 29.5983, -94.9878
+El Lago, 29.5667, -95.0167
+El Martillo, 27.3406, -97.4481
+El Oso, 28.7347, -98.0019
+El Paso, 31.7586, -106.4864
+El Refugio, 26.3400, -98.7556
+El Sauz, 26.5736, -98.8714
+El Tesoro, 32.3925, -97.6483
+El Toro, 28.9478, -96.7050
+Elbert, 33.2661, -98.9936
+Elberta, 32.2925, -95.2464
+Elbow, 32.1603, -101.5117
+Elderville, 32.3722, -94.7283
+Eldon, 29.8150, -94.9175
+Eldorado, 30.8600, -100.6006
+Eldorado Center, 31.8511, -96.6278
+Eldridge, 29.4678, -96.3550
+Eldridge Memorial Hospital, 29.6278, -95.6172
+Electra, 34.0292, -98.9186
+Electric City, 35.7103, -101.4125
+Elevation, 30.6533, -96.8186
+Elgin, 30.3494, -97.3700
+Eli, 34.6936, -100.6283
+Eliasville, 32.9597, -98.7650
+Elizabeth, 30.0764, -94.1886
+Elizabethtown, 33.0217, -97.2764
+Elk, 31.6164, -96.9356
+Elkhart, 31.6250, -95.5792
+Ella, 27.4733, -98.1056
+Ellen, 34.0214, -101.6261
+Ellinger, 29.8392, -96.7050
+Elliot, 30.9536, -96.5683
+Elliott, 34.1500, -99.0553
+Ellsworth, 33.7044, -96.5808
+Ellwood, 33.5667, -101.9000
+Elm Flat, 32.0836, -96.3000
+Elm Grove(Williamson), 30.6850, -97.3197
+Elm Grove(Cherokee), 31.8717, -95.1011
+Elm Grove(Fayette), 29.7544, -97.2317
+Elm Grove(Caldwell), 29.8906, -97.4872
+Elm Grove(San Saba), 31.4275, -99.0556
+Elm Grove(Wharton), 29.4419, -96.3256
+Elm Mott, 31.6717, -97.0986
+Elmaton, 28.8861, -96.1397
+Elmdale, 32.4306, -99.6394
+Elmendorf, 29.2558, -98.3325
+Elmina, 30.5594, -95.4753
+Elmo, 32.7219, -96.1647
+Elmont, 33.4228, -96.6375
+Elmtown, 31.8958, -95.6283
+Elmwood, 31.9194, -95.6308
+Elmwood Sanatorium, 32.7978, -97.3025
+Eloise, 31.1228, -96.8083
+Elroy, 30.1206, -97.6350
+Elsa, 26.2931, -97.9928
+Elstone, 29.3500, -99.1333
+Elton, 33.7044, -100.8411
+Elva, 32.5267, -96.7944
+Elwood(Fannin), 33.8117, -96.0736
+Elwood(Madison), 31.0586, -95.8253
+Elwood(Van Zandt), 32.7383, -95.9494
+Ely, 33.5228, -96.3125
+Elysian Fields, 32.3683, -94.1828
+Emberson, 33.7608, -95.6522
+Emblem, 33.2472, -95.7658
+Emerson, 30.1486, -102.5358
+Emerson Place, 29.8794, -95.3169
+Emhouse, 32.1625, -96.5769
+Emilee, 30.7833, -94.4167
+Eminence, 29.8336, -94.6911
+Emmaus, 32.0150, -95.0486
+Emmett, 31.9875, -96.7925
+Emory, 32.8744, -95.7653
+Enchanted Oaks, 32.3667, -95.9833
+Encinal, 28.0408, -99.3542
+Encino, 26.9358, -98.1350
+Energy, 31.7667, -98.3667
+Engelman, 26.3000, -98.0000
+Engle, 29.6808, -97.0092
+Engleman Gardens, 26.3311, -98.0189
+English(Fannin), 33.5497, -96.1356
+English(Brazoria), 29.3739, -95.5275
+English(Red River), 33.6275, -94.8592
+English Crossing, 29.6814, -98.9756
+Enloe, 33.4328, -95.6572
+Ennis, 32.3292, -96.6250
+Enoch, 32.7200, -94.9983
+Enochs, 33.8731, -102.7594
+Enon, 32.7706, -95.0294
+Enos, 29.7833, -95.9500
+Enright, 30.5058, -96.2964
+Ensign, 32.2653, -96.6153
+Enterprise(Van Zandt), 32.7167, -96.0000
+Enterprise(Fannin), 33.5217, -96.3497
+Enterprise(Cherokee), 31.9667, -95.2667
+Eola, 31.3986, -100.0889
+Eolian, 32.6667, -99.0158
+Era, 33.4953, -97.2878
+Erath, 31.6331, -97.2633
+Erin, 30.7794, -93.9967
+Erna, 30.7506, -99.4856
+Erwin, 30.4858, -96.0597
+Esbon, 30.8667, -98.8167
+Escobares, 26.4103, -98.9622
+Escobas, 27.0622, -99.0233
+Eskota, 32.5247, -100.2467
+Esperanza, 31.1594, -105.7100
+Esperson, 29.9553, -94.9172
+Esseville, 28.6850, -98.2053
+Estacado, 33.7522, -101.5614
+Estelle, 32.8661, -97.0128
+Estelline, 34.5467, -100.4378
+Estes(Aransas), 27.9636, -97.1000
+Estes(Harrison), 32.4383, -94.6667
+Estes Addition, 33.0000, -97.4833
+Ethel, 33.5436, -96.8439
+Etholen, 31.1922, -105.4239
+Etoile, 31.3867, -94.4358
+Etter, 36.0292, -101.9836
+Eubank Acres, 30.3850, -97.6825
+Eula, 32.3422, -99.5614
+Eulalie, 31.9000, -94.4000
+Euless, 32.8369, -97.0817
+Eulogy, 32.0667, -97.5000
+Eunice(Leon), 31.3192, -95.8181
+Eunice(Swisher), 34.4706, -101.7678
+Eureka(Franklin), 33.3492, -95.3058
+Eureka(Navarro), 32.0125, -96.2956
+Eureka(Shackelford), 32.5822, -99.0561
+Eustace, 32.3069, -96.0064
+Evadale, 30.3547, -94.0725
+Evans, 32.9411, -94.2525
+Evant, 31.4761, -98.1517
+Evelyn, 32.3069, -95.5325
+Everett, 35.2256, -102.3286
+Evergreen(Hidalgo), 26.3383, -98.0564
+Evergreen(San Jacinto), 30.5608, -95.2383
+Everitt, 30.3000, -95.1167
+Everman, 32.6308, -97.2889
+Ewelder, 28.1158, -97.4472
+Ewell, 32.8625, -94.9167
+Ewing, 31.3725, -94.4903
+Exchange Park, 32.8333, -96.8333
+Exell, 35.6306, -101.9742
+Exum, 36.0269, -102.1939
+Eylau, 33.3792, -94.1161
+Ezzell, 29.2822, -96.9006

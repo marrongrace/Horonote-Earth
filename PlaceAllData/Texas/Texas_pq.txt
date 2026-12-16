@@ -1,0 +1,501 @@
+Pacio, 33.4317, -95.5400
+Packery, 30.1667, -96.4000
+Padgett, 33.3008, -98.9100
+Paducah, 34.0122, -100.3017
+Pafford Crossing, 29.6772, -101.0036
+Pagoda, 30.9500, -95.3833
+Paige, 30.2100, -97.1147
+Paint Creek, 33.0628, -99.6725
+Paint Crossing, 33.0506, -99.3706
+Paint Rock, 31.5083, -99.9197
+Paisano Annex, 31.7667, -106.4333
+Pakan, 35.2847, -100.4311
+Palacios, 28.7078, -96.2172
+Palafox, 27.7997, -99.8717
+Palava, 32.5778, -100.3358
+Palestine(Anderson), 31.7619, -95.6306
+Palestine(Hopkins), 33.0844, -95.8064
+Palestine(Polk), 30.9333, -94.6000
+Palito Blanco, 27.5914, -98.1889
+Palm Grove, 25.8525, -97.4175
+Palm Harbor, 27.9703, -97.0936
+Palm Village, 25.9167, -97.4833
+Palmer, 32.4311, -96.6675
+Palmetal, 26.1956, -97.6631
+Palmetto(San Jacinto), 30.7333, -95.3167
+Palmetto(Fort Bend), 29.5356, -95.4661
+Palmhurst, 26.2581, -98.3178
+Palmview, 26.2833, -98.1667
+Palo Alto, 27.6614, -97.7972
+Palo Alto Heights, 29.3303, -98.5564
+Palo Pinto, 32.7672, -98.2983
+Paloduro, 34.8169, -101.1878
+Paloma, 28.8842, -100.4244
+Paluxy, 32.2706, -97.9072
+Pamela Heights, 29.6269, -95.4492
+Pampa, 35.5361, -100.9594
+Pancake, 31.6175, -97.7994
+Pandale, 30.1842, -101.5506
+Pandora, 29.2500, -97.8375
+Panhandle(Carson), 35.3456, -101.3800
+Panhandle(Cass), 33.2211, -94.3458
+Panna Maria, 28.9581, -97.8972
+Panola, 32.3578, -94.0911
+Panorama Estates, 32.7167, -96.0000
+Panorama Village, 30.3167, -95.4667
+Pantego, 32.7142, -97.1561
+Pantera, 28.9872, -103.2036
+Pantex, 35.3333, -101.5833
+Panther Junction, 29.3283, -103.2047
+Papalote, 28.1722, -97.6017
+Papalote Colorado, 29.4922, -104.0144
+Papalote del Norte, 27.0575, -98.0697
+Papalote Escondido, 29.4758, -103.9986
+Papalote Llano, 29.4331, -103.9461
+Papalote Seco, 29.4586, -103.9053
+Paradise, 33.1500, -97.6869
+Paris, 33.6608, -95.5553
+Park, 29.9000, -96.8667
+Park Cities, 32.8333, -96.7833
+Park Glen, 29.7333, -95.5833
+Park Hill Estate, 29.4500, -98.5000
+Park Place, 29.6922, -95.2772
+Park Springs, 33.4053, -97.8186
+Parker(Burleson), 30.6047, -96.5214
+Parker(Collin), 33.0553, -96.6217
+Parker(Johnson), 32.2439, -97.2808
+Parkland Hospital, 32.8108, -96.8378
+Parks Corner Windmill, 28.7594, -99.3142
+Parkview Estates, 29.5833, -97.9667
+Parkview General Hospital, 27.7286, -97.3928
+Parkview Hospital, 32.0303, -102.0711
+Parkway Hospital, 29.8586, -95.4008
+Parkwood, 30.4500, -93.9500
+Parkwood Estates, 29.9222, -95.3089
+Parmerton, 34.5797, -102.8019
+Parnell, 34.5231, -100.6033
+Parsley Crossing, 31.5675, -98.1119
+Partwood Crossing, 35.5194, -102.6781
+Parvin, 33.2533, -96.8700
+Pasadena, 29.6908, -95.2089
+Pasadena Bay Shore Hospital, 29.6611, -95.1833
+Pasche, 31.2164, -99.6864
+Pastura, 32.9603, -100.0192
+Patilo, 32.5025, -98.1683
+Patman, 32.9000, -94.5500
+Patrich, 31.9167, -94.6833
+Patricia, 32.5544, -102.0200
+Patrick(Dallas), 32.5739, -96.6311
+Patrick(McLennan), 31.6842, -97.2478
+Patroon, 31.6228, -93.9808
+Pattison, 29.8250, -95.9947
+Patton(McLennan), 31.6500, -97.4667
+Patton(Montgomery), 30.2000, -95.1667
+Pattonville, 33.5792, -95.3919
+Paul Junction, 31.1567, -99.2725
+Pauline(Hardeman), 34.3000, -99.7333
+Pauline(Henderson), 32.3378, -96.0536
+Pauls Store, 31.7667, -93.8667
+Pawelekville, 29.0522, -97.9333
+Pawnee, 28.6525, -98.0025
+Paxton, 31.9578, -94.1650
+Payne, 32.8514, -94.2889
+Payne Springs, 32.2781, -96.0667
+Paynes, 29.6003, -95.6136
+Paynes Corner, 32.7256, -102.7944
+Payton, 30.1136, -98.3050
+Peace Valley Harbor, 28.1297, -97.8969
+Peaceful Valley, 32.3333, -95.3000
+Peach Creek(Brazos), 30.5383, -96.1944
+Peach Creek(Wharton), 29.3167, -96.1000
+Peach Tree Village, 30.9447, -94.6131
+Peacock, 33.1822, -100.3989
+Peadenville, 32.9203, -98.0744
+Pear Ridge, 29.9200, -93.9378
+Pear Valley, 31.3100, -99.4936
+Pearl, 31.4100, -98.0347
+Pearl City, 29.3142, -97.2436
+Pearland, 29.5633, -95.2858
+Pearsall, 28.8919, -99.0947
+Pearson, 29.2711, -98.8692
+Pearsons Chapel, 31.1333, -95.4500
+Peary Place, 27.6789, -97.3244
+Peaster, 32.8719, -97.8664
+Peavy, 31.2950, -94.8106
+Pebble Beach, 33.0833, -96.4167
+Pebble Beach Sunset Acres, 33.0836, -96.4506
+Pecan Crossing, 32.1667, -100.8342
+Pecan Gap, 33.4369, -95.8464
+Pecan Heights, 33.0019, -94.9419
+Pecan Park, 29.7078, -95.2897
+Pecan Springs, 31.0142, -99.0628
+Pecan Wells, 31.5764, -98.3711
+Pecangrove, 31.4167, -97.5167
+Pecos, 31.4228, -103.4928
+Peden, 32.9525, -97.5336
+Pedigo, 30.7833, -94.4167
+Peel Junction, 30.3800, -95.7100
+Peeltown, 32.4050, -96.3808
+Peerless, 33.2617, -95.7000
+Peggy, 28.7394, -98.1783
+Pelham, 31.9594, -96.8050
+Pendell, 31.7136, -97.5411
+Pendelton, 31.3500, -93.8500
+Pendleton, 31.1950, -97.3483
+Penelope, 31.8600, -96.9264
+Peniel, 33.1628, -96.1267
+Penitas, 26.2303, -98.4444
+Penland, 33.6769, -96.4539
+Pennington, 31.1911, -95.2353
+Penwell, 31.7397, -102.5911
+Peoples Hospital, 33.9747, -101.3361
+Peoria, 31.9781, -97.2217
+Pep, 33.8167, -102.5500
+Percilla, 31.5469, -95.3989
+Perezville, 26.2242, -98.4003
+Perico, 36.2764, -102.8639
+Permian General Hospital, 32.3381, -102.5450
+Pernitas Point, 28.0597, -97.9044
+Perrin, 33.0339, -98.0689
+Perrin Air Force Base, 33.7167, -96.6667
+Perry, 31.4178, -96.9150
+Perry Landing, 28.9797, -95.4892
+Perryton, 36.4000, -100.8022
+Perryville, 32.8656, -95.1575
+Pershing, 30.2592, -97.7186
+Personville, 31.5125, -96.3364
+Pert, 31.9222, -95.5469
+Pescadito, 27.5103, -99.2572
+Peters, 29.8597, -96.1864
+Peters Prairie, 33.5431, -95.0047
+Petersburg, 33.8694, -101.5969
+Peterson, 29.9500, -93.9833
+Peterson Landing, 29.2431, -95.2292
+Petersville, 29.3125, -97.2164
+Petrolia, 34.0131, -98.2319
+Petronila, 27.6717, -97.6356
+Petteway, 31.1844, -96.5378
+Pettibone, 30.8497, -97.0806
+Pettigrew, 33.6456, -96.0192
+Pettit(Hockley), 33.6969, -102.5242
+Pettit(Comanche), 31.8500, -98.4000
+Pettits, 28.9983, -103.2836
+Pettus, 28.6178, -97.8019
+Petty(Lamar), 33.6025, -95.8097
+Petty(Lynn), 33.2831, -101.9803
+Pettys Chapel, 32.1000, -96.5167
+Pettytown, 29.9072, -97.4592
+Peveto, 30.1356, -93.8197
+Pezuna del Caballo, 31.5672, -104.6972
+Pflugerville, 30.4392, -97.6197
+Phalba, 32.4236, -95.9775
+Pharr, 26.1944, -98.1833
+Pheasant, 28.8014, -96.2178
+Phelan, 30.1586, -97.3258
+Phelps, 30.6961, -95.4442
+Phillips(Hutchinson), 35.6911, -101.3633
+Phillips(Upshur), 32.5789, -94.9619
+Phillips Camp, 36.4975, -101.4636
+Phillipsburg, 30.0947, -96.3667
+Philrich, 35.6500, -101.4333
+Philview Camp, 35.6500, -101.4333
+Phoenix, 29.3817, -98.5414
+Pickens, 32.2539, -95.9225
+Pickett, 32.0125, -96.4767
+Pickton, 33.0281, -95.3928
+Pickwick, 32.9333, -98.2500
+Pidcoke, 31.2789, -97.8881
+Piedmont, 30.5206, -96.0944
+Pierce, 29.2389, -96.1997
+Pierce Junction, 29.6703, -95.3961
+Pierces Chapel, 31.9667, -95.2667
+Pike, 33.3222, -96.3028
+Pila Blanca, 27.8061, -98.4725
+Pilgrim, 29.2931, -97.5217
+Pilgrims Rest, 32.8667, -95.7667
+Pilot Grove, 33.4378, -96.4244
+Pilot Knob, 30.1639, -97.6928
+Pilot Point, 33.3964, -96.9603
+Pin Hook, 33.8094, -95.3192
+Pin Oak, 30.0853, -97.0850
+Pine, 32.9131, -94.9692
+Pine Branch, 33.4814, -95.1131
+Pine Crest, 30.1200, -94.1217
+Pine Forest(Orange), 30.1811, -94.0342
+Pine Forest(Hopkins), 33.1125, -95.3844
+Pine Grove(Cherokee), 31.8814, -95.3300
+Pine Grove(Harris), 29.9333, -95.2833
+Pine Grove(Newton), 30.7708, -93.8097
+Pine Grove(Orange), 30.1086, -93.7578
+Pine Hill(Cherokee), 31.9919, -95.0131
+Pine Hill(Hopkins), 33.0608, -95.3200
+Pine Hill(Walker), 30.6794, -95.5631
+Pine Island, 30.0561, -94.2772
+Pine Lake, 30.3833, -95.7000
+Pine Mills, 32.7414, -95.2892
+Pine Prairie, 30.7861, -95.5597
+Pine Ridge, 30.2028, -94.3503
+Pine Springs(Culberson), 31.8925, -104.8150
+Pine Springs(Smith), 32.3981, -95.2667
+Pine Springs(Bowie), 33.6211, -94.7436
+Pine Trail Estates, 32.1908, -95.4533
+Pine Valley(Walker), 30.6603, -95.4522
+Pine Valley(Angelina), 31.2000, -94.7833
+Pinehill, 32.1044, -94.6050
+Pinehurst(Montgomery), 30.1708, -95.6822
+Pinehurst(Orange), 30.0939, -93.7458
+Pineland, 31.2478, -93.9742
+Pineview, 32.9078, -95.1600
+Pinewood, 32.4500, -94.7333
+Pinewood Estates, 30.1000, -94.1500
+Piney Grove(Montgomery), 30.2167, -95.7500
+Piney Grove(Upshur), 32.9017, -95.1053
+Piney Point, 29.7833, -95.5333
+Piney Point Village, 29.7597, -95.5169
+Pinkerton, 33.1986, -99.8414
+Pinnacle, 32.5667, -95.0000
+Pinto, 29.2811, -100.5881
+Pioneer, 32.1114, -99.0872
+Pioneer Town, 29.9858, -98.1078
+Pipe Creek, 29.7233, -98.9356
+Pirtle, 32.3047, -94.8553
+Pisek, 29.9167, -96.5828
+Pisgah, 31.7056, -94.5228
+Pitner Junction, 32.2894, -94.8683
+Pitts, 29.9333, -95.2833
+Pittsburg, 32.9953, -94.9656
+Pittsville, 30.0636, -95.2428
+Placedo, 28.6911, -96.8278
+Placid, 31.3253, -99.1842
+Plains(Borden), 32.9122, -101.6442
+Plains(Yoakum), 33.1886, -102.8275
+Plains Assembly, 33.8867, -101.3389
+Plains Junction, 34.5581, -100.4361
+Plainview(Denton), 33.2917, -97.3153
+Plainview(Haskell), 33.0203, -99.8236
+Plainview(Houston), 31.2231, -95.2614
+Plainview(Jones), 32.8653, -99.9533
+Plainview(Nacogdoches), 31.5333, -94.5744
+Plainview(Sabine), 31.2500, -93.9667
+Plainview(Wharton), 29.1131, -96.3242
+Plainview(Hale), 34.1847, -101.7064
+Planeport, 31.8261, -106.4342
+Plano, 33.0197, -96.6986
+Plantation, 29.0333, -95.4333
+Plantersville, 30.3328, -95.8617
+Plaska, 34.6058, -100.6464
+Plata, 29.8761, -104.0172
+Plateau, 31.0667, -104.5667
+Platt, 31.4147, -94.6081
+Pleak, 29.4889, -95.8075
+Pleasant Glade, 32.8833, -97.1000
+Pleasant Grove(Falls), 31.1303, -96.9033
+Pleasant Grove(Fannin), 33.4317, -95.9075
+Pleasant Grove(Limestone), 31.4283, -96.6356
+Pleasant Grove(Mills), 31.3731, -98.4275
+Pleasant Grove(Rusk), 32.0211, -94.9553
+Pleasant Grove(Upshur), 32.5667, -95.0000
+Pleasant Grove(Wood), 32.9258, -95.3981
+Pleasant Hill(Blanco), 30.2833, -98.4167
+Pleasant Hill(Cass), 33.0531, -94.3969
+Pleasant Hill(Travis), 30.1908, -97.7772
+Pleasant Hill(Washington), 30.1667, -96.4000
+Pleasant Hill(Yoakum), 33.0222, -102.6633
+Pleasant Hill(Polk), 31.0086, -94.7975
+Pleasant Hill(Eastland), 32.2708, -98.9575
+Pleasant Hill(Fort Bend), 29.6547, -95.8911
+Pleasant Hill(Milam), 30.5297, -97.0700
+Pleasant Point, 32.4858, -97.1972
+Pleasant Ridge(Henderson), 32.0500, -95.5000
+Pleasant Ridge(Leon), 31.1994, -95.9236
+Pleasant Ridge(Panola), 32.1044, -94.3347
+Pleasant Run, 32.6006, -96.8789
+Pleasant Springs, 31.3147, -95.9014
+Pleasant Valley(Dallas), 32.9528, -96.5697
+Pleasant Valley(Garza), 33.2714, -101.5039
+Pleasant Valley(Hunt), 33.1236, -96.2728
+Pleasant Valley(Wichita), 33.9389, -98.5892
+Pleasant Valley(Lamb), 34.2986, -102.5600
+Pleasant Valley(Palo Pinto), 32.8167, -98.0667
+Pleasant Valley(Potter), 35.2581, -101.8306
+Pleasant Valley Crossing, 30.0003, -98.1994
+Pleasanton, 28.9669, -98.4783
+Pledger(Fisher), 32.7589, -100.2878
+Pledger(Matagorda), 29.1822, -95.9083
+Plemons, 35.8008, -101.3086
+Plover, 32.5914, -97.4853
+Pluck, 31.0111, -94.7433
+Plum, 29.9347, -96.9672
+Plum Creek, 31.5981, -95.9853
+Plum Grove(Ellis), 32.1956, -96.9892
+Plum Grove(Liberty), 30.2144, -95.0947
+Plummer Crossing, 29.1261, -97.9692
+Podo, 29.1122, -95.9008
+Poe, 31.4578, -94.6050
+Poe Prairie, 32.7500, -98.0167
+Poesville, 32.0167, -97.6000
+Poetry, 32.7500, -96.4833
+Point, 32.9314, -95.8711
+Point Comfort, 28.6794, -96.5600
+Point Enterprise, 31.6589, -96.4253
+Point Loma, 28.1111, -97.8631
+Pointblank, 30.7456, -95.2125
+Polar, 32.8500, -101.0167
+Pollok, 31.4464, -94.8719
+Polly Ryan Memorial Hospital, 29.5761, -95.7700
+Polytechnic, 32.7167, -97.2667
+Pomeroy, 35.4425, -101.5056
+Pomona, 32.0117, -95.2797
+Pond Springs, 30.4503, -97.7850
+Ponder, 33.1828, -97.2869
+Pone, 32.0383, -94.8847
+Ponta, 31.9667, -95.2667
+Pontotoc, 30.9092, -98.9797
+Pony, 31.7500, -99.9500
+Poole, 32.9497, -95.6669
+Poolville, 32.9750, -97.8578
+Poorboy Landing, 33.2250, -94.3019
+Pope City, 32.6844, -94.3067
+Pops Landing Campground, 32.7953, -94.6397
+Porfirio, 26.4019, -97.6072
+Port Acres, 29.9017, -94.0319
+Port Alto, 28.6597, -96.4131
+Port Aransas, 27.8336, -97.0608
+Port Arthur, 29.8986, -93.9286
+Port Bolivar, 29.3806, -94.7642
+Port Brownsville, 25.9167, -97.4167
+Port Harlingen, 26.1989, -97.6011
+Port Ingleside, 27.8233, -97.1950
+Port Isabel, 26.0731, -97.2083
+Port Lavaca, 28.6147, -96.6258
+Port Mansfield, 26.5544, -97.4247
+Port Neches, 29.9911, -93.9583
+Port O'Connor, 28.4481, -96.4056
+Port Sullivan, 30.8658, -96.6953
+Portairs, 27.7500, -97.4167
+Porter, 30.1022, -95.2294
+Porter Hospital, 33.5772, -101.8669
+Porter Springs, 31.2706, -95.6089
+Portland, 27.8769, -97.3236
+Portway Acres, 25.9167, -97.4833
+Porvenir, 30.5667, -104.4833
+Posey(Hopkins), 33.2667, -95.6592
+Posey(Lubbock), 33.4825, -101.7097
+Post, 33.1908, -101.3778
+Post Oak(Delta), 33.3981, -95.6028
+Post Oak(Lamar), 33.7158, -95.3233
+Post Oak(Fannin), 33.7144, -96.0836
+Post Oak(Houston), 31.1333, -95.4500
+Post Oak Bend, 32.6383, -96.3047
+Postoak(Freestone), 31.6333, -96.2833
+Postoak(Jack), 33.4569, -98.1428
+Postoak Point, 29.8833, -96.4833
+Poteet, 29.0403, -98.5678
+Poth, 29.0694, -98.0817
+Potosi, 32.3292, -99.6561
+Potters Point, 32.7667, -94.3500
+Pottsboro, 33.7592, -96.6692
+Pottsville, 31.6731, -98.3253
+Powderly, 33.8111, -95.5242
+Powell(Navarro), 32.1175, -96.3236
+Powell(San Augustine), 31.1239, -94.0886
+Powell Crossing, 32.6178, -97.9050
+Powell Point, 29.4792, -96.0225
+Poynor, 32.0742, -95.5981
+Prade Ranch, 30.1667, -99.3667
+Praesel, 30.6308, -97.0097
+Praha, 29.6681, -97.0669
+Prairie Dell, 30.8839, -97.5800
+Prairie Grove(Limestone), 31.5708, -96.4228
+Prairie Grove(Angelina), 31.1692, -94.7192
+Prairie Hill(Limestone), 31.6550, -96.7886
+Prairie Hill(Washington), 30.2486, -96.3769
+Prairie Lea, 29.7322, -97.7533
+Prairie Mountain, 30.5606, -98.8792
+Prairie Point(Fannin), 33.5217, -96.0806
+Prairie Point(Cooke), 33.4953, -97.4742
+Prairie Springs, 32.5500, -97.3333
+Prairie Valley(Fayette), 29.9478, -96.9961
+Prairie Valley(Hill), 31.8769, -97.3281
+Prairie Valley(Montague), 33.7833, -97.7333
+Prairie View, 30.0931, -95.9875
+Prairieville, 32.4797, -96.1028
+Prattville, 33.4239, -95.5892
+Preble, 32.7808, -97.9611
+Preiss Heights, 29.7403, -98.1189
+Premont, 27.3603, -98.1233
+Presidio, 29.5606, -104.3717
+Preston(Grayson), 33.8822, -96.6328
+Preston(Dallas), 32.8667, -96.8000
+Preston Road Highlands, 33.0000, -96.8167
+Preston Shores, 33.7667, -96.6667
+Price(Rusk), 32.1339, -94.9428
+Price(Jefferson), 29.9500, -93.9833
+Price(Delta), 33.3969, -95.7297
+Prices, 31.8992, -95.4272
+Priddy, 31.6753, -98.5086
+Pride, 32.9372, -102.0772
+Primera, 26.2256, -97.7578
+Primrose(Tarrant), 32.6114, -97.4331
+Primrose(Van Zandt), 32.4500, -95.7000
+Princeton, 33.1800, -96.4978
+Pringle, 35.9492, -101.4558
+Pritchett, 32.6617, -95.0183
+Proctor, 31.9872, -98.4294
+Proffitt, 33.1919, -98.8728
+Proffitt Crossing, 33.2314, -98.8839
+Progreso, 26.0919, -97.9569
+Progress(Bailey), 34.2828, -102.8094
+Progress(Palo Pinto), 32.8167, -98.0667
+Promenade, 32.9500, -96.7333
+Prospect(Marion), 32.8414, -94.3661
+Prospect(Clay), 33.4828, -98.1911
+Prosper, 33.2361, -96.8008
+Providence(Van Zandt), 32.6833, -95.7167
+Providence(Angelina), 31.3242, -94.7961
+Providence(Floyd), 34.2569, -101.5206
+Providence(Polk), 30.6653, -94.8936
+Providence Hospital, 31.5578, -97.1533
+Providence Memorial Hospital, 31.7708, -106.4997
+Provident City, 29.2825, -96.6319
+Pruett, 32.7667, -94.3500
+Pruitt(Van Zandt), 32.5675, -95.6411
+Pruitt(Cass), 32.8917, -94.3578
+Pruitt Lake, 32.9517, -94.5025
+Pueblo Nuevo, 30.1217, -104.6603
+Pueblo Vitoria, 30.9664, -103.7761
+Puente, 35.4456, -101.8853
+Puerto Rico, 26.6492, -98.3453
+Pullman, 35.1961, -101.7061
+Pumphrey, 32.0386, -100.0381
+Pumpkin, 30.5333, -95.4833
+Pumpkin Center(Dawson), 32.8503, -102.0497
+Pumpkin Center(Eastland), 32.3200, -98.8286
+Pumpville, 29.9433, -101.7372
+Punkin Center(Hardeman), 34.2883, -99.8806
+Punkin Center(Parker), 32.7564, -97.7297
+Purdon, 31.9489, -96.6164
+Purley, 33.0911, -95.2619
+Purmela, 31.4836, -97.9619
+Pursley, 31.9178, -96.5436
+Purves, 32.0033, -98.2700
+Putnam, 32.3708, -99.1922
+Pyote, 31.5347, -103.1258
+Pyron, 32.4500, -100.5500
+Quail, 34.9097, -100.3981
+Quanah, 34.2978, -99.7400
+Quarry, 30.3000, -96.5000
+Quebec, 30.5106, -104.3992
+Queen City, 33.1486, -94.1500
+Quemado, 28.9478, -100.6236
+Quicksand, 30.8500, -93.7500
+Quihi, 29.3914, -99.0297
+Quiney, 32.5233, -94.4203
+Quinf, 30.8769, -96.9775
+Quinlan, 32.9103, -96.1353
+Quinn, 30.3825, -94.0344
+Quintana(Brazoria), 28.9331, -95.3081
+Quintana(Refugio), 28.3467, -97.1450
+Quintana Beach, 28.9231, -95.3164
+Quitaque, 34.3661, -101.0567
+Quitman, 32.7958, -95.4508
