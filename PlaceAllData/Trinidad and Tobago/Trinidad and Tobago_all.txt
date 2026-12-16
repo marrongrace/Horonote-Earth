@@ -1,0 +1,25 @@
+Arima, 10.6333, -61.2833
+Basse Terre, 10.1333, -61.3000
+Blanchisseuse, 10.7833, -61.3000
+Bonasse, 10.0833, -61.8667
+Chaguanas, 10.5167, -61.4167
+Claxton Bay, 10.3333, -61.4667
+Débé, 10.2000, -61.4500
+Guayaguayare, 10.1333, -61.0333
+La Brea, 10.2500, -61.6167
+Moriah, 11.2500, -60.7167
+Pierreville, 10.3000, -61.0167
+Plymouth, 11.2167, -60.7833
+Point Fortin, 10.1833, -61.6833
+Port of Spain, 10.6500, -61.5167
+Princes Town, 10.2667, -61.3833
+Redhead, 10.7833, -60.9500
+Rio Claro, 10.3000, -61.1833
+Roxborough, 11.2500, -60.5833
+San Fernando, 10.2833, -61.4667
+Sangre Grande, 10.5833, -61.1167
+Scarborough, 11.1833, -60.7333
+Siparia, 10.1333, -61.5000
+Speyside, 11.3000, -60.5333
+Toco, 10.8333, -60.9500
+Tunapuna, 10.6333, -61.3833
