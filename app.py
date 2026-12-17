@@ -7,6 +7,7 @@ import pytz
 import urllib.parse
 import requests
 import pandas as pd
+from pathlib import Path
 from horoscope_calc import validate_and_get_coords, get_chart_data, EPHE_PATH, get_cities_for_prefecture
 from geopy.geocoders import Nominatim
 
@@ -227,6 +228,9 @@ if "chart_data" not in st.session_state:
 # 先頭に初期選択肢を追加
 PREFECTURES = COUNTRY_OPTIONS
 
+BASE_DIR = Path(__file__).resolve().parent
+PLACE_DATA_DIR = BASE_DIR / "PlaceAllData"
+
 # GitHubのリポジトリ情報
 GITHUB_REPO_OWNER = "marrongrace"
 GITHUB_REPO_NAME = "Horonote-Earth"
@@ -255,47 +259,41 @@ def fetch_lat_lng(city, state="", country=""):
 # 1. PlaceAllData 直下の「国フォルダ一覧」を動的に取得する関数
 @st.cache_data(ttl=3600)
 def fetch_country_folders():
-    api_url = f"https://api.github.com/repos/{GITHUB_REPO_OWNER}/{GITHUB_REPO_NAME}/contents/PlaceAllData"
-    countries = []
-    try:
-        response = requests.get(api_url)
-        if response.status_code == 200:
-            contents = response.json()
-            countries = [item["name"] for item in contents if item["type"] == "dir"]
-    except Exception as e:
-        print(f"Error fetching countries: {e}")
-    return sorted(countries)
+    if not PLACE_DATA_DIR.exists() or not PLACE_DATA_DIR.is_dir():
+        return []
+    return sorted([p.name for p in PLACE_DATA_DIR.iterdir() if p.is_dir()])
+
 
 # 2. 選択された国フォルダ内のすべてのテキストファイルから「場所と座標」をまとめて取得する関数
 @st.cache_data(ttl=3600)
 def fetch_city_data_for_country(country_name):
     city_data_map = {}
-    encoded_country = urllib.parse.quote(country_name)
-    api_url = f"https://api.github.com/repos/{GITHUB_REPO_OWNER}/{GITHUB_REPO_NAME}/contents/PlaceAllData/{encoded_country}"
-    
-    try:
-        response = requests.get(api_url)
-        if response.status_code == 200:
-            files = response.json()
-            for file_info in files:
-                if file_info["type"] == "file" and file_info["name"].endswith(".txt"):
-                    file_url = file_info["download_url"]
-                    file_res = requests.get(file_url)
-                    if file_res.status_code == 200:
-                        for line in file_res.text.splitlines():
-                            if line.strip():
-                                parts = [p.strip() for p in line.split(',')]
-                                if len(parts) >= 3:
-                                    city_name = parts[0]
-                                    try:
-                                        lat = float(parts[1])
-                                        lng = float(parts[2])
-                                        city_data_map[city_name] = {"lat": lat, "lng": lng}
-                                    except ValueError:
-                                        continue
-    except Exception as e:
-        print(f"Error fetching city files for {country_name}: {e}")
-        
+    if not country_name:
+        return city_data_map
+
+    country_dir = PLACE_DATA_DIR / country_name
+    if not country_dir.exists() or not country_dir.is_dir():
+        return city_data_map
+
+    # 国フォルダ直下だけでなく、念のためサブフォルダ内の .txt も拾えるように rglob を使用
+    for txt_file in sorted(country_dir.rglob("*.txt")):
+        try:
+            for line in txt_file.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                parts = [p.strip() for p in line.split(",")]
+                if len(parts) >= 3:
+                    city_name = parts[0].strip("'")
+                    try:
+                        city_data_map[city_name] = {
+                            "lat": float(parts[1]),
+                            "lng": float(parts[2]),
+                        }
+                    except ValueError:
+                        continue
+        except Exception as e:
+            print(f"Error reading {txt_file}: {e}")
+
     return city_data_map
     
 def convert_to_dms(text):
