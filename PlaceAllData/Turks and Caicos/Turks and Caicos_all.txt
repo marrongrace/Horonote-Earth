@@ -1,0 +1,7 @@
+Grand Turk, 21.4667, -71.1333
+Kew, 21.9000, -72.0333
+Middle Caicos Island, 21.7833, -71.7167
+North Caicos Island, 21.9333, -71.9833
+Providenciales Island, 21.7833, -72.2833
+Turks Islands, 21.4000, -71.1167
+West Caicos Island, 21.6500, -72.4667
