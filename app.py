@@ -53,7 +53,7 @@ GLOBAL_COUNTRIES = [
     "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Tennessee", "Texas", "Thailand", "Togo",
     "Tokelau Islands", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Turks and Caicos", "Tuvalu", "Uganda", "Ukraine",
     "United Arab Emirates", "United Kingdom", "Uruguay", "Utah", "Uzbekistan", "Vanuatu", "Vatican City State", "Venezuela", "Vermont", "Vietnam", "Virgin Islands",
-    "Virginia", "Wake Island", "Wallis and Futuna", "Washington", "Wasington D.C.(Dist of Columbia)","West Virginia", "Western Sahara", "Western Samoa", "Wisconsin", "Wyoming", "Yemen", "Yugoslavia", "Zambia",
+    "Virginia", "Wake Island", "Wallis and Futuna", "Washington", "Washington D.C.(Dist of Columbia)","West Virginia", "Western Sahara", "Western Samoa", "Wisconsin", "Wyoming", "Yemen", "Yugoslavia", "Zambia",
     "Zimbabwe"
     ]
 
