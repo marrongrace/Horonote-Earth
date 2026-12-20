@@ -1,0 +1,177 @@
+Abayuba, -34.8500, -56.2333
+Achar, -32.4167, -56.1667
+Agraciada, -33.8000, -58.2500
+Aguas Corrientes, -34.5167, -56.4000
+Aiguá, -34.2000, -54.7500
+Algorta, -32.4167, -57.3833
+Ansina, -31.9000, -55.4667
+Arapey, -30.9667, -57.5333
+Arroyo Grande > Ismael Cortinas, -33.9667, -57.1000
+Artigas, -30.4000, -56.4667
+Artilleros, -34.3667, -57.5667
+Atlántida, -34.7667, -55.7500
+Baltasar Brum, -30.7333, -57.3167
+Barker, -34.2667, -57.4500
+Bella Unión, -30.2500, -57.5833
+Belén, -30.7833, -57.7833
+Bifurcación, -34.3167, -56.8000
+Boca del Rosario, -34.4333, -57.2833
+Canelones, -34.5333, -56.2833
+Capilla de Farruco, -32.8833, -55.4167
+Capurro, -34.4167, -56.4667
+Cardal, -34.3000, -56.4000
+Cardona, -33.8833, -57.3833
+Cardozo, -32.6333, -56.3500
+Carlos Reyles, -33.0500, -56.4833
+Carmelo, -34.0000, -58.2833
+Carmen, -33.2500, -56.0167
+Castillo, -33.8833, -57.6667
+Castillos, -34.2000, -53.8333
+Casupá, -34.1167, -55.6500
+Cañada Nieto, -33.7167, -58.0833
+Cebollatí, -33.2667, -53.7833
+Cerro Chato, -33.1000, -55.1333
+Cerro Colorado, -33.8667, -55.5500
+Cerro Vera, -33.1833, -57.4667
+Chamizo, -34.1667, -56.6833
+Chapicuy, -31.6500, -57.9000
+Chuy, -33.6833, -53.4500
+Colla, -34.0667, -57.3500
+Colonia del Sacramento, -34.4667, -57.8500
+Colonia Lavalleja, -31.1000, -57.0167
+Colonia Nicolich, -34.8333, -56.0333
+Colonia Valdense, -34.3333, -57.2333
+Colón(Montevideo), -34.8000, -56.2333
+Colón(Lavalleja), -33.8833, -54.7167
+Conchillas, -34.1814, -58.0469
+Constitución, -31.0833, -57.8333
+Costa de San José, -33.8500, -56.8833
+Cuaró, -30.6167, -56.9000
+Cufré, -34.2000, -57.1000
+Curtina, -32.1500, -56.1167
+Dieciocho de Julio, -33.6833, -53.5500
+Dolores, -33.5500, -58.2167
+Drabble > José Enrique Rodó, -33.6833, -57.5667
+Durazno, -33.3667, -56.5167
+Ecilda Paullier, -34.3667, -57.0667
+El Cerro, -34.0000, -58.2500
+Florencio Sánchez, -33.8833, -57.4000
+Florida, -34.1000, -56.2167
+Fomento, -34.4333, -57.2333
+Fraile Muerto, -32.5167, -54.5333
+Francia, -32.5500, -56.6167
+Fray Bentos, -33.1333, -58.3000
+Fray Marcos, -34.1833, -55.7333
+Garzón, -34.6000, -54.5500
+General Enrique Martínez, -33.2000, -53.8000
+González, -34.2333, -56.8667
+Goñi, -33.5167, -56.4000
+Greco, -32.8000, -57.0500
+Guichón, -32.3500, -57.2000
+Isla Mala, -34.2000, -56.3500
+Isla Patrulla, -32.9833, -54.5833
+Ismael Cortinas(Arroyo Grande), -33.9667, -57.1000
+Ituzaingó, -34.4167, -56.4333
+Joanicó, -34.6000, -56.2500
+Joaquín Suárez, -34.7333, -56.0333
+José Batlle y Ordóñez, -33.4667, -55.1167
+José Enrique Rodó(Drabble), -33.6833, -57.5667
+José Pedro Varela, -33.4500, -54.5333
+Juan L. Lacaze, -34.4333, -57.4500
+La Cruz, -33.9333, -56.2500
+La Mariscala, -34.0500, -54.7833
+La Paloma, -34.6667, -54.1667
+La Paz(Colonia), -34.3500, -57.3000
+La Paz(Montevideo), -34.7667, -56.2500
+Las Piedras, -34.7333, -56.2167
+Lascano, -33.6667, -54.2000
+Laureles, -31.3667, -55.8500
+Libertad, -34.6333, -56.6500
+Lorenzo Geyres(Queguay), -32.0833, -57.9167
+Los Cerrillos, -34.6167, -56.3667
+Mal Abrigo, -34.1500, -56.9500
+Maldonado, -34.9000, -54.9500
+Manga, -34.8167, -56.1000
+Melo, -32.3667, -54.1833
+Mendoza, -34.2833, -56.2167
+Mercedes, -33.2667, -58.0167
+Merinos, -32.4000, -56.9000
+Miguelete, -34.0167, -57.6500
+Minas, -34.3833, -55.2333
+Minas de Corrales, -31.5833, -55.4667
+Montevideo, -34.8833, -56.1833
+Nueva Helvecia, -34.3167, -57.2167
+Nueva Palmira, -33.8833, -58.4167
+Nuevo Berlín, -32.9833, -58.0500
+Ombúes de Lavalle, -33.9167, -57.7833
+Palermo, -33.8000, -55.9833
+Palmitas, -33.5167, -57.8167
+Pan de Azúcar, -34.8000, -55.2333
+Pando, -34.7167, -55.9500
+Paso de los Toros, -32.8167, -56.5167
+Paso del Cerro, -31.4833, -55.8333
+Paysandú, -32.3167, -58.0833
+Piedra Sola, -32.0667, -56.3500
+Piedras Coloradas, -32.3833, -57.6000
+Pintado, -33.8333, -56.3000
+Pirarajá, -33.7333, -54.7500
+Piriápolis, -34.9000, -55.2833
+Plácido Rosas, -32.7500, -53.7333
+Polanco, -33.9000, -55.1500
+Progreso, -34.6667, -56.2167
+Pueblo Nuevo, -34.4333, -56.4833
+Punta del Este, -34.9667, -54.9500
+Puntas del Sauce, -33.8500, -57.0167
+Quebracho, -31.9500, -57.8833
+Queguay > Lorenzo Geyres, -32.0833, -57.9167
+Rafael Perazza, -34.5333, -56.7833
+Real de San Carlos, -34.4333, -57.8833
+Retamosa, -33.5833, -54.7333
+Riachuelo, -34.4667, -57.7167
+Rivera, -30.9000, -55.5167
+Rocha, -34.4833, -54.3333
+Rodríguez, -34.3833, -56.5500
+Rosario, -34.3167, -57.3500
+Rossell y Rius, -33.1833, -55.7000
+Río Branco, -32.5667, -53.4167
+Salto, -31.3833, -57.9667
+San Antonio(Salto), -31.3667, -57.8000
+San Antonio(Canelones), -34.4500, -56.0833
+San Carlos, -34.8000, -54.9167
+San Gregorio(Tacuarembo), -32.6167, -55.8333
+San Gregorio(San Jose), -33.9500, -56.7500
+San Javier, -32.6833, -58.1333
+San José de Mayo, -34.3333, -56.7000
+San Martín, -33.7500, -57.6167
+San Pedro, -34.3500, -57.8500
+San Pedro de Arriba, -34.3000, -57.7833
+San Ramón, -34.3000, -55.9667
+Santa Catalina, -33.8167, -57.4833
+Santa Clara de Olimar, -32.9167, -54.9667
+Santa Lucía, -34.4500, -56.4000
+Santa Rosa, -34.5000, -56.0500
+Santiago Vázquez, -34.8000, -56.3500
+Sarandí del Yi, -33.3500, -55.6333
+Sarandí Grande, -33.7333, -56.3333
+Sauce, -34.6500, -56.0667
+Solís, -34.6000, -55.4833
+Soriano, -33.4000, -58.3167
+Tacuarembó, -31.7333, -55.9833
+Tala, -34.3500, -55.7667
+Tarariras, -34.2833, -57.6167
+Terminal, -34.1500, -57.5167
+Toledo, -34.7500, -56.0833
+Tomás Gomensoro, -30.4333, -57.4333
+Tranqueras, -31.2000, -55.7500
+Treinta y Tres, -33.2333, -54.3833
+Tres Árboles, -32.4000, -56.7167
+Trinidad, -33.5333, -56.9000
+Valle Edén, -31.8333, -56.1500
+Veinticinco de Agosto, -34.4000, -56.4167
+Veinticinco de Mayo, -34.2000, -56.3667
+Velázquez, -34.0333, -54.2833
+Vergara, -32.9333, -53.9500
+Vichadero, -31.8000, -54.7167
+Villa Alejandrina, -33.7667, -58.3500
+Yaguarí, -31.5167, -54.9667
+Young, -32.6833, -57.6333
