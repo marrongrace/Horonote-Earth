@@ -1,0 +1,173 @@
+Dagenham, 51.5333, 0.1667
+Dairsie, 56.3333, -2.9333
+Dalbeattie, 54.9333, -3.8167
+Dale, 51.7167, -5.1833
+Dalhalvaig, 58.4667, -3.9000
+Dalkeith, 55.9000, -3.0667
+Dallas, 57.5500, -3.4667
+Dalmally, 56.4000, -4.9667
+Dalmellington, 55.3167, -4.4000
+Dalnaspidal, 56.8333, -4.2333
+Dalry(Kirkcudbrightshire), 55.1042, -4.1631
+Dalry(Ayrshire), 55.7042, -4.7214
+Dalston, 51.5500, -0.0833
+Dalton, 53.5667, -2.7667
+Dalton in Furness, 54.1500, -3.1833
+Dalwhinnie, 56.9333, -4.2333
+Damerham, 50.9500, -1.8667
+Danbury, 51.7333, 0.5500
+Daresbury, 53.3500, -2.6333
+Darlaston, 52.5667, -2.0333
+Darlington, 54.5167, -1.5667
+Dartford, 51.4500, 0.2333
+Dartmouth, 50.3500, -3.5833
+Darton, 53.6000, -1.5333
+Darvel, 55.6167, -4.3000
+Darwen, 53.7000, -2.4667
+Datchet, 51.4833, -0.5667
+Davenham, 53.2333, -2.5167
+Daventry, 52.2667, -1.1500
+Davington, 55.3000, -3.2000
+Daviot, 57.4167, -4.1333
+Davyhulme, 53.4500, -2.3667
+Dawley, 52.6594, -2.4728
+Dawlish, 50.5833, -3.4667
+Daws Heath, 51.5667, 0.6167
+Deal, 51.2333, 1.4000
+Dean Row, 53.3333, -2.1833
+Deane, 53.5667, -2.4667
+Debenham, 52.2167, 1.1833
+Deddington, 51.9833, -1.3167
+Deganwy, 53.3000, -3.7833
+Delabole, 50.6167, -4.7000
+Delamere, 53.2167, -2.6500
+Dell, 58.4667, -6.3167
+Delph, 53.5667, -2.0167
+Denbigh, 53.1833, -3.4167
+Denby Dale, 53.5833, -1.6333
+Denham, 51.5667, -0.5000
+Denholme, 53.8000, -1.9000
+Denny, 56.0333, -3.9167
+Denshaw, 53.5833, -2.0333
+Denton, 53.4500, -2.1167
+Deptford, 51.4833, -0.0333
+Derby, 52.9167, -1.4833
+Derrykeevan, 55.1333, -6.4833
+Dersingham, 52.8500, 0.5000
+Desborough, 52.4500, -0.8167
+Desford, 52.6500, -1.2833
+Detling, 51.3000, 0.5667
+Devil's Bridge, 52.3669, -3.8653
+Devizes, 51.3667, -1.9833
+Devonport, 50.3667, -4.1667
+Dewsbury, 53.7000, -1.6167
+Diabaig, 57.5667, -5.7000
+Didcot, 51.6167, -1.2500
+Diggle, 53.5667, -1.9833
+Digmoor, 53.5333, -2.7500
+Dinas, 52.0000, -4.9000
+Dinas Powis, 51.4333, -3.2333
+Dingwall, 57.5833, -4.4833
+Dinnet, 57.0500, -2.9000
+Dinnington, 53.3667, -1.2000
+Disley, 53.3500, -2.0333
+Diss, 52.3833, 1.1167
+Distington, 54.6000, -3.5333
+Ditton(Lancashire), 53.3667, -2.7500
+Ditton(Kent), 51.3000, 0.4500
+Ditton Priors, 52.5000, -2.5833
+Docking, 52.9167, 0.6333
+Doddinghurst, 51.6667, 0.3000
+Dolgarrog, 53.1833, -3.8500
+Dolgellau, 52.7333, -3.8833
+Dollar, 56.1500, -3.6667
+Dolton, 50.8833, -4.0167
+Dolwyddelan, 53.0500, -3.8833
+Donaghadee, 54.6500, -5.5500
+Donaghmore, 54.5333, -6.8167
+Doncaster, 53.5333, -1.1167
+Donington, 52.9167, -0.2000
+Donkey Town, 51.3333, -0.6500
+Dorchester, 51.6500, -1.1667
+Dorchester, 50.7167, -2.4333
+Dordon, 52.6000, -1.6167
+Dores, 57.3747, -4.3450
+Dorking, 51.2333, -0.3333
+Dorney, 51.5000, -0.6667
+Dornie, 57.2833, -5.5167
+Dornoch, 57.8667, -4.0333
+Dorridge, 52.3667, -1.7500
+Douglas, 55.5500, -3.8500
+Doune, 56.2000, -4.0833
+Dove Holes, 53.3000, -1.8833
+Dover, 51.1333, 1.3167
+Dovercourt, 51.9333, 1.2667
+Dowally, 56.6167, -3.6333
+Downham(Essex), 51.6333, 0.5000
+Downham(Cambridgeshire), 52.4333, 0.2500
+Downham Market, 52.6000, 0.3833
+Downpatrick, 54.3333, -5.7167
+Downton, 51.0000, -1.7333
+Drakemyre, 55.7167, -4.7167
+Draperstown, 54.8000, -6.7833
+Driffield, 54.0000, -0.4500
+Drighlington, 53.7478, -1.6661
+Drimnin, 56.6000, -6.0000
+Droitwich, 52.2667, -2.1500
+Dromara, 54.3833, -6.0167
+Dromore, 54.4167, -6.1500
+Dronfield, 53.3167, -1.4500
+Droylsden, 53.4833, -2.1667
+Drumbeg, 58.2333, -5.2000
+Drummore, 54.7000, -4.9000
+Drumquin, 54.6167, -7.5000
+Drymen, 56.0667, -4.4500
+Duddington, 52.6000, -0.5333
+Dudley, 52.5000, -2.0833
+Dufftown, 57.4333, -3.1333
+Duirinish, 57.3167, -5.6833
+Dukinfield, 53.4833, -2.0833
+Dulnain Bridge, 57.2667, -3.6833
+Dulverton, 51.0500, -3.5500
+Dulwich, 51.4333, -0.0833
+Dumbarton, 55.9500, -4.5833
+Dumfries, 55.0667, -3.6167
+Dunbar, 56.0000, -2.5167
+Dunbeath, 58.2500, -3.4167
+Dunblane, 56.2000, -3.9833
+Dunchurch, 52.3333, -1.2667
+Dundee, 56.4667, -3.0000
+Dundrum, 54.2667, -5.8500
+Dunfermline, 56.0667, -3.4833
+Dungannon, 54.5167, -6.7667
+Dungiven, 54.9167, -6.9167
+Dunham on the Hill, 53.2500, -2.7833
+Dunham Town, 53.3833, -2.4000
+Dunheved > Launceston, 50.6333, -4.3500
+Dunk's Green, 51.2500, 0.3167
+Dunkeld, 56.5667, -3.5833
+Dunlop, 55.7167, -4.5333
+Dunloy, 55.0167, -6.4167
+Dunmurry, 54.5500, -6.0167
+Dunnamanagh, 54.8667, -7.3000
+Dunnet, 58.6203, -3.3428
+Dunnockshaw, 53.7500, -2.2833
+Dunoon, 55.9500, -4.9333
+Duns, 55.7833, -2.3333
+Dunsford, 50.6833, -3.6667
+Dunstable, 51.8833, -0.5333
+Dunster, 51.2000, -3.4500
+Dunton Green, 51.3000, 0.1833
+Dunton Wayletts, 51.5833, 0.4000
+Dunvegan, 57.4333, -6.5833
+Durham, 54.7833, -1.5667
+Durness, 58.5500, -4.7500
+Durrington, 51.2167, -1.7500
+Dursley, 51.7000, -2.3500
+Duston, 52.2333, -0.9333
+Dutton, 53.3167, -2.6333
+Dyce, 57.2000, -2.1833
+Dyke, 57.6000, -3.6833
+Dymchurch, 51.0333, 1.0000
+Dymock, 51.9833, -2.4333
+Dysart, 56.1333, -3.1333

@@ -1,0 +1,338 @@
+Waddesdon, 51.8500, -0.9333
+Waddingham, 53.4500, -0.5167
+Wadebridge, 50.5333, -4.8333
+Wadhurst, 51.0667, 0.3500
+Wainfleet All Saints, 53.1167, 0.2333
+Wainscott, 51.4167, 0.5167
+Wainstalls, 53.7500, -1.9333
+Wakefield, 53.7000, -1.4833
+Walberswick, 52.3167, 1.6500
+Walderslade, 51.3500, 0.5333
+Walk Mill, 53.7667, -2.2000
+Walkden, 53.5333, -2.4000
+Wallasey, 53.4333, -3.0500
+Wallend, 51.4500, 0.7000
+Wallingford, 51.6167, -1.1333
+Wallington, 51.3500, -0.1500
+Walls, 60.2333, -1.5833
+Wallsend, 55.0000, -1.5167
+Wallsend-on-Tyne, 55.0000, -1.5167
+Walmer, 51.2167, 1.4000
+Walmer Bridge, 53.7094, -2.8028
+Walmersley, 53.6167, -2.3000
+Walpole St Peter, 52.7000, 0.2500
+Walsall, 52.5833, -1.9667
+Walsden, 53.7000, -2.1000
+Walsoken, 52.6833, 0.2000
+Waltham Abbey, 51.7000, 0.0167
+Waltham on the Wolds, 52.8167, -0.8167
+Walthamstow, 51.5828, -0.0222
+Walton(Surrey), 51.4000, -0.4167
+Walton(Suffolk), 51.9667, 1.3500
+Walton on the Hill, 51.2833, -0.2500
+Walton-le-Dale, 53.7500, -2.6500
+Walton-on-Thames, 51.4000, -0.4167
+Walton-on-the-Naze, 51.8500, 1.2667
+Walwen, 53.2333, -3.2500
+Wanborough, 51.5500, -1.7000
+Wandsworth, 51.4667, -0.2000
+Wantage, 51.6000, -1.4167
+Warburton, 53.4000, -2.4500
+Wardle, 53.6500, -2.1333
+Ware, 51.8167, -0.0333
+Wareham, 50.6833, -2.1167
+Warkworth, 55.3500, -1.6000
+Warland, 53.6833, -2.0833
+Warlingham, 51.3167, -0.0667
+Warmington, 52.1333, -1.4000
+Warminster, 51.2167, -2.2000
+Warren, 53.2333, -2.1667
+Warrenpoint, 54.1000, -6.2500
+Warrington, 53.4000, -2.6167
+Warsop, 53.1969, -1.1614
+Warter, 53.9389, -0.6894
+Warton(Lancashire,Fylde), 53.7500, -2.9000
+Warton(Lancashire,Carnforth), 54.1500, -2.7833
+Warwick, 52.2833, -1.5667
+Wasbister, 59.1667, -3.1167
+Washington, 54.9167, -1.5000
+Wasperton, 52.2192, -1.6192
+Watchet, 51.2000, -3.3333
+Water, 53.7333, -2.2333
+Water End, 53.6833, -2.2500
+Waterbeach, 52.2667, 0.1833
+Waterend, 51.7833, -0.5000
+Wateringbury, 51.2500, 0.4167
+Waterloo, 53.4667, -3.0333
+Waterlooville, 50.8833, -1.0333
+Waterside, 55.3500, -4.4667
+Watford, 51.6667, -0.4167
+Wath upon Dearne, 53.4833, -1.3333
+Watlington, 51.6167, -1.0000
+Watton, 52.5833, 0.8000
+Wealdstone, 51.6000, -0.3333
+Wearhead, 54.7500, -2.2167
+Weaverham, 53.2667, -2.5833
+Wedmore, 51.2333, -2.8167
+Wednesbury, 52.5667, -2.0000
+Wednesfield, 52.6000, -2.0667
+Weedon Beck, 52.3028, -1.0919
+Weeton, 53.8000, -2.9333
+Welhamgreen, 51.7333, -0.2167
+Well Hill, 51.3500, 0.1500
+Wellesbourne, 52.2000, -1.5833
+Welling, 51.4667, 0.1167
+Wellingborough, 52.3167, -0.7000
+Wellington(Somerset), 50.9833, -3.2333
+Wellington(Shropshire), 52.7167, -2.5167
+Wells, 51.2167, -2.6500
+Wells next the Sea, 52.9667, 0.8500
+Welney, 52.5167, 0.2500
+Welshpool, 52.6667, -3.1500
+Welwyn Garden City, 51.8333, -0.2167
+Wem, 52.8500, -2.7333
+Wembley, 51.5500, -0.3000
+Wendover, 51.7667, -0.7667
+Weobley, 52.1500, -2.8500
+Wervin, 53.2500, -2.8667
+Wesham, 53.8000, -2.8833
+West Auckland, 54.6333, -1.7167
+West Bergholt, 51.9167, 0.8500
+West Bridgford, 52.9333, -1.1333
+West Bromwich, 52.5167, -2.0000
+West Calder, 55.8667, -3.5833
+West Chisenbury, 51.2664, -1.8133
+West Clandon, 51.2500, -0.5000
+West End, 51.3333, -0.6333
+West Farleigh, 51.2500, 0.4500
+West Ham, 51.5167, 0.0167
+West Hanningfield, 51.6667, 0.5000
+West Hartlepool, 54.6833, -1.2000
+West Horndon, 51.5667, 0.3500
+West Horsley, 51.2667, -0.4500
+West Humble, 51.2500, -0.3333
+West Hyde, 51.6167, -0.5000
+West Kilbride, 55.7000, -4.8500
+West Kingsdown, 51.3500, 0.2833
+West Kirby, 53.3667, -3.1667
+West Linton, 55.7667, -3.3667
+West Looe, 50.3500, -4.4667
+West Lulworth, 50.6333, -2.2500
+West Malling, 51.3000, 0.4167
+West Meon, 51.0167, -1.0833
+West Mersea, 51.7833, 0.9167
+West Moors, 50.8167, -1.9167
+West Norwood, 51.4333, -0.1000
+West Peckham, 51.2500, 0.3667
+West Thurrock, 51.4833, 0.2667
+West Tilbury, 51.4833, 0.4000
+West Wellow, 50.9667, -1.5833
+West Wycombe, 51.6500, -0.8167
+Westbury(Wiltshire), 51.2667, -2.1833
+Westbury(Shropshire), 52.6833, -2.9500
+Westbury on Severn, 51.8333, -2.4000
+Westcliff-on-Sea, 51.5333, 0.6833
+Westcott, 51.2167, -0.3667
+Westerdale, 58.4500, -3.5000
+Westerham, 51.2667, 0.0833
+Westfield, 50.9167, 0.5833
+Westgate on Sea, 51.3833, 1.3500
+Westhead, 53.5667, -2.8500
+Westhoughton, 53.5500, -2.5333
+Westleigh, 53.5000, -2.5167
+Westminster, 51.5000, -0.1500
+Weston, 53.3167, -2.7333
+Weston upon Trent, 52.8403, -2.0442
+Weston-Super-Mare, 51.3500, -2.9833
+Westward Ho!, 51.0333, -4.2500
+Wetherby, 53.9333, -1.3833
+Wetwang, 54.0167, -0.5667
+Weybridge, 51.3833, -0.4667
+Weymouth, 50.6000, -2.4667
+Whaley Bridge, 53.3333, -1.9833
+Whalley, 53.8333, -2.4000
+Whaplode, 52.8000, -0.0333
+Wharles, 53.8167, -2.8333
+Whauphill, 54.8167, -4.4833
+Wheathampstead, 51.8167, -0.2833
+Wheatley Hill, 54.7500, -1.3833
+Wheelton, 53.6833, -2.6000
+Whelpleyhill, 51.7333, -0.5500
+Whiddon Down, 50.7167, -3.8500
+Whiston, 53.4167, -2.8333
+Whitburn, 55.8667, -3.7000
+Whitby(Yorkshire), 54.4833, -0.6167
+Whitby(Cheshire), 53.2833, -2.9000
+Whitchurch(Buckinghamshire), 51.8833, -0.8500
+Whitchurch(Hampshire), 51.2333, -1.3333
+Whitchurch(Shropshire), 52.9667, -2.6833
+Whitchurch(Glamorgan), 51.5500, -3.2333
+Whitchurch(Herefordshire), 51.8667, -2.6500
+White Roding, 51.8000, 0.2667
+Whitechapel, 51.5167, -0.0667
+Whitefield, 53.5500, -2.3000
+Whitehall, 59.1333, -2.6167
+Whitehaven, 54.5500, -3.5833
+Whitehead, 54.7667, -5.7167
+Whitehouse, 57.2167, -2.6167
+Whiteley Village, 51.3500, -0.4333
+Whithorn, 54.7333, -4.4167
+Whiting Bay, 55.4833, -5.1000
+Whitland, 51.8333, -4.6167
+Whitley Bay, 55.0500, -1.4167
+Whitley Row, 51.2500, 0.1500
+Whitstable, 51.3667, 1.0333
+Whittingham, 55.4000, -1.9000
+Whittington, 52.8667, -3.0000
+Whittle-le-Woods, 53.6833, -2.6333
+Whittlesey, 52.5667, -0.1333
+Whitwell, 50.6167, -1.2667
+Whitwick, 52.7333, -1.3500
+Whitworth, 53.6667, -2.1667
+Wick, 58.4333, -3.1000
+Wickford, 51.6333, 0.5167
+Wickham, 50.9000, -1.1667
+Wickham Bishops, 51.7833, 0.6667
+Wickham Market, 52.1500, 1.3667
+Widdrington, 55.2486, -1.6064
+Widecombe in the Moor, 50.5833, -3.8000
+Widemouth Bay, 50.7833, -4.5333
+Widford, 51.7167, 0.4500
+Widnes, 53.3667, -2.7333
+Wigan, 53.5500, -2.6333
+Wigginton, 51.7806, -0.6514
+Wigglesworth, 54.0167, -2.2833
+Wigmore(Kent), 51.3500, 0.5833
+Wigmore(Herefordshire), 52.3167, -2.8500
+Wigston Magna, 52.6000, -1.0833
+Wigton, 54.8167, -3.1500
+Wigtown, 54.8667, -4.4333
+Wildboarclough, 53.2167, -2.0333
+Wilkhaven, 57.8667, -3.7500
+Willaston, 53.3000, -3.0000
+Willenhall, 52.6000, -2.0333
+Willerby, 53.7667, -0.4500
+Willingale, 51.7333, 0.3167
+Willingdon, 50.7833, 0.2500
+Willingham, 52.3167, 0.0667
+Willington, 54.7167, -1.6833
+Williton, 51.1667, -3.3333
+Wilmington, 51.4333, 0.2000
+Wilmslow, 53.3333, -2.2500
+Wilpshire, 53.7833, -2.4667
+Wilshamstead, 52.0833, -0.4500
+Wilton, 51.0833, -1.8667
+Wimbledon, 51.4167, -0.2000
+Wimborne Minster, 50.8000, -1.9833
+Wincanton, 51.0667, -2.4167
+Wincham, 53.2667, -2.4833
+Winchcombe, 51.9500, -1.9667
+Winchelsea, 50.9167, 0.7000
+Winchester, 51.0667, -1.3167
+Winchmore Hill, 51.6500, -0.6500
+Windermere, 54.3833, -2.9000
+Windlesham, 51.3667, -0.6667
+Windley, 53.0011, -1.5528
+Windsor, 51.4833, -0.6333
+Windsor Castle, 51.4833, -0.6000
+Wingates, 53.5667, -2.5333
+Wingham, 51.2833, 1.2167
+Winsford(Somerset), 51.1000, -3.5500
+Winsford(Cheshire), 53.2000, -2.5333
+Winshill, 52.8000, -1.6000
+Winslow, 51.9500, -0.9000
+Winterbourne Abbas, 50.7167, -2.5667
+Winterton-on-Sea, 52.7167, 1.7000
+Winwick, 53.4333, -2.6000
+Wisbech, 52.6667, 0.1667
+Wishaw, 55.7833, -3.9333
+Witham, 51.8000, 0.6333
+Witheridge, 50.9167, -3.7000
+Withernsea, 53.7333, 0.0333
+Withington Green, 53.2333, -2.3000
+Withnell, 53.7000, -2.5667
+Witley, 51.1500, -0.6333
+Witney, 51.8000, -1.4833
+Wiveliscombe, 51.0500, -3.3167
+Wivenhoe, 51.8667, 0.9667
+Woburn Sands, 52.0167, -0.6500
+Woking, 51.3333, -0.5667
+Wokingham, 51.4167, -0.8500
+Woldingham, 51.2833, -0.0333
+Wolf's Castle, 51.9000, -4.9667
+Wolsingham, 54.7333, -1.8667
+Wolverhampton, 52.6000, -2.1333
+Wolverton, 52.0667, -0.8333
+Wombwell, 53.5167, -1.4000
+Wonersh, 51.2000, -0.5500
+Wood Street, 51.2408, -0.6386
+Woodbridge, 52.1000, 1.3167
+Woodbury, 50.6833, -3.4000
+Woodchurch, 51.0833, 0.7667
+Woodford, 53.3500, -2.1667
+Woodford Halse, 52.1667, -1.2000
+Woodham, 51.3500, -0.5000
+Woodham Ferrers, 51.6667, 0.6000
+Woodham Mortimer, 51.7167, 0.6167
+Woodham Walter, 51.7333, 0.6167
+Woodley, 51.4667, -0.9000
+Woodmansey, 53.8333, -0.4833
+Woodmansterne, 51.3167, -0.1667
+Woodplumpton, 53.8000, -2.7833
+Woodside, 51.7500, -0.1833
+Woodstock, 51.8667, -1.3500
+Wool, 50.6833, -2.2333
+Woolacombe, 51.1667, -4.2167
+Wooler, 55.5500, -2.0167
+Woolpit, 52.2167, 0.9000
+Woolston, 53.4000, -2.5333
+Woolwich, 51.4833, 0.0833
+Wootton Bassett, 51.5500, -1.9000
+Wootton Wawen, 52.2667, -1.7833
+Worcester, 52.1833, -2.2167
+Workington, 54.6500, -3.5833
+Worksop, 53.3000, -1.1167
+Wormit, 56.4167, -2.9833
+Wormley, 51.7333, -0.0167
+Wormley West End, 51.7333, -0.0667
+Wormshill, 51.2833, 0.7000
+Worplesdon, 51.2667, -0.6167
+Worsley, 53.5000, -2.3833
+Worsthorne, 53.7833, -2.1833
+Worthen, 52.6333, -3.0000
+Worthing, 50.8000, -0.3833
+Wotton, 51.2167, -0.3833
+Wotton under Edge, 51.6500, -2.3500
+Wouldham, 51.3500, 0.4667
+Wragby, 53.3000, -0.3167
+Wraysbury, 51.4500, -0.5500
+Wrea Green, 53.7667, -2.9167
+Wrentham, 52.3833, 1.6667
+Wrexham, 53.0500, -3.0000
+Wrightington Bar, 53.6167, -2.7000
+Writtle, 51.7333, 0.4333
+Wrotham, 51.3167, 0.3167
+Wrotham Heath, 51.3000, 0.3500
+Wroughton, 51.5167, -1.7667
+Wroxham, 52.7000, 1.4000
+Wye, 51.1833, 0.9333
+Wyke Regis, 50.6000, -2.4833
+Wymondham, 52.5667, 1.1167
+Yalding, 51.2167, 0.4333
+Yarcombe, 50.8667, -3.0833
+Yarmouth, 50.7000, -1.4833
+Yarrow, 55.5333, -3.0167
+Yate, 51.5333, -2.4167
+Yatton, 51.4000, -2.8167
+Yaxley, 52.5167, -0.2667
+Yeadon, 53.8667, -1.6833
+Yealmpton, 50.3500, -3.9833
+Yelverton, 50.5000, -4.0833
+Yeovil, 50.9500, -2.6500
+Yetminster, 50.8833, -2.5500
+York, 53.9667, -1.0833
+Ysbyty Ystwyth, 52.3333, -3.8000
+Ystalyfera, 51.7833, -3.7833
+Ystrad Aeron, 52.1833, -4.1833
+Ystradfellte, 51.8000, -3.5667
+Ystradgynlais, 51.7833, -3.7500

@@ -1,0 +1,222 @@
+Ibstock, 52.7000, -1.3833
+Ide Hill, 51.2383, 0.1203
+Ightham, 51.2833, 0.2833
+Ilchester, 51.0167, -2.6833
+Ilford, 51.5500, 0.0833
+Ilfracombe, 51.2167, -4.1333
+Ilkeston, 52.9833, -1.3000
+Ilkley, 53.9167, -1.8333
+Illingworth, 53.7500, -1.9000
+Ilminster, 50.9214, -2.9103
+Immingham Dock, 53.6167, -0.2000
+Ince, 53.2833, -2.8167
+Ince Blundell, 53.5167, -3.0333
+Ince-in-Makerfield, 53.5333, -2.6167
+Inchbare, 56.7833, -2.6333
+Inchnadamph, 58.1500, -4.9833
+Inchture, 56.4333, -3.1667
+Ingatestone, 51.6833, 0.3667
+Ingleton, 54.1667, -2.4500
+Ingrave, 51.6000, 0.3500
+Innellan, 55.9000, -4.9500
+Innerleithen, 55.6333, -3.0833
+Insch, 57.3500, -2.6167
+Inver, 57.8167, -3.9167
+Inveraray, 56.2167, -5.0833
+Inverarity, 56.5833, -2.8833
+Inverbervie, 56.8500, -2.2833
+Inverdruie, 57.1667, -3.8000
+Invergarry, 57.0333, -4.7833
+Invergordon, 57.7000, -4.1667
+Inverkeilor, 56.6333, -2.5333
+Inverkeithing, 56.0333, -3.4167
+Inverkeithny, 57.5000, -2.6167
+Invermoriston, 57.2167, -4.6333
+Inverness, 57.4500, -4.2500
+Inveruglas, 56.2500, -4.7167
+Inverurie, 57.2833, -2.3833
+Ipswich, 52.0667, 1.1667
+Irby, 53.3500, -3.1167
+Irlam, 53.4667, -2.4167
+Ironbridge, 52.6333, -2.4833
+Irthlingborough, 52.3333, -0.6167
+Irvine, 55.6167, -4.6667
+Irvinestown, 54.4667, -7.6333
+Isbister, 60.6000, -1.3167
+Isleworth, 51.4667, -0.3333
+Islington, 51.5500, -0.1000
+Islip, 51.8333, -1.2333
+Islivig, 58.1294, -7.1139
+Istead Rise, 51.4000, 0.3667
+Itchen Abbas, 51.0844, -1.2431
+Iver, 51.5167, -0.5000
+Iver Heath, 51.5333, -0.5167
+Ivy Hatch, 51.2667, 0.2667
+Ivybridge, 50.3833, -3.9333
+Ixworth, 52.3000, 0.8333
+Janetstown, 58.2667, -3.3667
+Jarrow, 54.9833, -1.4833
+Jaywick, 51.7833, 1.1333
+Jedburgh, 55.4833, -2.5667
+John O'groats, 58.6333, -3.0833
+Johnshaven, 56.7833, -2.3333
+Johnston, 51.7667, -5.0000
+Johnstone, 55.8333, -4.5167
+Jordans, 51.6167, -0.6000
+Kames, 55.9000, -5.2500
+Katesbridge, 54.2833, -6.1333
+Keady, 54.2500, -6.7000
+Kearsley, 53.5333, -2.3833
+Keele, 53.0000, -2.2833
+Kegworth, 52.8333, -1.2667
+Keig, 57.2500, -2.6500
+Keighley, 53.8667, -1.9000
+Keith, 57.5333, -2.9500
+Kelsall, 53.2167, -2.7167
+Kelso, 55.6000, -2.4167
+Kelvedon, 51.8500, 0.7000
+Kelvedon Hatch, 51.6667, 0.2667
+Kempston, 52.1167, -0.5000
+Kemsing, 51.3000, 0.2333
+Kendal, 54.3333, -2.7500
+Kenilworth, 52.3500, -1.5667
+Kenmore, 56.5667, -3.9833
+Kennington, 51.1667, 0.9000
+Kensington, 51.5000, -0.2000
+Kensington Palace, 51.5000, -0.1333
+Kentallen, 56.6500, -5.2500
+Kenton, 50.6333, -3.4667
+Kenyon, 53.4500, -2.5667
+Kerridge, 53.2833, -2.1000
+Kerry, 52.5000, -3.2667
+Kesh, 54.5333, -7.7167
+Kessingland, 52.4167, 1.7000
+Keswick, 54.6167, -3.1333
+Kettering, 52.4000, -0.7333
+Kettleshulme, 53.3167, -2.0167
+Kettlewell, 54.1500, -2.0333
+Keymer, 50.9167, -0.1333
+Keynsham, 51.4333, -2.5000
+Kibworth Beauchamp, 52.5333, -1.0000
+Kidderminster, 52.3833, -2.2333
+Kidlington, 51.8333, -1.2833
+Kidsgrove, 53.1000, -2.2500
+Kidwelly, 51.7500, -4.3000
+Kielder, 55.2333, -2.5833
+Kilbarchan, 55.8333, -4.5500
+Kilbirnie, 55.7667, -4.6833
+Kilbride, 57.1000, -7.3667
+Kilchoan, 56.7000, -6.1000
+Kilchrenan, 56.3500, -5.1833
+Kildonan, 58.1667, -3.8500
+Kildrummy, 57.2333, -2.8667
+Kilham, 54.0667, -0.3833
+Kilkeel, 54.0667, -6.0000
+Kilkhampton, 50.8833, -4.4833
+Killearn, 56.0500, -4.3667
+Killeter, 54.6667, -7.6833
+Killilan, 57.3167, -5.4167
+Killin, 56.4667, -4.3167
+Killough, 54.2667, -5.6500
+Killyleagh, 54.4000, -5.6500
+Kilmacolm, 55.9000, -4.6333
+Kilmallie, 56.7833, -5.1167
+Kilmaluag, 57.6833, -6.2833
+Kilmarnock, 55.6000, -4.5000
+Kilmartin, 56.1167, -5.4833
+Kilmaurs, 55.6500, -4.5333
+Kilmelford, 56.2667, -5.4833
+Kilninver, 56.3333, -5.5167
+Kilrenny, 56.2333, -2.6833
+Kilsyth, 55.9833, -4.0667
+Kilwinning, 55.6667, -4.7000
+Kimbolton, 52.3000, -0.4000
+Kinbrace, 58.2500, -3.9333
+Kinbuck, 56.2167, -3.9500
+Kincardine, 56.0667, -3.7333
+Kincraig, 57.1333, -3.9167
+Kineton, 52.1667, -1.5000
+Kinfauns, 56.3667, -3.3500
+King Sterndale, 53.2500, -1.8667
+King's Lynn, 52.7500, 0.4000
+King's Sutton, 52.0167, -1.2667
+King's Worthy, 51.1000, -1.3000
+Kingarth, 55.7667, -5.0500
+Kings Langley, 51.7167, -0.4667
+Kingsbarns, 56.3000, -2.6500
+Kingsbridge, 50.2833, -3.7667
+Kingsbury, 52.5833, -1.6667
+Kingsclere, 51.3333, -1.2333
+Kingsdown, 51.1833, 1.4167
+Kingshouse, 56.3500, -4.3167
+Kingskerswell, 50.5000, -3.5500
+Kingsland, 52.2500, -2.7833
+Kingsley, 53.2667, -2.6667
+Kingsley, 53.0167, -1.9833
+Kingsteignton, 50.5500, -3.5833
+Kingston, 51.4167, -0.3167
+Kingston on Thames, 51.4167, -0.3167
+Kingston upon Hull(Hull), 53.7500, -0.3333
+Kingswear, 50.3500, -3.5667
+Kingswinford, 52.4833, -2.1667
+Kingswood(Gloucestershire), 51.4544, -2.5178
+Kingswood(Surrey), 51.2833, -0.2167
+Kington, 52.2000, -3.0167
+Kingussie, 57.0833, -4.0500
+Kinloch Hourn, 57.1000, -5.3667
+Kinloch Rannoch, 56.7000, -4.1833
+Kinlochbervie, 58.4667, -5.0500
+Kinlocheil, 56.8500, -5.3333
+Kinlochewe, 57.6000, -5.3333
+Kinlochleven, 56.7000, -4.9667
+Kinnerley, 52.7833, -2.9833
+Kinross, 56.2167, -3.4500
+Kintore, 57.2167, -2.3500
+Kinver, 52.4500, -2.2333
+Kippen, 56.1333, -4.1833
+Kirby Muxloe, 52.6333, -1.2167
+Kircubbin, 54.4000, -5.4667
+Kirkabister, 60.1167, -1.1333
+Kirkbride, 54.9000, -3.2000
+Kirkburton, 53.6167, -1.7000
+Kirkby, 53.4833, -2.9000
+Kirkby Lonsdale, 54.2167, -2.6000
+Kirkby Malzeard, 54.1833, -1.6333
+Kirkby Moorside, 54.2647, -0.9403
+Kirkby Stephen, 54.4667, -2.3333
+Kirkcaldy, 56.1167, -3.1667
+Kirkcolm, 54.9667, -5.0833
+Kirkconnel, 55.3833, -4.0000
+Kirkcudbright, 54.8333, -4.0500
+Kirkham, 53.7833, -2.8833
+Kirkhill, 57.4667, -4.4333
+Kirkintilloch, 55.9500, -4.1667
+Kirkleyditch, 53.3000, -2.2000
+Kirkliston, 55.9667, -3.4167
+Kirkmichael, 56.7167, -3.4833
+Kirkstile, 55.2000, -3.0000
+Kirkton of Auchterless, 57.4586, -2.4831
+Kirkton of Culsalmond, 57.3833, -2.5667
+Kirkton of Glenisla, 56.7333, -3.2833
+Kirkton of Largo, 56.2167, -2.9333
+Kirkwall, 58.9833, -2.9667
+Kirriemuir, 56.6833, -3.0167
+Kirton, 52.9333, -0.0667
+Kitt Green, 53.5500, -2.6833
+Knaphill, 51.3167, -0.6167
+Knaresborough, 54.0000, -1.4500
+Knebworth, 51.8667, -0.2000
+Knighton, 52.3500, -3.0500
+Knock, 57.5500, -2.7500
+Knockholt, 51.3000, 0.1000
+Knockholt Pound, 51.3167, 0.1333
+Knolls Green, 53.3167, -2.3000
+Knottingley, 53.7167, -1.2333
+Knotty Green, 51.6167, -0.6500
+Knowle, 52.3833, -1.7167
+Knowsley, 53.4500, -2.8500
+Knutsford, 53.3167, -2.3667
+Kyle of Lochalsh, 57.2833, -5.7167
+Kyleakin, 57.2667, -5.7333
+Kylerhea, 57.2333, -5.6833
+Kylestrome, 58.2667, -5.0333

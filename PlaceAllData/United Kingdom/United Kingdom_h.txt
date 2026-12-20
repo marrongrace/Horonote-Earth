@@ -1,0 +1,277 @@
+Hackney, 51.5500, -0.0500
+Haddenham(Buckinghamshire), 51.7667, -0.9333
+Haddenham(Cambridgeshire), 52.3667, 0.1500
+Haddington, 55.9667, -2.7833
+Hadfield, 53.4667, -1.9667
+Hadleigh, 51.5500, 0.6167
+Hadlow, 51.2333, 0.3333
+Hagley, 52.4333, -2.1333
+Haigh, 53.5833, -2.6000
+Hailey, 51.7667, -0.0167
+Hailsham, 50.8667, 0.2667
+Halberton, 50.9167, -3.4167
+Hale(Hampshire), 50.9500, -1.7333
+Hale(Lancashire), 53.3333, -2.8000
+Hale Street, 51.2167, 0.4000
+Halebarns, 53.3667, -2.3167
+Halesowen, 52.4333, -2.0833
+Halesworth, 52.3500, 1.5000
+Halewood, 53.3667, -2.8167
+Halifax, 53.7333, -1.8667
+Halkirk, 58.5000, -3.5000
+Halkyn, 53.2333, -3.1833
+Halling, 51.3500, 0.4500
+Halsall, 53.5833, -2.9500
+Halstead(Essex), 51.9500, 0.6333
+Halstead(Kent), 51.3333, 0.1333
+Halton, 53.3333, -2.7000
+Haltwhistle, 54.9667, -2.4500
+Halwell, 50.3667, -3.7167
+Hamble, 50.8511, -1.3319
+Hambledon, 50.9333, -1.0667
+Hamilton, 55.7833, -4.0500
+Hammersmith, 51.5000, -0.2167
+Hampstead, 51.5667, -0.1833
+Handforth, 53.3500, -2.2167
+Hapsford, 53.2667, -2.8000
+Hapton, 53.7833, -2.3167
+Harefield, 51.6000, -0.4833
+Harlech, 52.8667, -4.1167
+Harlesden, 51.5325, -0.2550
+Harleston, 52.4000, 1.3000
+Harlow, 51.7833, 0.1333
+Haroldswick, 60.6833, -0.8333
+Harpenden, 51.8167, -0.3667
+Harper Town, 54.9167, -2.5167
+Harpur Hill, 53.2333, -1.9000
+Harrietfield, 56.4167, -3.6500
+Harrietsham, 51.2500, 0.6833
+Harrington, 54.6167, -3.5667
+Harris, 56.9833, -6.3333
+Harrogate, 54.0000, -1.5500
+Harrow, 51.5833, -0.3500
+Hartford, 53.2500, -2.5500
+Hartland, 50.9833, -4.4833
+Hartlepool, 54.7000, -1.1833
+Hartley, 51.3833, 0.3167
+Hartlip, 51.3500, 0.6500
+Hartshill, 52.5336, -1.5281
+Harvel, 51.3500, 0.3667
+Harwell, 51.6167, -1.3000
+Harwich, 51.9500, 1.2833
+Harwood, 53.5833, -2.3833
+Haskayne, 53.5667, -2.9667
+Haslemere, 51.1000, -0.7167
+Haslingden, 53.7167, -2.3000
+Haslingden Grane, 53.7000, -2.3500
+Haslington, 53.1000, -2.4000
+Hastings, 50.8500, 0.6000
+Hastingwood, 51.7500, 0.1500
+Hatchmere, 53.2500, -2.6667
+Hatfield, 51.7667, -0.2167
+Hatfield Peverel, 51.7833, 0.5833
+Hatherleigh, 50.8167, -4.0667
+Hathersage, 53.3167, -1.6333
+Hatton(Aberdeenshire), 57.4167, -1.9000
+Hatton(Cheshire), 53.3333, -2.6000
+Haugh of Urr, 54.9667, -3.8667
+Haughton Green, 53.4500, -2.1000
+Havant, 50.8500, -0.9833
+Haverfordwest, 51.8167, -4.9667
+Haverhill, 52.0833, 0.4333
+Haverigg, 54.1833, -3.2833
+Havering's Grove, 51.6333, 0.3833
+Hawarden, 53.1833, -3.0333
+Hawes, 54.3000, -2.2000
+Hawick, 55.4167, -2.7833
+Hawkhurst, 51.0333, 0.5000
+Hawkwell, 51.6000, 0.6667
+Hawley, 51.4167, 0.2333
+Haxted, 51.1861, -0.0322
+Hay-On-Wye, 52.0667, -3.1167
+Haydock, 53.4667, -2.6500
+Haydon Bridge, 54.9667, -2.2333
+Hayes, 51.5167, -0.4167
+Hayfield, 53.3833, -1.9500
+Haywards Heath, 51.0000, -0.1000
+Hazel Grove, 53.3833, -2.1333
+Heacham, 52.9167, 0.5000
+Headcorn, 51.1833, 0.6167
+Headington, 51.7500, -1.2167
+Headley(Hampshire), 51.1167, -0.8333
+Headley(Surrey), 51.2833, -0.2667
+Heald Green, 53.3667, -2.2333
+Heanor, 53.0167, -1.3667
+Heath End, 51.3667, -1.1500
+Heathfield, 50.9833, 0.2833
+Heatley, 53.4000, -2.4500
+Heaton Moor, 53.4167, -2.1833
+Heaverham, 51.3000, 0.2500
+Heaviley, 53.4000, -2.1500
+Hebburn, 54.9833, -1.5000
+Hebden Bridge, 53.7500, -2.0000
+Heckington, 52.9833, -0.3000
+Hedgerley, 51.5833, -0.6000
+Hednesford, 52.7167, -2.0000
+Hedon, 53.7333, -0.2000
+Helensburgh, 56.0167, -4.7333
+Hellifield, 54.0167, -2.2000
+Helmsdale, 58.1167, -3.6667
+Helmshore, 53.6833, -2.3333
+Helmsley, 54.2333, -1.0667
+Helsby, 53.2667, -2.7667
+Helston, 50.0833, -5.2667
+Hemel Hempstead, 51.7667, -0.4667
+Hempnall, 52.5000, 1.3167
+Hemsby, 52.6931, 1.6853
+Hemsworth, 53.6333, -1.3500
+Henbury, 53.2500, -2.1833
+Hendon, 51.5833, -0.2333
+Hendy, 51.7167, -4.0667
+Henfield, 50.9333, -0.2833
+Hengoed, 51.6469, -3.2283
+Henley in Arden, 52.2833, -1.7667
+Henley on Thames, 51.5333, -0.9333
+Henlow, 52.0333, -0.3000
+Henstridge, 50.9833, -2.4000
+Heptonstall, 53.7500, -2.0167
+Hereford, 52.0667, -2.7167
+Herne Bay, 51.3833, 1.1333
+Herongate, 51.6000, 0.3500
+Heronsgate, 51.6333, -0.5167
+Hersham, 51.3667, -0.3833
+Herstmon, 50.8833, 0.3167
+Herstmonceaux, 50.8833, 0.3167
+Hertford, 51.8000, -0.0833
+Hertingfordbury, 51.8000, -0.1000
+Hesketh Bank, 53.7000, -2.8500
+Heskin Green, 53.6333, -2.7000
+Hessle, 53.7333, -0.4333
+Heswall, 53.3333, -3.1000
+Hetton-le-Hole, 54.8333, -1.4500
+Hexham, 54.9667, -2.1000
+Hextable, 51.4167, 0.1833
+Heybridge, 51.7333, 0.6833
+Heysham, 54.0333, -2.9000
+Heywood, 53.6000, -2.2167
+Hibaldstow, 53.5167, -0.5333
+High Beach, 51.6500, 0.0333
+High Bentham, 54.1333, -2.5000
+High Halstow, 51.4500, 0.5667
+High Hesket, 54.8000, -2.8000
+High Laver, 51.7500, 0.2167
+High Legh, 53.3500, -2.4500
+High Melton, 53.5000, -1.2500
+High Ongar, 51.7167, 0.2667
+High Wycombe, 51.6333, -0.7667
+Higham Ferrers, 52.3000, -0.6000
+Higham Upshire, 51.4333, 0.4667
+Highbridge, 51.2175, -2.9733
+Higher Ballam, 53.7667, -2.9833
+Higher Penwortham, 53.7500, -2.7333
+Higher Walton(Cheshire), 53.3667, -2.6167
+Higher Walton(Lancashire), 53.7500, -2.6333
+Higher Whitley, 53.3167, -2.5833
+Hightown, 53.5333, -3.0667
+Highworth, 51.6333, -1.7167
+Hildenborough, 51.2167, 0.2500
+Hill of Fearn, 57.7500, -3.9333
+Hillsborough, 54.4667, -6.0833
+Hillswick, 60.4667, -1.5000
+Hilltown, 54.2000, -6.1333
+Hinckley, 52.5500, -1.3500
+Hindhead, 51.1167, -0.7333
+Hindley, 53.5333, -2.5833
+Hindley Green, 53.5167, -2.5333
+Hindon, 51.1000, -2.1333
+Hirwaun, 51.7500, -3.5000
+Histon, 52.2500, 0.1000
+Hitchin, 51.9500, -0.2833
+Hockley, 51.6167, 0.6667
+Hoddesdon, 51.7667, -0.0167
+Hoddlesden, 53.7000, -2.4333
+Hodnet, 52.8500, -2.5833
+Hoghton, 53.7333, -2.5833
+Holbeach, 52.8167, 0.0167
+Holborn, 51.5167, -0.1167
+Holland-on-Sea, 51.8000, 1.2167
+Hollandstoun, 59.3631, -2.4394
+Hollingbourne, 51.2667, 0.6333
+Hollingworth, 53.4667, -1.9833
+Hollins, 53.5667, -2.2833
+Hollins Green, 53.4167, -2.4500
+Holme, 53.5500, -1.8333
+Holme Chapel, 53.7500, -2.1833
+Holmeswood, 53.6500, -2.8667
+Holmfirth, 53.5833, -1.7667
+Holsworthy, 50.8167, -4.3500
+Holt, 53.0833, -2.8833
+Holyhead, 53.3167, -4.6333
+Holywell, 53.2833, -3.2167
+Holywell Green, 53.6833, -1.8667
+Holywood, 54.6333, -5.8167
+Honiton, 50.8000, -3.2167
+Hoo, 51.4186, 0.5603
+Hook, 51.2833, -0.9667
+Hooton, 53.3000, -2.9500
+Hopeman, 57.7000, -3.4167
+Horden, 54.7667, -1.3000
+Horley, 51.1833, -0.1833
+Horn Hill, 51.6167, -0.5333
+Horncastle, 53.2167, -0.1167
+Horndean, 50.9167, -1.0000
+Horndon on the Hill, 51.5167, 0.4167
+Hornsea, 53.9167, -0.1667
+Hornsey, 51.5500, -0.1000
+Horrabridge, 50.5167, -4.0833
+Horsalls, 51.2539, 0.6800
+Horsell, 51.3167, -0.5667
+Horsforth, 53.8500, -1.6500
+Horsham, 51.0667, -0.3500
+Horsham St Faith, 52.6833, 1.2667
+Horsley, 51.2667, -0.4333
+Horsted Keynes, 51.0333, -0.0167
+Horton, 51.4667, -0.5333
+Horton in Ribblesdale, 54.1500, -2.2833
+Horton Kirby, 51.3833, 0.2500
+Horwich, 53.6167, -2.5500
+Hough Green, 53.3833, -2.7833
+Houghton Green, 53.4167, -2.5667
+Houghton Regis, 51.9167, -0.5167
+Houghton-le-Spring, 54.8500, -1.4667
+Hounslow, 51.4833, -0.3667
+Houses of Parliament, 51.5000, -0.1167
+Hove, 50.8167, -0.1667
+Howden, 53.7500, -0.8667
+Howe Green, 51.7000, 0.5333
+Howmore, 57.3000, -7.3833
+Hoylake, 53.3833, -3.1833
+Hucclecote, 51.8500, -2.1833
+Hucking, 51.3000, 0.6500
+Hucknall, 53.0333, -1.1833
+Huddersfield, 53.6500, -1.7833
+Hugh Town, 49.9167, -6.2833
+Hullavington, 51.5500, -2.1500
+Hullbridge, 51.6167, 0.6333
+Huncoat, 53.7667, -2.3333
+Hundred End, 53.7000, -2.8833
+Hungerford, 51.4333, -1.5000
+Hunstanton, 52.9500, 0.5000
+Hunter's Quay, 55.9667, -4.9167
+Huntingdon, 52.3333, -0.2000
+Huntington, 54.0167, -1.0667
+Huntly, 57.4500, -2.7833
+Hunton, 51.2167, 0.4667
+Hurdsfield, 53.2667, -2.1000
+Hurlford, 55.6000, -4.4667
+Hurliness, 58.7833, -3.2500
+Hursley, 51.0333, -1.4000
+Hurstbourne Tarrant, 51.2744, -1.4550
+Hurstpierpoint, 50.9333, -0.1833
+Huthwaite, 53.1500, -1.2833
+Hutton(Lancashire), 53.7333, -2.7667
+Hutton(Essex), 51.6333, 0.3667
+Huyton with Roby, 53.4167, -2.8667
+Hyde, 53.4500, -2.0667
+Hythe, 51.0833, 1.0833
+Hythe End, 51.4500, -0.5333

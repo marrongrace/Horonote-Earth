@@ -1,0 +1,477 @@
+Backford, 53.2500, -2.9000
+Bacton, 52.8667, 1.4667
+Bacup, 53.7167, -2.2000
+Badenyon, 57.2500, -3.0833
+Badger's Mount, 51.3333, 0.1500
+Bagillt, 53.2667, -3.1667
+Bagshot, 51.3667, -0.7000
+Baildon, 53.8667, -1.7667
+Baker Street, 51.5000, 0.3500
+Bakewell, 53.2167, -1.6667
+Bala, 52.9000, -3.5833
+Balallan, 58.0833, -6.5833
+Balcombe, 51.0667, -0.1333
+Balderstone, 53.7833, -2.5667
+Balderton, 53.0500, -0.7833
+Baldock, 51.9833, -0.2000
+Balfour, 59.0167, -2.9167
+Balfron, 56.0667, -4.3333
+Ballachulish, 56.6667, -5.1667
+Ballantrae, 55.1000, -5.0000
+Ballater, 57.0500, -3.0500
+Ballinluig, 56.6333, -3.6500
+Ballintoy, 55.2333, -6.3500
+Balloch, 57.4833, -4.1167
+Ballybogy, 55.1167, -6.5667
+Ballycastle, 55.2000, -6.2500
+Ballyclare, 54.7667, -6.0167
+Ballygawley, 54.4667, -7.0333
+Ballyhalbert, 54.5000, -5.4667
+Ballymena, 54.8667, -6.2833
+Ballymoney, 55.0667, -6.5167
+Ballynahinch, 54.4000, -5.9000
+Ballyvoy, 55.2000, -6.1833
+Ballywalter, 54.5500, -5.5000
+Balmerino, 56.4000, -3.0333
+Balmoral Castle, 57.0333, -3.2167
+Balnacra, 57.4667, -5.3833
+Balsham, 52.1333, 0.3333
+Baltasound, 60.7500, -0.8667
+Balvicar, 56.2833, -5.6167
+Bamburgh, 55.6000, -1.7000
+Bampton(Oxfordshire), 51.7333, -1.5500
+Bampton(Kincardineshire), 51.0000, -3.4833
+Banbridge, 54.3500, -6.2667
+Banbury, 52.0667, -1.3333
+Banchory, 57.0500, -2.5000
+Banff, 57.6667, -2.5500
+Bangor(Caernarfonshire), 53.2167, -4.1333
+Bangor(Down), 54.6667, -5.6667
+Bankfoot, 56.5000, -3.5000
+Banks, 53.6833, -2.9333
+Bannockburn, 56.1000, -3.9167
+Banstead, 51.3167, -0.2000
+Banwell, 51.3333, -2.8667
+Barber Booth, 53.3667, -1.8333
+Bardney, 53.2000, -0.3500
+Bargoed, 51.7167, -3.2500
+Barking, 51.5500, 0.1000
+Barkingside, 51.6000, 0.0833
+Barkisland, 53.6833, -1.9167
+Barlby, 53.8000, -1.0500
+Barmouth, 52.7167, -4.0500
+Barnard Castle, 54.5500, -1.9167
+Barnes, 51.4833, -0.2500
+Barnet, 51.6667, -0.2167
+Barnetby le Wold, 53.5833, -0.4167
+Barnoldswick, 53.9167, -2.1833
+Barnsley, 53.5667, -1.4667
+Barnstaple, 51.0833, -4.0667
+Barnston, 53.3500, -3.0833
+Barnt Green, 52.3667, -1.9833
+Barnton, 53.2667, -2.5500
+Barrhead, 55.8000, -4.4000
+Barrhill, 55.1167, -4.7667
+Barrow in Furness, 54.1167, -3.2333
+Barrowford, 53.8667, -2.2167
+Barry, 51.4000, -3.3000
+Barton Mills, 52.3333, 0.5167
+Barton under Needwood, 52.7500, -1.7167
+Barton upon Humber, 53.6833, -0.4500
+Barvas, 58.3667, -6.5333
+Barwell, 52.5333, -1.3500
+Basildon, 51.5833, 0.4167
+Basingstoke, 51.2500, -1.0833
+Baslow, 53.2500, -1.6333
+Bassenthwaite, 54.6833, -3.2000
+Bate Heath, 53.3167, -2.4667
+Bath, 51.3833, -2.3667
+Bathgate, 55.9167, -3.6500
+Batley, 53.7333, -1.6167
+Battersea, 51.4667, -0.1667
+Battle, 50.9167, 0.4833
+Battlesbridge, 51.6167, 0.5667
+Baughurst, 51.3333, -1.1667
+Bawdeswell, 52.7500, 1.0167
+Bawtry, 53.4333, -1.0167
+Baxenden, 53.7333, -2.3333
+Bayble, 58.2000, -6.2167
+Bayford, 51.7667, -0.1000
+Bayhead, 57.5833, -7.4500
+Beaconsfield, 51.6167, -0.6500
+Beaminster, 50.8167, -2.7500
+Bean, 51.4167, 0.2833
+Beare Green, 51.1736, -0.3258
+Bearsden, 55.9333, -4.3333
+Bearsted, 51.2667, 0.5667
+Beattock, 55.3000, -3.4667
+Beauchamp Roding, 51.7667, 0.3000
+Beaulieu, 50.8167, -1.4500
+Beauly, 57.4833, -4.4833
+Beaumaris, 53.2667, -4.0833
+Beccles, 52.4667, 1.5667
+Becconsall, 53.7000, -2.8333
+Beckenham, 51.4000, -0.0333
+Beckington, 51.2667, -2.3000
+Bedale, 54.2833, -1.5833
+Beddgelert, 53.0167, -4.1000
+Bedford, 52.1333, -0.4833
+Bedfordshire, 52.0833, -0.5000
+Bedlington, 55.1228, -1.5919
+Bedmond, 51.7167, -0.4167
+Bedwas, 51.5833, -3.2167
+Bedworth, 52.4667, -1.4833
+Beeston, 52.9333, -1.2000
+Beith, 55.7500, -4.6333
+Belcoo, 54.2833, -7.8667
+Belfast, 54.5833, -5.9167
+Belford, 55.6000, -1.8167
+Belleek, 54.4667, -8.1000
+Bellingdon, 51.7333, -0.6333
+Bellingham, 55.1500, -2.2667
+Bellshill, 55.8167, -4.0167
+Belmont, 53.6333, -2.5000
+Belper, 53.0167, -1.4833
+Belthorn, 53.7167, -2.4333
+Bembridge, 50.6833, -1.0833
+Benllech, 53.3167, -4.2167
+Benover, 51.2167, 0.4333
+Benson, 51.6333, -1.0833
+Bentley, 53.5500, -1.1500
+Bere Alston, 50.4833, -4.1833
+Bere Regis, 50.7667, -2.2333
+Berkeley, 51.7000, -2.4500
+Berkhamsted, 51.7667, -0.5833
+Bermondsey, 51.5000, -0.0833
+Bernisdale, 57.4658, -6.3361
+Berriedale, 58.1833, -3.4833
+Berwick-upon-Tweed, 55.7667, -2.0000
+Betchworth, 51.2333, -0.2667
+Bethersden, 51.1333, 0.8000
+Bethesda, 53.1833, -4.0500
+Bethnal Green, 51.5333, -0.0500
+Betsham, 51.4167, 0.3167
+Bettyhill, 58.5333, -4.2333
+Betws-Y-Coed, 53.0833, -3.8000
+Beverley, 53.8667, -0.4333
+Bewdley, 52.3667, -2.3167
+Bexhill, 50.8333, 0.4578
+Bexley, 51.4333, 0.1667
+Bicester, 51.9000, -1.1500
+Bickerstaffe, 53.5333, -2.8333
+Bicknacre, 51.7000, 0.5833
+Bicknor, 51.3000, 0.6667
+Biddenden, 51.1167, 0.6500
+Biddulph, 53.1333, -2.1667
+Bideford, 51.0167, -4.2167
+Bidford-on-Avon, 52.1667, -1.8500
+Bidston, 53.4000, -3.0833
+Biggar, 55.6333, -3.5333
+Biggleswade, 52.0833, -0.2833
+Billericay, 51.6333, 0.4167
+Billesdon, 52.6167, -0.9167
+Billinge, 53.5000, -2.7000
+Billingham, 54.6000, -1.2833
+Billingshurst, 51.0167, -0.4667
+Bilston, 52.5667, -2.0667
+Bingham, 52.9500, -0.9500
+Bingley, 53.8500, -1.8333
+Birch, 53.5667, -2.2167
+Birch Vale, 53.3833, -1.9500
+Birchington, 51.3833, 1.3167
+Birkdale, 53.6167, -3.0333
+Birkenhead, 53.4000, -3.0333
+Birling, 51.3167, 0.4167
+Birmingham, 52.4714, -1.8967
+Birstall, 52.6833, -1.1167
+Birtley, 54.9000, -1.5667
+Bishop Auckland, 54.6667, -1.6667
+Bishop's Castle, 52.4833, -3.0000
+Bishop's Cleeve, 51.9500, -2.0667
+Bishop's Stortford, 51.8833, 0.1500
+Bishop's Waltham, 50.9667, -1.2000
+Bishops Frome, 52.1333, -2.4833
+Bishops Lydeard, 51.0667, -3.2000
+Bishopsteignton, 50.5667, -3.5167
+Bishopstoke, 50.9833, -1.3167
+Bisley(Gloucestershire), 51.7500, -2.1333
+Bisley(Surrey), 51.3333, -0.6333
+Blackburn(Aberdeeshire), 57.2000, -2.3000
+Blackburn(Lancashire), 53.7500, -2.4833
+Blackden Heath, 53.2333, -2.3333
+Blackford, 56.2500, -3.7667
+Blackhall Colliery, 54.7333, -1.3000
+Blackheath, 51.2000, -0.5167
+Blacklunans, 56.7333, -3.3667
+Blackmore, 51.6833, 0.3167
+Blackpool, 53.8333, -3.0500
+Blackrod, 53.5833, -2.5833
+Blackwaterfoot, 55.5000, -5.3167
+Blaenau Ffestiniog, 52.9833, -3.9333
+Blaenavon, 51.8000, -3.0833
+Blagdon, 51.3333, -2.7167
+Blaina, 51.7667, -3.1667
+Blair Atholl, 56.7667, -3.8500
+Blairgowrie, 56.6000, -3.3500
+Blakeney(Gloucestershire), 51.7667, -2.4833
+Blakeney(Norfolk), 52.9667, 1.0000
+Blandford Forum, 50.8667, -2.1833
+Blaydon, 54.9667, -1.7000
+Blean, 51.3167, 1.0333
+Bletchingley, 51.2333, -0.1000
+Bletchley, 52.0000, -0.7667
+Blindley Heath, 51.1833, -0.0500
+Blockley, 52.0167, -1.7500
+Bloxham, 52.0333, -1.3667
+Bluebell Hill, 51.3333, 0.5000
+Blyth, 55.1167, -1.5000
+Blyth Bridge, 55.7000, -3.4000
+Bo'ness, 56.0167, -3.6167
+Boarhills, 56.3167, -2.7000
+Boat of Garten, 57.2406, -3.7564
+Boath, 57.7333, -4.3833
+Bobbing, 51.3500, 0.7167
+Bobbingworth, 51.7333, 0.2167
+Boddam, 57.4667, -1.7833
+Boddam, 59.9167, -1.2833
+Bodiam, 51.0000, 0.5500
+Bodmin, 50.4833, -4.7167
+Bognor Regis, 50.7833, -0.6833
+Bold Heath, 53.4000, -2.7000
+Boldon, 54.9500, -1.4500
+Bollington, 53.3000, -2.1000
+Bolsover, 53.2333, -1.3000
+Bolton, 53.5833, -2.4333
+Bolton Abbey, 53.9833, -1.8833
+Bolton Bridge, 53.9667, -1.9500
+Bolton upon Dearne, 53.5167, -1.3167
+Bolton-le-Sands, 54.1000, -2.7833
+Bonar Bridge, 57.8833, -4.3500
+Bonawe, 56.4333, -5.2167
+Bonchester Bridge, 55.4000, -2.6667
+Bonhill, 55.9833, -4.5667
+Bonnyrigg, 55.8667, -3.1333
+Boot, 54.4000, -3.2833
+Boothstown, 53.5000, -2.4167
+Bootle, 53.4667, -3.0000
+Borden, 51.3333, 0.7000
+Boreham, 51.7667, 0.5500
+Borehamwood, 51.6667, -0.2667
+Borough Green, 51.2833, 0.3167
+Boroughbridge, 54.1000, -1.3833
+Borrowdale, 54.5167, -3.1667
+Borrowstounness, 56.0167, -3.6000
+Borth, 52.4833, -4.0500
+Borve, 56.9667, -7.5333
+Boscastle, 50.6833, -4.7000
+Bostock Green, 53.2167, -2.5000
+Boston, 52.9833, -0.0167
+Botley, 50.9333, -1.3000
+Bottesford, 52.9333, -0.8000
+Boughton Green, 51.2333, 0.5333
+Boughton Malherbe, 51.2167, 0.7000
+Boughton Street, 51.3000, 0.9833
+Bourne, 52.7667, -0.3833
+Bourne End, 51.7500, -0.5333
+Bournebridge, 51.6333, 0.1833
+Bournemouth, 50.7167, -1.9000
+Bourton on the Water, 51.8833, -1.7500
+Bovey Tracey, 50.6000, -3.6667
+Bovingdon, 51.7333, -0.5333
+Bowdon, 53.3833, -2.3667
+Bowers Gifford, 51.5667, 0.5333
+Bowgreave, 53.8667, -2.7500
+Bowmore, 55.7500, -6.2833
+Bowness on Windermere, 54.3667, -2.9167
+Box, 51.4333, -2.2500
+Boxley, 51.3000, 0.5500
+Boxmoor, 51.7500, -0.4833
+Bracebridge Heath, 53.2167, -0.5500
+Brackley, 52.0333, -1.1500
+Bracknell, 51.4333, -0.7500
+Braco, 56.2500, -3.8833
+Bradford, 53.8000, -1.7500
+Bradford on Avon, 51.3333, -2.2500
+Brading, 50.6833, -1.1500
+Bradshaw, 53.6000, -2.4000
+Bradwell on Sea, 51.7333, 0.9000
+Bradworthy, 50.9000, -4.3667
+Brae, 60.3833, -1.3500
+Braemar, 57.0167, -3.3833
+Bragar, 58.3333, -6.6333
+Braintree, 51.8833, 0.5333
+Bramford, 52.0667, 1.1000
+Bramhall, 53.3667, -2.1667
+Bramham, 53.8814, -1.3608
+Bramley, 51.2000, -0.5667
+Brampton(Huntingdonshire), 52.3167, -0.2333
+Brampton(Cumberland), 54.9500, -2.7167
+Brancaster, 52.9667, 0.6500
+Brandon(Suffolk), 52.4500, 0.6167
+Brandon(Durham), 54.7667, -1.6500
+Brasted, 51.2667, 0.2833
+Brasted Chart, 51.2667, 0.1000
+Braunton, 51.1167, -4.1667
+Bream's Eaves, 51.7500, -2.5667
+Brechfa, 51.9500, -4.1500
+Brechin, 56.7333, -2.6667
+Brecon, 51.9500, -3.4000
+Bredbury, 53.4167, -2.1000
+Brede, 50.9322, 0.5903
+Bredgar, 51.3000, 0.7000
+Bredhurst, 51.3333, 0.5833
+Brenish, 58.1333, -7.1333
+Brentford, 51.4833, -0.3000
+Brentwood, 51.6333, 0.3000
+Bretherton, 53.6833, -2.8000
+Brewood, 52.6833, -2.1667
+Brickendon, 51.7500, -0.0833
+Bridge of Allan, 56.1500, -3.9500
+Bridge of Gaur, 56.6833, -4.4500
+Bridge of Orchy, 56.5000, -4.7667
+Bridge of Weir, 55.8667, -4.5833
+Bridge Trafford, 53.2333, -2.8167
+Bridgend(Glamorgan), 51.5167, -3.5833
+Bridgend(Angus), 56.8000, -2.7500
+Bridgend(Argyllshire), 55.8000, -6.2667
+Bridgnorth, 52.5500, -2.4167
+Bridgwater, 51.1333, -3.0000
+Bridlington, 54.0833, -0.2000
+Bridport, 50.7333, -2.7667
+Brierfield, 53.8333, -2.2333
+Brierley Hill, 52.4833, -2.1167
+Brig o' Turk, 56.2167, -4.3667
+Brigg, 53.5667, -0.5000
+Brighouse, 53.7000, -1.7833
+Brighstone, 50.6333, -1.4000
+Brightlingsea, 51.8167, 1.0333
+Brighton, 50.8333, -0.1333
+Brill, 51.8167, -1.0500
+Brimfield, 52.3000, -2.7000
+Brimington, 53.2667, -1.3833
+Brindle, 53.7167, -2.6000
+Brinscall, 53.6833, -2.5667
+Brinyan, 59.1167, -2.9833
+Bristol, 51.4500, -2.5833
+Briton Ferry, 51.6333, -3.8167
+Brixham, 50.4000, -3.5000
+Brixworth, 52.3333, -0.9000
+Broad Chalke, 51.0333, -1.9500
+Broad Clyst, 50.7667, -3.4333
+Broad Street, 51.2833, 0.6333
+Broadbottom, 53.4333, -2.0167
+Broadford, 57.2333, -5.9000
+Broadheath, 53.4000, -2.3500
+Broadley Common, 51.7500, 0.0667
+Broadstairs, 51.3667, 1.4500
+Broadway, 52.0333, -1.8500
+Broadwindsor, 50.8167, -2.8000
+Brochel, 57.4333, -6.0167
+Brockenhurst, 50.8167, -1.5667
+Brockham, 51.2333, -0.2833
+Brockworth, 51.8500, -2.1500
+Brodick, 55.5833, -5.1500
+Broken Cross(Cheshire,Northwich), 53.2500, -2.4833
+Broken Cross(Cheshire,Macclesfield), 53.2500, -2.1667
+Bromborough, 53.3167, -2.9833
+Bromley, 51.4000, 0.0333
+Brompton(Kent), 51.3833, 0.5500
+Brompton(Yorkshire), 54.3667, -1.4167
+Bromsgrove, 52.3333, -2.0500
+Bromyard, 52.1833, -2.5000
+Bronllys, 52.0167, -3.2667
+Brook Street, 51.6167, 0.2833
+Brookeborough, 54.3167, -7.4000
+Brookland, 50.9833, 0.8333
+Brookmans Park, 51.7167, -0.2000
+Brookwood, 51.3000, -0.6333
+Broomfield(Kent), 51.2333, 0.6333
+Broomfield(Essex), 51.7667, 0.4667
+Brora, 58.0167, -3.8500
+Broseley, 52.6167, -2.4833
+Brotton, 54.5667, -0.9333
+Brough(Westmorland), 54.5333, -2.3167
+Brough(Yorkshire), 53.7333, -0.5833
+Brough(Caithness), 58.6500, -3.3333
+Broughshane, 54.9000, -6.2000
+Broughton(Peeblesshire), 55.6167, -3.4167
+Broughton(Lancashire), 53.8167, -2.7167
+Broughton(Northamptonshire), 52.3833, -0.7667
+Broughton in Furness, 54.2833, -3.2000
+Broughtown, 59.2500, -2.6000
+Broughty Ferry, 56.4667, -2.8833
+Brownhills, 52.6500, -1.9167
+Broxbourne, 51.7500, -0.0167
+Bruton, 51.1167, -2.4500
+Brymbo, 53.1000, -3.0667
+Bryn, 53.5000, -2.6500
+Bryn Gates, 53.5000, -2.6167
+Brynamman, 51.8167, -3.8667
+Bryncethin, 51.5500, -3.5667
+Brynford, 53.2667, -3.2333
+Brynmawr, 51.8167, -3.1833
+Buckden(Huntingdonshire), 52.2833, -0.2667
+Buckden(Yorkshire), 54.2000, -2.0833
+Buckfastleigh, 50.4833, -3.7667
+Buckhaven, 56.1833, -3.0500
+Buckie, 57.6667, -2.9667
+Buckingham, 52.0000, -1.0000
+Buckingham Palace, 51.5000, -0.1333
+Buckland, 51.2500, -0.2500
+Buckland Brewer, 50.9500, -4.2333
+Buckland Common, 51.7500, -0.6500
+Buckley, 53.1500, -3.0667
+Buckley Hill, 53.4833, -2.9944
+Bude, 50.8333, -4.5500
+Budleigh Salterton, 50.6333, -3.3333
+Bugle, 50.4000, -4.7833
+Builth Wells, 52.1500, -3.4000
+Bulkington, 52.4833, -1.4167
+Bulpham, 51.5500, 0.3667
+Bumbles Green, 51.7333, 0.0333
+Bunessan, 56.3167, -6.2333
+Bungay, 52.4667, 1.4333
+Buntingford, 51.9500, -0.0167
+Burbage(Derbyshire), 53.2500, -1.9333
+Burbage(Leicestershire), 52.5167, -1.3333
+Burford, 51.8167, -1.6333
+Burgess Hill, 50.9500, -0.1167
+Burgh Heath, 51.3000, -0.2167
+Burghead, 57.7000, -3.5000
+Burham, 51.3333, 0.4833
+Burnage, 53.4333, -2.2000
+Burnham, 51.5500, -0.6500
+Burnham Market, 52.9500, 0.7333
+Burnham on Crouch, 51.6333, 0.8167
+Burnham on Sea, 51.2500, -3.0000
+Burnhaven, 57.4833, -1.7833
+Burnley, 53.8000, -2.2333
+Burnmouth, 55.8333, -2.0667
+Burntisland, 56.0500, -3.2500
+Burpham, 51.2500, -0.5500
+Burravoe, 60.5333, -1.4667
+Burrowhill, 51.3500, -0.6000
+Burry Port, 51.7000, -4.2500
+Burscough, 53.5833, -2.8500
+Burscough Bridge, 53.6000, -2.8500
+Burslem, 53.0333, -2.2000
+Burton, 53.2667, -3.0167
+Burton Fleming, 54.1333, -0.3333
+Burton Latimer, 52.3833, -0.6833
+Burton upon Trent, 52.8167, -1.6000
+Burtonwood, 53.4333, -2.6500
+Burwell, 52.2667, 0.3167
+Burwick, 58.7333, -2.9500
+Bury(Lancashire), 53.6000, -2.2833
+Bury(Sussex), 50.9000, -0.5667
+Bury St Edmunds, 52.2500, 0.7167
+Bushey, 51.6500, -0.3667
+Bushey Heath, 51.6333, -0.3333
+Bushmills, 55.2000, -6.5333
+Buttermere, 54.5500, -3.2833
+Butterwick, 52.9833, 0.0833
+Buxton, 53.2500, -1.9167
+Bwlch, 51.9000, -3.2500
+Byfield, 52.1833, -1.2333
+Byfleet, 51.3333, -0.4833
+Byley, 53.2167, -2.4167

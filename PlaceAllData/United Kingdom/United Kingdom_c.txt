@@ -1,0 +1,417 @@
+Cadishead, 53.4167, -2.4333
+Cadnam, 50.9167, -1.5833
+Caergwrle, 53.1167, -3.0500
+Caerleon, 51.6167, -2.9500
+Caernarvon, 53.1333, -4.2667
+Caerphilly, 51.5833, -3.2333
+Caersws, 52.5167, -3.4167
+Cairndow, 56.2500, -4.9333
+Cairnryan, 54.9667, -5.0333
+Caister-on-Sea, 52.6500, 1.7333
+Caistor, 53.5000, -0.3333
+Calder Bridge, 54.4500, -3.4833
+Calderbrook, 53.6500, -2.0833
+Caldicot, 51.6000, -2.7500
+Caldy, 53.3500, -3.1667
+Callander, 56.2500, -4.2333
+Callanish, 58.2000, -6.7167
+Callington, 50.5000, -4.3000
+Calne, 51.4500, -2.0000
+Calshot, 50.8167, -1.3167
+Calstock, 50.5000, -4.2000
+Camberley, 51.3500, -0.7500
+Camberwell, 51.4500, -0.0833
+Cambo, 55.1667, -1.9500
+Cambois, 55.1667, -1.5167
+Camborne, 50.2000, -5.3167
+Cambridge, 52.2167, 0.1333
+Cambridgeshire, 52.3333, 0.0833
+Cambuslang, 55.8167, -4.1667
+Camelford, 50.6167, -4.6833
+Campbelltown, 57.5667, -4.0333
+Campbeltown, 55.4333, -5.6000
+Camrose, 51.8500, -5.0167
+Cannich, 57.3500, -4.7667
+Cannington, 51.1500, -3.0667
+Cannock, 52.6872, -2.0294
+Canonbie, 55.0833, -2.9500
+Canterbury, 51.2833, 1.0833
+Canvey, 51.5333, 0.6000
+Capel Curig, 53.1000, -3.9000
+Capenhurst, 53.2500, -2.9500
+Cappercleuch, 55.4833, -3.2000
+Capstone, 51.3500, 0.5667
+Carbost, 57.3000, -6.3667
+Cardiff, 51.4833, -3.2167
+Cardigan, 52.1000, -4.6667
+Cargill, 56.5000, -3.3667
+Carinish, 57.5167, -7.3000
+Carisbrooke, 50.6833, -1.3167
+Carlisle, 54.9000, -2.9167
+Carloway, 58.2833, -6.8000
+Carlton, 52.9667, -1.0833
+Carluke, 55.7500, -3.8500
+Carmarthen, 51.8667, -4.3167
+Carmel, 53.2833, -3.2500
+Carncastle, 54.9000, -5.8833
+Carnforth, 54.1333, -2.7667
+Carnlough, 54.9833, -5.9833
+Carno, 52.5500, -3.5167
+Carnoustie, 56.5000, -2.7333
+Carnwath, 55.7167, -3.6333
+Carradale, 55.5833, -5.4667
+Carrbridge, 57.2833, -3.8167
+Carrickfergus, 54.7167, -5.8167
+Carrington, 53.4333, -2.4000
+Carronbridge, 55.2667, -3.8000
+Carsaig, 56.2833, -6.0000
+Carshalton, 51.3667, -0.1667
+Carstairs, 55.7000, -3.7000
+Carthorpe, 54.2417, -1.5394
+Castle Acre, 52.7000, 0.6833
+Castle Cary, 51.1000, -2.5167
+Castle Donington, 52.8500, -1.3167
+Castle Douglas, 54.9500, -3.9333
+Castlebay, 56.9500, -7.4667
+Castledawson, 54.7833, -6.5500
+Castlederg, 54.7000, -7.6000
+Castleford, 53.7333, -1.3500
+Castlereagh, 54.5667, -5.8667
+Castleside, 54.8333, -1.8667
+Castleton(Lancashire), 53.5833, -2.1833
+Castleton(Derbyshire), 53.3500, -1.7667
+Castleton(Yorkshire), 54.4667, -0.9333
+Castletown, 58.5833, -3.3833
+Castlewellan, 54.2667, -5.9500
+Caterham, 51.2833, -0.0667
+Catlodge, 57.0000, -4.2500
+Catmore, 51.5167, -1.3511
+Catrine, 55.5000, -4.3333
+Catterick, 54.3667, -1.6333
+Catterick Camp, 54.3667, -1.7167
+Catton, 54.9167, -2.2500
+Caulkerbush, 54.9000, -3.6667
+Cawdor, 57.5167, -3.9333
+Cawood, 53.8333, -1.1167
+Cawston, 52.7667, 1.1667
+Caythorpe, 52.9978, -0.9864
+Cemmaes, 52.6167, -3.7000
+Cerne Abbas, 50.8167, -2.4833
+Cerrigydrudion, 53.0333, -3.5500
+Chacewater, 50.2500, -5.1667
+Chadderton, 53.5500, -2.1333
+Chadwell St Mary, 51.4833, 0.3667
+Chainhurst, 51.2000, 0.4833
+Chaldon, 51.2833, -0.1167
+Chalfont Common, 51.6333, -0.5500
+Chalfont St Giles, 51.6333, -0.5667
+Chalfont St Peter, 51.6167, -0.5500
+Chalford, 51.7500, -2.1500
+Chalk, 51.4333, 0.4167
+Chalkshire, 51.7550, -0.7825
+Chandler's Cross, 51.6667, -0.4500
+Chandler's Ford, 50.9833, -1.3833
+Chapel-en-le-Frith, 53.3333, -1.9000
+Chapeltown, 53.6333, -2.4000
+Chard, 50.8833, -2.9667
+Charing, 51.2167, 0.8000
+Charlbury, 51.8833, -1.4833
+Charlesworth, 53.4333, -1.9833
+Charlton Kings, 51.8833, -2.0500
+Charminster, 50.7167, -2.4667
+Charmouth, 50.7500, -2.9167
+Charnock Richard, 53.6333, -2.6833
+Chart Sutton, 51.2167, 0.5833
+Chartridge, 51.7333, -0.6500
+Chasetown, 52.6833, -1.9333
+Chatham, 51.3833, 0.5333
+Chattenden, 51.4167, 0.5333
+Chatteris, 52.4500, 0.0500
+Chatton, 55.5500, -1.9167
+Cheadle(Staffordshire), 52.9833, -1.9833
+Cheadle(Cheshire), 53.4000, -2.2167
+Cheadle Hulme, 53.3667, -2.2000
+Cheddar, 51.2833, -2.7667
+Chelford, 53.2667, -2.2667
+Chellaston, 52.8833, -1.4500
+Chelmorton, 53.2167, -1.8333
+Chelmsford, 51.7333, 0.4667
+Chelsea, 51.4833, -0.1667
+Cheltenham, 51.9000, -2.0667
+Chenies, 51.6833, -0.5333
+Chepstow, 51.6500, -2.6833
+Chertsey, 51.4000, -0.5000
+Cheselbourne, 50.7894, -2.3403
+Chesham, 51.7167, -0.6333
+Chesham Bois, 51.6833, -0.6167
+Cheshunt, 51.7167, -0.0333
+Chessington, 51.3500, -0.3000
+Chester, 53.2000, -2.9000
+Chester-le-Street, 54.8667, -1.5667
+Chesterfield, 53.2500, -1.4167
+Chevening, 51.3000, 0.1333
+Chew Magna, 51.3667, -2.5833
+Chichester, 50.8333, -0.8000
+Chickerell, 50.6167, -2.5000
+Chiddingstone Causeway, 51.2000, 0.1667
+Chieveley, 51.4500, -1.3167
+Chignall Smealy, 51.7833, 0.4167
+Chignall St James, 51.7667, 0.4167
+Chigwell, 51.6333, 0.0833
+Chigwell Row, 51.6167, 0.1167
+Childer Thornton, 53.2833, -2.9500
+Chilham, 51.2500, 0.9500
+Chinley, 53.3333, -1.9333
+Chinnor, 51.7167, -0.9333
+Chippenham, 51.4667, -2.1167
+Chipperfield, 51.7000, -0.4833
+Chipping Campden, 52.0500, -1.7667
+Chipping Norton, 51.9333, -1.5333
+Chipping Ongar, 51.7167, 0.2500
+Chipping Sodbury, 51.5500, -2.4000
+Chipstead, 51.2833, 0.1500
+Chirk, 52.9333, -3.0500
+Chirnside, 55.8000, -2.2167
+Chiseldon, 51.5167, -1.7333
+Chislehurst, 51.4167, 0.0667
+Chiswellgreen, 51.7333, -0.3667
+Chobham, 51.3500, -0.6000
+Cholsey, 51.5667, -1.1667
+Chorley, 53.6500, -2.6500
+Chorleywood, 51.6500, -0.5167
+Christchurch, 50.7333, -1.7500
+Chudleigh, 50.6000, -3.6333
+Chulmleigh, 50.9167, -3.8667
+Chunal, 53.4167, -1.9500
+Church, 53.7500, -2.4000
+Church Street, 51.4333, 0.4667
+Church Stretton, 52.5333, -2.8167
+Churchdown, 51.8833, -2.1667
+Churchtown, 53.6667, -2.9667
+Cinderford, 51.8333, -2.4833
+Cirencester, 51.7333, -1.9833
+Clachan, 55.7500, -5.5667
+Clackmannan, 56.1000, -3.7667
+Clacton-on-Sea, 51.8000, 1.1500
+Cladich, 56.3500, -5.0833
+Claonaig, 55.7667, -5.3667
+Clare, 52.0750, 0.5683
+Claremont, 51.3500, -0.3667
+Claudy, 54.9000, -7.1500
+Claughton, 54.1000, -2.6667
+Clay Cross, 53.1667, -1.4000
+Claydon, 52.1000, 1.1167
+Claygate, 51.3667, -0.3333
+Claygate Cross, 51.2667, 0.3167
+Clayton, 53.7833, -1.8667
+Clayton-le-Moors, 53.7833, -2.3833
+Clayton-le-Woods, 53.6833, -2.6333
+Cleator Moor, 54.5167, -3.5000
+Cleethorpes, 53.5667, -0.0333
+Cleobury Mortime, 52.3717, -2.4844
+Clevedon, 51.4500, -2.8500
+Cleveleys, 53.8833, -3.0500
+Cley next the Sea, 52.9667, 1.0500
+Cliffe, 51.4667, 0.5000
+Cliffe Woods, 51.4333, 0.5000
+Clifton, 53.7667, -2.8167
+Clitheroe, 53.8833, -2.3833
+Clock Face, 53.4167, -2.7167
+Clogher, 54.4167, -7.2000
+Clophill, 52.0206, -0.4256
+Clough, 54.2833, -5.8333
+Clough Foot, 53.7167, -2.1333
+Clova, 56.8333, -3.1000
+Clovelly, 51.0000, -4.4000
+Clowne, 53.3000, -1.2667
+Clun, 52.4333, -3.0000
+Clydach, 51.7167, -3.8333
+Clydebank, 55.9000, -4.4000
+Clynnog-Fawr, 53.0167, -4.3833
+Coalaston, 53.3000, -1.4667
+Coalbrookdale, 52.6333, -2.5000
+Coalburn, 55.6000, -3.9000
+Coalisland, 54.5333, -6.7000
+Coalpit Heath, 51.5333, -2.4667
+Coalville, 52.7333, -1.3333
+Coatbridge, 55.8667, -4.0167
+Cobham(Surrey), 51.3333, -0.4167
+Cobham(Kent), 51.3833, 0.4000
+Cock Bridge, 57.1500, -3.2333
+Cock Clarks, 51.7000, 0.6167
+Cockburnspath, 55.9333, -2.3500
+Cockenzie, 55.9667, -2.9667
+Cockerham, 53.9833, -2.8333
+Cockermouth, 54.6667, -3.3500
+Coddenham, 52.1500, 1.1167
+Codnor, 53.0500, -1.3833
+Codsall, 52.6333, -2.2000
+Coggeshall, 51.8667, 0.6833
+Colchester, 51.9000, 0.9000
+Cold Norton, 51.6667, 0.6667
+Coldbackie, 58.5167, -4.3833
+Coldingham, 55.8833, -2.1667
+Coldstream, 55.6500, -2.2500
+Coleby, 53.1281, -0.5500
+Coleraine, 55.1333, -6.6667
+Coleshill(Buckinghamshire), 51.6500, -0.6333
+Coleshill(Warwickshire), 52.5000, -1.7000
+Collieston, 57.3500, -1.9333
+Collingbourne Kingston, 51.2931, -1.6556
+Colmonell, 55.1333, -4.9167
+Colnbrook, 51.4833, -0.5167
+Colne, 53.8667, -2.1500
+Colney Heath, 51.7333, -0.2500
+Colney Street, 51.7000, -0.3333
+Colsterworth, 52.8000, -0.6167
+Coltishall, 52.7333, 1.3667
+Colwell, 55.0667, -2.0667
+Colwyn Bay, 53.3000, -3.7167
+Colyton, 50.7333, -3.0667
+Combe Martin, 51.2167, -4.0333
+Comber, 54.5500, -5.7500
+Comberbach, 53.2833, -2.5333
+Comberton, 52.1833, 0.0333
+Combs, 53.3000, -1.9500
+Common Edge, 53.7833, -3.0333
+Compstall, 53.4167, -2.0500
+Compton, 51.2167, -0.6333
+Comrie, 56.3667, -4.0000
+Congleton, 53.1667, -2.2167
+Congresbury, 51.3833, -2.8000
+Coningsby, 53.1167, -0.1667
+Conisbrough, 53.4833, -1.2167
+Coniston, 54.3667, -3.0833
+Connah's Quay, 53.2167, -3.0500
+Connel Park, 55.3833, -4.2000
+Consett, 54.8500, -1.8167
+Conwy, 53.2833, -3.8333
+Cookham, 51.5667, -0.7167
+Cooksmill Green, 51.7333, 0.3667
+Cookstown, 54.6500, -6.7500
+Cooling, 51.4500, 0.5333
+Coopersale Common, 51.7000, 0.1333
+Copplestone, 50.8167, -3.7500
+Coppull, 53.6167, -2.6667
+Copster Green, 53.8000, -2.5000
+Corby, 52.4833, -0.6667
+Corfe Castle, 50.6333, -2.0667
+Cornforth, 54.7000, -1.5167
+Cornhill, 57.6000, -2.7000
+Cornholme, 53.7333, -2.1333
+Corran, 56.7167, -5.2333
+Corringham, 51.5167, 0.4667
+Corsham, 51.4333, -2.1833
+Corsock, 55.0667, -3.9500
+Cortachy, 56.7167, -2.9667
+Corton, 52.5333, 1.7333
+Corwen, 52.9833, -3.3667
+Coryton, 51.5167, 0.5167
+Cosby, 52.5500, -1.1833
+Coseley, 52.5500, -2.1000
+Costessey, 52.6667, 1.1833
+Cottam, 53.7833, -2.7667
+Cottenham, 52.3000, 0.1500
+Cottingham, 53.7833, -0.4000
+Coupar Angus, 56.5500, -3.2833
+Cove, 57.8500, -5.7000
+Coventry, 52.4167, -1.5000
+Cowbridge, 51.4667, -3.4500
+Cowdenbeath, 56.1167, -3.3500
+Cowes, 50.7500, -1.3000
+Cowley, 51.7167, -1.2000
+Cowplain, 50.9000, -1.0167
+Coxheath, 51.2333, 0.5000
+Cragg Vale, 53.7000, -2.0000
+Craighouse, 55.8500, -5.9500
+Craignure, 56.4667, -5.7000
+Crail, 56.2667, -2.6333
+Cramlington, 55.0833, -1.6000
+Cranage, 53.2000, -2.3667
+Cranbrook, 51.1000, 0.5500
+Cranfield, 52.0833, -0.5833
+Crank, 53.4833, -2.7500
+Cranleigh, 51.1500, -0.5000
+Crathie, 57.0333, -3.2000
+Craven Arms, 52.4333, -2.8333
+Crawford, 55.4667, -3.6667
+Crawley, 51.1167, -0.2000
+Crawshawbooth, 53.7167, -2.2833
+Cray, 51.9167, -3.6000
+Crayford, 51.4500, 0.1833
+Crays Hill, 51.6000, 0.4667
+Creagan, 56.5500, -5.2833
+Creagorry, 57.4333, -7.3167
+Crediton, 50.7833, -3.6500
+Creetown, 54.9000, -4.3833
+Creswell, 53.2667, -1.2000
+Crewe, 53.0833, -2.4500
+Crewkerne, 50.8833, -2.8000
+Crianlarich, 56.3833, -4.6000
+Criccieth, 52.9167, -4.2333
+Crick, 52.3500, -1.1167
+Crickhowell, 51.8833, -3.1167
+Cricklade, 51.6500, -1.8500
+Crieff, 56.3833, -3.8667
+Crinan, 56.0833, -5.5833
+Croachy, 57.3139, -4.2414
+Crockenhill, 51.3833, 0.1667
+Crocketford, 55.0333, -3.8333
+Crockham Hill, 51.2333, 0.0667
+Croft, 53.4333, -2.5500
+Croggan, 56.3667, -5.7000
+Croglin, 54.8167, -2.6500
+Croick, 57.8817, -4.6139
+Cromarty, 57.6667, -4.0333
+Cromer, 52.9333, 1.3000
+Cromore, 58.1017, -6.4133
+Cronton, 53.3833, -2.7667
+Crook, 54.7167, -1.7333
+Crosby, 53.5000, -3.0333
+Crossbost, 58.1333, -6.4333
+Crossens, 53.6833, -2.9500
+Crossgar, 54.4000, -5.7500
+Crosshill, 55.3167, -4.6500
+Crossmaglen, 54.0833, -6.6167
+Croston, 53.6667, -2.7667
+Crowborough, 51.0500, 0.1500
+Crowhurst, 51.2047, -0.0097
+Crowland, 52.6833, -0.1833
+Crowle, 53.6167, -0.8167
+Crowthorne, 51.3833, -0.8167
+Crowton, 53.2667, -2.6333
+Croxley Green, 51.6500, -0.4500
+Croy, 57.5167, -4.0333
+Croyde, 51.1167, -4.2167
+Croydon, 51.3833, -0.1000
+Cruden Bay, 57.4167, -1.8333
+Crudgington, 52.7667, -2.5500
+Crumlin, 54.6167, -6.2333
+Crymych, 51.9667, -4.6500
+Crystal Palace, 51.4167, -0.0667
+Cuckfield, 51.0000, -0.1500
+Cuckney, 53.2500, -1.1333
+Cuddington, 53.2333, -2.6000
+Cudham, 51.3167, 0.0833
+Cudworth, 53.5833, -1.4167
+Cuffley, 51.7167, -0.1167
+Culcheth, 53.4500, -2.5333
+Cullen, 57.6833, -2.8167
+Cullicudden, 57.6500, -4.2167
+Cullompton, 50.8667, -3.4000
+Culrain, 57.9167, -4.4000
+Cults, 57.1167, -2.1667
+Culverstone Green, 51.3333, 0.3500
+Cumbernauld, 55.9667, -3.9833
+Cuminestown, 57.5333, -2.3333
+Cumnock, 55.4500, -4.2667
+Cumnor, 51.7333, -1.3333
+Cumwhinton, 54.8667, -2.8500
+Cupar, 56.3167, -3.0167
+Currie, 55.9000, -3.3333
+Curry Rivel, 51.0333, -2.8667
+Cushendall, 55.1000, -6.0667
+Cushendun, 55.1333, -6.0333
+Cuxton, 51.3667, 0.4500
+Cwmbrân, 51.6500, -3.0000
+Cynwyl Elfed, 51.9167, -4.3667

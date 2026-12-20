@@ -1,0 +1,209 @@
+Abbess Roding, 51.7833, 0.2833
+Abbey Town, 54.8333, -3.2833
+Abbots Langley, 51.7167, -0.4167
+Abbotsbury, 50.6667, -2.6000
+Aberaeron, 52.2500, -4.2500
+Aberaman, 51.7000, -3.4167
+Aberavon > Port Talbot, 51.6000, -3.7833
+Abercarn, 51.6500, -3.1333
+Aberchirder, 57.5500, -2.6333
+Aberdare, 51.7167, -3.4500
+Aberdaron, 52.8167, -4.7167
+Aberdeen, 57.1667, -2.0667
+Aberdour, 56.0500, -3.3167
+Aberdovey, 52.5500, -4.0333
+Aberdulais, 51.6833, -3.8000
+Aberfeldy, 56.6167, -3.9000
+Aberfoyle, 56.1833, -4.3833
+Abergavenny, 51.8333, -3.0000
+Abergele, 53.2833, -3.5667
+Abergwynfi, 51.6667, -3.5833
+Abergynolwyn, 52.6667, -3.9667
+Aberlour, 57.4667, -3.2333
+Abernethy, 56.3333, -3.3167
+Aberporth, 52.1500, -4.5500
+Abersoch, 52.8333, -4.4833
+Abersychan, 51.7333, -3.0667
+Abertillery, 51.7500, -3.1500
+Aberuthven, 56.3167, -3.6500
+Aberystwyth, 52.4167, -4.0833
+Abingdon, 51.6833, -1.2833
+Abinger, 51.2000, -0.4000
+Aboyne, 57.0833, -2.8333
+Abram, 53.5167, -2.5833
+Abriachan, 57.3667, -4.4000
+Abridge, 51.6500, 0.1167
+Accrington, 53.7667, -2.3500
+Acharacle, 56.7333, -5.7833
+Achavanich, 58.3667, -3.4000
+Achnasaul, 56.9667, -4.9833
+Achnasheen, 57.5833, -5.1000
+Achosnich, 56.7500, -6.1000
+Acle, 52.6333, 1.5500
+Acton, 51.5000, -0.2667
+Acton Bridge, 53.2667, -2.6000
+Acton Turville, 51.5333, -2.2833
+Adderbury, 52.0000, -1.2833
+Addingham, 53.9500, -1.8833
+Addington, 51.3000, 0.3833
+Addlestone, 51.3667, -0.5000
+Adlington, 53.6167, -2.6000
+Advie, 57.3833, -3.4500
+Adwick le Street, 53.5667, -1.1833
+Ainsdale, 53.6000, -3.0333
+Ainsworth, 53.5833, -2.3667
+Aintree, 53.4833, -2.9333
+Airdrie, 55.8667, -3.9833
+Airor, 57.0667, -5.7667
+Aith, 60.2667, -1.3833
+Albrighton, 52.6333, -2.2667
+Albury, 51.2167, -0.5000
+Alcester, 52.2167, -1.8667
+Aldbourne, 51.5167, -1.6167
+Aldbrough, 53.8333, -0.1167
+Aldbury, 51.8000, -0.6000
+Aldeburgh, 52.1500, 1.5833
+Aldenham, 51.6667, -0.3500
+Alderley Edge, 53.3000, -2.2500
+Aldermaston, 51.3833, -1.1500
+Aldershot, 51.2500, -0.7833
+Aldridge, 52.6000, -1.9167
+Alexandria, 55.9833, -4.6000
+Alford(Lincolnshire), 53.2667, 0.1667
+Alford(Aberdeenshire), 57.2167, -2.7000
+Alfreton, 53.1000, -1.3833
+Alfriston, 50.8000, 0.1667
+Allendale Town, 54.9000, -2.2500
+Allestree, 52.9500, -1.4833
+Allhallows, 51.4667, 0.6500
+Alloa, 56.1167, -3.8167
+Allonby, 54.7667, -3.4167
+Almondsbury, 51.5667, -2.5667
+Alness, 57.6833, -4.2500
+Alnmouth, 55.3833, -1.6000
+Alnwick, 55.4167, -1.7000
+Alperton, 51.5500, -0.3000
+Alphington, 50.7000, -3.5167
+Alston, 54.8167, -2.4333
+Altarnun, 50.6167, -4.5000
+Altham, 53.7833, -2.3500
+Altnaharra, 58.2667, -4.4500
+Alton, 51.1500, -0.9833
+Altrincham, 53.4000, -2.3500
+Alva, 56.1500, -3.8000
+Alvanley, 53.2667, -2.7500
+Alvechurch, 52.3500, -1.9500
+Alves, 57.6333, -3.4500
+Alveston, 51.6000, -2.5333
+Alyth, 56.6167, -3.2167
+Amble, 55.3333, -1.5667
+Amblecote, 52.4667, -2.1500
+Ambleside, 54.4333, -2.9667
+Ambrosden, 51.8658, -1.1283
+Amersham, 51.6667, -0.6333
+Amesbury, 51.1667, -1.7500
+Amlwch, 53.4167, -4.3333
+Ammanford, 51.8000, -3.9833
+Ampleforth, 54.2000, -1.1000
+Ampthill, 52.0333, -0.5000
+Amulree, 56.5000, -3.7833
+Amwell, 51.8000, -0.3167
+Ancaster, 52.9833, -0.5333
+Ancrum, 55.5167, -2.5833
+Anderton, 53.2833, -2.5333
+Andover, 51.2167, -1.4667
+Angle, 51.6833, -5.1000
+Angmering, 50.8000, -0.4667
+Anlaby, 53.7500, -0.4500
+Annan, 54.9833, -3.2667
+Annfield Plain, 54.8500, -1.7500
+Anstey, 52.6667, -1.1833
+Anstruther, 56.2167, -2.7000
+Antrim, 54.7167, -6.2167
+Appleby, 54.6000, -2.4833
+Applecross, 57.4167, -5.8167
+Appledore, 51.0500, -4.1667
+Appleton, 53.3500, -2.5500
+Appley Bridge, 53.5833, -2.7167
+Arbroath, 56.5667, -2.5833
+Ardarroch, 57.4167, -5.6333
+Ardbeg, 55.6500, -6.0833
+Ardcharnich, 57.8500, -5.0833
+Ardentinny, 56.0500, -4.9167
+Ardfern, 56.1667, -5.5333
+Ardglass, 54.2667, -5.6000
+Ardlui, 56.3000, -4.7167
+Ardlussa, 56.0333, -5.7833
+Ardmolich, 56.8167, -5.6833
+Ardrishaig, 56.0167, -5.4500
+Ardrossan, 55.6500, -4.8167
+Ardsley, 53.5333, -1.4667
+Ardtalnaig, 56.5167, -4.1000
+Arinagour, 56.6167, -6.5167
+Arisaig, 56.9000, -5.8500
+Arley, 53.3167, -2.5000
+Armadale, 55.9000, -3.7000
+Armagh, 54.3500, -6.6500
+Armthorpe, 53.5333, -1.0500
+Arnold, 53.0000, -1.1333
+Arrochar, 56.2000, -4.7333
+Arundel, 50.8500, -0.5667
+Ascot, 51.4167, -0.6833
+Ash(Kent), 51.2833, 1.2667
+Ash(Surrey), 51.2500, -0.7333
+Ashbourne, 53.0333, -1.7333
+Ashburton, 50.5167, -3.7500
+Ashby de la Zouch, 52.7667, -1.4667
+Ashford(Kent), 51.1333, 0.8833
+Ashford(Middlesex), 51.4333, -0.4500
+Ashingdon, 51.6000, 0.7000
+Ashington, 55.2000, -1.5833
+Ashley, 53.3500, -2.3333
+Ashley Green, 51.7333, -0.5833
+Ashtead, 51.3167, -0.3000
+Ashton, 53.2167, -2.7500
+Ashton in Makerfield, 53.4833, -2.6500
+Ashton under Lyne, 53.4833, -2.1000
+Ashton upon Mersey, 53.4333, -2.3167
+Ashwater, 50.7333, -4.2667
+Askern, 53.6167, -1.1500
+Askrigg, 54.3167, -2.0667
+Aspatria, 54.7667, -3.3333
+Aspull, 53.5667, -2.5833
+Astley Bridge, 53.6000, -2.4333
+Astley Green, 53.4833, -2.4500
+Aston, 53.3000, -2.6667
+Aston Clinton, 51.8000, -0.7333
+Atcham, 52.6764, -2.6803
+Atherstone, 52.5833, -1.5167
+Atherton, 53.5167, -2.5167
+Attleborough, 52.5167, 1.0167
+Auchenblae, 56.9000, -2.4333
+Auchencairn, 54.8500, -3.8833
+Auchinleck, 55.4667, -4.2833
+Auchterarder, 56.3000, -3.7167
+Auchterderran, 56.1500, -3.2667
+Auchtermuchty, 56.2833, -3.2500
+Audenshaw, 53.4667, -2.1333
+Augher, 54.4333, -7.1500
+Aughnacloy, 54.4167, -6.9667
+Aughton, 53.5333, -2.9333
+Aughton Park, 53.5500, -2.8833
+Auldearn, 57.5667, -3.8167
+Aultbea, 57.8333, -5.5833
+Austonley, 53.5667, -1.8333
+Avebury, 51.4500, -1.8500
+Aveley, 51.5000, 0.2667
+Aviemore, 57.2000, -3.8333
+Avington, 51.0844, -1.2431
+Avonmouth, 51.5167, -2.7000
+Awbridge, 50.9833, -1.5000
+Axbridge, 51.3000, -2.8167
+Axminster, 50.7833, -3.0000
+Axmouth, 50.7000, -3.0333
+Aylesbury, 51.8333, -0.8333
+Aylesford, 51.3000, 0.4833
+Aylesham, 51.2167, 1.2167
+Aylsham, 52.8167, 1.2500
+Ayr, 55.4667, -4.6333
+Aysgarth, 54.2833, -2.0000

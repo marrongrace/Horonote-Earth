@@ -1,0 +1,257 @@
+Eaglesfield, 55.0500, -3.2000
+Eaglesham, 55.7333, -4.3000
+Ealing, 51.5167, -0.3333
+Earby, 53.9333, -2.1333
+Earcroft, 53.7167, -2.4833
+Eardisley, 52.1333, -2.9833
+Earl Shilton, 52.5833, -1.3333
+Earl Soham, 52.2333, 1.2667
+Earlestown, 53.4500, -2.6500
+Earlish, 57.5667, -6.3833
+Earls Colne, 51.9333, 0.7000
+Earlston, 55.6500, -2.6667
+Earsdon, 55.0500, -1.4833
+Easington, 54.7833, -1.3167
+Easingwold, 54.1167, -1.1833
+East Aberthaw, 51.3833, -3.3667
+East Barming, 51.2667, 0.4667
+East Calder, 55.9000, -3.4500
+East Clandon, 51.2500, -0.4833
+East Dereham, 52.6833, 0.9333
+East Farleigh, 51.2500, 0.4833
+East Grinstead, 51.1333, -0.0167
+East Hanningfield, 51.6833, 0.5667
+East Harling, 52.4333, 0.9167
+East Hoathly, 50.9167, 0.1667
+East Horsley, 51.2500, -0.4333
+East Ilsley, 51.5333, -1.2833
+East Kilbride, 55.7667, -4.1667
+East Linton, 55.9833, -2.6500
+East Looe, 50.3503, -4.4597
+East Malling, 51.2833, 0.4333
+East Markham, 53.2500, -0.9000
+East Molesey, 51.4000, -0.3500
+East Peckham, 51.2500, 0.3833
+East Retford, 53.3119, -0.9489
+East Tilbury, 51.4667, 0.4333
+East Wittering, 50.7575, -0.8653
+Eastbourne, 50.7667, 0.2833
+Eastbury, 51.6167, -0.4167
+Eastchurch, 51.4167, 0.8667
+Eastham, 53.3167, -2.9667
+Eastleigh, 50.9667, -1.3667
+Easton, 50.5333, -2.4333
+Eastover, 51.1275, -3.0003
+Eastriggs, 54.9833, -3.1667
+Eastry, 51.2500, 1.3000
+Eastwood, 51.5667, 0.6667
+Eastwood(Essex), 53.7167, -2.0500
+Eastwood(Yorkshire), 53.0167, -1.3000
+Eaton Socon, 52.2167, -0.3000
+Ebbw Vale, 51.7833, -3.2000
+Ecclefechan, 55.0500, -3.2833
+Eccles, 53.4833, -2.3500
+Eccles, 51.3167, 0.4833
+Ecclesfield, 53.4500, -1.4500
+Eccleshall, 52.8667, -2.2500
+Eccleston(Merseyside), 53.4500, -2.7833
+Eccleston(Lancashire), 53.6500, -2.7333
+Echt, 57.1333, -2.4333
+Eckington, 53.3167, -1.3500
+Edderton, 57.8333, -4.1667
+Eddleston, 55.7167, -3.2167
+Eden, 54.7167, -5.7833
+Edenbridge, 51.2000, 0.0667
+Edenfield, 53.6667, -2.3000
+Ederny, 54.5333, -7.6500
+Edgworth, 53.6500, -2.4000
+Edinburgh, 55.9500, -3.2167
+Edith Weston, 52.6344, -0.6253
+Edmonton, 51.6167, -0.0667
+Edmundbyers, 54.8447, -1.9842
+Edwinstowe, 53.2000, -1.0667
+Edzell, 56.8000, -2.6500
+Effingham, 51.2667, -0.4000
+Egerton, 53.6333, -2.4333
+Egham, 51.4333, -0.5667
+Eglinton, 55.0167, -7.1833
+Egloskerry, 50.6500, -4.4500
+Egremont, 54.4833, -3.5500
+Egton, 54.4333, -0.7500
+Eishken, 58.0167, -6.5333
+Elgin, 57.6500, -3.3333
+Elgol, 57.1500, -6.1000
+Elham, 51.1667, 1.1167
+Elland, 53.6833, -1.8333
+Ellesmere, 52.9000, -2.9000
+Ellesmere Park, 53.4833, -2.3333
+Ellesmere Port, 53.2833, -2.9000
+Ellington, 55.2167, -1.5667
+Ellon, 57.3667, -2.0833
+Elm, 52.6333, 0.1667
+Elmswell, 52.2500, 0.8833
+Elsdon, 55.2311, -2.1097
+Elstead, 51.1833, -0.7167
+Elstree, 51.6500, -0.2667
+Elton, 53.2667, -2.8167
+Ely, 52.4000, 0.2667
+Embleton, 55.5000, -1.6167
+Embo, 57.9000, -3.9833
+Emneth, 52.6333, 0.1833
+Emsworth, 50.8500, -0.9333
+Enderby, 52.6000, -1.2000
+Enfield, 51.6667, -0.0833
+Englefield Green, 51.4333, -0.5833
+Enniskillen, 54.3500, -7.6333
+Epping, 51.7167, 0.1167
+Epping Green(Essex), 51.7333, 0.0833
+Epping Green(Hertfordshire), 51.7500, -0.1167
+Epping Upland, 51.7167, 0.1000
+Epsom, 51.3333, -0.2667
+Epworth, 53.5333, -0.8167
+Eriboll, 58.4667, -4.6833
+Errogie, 57.2667, -4.3833
+Escrick, 53.8833, -1.0333
+Esher, 51.3833, -0.3667
+Essendon, 51.7667, -0.1500
+Eston, 54.5667, -1.1167
+Eton, 51.5167, -0.6167
+Ettington, 52.1500, -1.6000
+Euxton, 53.6667, -2.6833
+Evanton, 57.6667, -4.3333
+Evercreech, 51.1500, -2.5000
+Evesham, 52.1000, -1.9333
+Ewell, 51.3500, -0.2500
+Exeter, 50.7167, -3.5167
+Exford, 51.1333, -3.6333
+Exminster, 50.6833, -3.4833
+Exmouth, 50.6167, -3.4167
+Exton, 50.6642, -3.4431
+Eyam, 53.2833, -1.6833
+Eye(Suffolk), 52.3167, 1.1500
+Eye(Northamptonshire), 52.5833, -0.1667
+Eyemouth, 55.8667, -2.1000
+Eyhorne Street, 51.2667, 0.6333
+Eynsford, 51.3667, 0.2167
+Eynsham, 51.8000, -1.3667
+Eythorne, 51.1833, 1.2833
+Failsworth, 53.5167, -2.1500
+Fairbourne, 52.6833, -4.0500
+Fairford, 51.7333, -1.7833
+Fairlie, 55.7667, -4.8500
+Fairlight, 50.8833, 0.6667
+Fairseat, 51.3333, 0.3333
+Fakenham, 52.8333, 0.8500
+Falkirk, 56.0000, -3.8000
+Falkland, 56.2500, -3.2000
+Falmouth, 50.1333, -5.0667
+Falstone, 55.1833, -2.4167
+Fareham, 50.8500, -1.1667
+Faringdon, 51.6667, -1.5833
+Farington, 53.7167, -2.7000
+Farleigh, 51.3167, -0.0333
+Farley Green, 51.2000, -0.4833
+Farnborough, 51.2833, -0.7667
+Farncombe, 51.2000, -0.6000
+Farnham, 51.2167, -0.8167
+Farnham Common, 51.5500, -0.6167
+Farnham Royal, 51.5333, -0.6167
+Farningham, 51.3833, 0.2167
+Farnworth, 53.5500, -2.4000
+Farr, 57.3500, -4.2000
+Fauldhouse, 55.8333, -3.6167
+Faversham, 51.3333, 0.8833
+Fawkham Green, 51.3667, 0.2833
+Fawley, 50.8167, -1.3333
+Fearnhead, 53.4167, -2.5500
+Featherstone, 53.6833, -1.3500
+Felixstowe, 51.9667, 1.3333
+Felling, 54.9500, -1.5500
+Felpham, 50.7833, -0.6500
+Fen Ditton, 52.2167, 0.1667
+Feniscowles, 53.7167, -2.5333
+Fenny Compton, 52.1644, -1.4003
+Fenny Stratford, 52.0000, -0.7167
+Ferndown, 50.8000, -1.9167
+Fernilee, 53.3000, -1.9667
+Ferryhill, 54.6833, -1.5500
+Fetcham, 51.2833, -0.3667
+Fetterangus, 57.5500, -2.0167
+Fettercairn, 56.8500, -2.5667
+Ffestiniog, 52.9667, -3.9167
+Fiddlers Hamlet, 51.6833, 0.1333
+Filey, 54.2000, -0.2833
+Filton, 51.5167, -2.5833
+Fincham, 52.6167, 0.5000
+Finchley, 51.6000, -0.1667
+Findhorn, 57.6500, -3.6000
+Finedon, 52.3333, -0.6500
+Finsbury, 51.5167, -0.0833
+Fintona, 54.5000, -7.3167
+Finvoy, 55.0000, -6.5000
+Firgrove, 53.6167, -2.1333
+Fishbourne, 50.7333, -1.2000
+Fishguard, 51.9833, -4.9833
+Fishpool, 53.5833, -2.2833
+Fittleworth, 50.9667, -0.5833
+Five Penny Borve, 58.4167, -6.4167
+Fivemiletown, 54.3833, -7.3000
+Flaunden, 51.7000, -0.5333
+Fleet, 51.2667, -0.8333
+Fleetwood, 53.9333, -3.0167
+Flimby, 54.6833, -3.5167
+Flint, 53.2500, -3.1167
+Flitwick, 52.0000, -0.4833
+Flodden, 55.6333, -2.1667
+Fobbing, 51.5333, 0.4833
+Fochabers, 57.6167, -3.0833
+Folkestone, 51.0833, 1.1833
+Folkingham, 52.9000, -0.4000
+Ford, 56.1667, -5.4333
+Forden, 52.6000, -3.1333
+Fordingbridge, 50.9333, -1.7833
+Forest Row, 51.1000, 0.0333
+Forfar, 56.6333, -2.9000
+Formby, 53.5667, -3.0833
+Forres, 57.6167, -3.6333
+Fort Augustus, 57.1500, -4.6833
+Fort William, 56.8167, -5.1167
+Forteviot, 56.3333, -3.5333
+Forth, 55.7833, -3.6833
+Fortrose, 57.5667, -4.1500
+Foss, 56.6833, -3.9667
+Foster Street, 51.7667, 0.1500
+Fothergill, 54.7000, -3.5000
+Foulsham, 52.8000, 1.0167
+Four Elms, 51.2167, 0.1000
+Foveran, 57.3000, -2.0333
+Fowey, 50.3333, -4.6333
+Foxholes, 54.1333, -0.4667
+Foxwist Green, 53.2000, -2.5667
+Foyers, 57.2333, -4.4833
+Framlingham, 52.2167, 1.3500
+Frampton on Severn, 51.7667, -2.3667
+Frankby, 53.3667, -3.1333
+Fraserburgh, 57.7000, -2.0000
+Freckleton, 53.7500, -2.8667
+Fremington, 51.0667, -4.1167
+Freshfield, 53.5667, -3.0667
+Freshwater, 50.6667, -1.5000
+Freswick, 58.5833, -3.0833
+Fridaythorpe, 54.0167, -0.6667
+Friern Barnet, 51.6167, -0.1667
+Frindsbury, 51.4000, 0.5000
+Frinsted, 51.2833, 0.7167
+Frinton-on-Sea, 51.8333, 1.2333
+Friockheim, 56.6333, -2.6333
+Frizington, 54.5333, -3.5000
+Frodsham, 53.3000, -2.7333
+Frogmore Green, 51.4892, -0.3719
+Frome, 51.2333, -2.3333
+Fryerning, 51.6833, 0.3667
+Fulham, 51.4667, -0.2167
+Fulmer, 51.5500, -0.5667
+Fulwood, 53.7833, -2.6833
+Furnace, 56.1500, -5.1667
+Fyfield, 51.7500, 0.2667
+Fyvie, 57.4167, -2.3833
