@@ -1,0 +1,191 @@
+Abraham, 39.3967, -112.7172
+Adamsville, 38.2583, -112.7931
+Agate, 39.0150, -109.2431
+Allen Memorial Hospital, 38.5789, -109.5631
+Alpine, 40.4533, -111.7772
+Alta, 40.5889, -111.6372
+Altamont, 40.3594, -110.2856
+Alton, 37.4378, -112.4819
+Altonah, 40.4014, -110.2931
+Altus, 40.7525, -111.6175
+Alunite, 38.3792, -112.2458
+Amalga, 41.8611, -111.8950
+American Fork, 40.3769, -111.7950
+American Fork Hospital, 40.3800, -111.7678
+Anchorage, 41.1167, -112.0167
+Anderson Junction, 37.2842, -113.3047
+Aneth, 37.2161, -109.1864
+Angels Grove, 40.5214, -112.2603
+Angle, 38.2492, -111.9758
+Annabella, 38.7092, -112.0592
+Antimony, 38.1169, -111.9989
+Aragonite, 40.7428, -113.0019
+Arcadia, 40.2225, -110.2367
+Arsenal, 41.1342, -112.0222
+Arsenal Villa, 41.1597, -112.0333
+Arthur, 40.7172, -112.1358
+Ashley Valley Medical Center, 40.4581, -109.5303
+Aspen Grove, 40.4033, -111.6017
+Atkinson, 40.7406, -111.4742
+Atkinville, 37.0300, -113.6269
+Atwood, 40.6328, -111.8975
+Aurora, 38.9222, -111.9333
+Austin, 38.6333, -112.1167
+Avon(Cache), 41.5331, -111.8125
+Avon(Iron), 37.8942, -113.3492
+Axtell, 39.0553, -111.8211
+Bacchus, 40.6631, -112.0953
+Ballard Junction, 41.7853, -111.9861
+Barnes, 41.1008, -112.0644
+Barro, 40.7269, -113.4881
+Barton, 41.1600, -112.0639
+Bauer, 40.4719, -112.3614
+Bear River, 41.6833, -112.1833
+Bear River City, 41.6147, -112.1258
+Bear River Valley Hospital, 41.5225, -112.0217
+Bear Valley Junction, 37.9653, -112.4117
+Beaver, 38.2769, -112.6403
+Beaver Valley Hospital, 38.2750, -112.6342
+Beaverdam, 41.7667, -112.1000
+Becks, 40.8167, -111.9208
+Beeton, 41.7000, -112.0833
+Belknap, 38.5150, -112.2628
+Belmont Heights, 40.5833, -111.8667
+Ben Lomond, 41.2667, -111.9667
+Benchland, 41.7667, -112.0833
+Benjamin, 40.0983, -111.7306
+Bennett, 40.3739, -109.9347
+Bennion, 40.6386, -111.9381
+Benson, 41.7875, -111.9294
+Berry Junction, 37.7094, -113.6553
+Beryl, 37.8958, -113.6606
+Bicknell, 38.3408, -111.5433
+Big Plain Junction, 37.0489, -113.1058
+Big Water, 37.0667, -111.6167
+Bingham, 40.5500, -112.0833
+Bingham Canyon, 40.5333, -112.1500
+Birdseye, 39.9244, -111.5489
+Blair, 40.7381, -113.9772
+Blanding, 37.6242, -109.4775
+Bloom, 38.9336, -112.8081
+Bloomington, 37.0467, -113.6053
+Blue Creek, 41.8622, -112.4561
+Blueacre, 38.4853, -113.1311
+Bluebell, 40.3594, -110.2167
+Bluff, 37.2844, -109.5511
+Bluffdale, 40.4897, -111.9381
+Bonanza, 40.0211, -109.1767
+Bone Valley, 38.1256, -112.4019
+Boneta, 40.3597, -110.3408
+Bonnie, 40.2833, -111.6833
+Borden, 38.9817, -112.7939
+Bothwell, 41.7172, -112.2581
+Boulder, 37.9167, -111.4167
+Boulder Town, 37.8739, -111.4131
+Bountiful, 40.8894, -111.8800
+Bowery Haven, 38.7667, -112.0833
+Bradford, 41.6300, -112.1389
+Brendel, 38.9469, -109.8142
+Bridgeland, 40.1631, -110.2336
+Brigham City, 41.5103, -112.0147
+Brigham City Community Hospital, 41.4922, -112.0242
+Brighton, 40.6039, -111.5814
+Brooklyn, 38.6833, -112.1500
+Bruin Point, 39.6417, -110.3450
+Bryce Canyon, 37.6283, -112.1669
+Buena Vista, 40.7583, -111.9711
+Bullion Falls, 38.4097, -112.3378
+Bullionville, 40.7008, -109.5725
+Bunker, 40.3083, -111.7328
+Bunker Spur, 40.2833, -111.6833
+Burbank, 38.4000, -113.0000
+Burmester, 40.6911, -112.4514
+Burrville, 38.5708, -111.8628
+Burton, 40.7167, -111.9000
+Bushnell, 41.5000, -112.0000
+Butlerville, 40.6333, -111.8167
+Cache Junction, 41.8356, -112.0019
+Caineville, 38.3331, -111.0181
+Callao, 39.8978, -113.7078
+Camp Williams, 40.5667, -111.9500
+Cannonville, 37.5669, -112.0531
+Canyon Glen, 40.3303, -111.6181
+Carbonville, 39.6200, -110.8336
+Cardon, 41.8247, -111.8436
+Caryhurst, 40.3078, -111.6539
+Castilla, 40.0356, -111.5253
+Castle Dale, 39.2122, -111.0189
+Castle Gate, 39.7333, -110.8667
+Castle Rock, 41.1117, -111.2025
+Castleton, 38.5667, -109.5500
+Castleview Hospital, 39.6044, -110.8389
+Cedar, 39.3939, -110.4542
+Cedar Breaks Lodge, 37.7167, -113.0500
+Cedar City, 37.6775, -113.0611
+Cedar Creek, 41.9644, -113.1556
+Cedar Fort(Cedar Valley PO), 40.3272, -112.1036
+Cedar Valley, 40.3333, -112.1000
+Cedarview, 40.3603, -110.0422
+Center Creek, 40.4781, -111.3564
+Centerfield, 39.1253, -111.8183
+Centerville, 40.9181, -111.8714
+Central(Sevier), 38.7039, -112.0981
+Central(Washington), 37.4167, -113.6236
+Central Valley Medical Center, 39.7167, -111.8283
+Champlin, 39.6511, -112.3031
+Charleston, 40.4664, -111.4692
+Charter Canyon Hospital, 40.3106, -111.6633
+Charter Summit Hospital, 40.6203, -111.8950
+Chester, 39.4761, -111.5622
+Christianburg, 39.1500, -111.8167
+Christmas City, 40.3217, -111.6458
+Circleville, 38.1717, -112.2697
+Cisco, 38.9700, -109.3200
+Clarkston, 41.9203, -112.0492
+Clawson, 39.1331, -111.0964
+Clay Hills Crossing, 37.2944, -110.4042
+Clear Creek(Carbon), 39.6458, -111.1517
+Clear Creek(Box Elder), 42.0000, -113.2833
+Clear Lake, 39.1183, -112.7367
+Clearfield, 41.1108, -112.0253
+Cleveland, 39.3489, -110.8508
+Clifton(Davis), 41.1167, -112.0167
+Clifton(Tooele), 40.1044, -113.8164
+Clinton(Utah), 40.3869, -111.9350
+Clinton(Davis), 41.1397, -112.0497
+Clive, 40.7086, -113.1167
+Clover, 40.3369, -112.4606
+Clyde, 40.2833, -111.6833
+Coalville, 40.9178, -111.3986
+College, 41.7167, -111.8167
+College Ward, 41.6769, -111.8792
+Collinston, 41.7747, -112.0942
+Colton, 39.8525, -111.0122
+Columbia, 39.5169, -110.3819
+Columbia Junction, 39.5317, -110.4431
+Como Springs, 41.0375, -111.6547
+Cook Corner, 38.2950, -113.0467
+Copperton, 40.5647, -112.0967
+Corinne, 41.5511, -112.1094
+Cornish, 41.9756, -111.9525
+Cottonwood(Salt Lake), 40.5833, -111.7833
+Cottonwood(Grand), 39.0644, -109.1808
+Cottonwood Heights, 40.6197, -111.8094
+Cottonwood Hospital, 40.6450, -111.8844
+Cottonwood Hospital Medical Center, 40.6450, -111.8844
+Cottonwood Meadows, 40.6667, -111.8333
+Cove(Cache), 41.9636, -111.8053
+Cove(Sevier), 38.5947, -112.2486
+Cove Fort, 38.2833, -112.6333
+Cozydale, 41.1722, -112.0208
+Cranmer, 40.6167, -111.4400
+Crescent, 40.5514, -111.8903
+Crescent Junction, 38.9431, -109.8167
+Cropley, 41.6531, -112.1728
+Crossroads, 41.7125, -112.1414
+Croydon, 41.0686, -111.5131
+Crystal Springs, 41.6603, -112.0867
+Cunningham Hill, 38.3961, -112.7242
+Curlew Junction, 41.9656, -113.0592
+Curtis, 40.2753, -111.6942
+Cushing, 40.6167, -111.8833

@@ -1,0 +1,131 @@
+Rainbow, 39.8439, -109.1847
+Randlett, 40.2328, -109.8069
+Randolph, 41.6658, -111.1814
+Read, 38.5725, -112.9842
+Red Lake Village, 37.1972, -109.3231
+Red Point, 39.4283, -112.0347
+Red Wash, 40.1986, -109.3086
+Redmond, 39.0061, -111.8611
+Redwood, 40.7133, -111.9383
+Relico, 41.2153, -112.0092
+Richfield, 38.7725, -112.0833
+Richmond, 41.9228, -111.8128
+Richville, 41.0089, -111.6894
+Rio, 39.9958, -111.4264
+Riter, 40.7519, -112.0753
+Rivendell Childrens and Youth Center, 40.5933, -112.0306
+Rivendell of Utah, 40.5933, -112.0306
+River Heights, 41.7217, -111.8206
+Riverdale, 41.1769, -112.0031
+Riverside, 41.7889, -112.1481
+Riverton, 40.5219, -111.9383
+Riverton Siding, 40.5267, -111.9039
+Riverwood Hospital, 40.2481, -111.6672
+Robbe, 40.5611, -112.0697
+Rockville, 37.1611, -113.0375
+Roosevelt, 40.2994, -109.9881
+Roper, 40.7139, -111.9072
+Rosedale, 40.9422, -111.8794
+Rosette, 41.8186, -113.4122
+Round Valley, 41.8167, -111.3167
+Roy, 41.1617, -112.0256
+Royal, 39.7461, -110.8794
+Rozel, 41.5861, -112.6458
+Rubys Inn, 37.6667, -112.1667
+Sage Creek Junction, 41.7714, -111.1203
+Sagers, 38.9644, -109.5989
+Sahara Village, 41.1006, -111.9725
+Salduro, 40.7350, -113.8556
+Salem, 40.0531, -111.6728
+Salina, 38.9578, -111.8592
+Saline, 41.2142, -112.4719
+Salt Lake City, 40.7608, -111.8903
+Saltair, 40.7694, -112.0997
+Samak, 40.6175, -111.2131
+San Juan County Hospital, 37.8722, -109.3483
+San Juan Hospital, 37.8722, -109.3483
+Sandy, 40.5917, -111.8833
+Sanpete Valley Hospital, 39.5308, -111.4622
+Santa Clara, 37.1331, -113.6533
+Santaquin, 39.9756, -111.7844
+Santio Crossing, 39.7378, -109.5831
+Saratoga Springs, 40.3492, -111.9039
+Scipio, 39.2450, -112.1033
+Scofield, 39.7242, -111.1600
+Sego, 39.0331, -109.7025
+Sevier, 38.5864, -112.2575
+Sevier Valley Hospital, 38.7836, -112.0836
+Sharp, 39.6236, -111.8889
+Shauntie, 38.3411, -113.1658
+Shem, 37.1917, -113.7681
+Shenendoah City, 38.3494, -113.1467
+Sherwood Park, 40.5833, -111.8667
+Shivwits, 37.1811, -113.7567
+Shriners Crippled Childrens Hospital, 40.7778, -111.8506
+Shriners Hospital, 40.7778, -111.8506
+Shunesburg, 37.1581, -112.9769
+Sigurd, 38.8406, -111.9669
+Silsbee, 40.7353, -113.9269
+Silver City, 39.9100, -112.1292
+Silver Creek Junction, 40.7314, -111.4972
+Silver Fork, 40.6300, -111.6097
+Silver Reef, 37.2528, -113.3669
+Sixmile Point, 38.7717, -112.5197
+Skull Valley Indian Reservation, 40.3667, -112.7500
+Sky View, 39.9508, -111.2144
+Slaterville, 41.2642, -112.0319
+Smithfield, 41.8383, -111.8319
+Smoot, 40.2500, -111.6667
+Snow, 40.2897, -111.6947
+Snowville, 41.9656, -112.7089
+Snyder, 40.5319, -112.0800
+Snyderville, 40.6944, -111.5431
+Soldier Crossing, 37.6828, -110.2169
+Soldier Summit, 39.9286, -111.0772
+Solitude, 38.9592, -110.0189
+Soma, 39.5858, -112.1611
+South Cottonwood, 40.6333, -111.8333
+South Davis, 40.8667, -111.8833
+South Davis Community Hospital, 40.8853, -111.8711
+South Jordan, 40.5622, -111.9289
+South Ogden, 41.1919, -111.9706
+South Salt Lake, 40.7189, -111.8875
+South Weber, 41.1325, -111.9294
+Spanish Fork, 40.1150, -111.6542
+Spearmint, 39.1117, -111.8031
+Spring City, 39.4825, -111.4953
+Spring Glen, 39.6594, -110.8528
+Spring Lake, 40.0011, -111.7456
+Springdale, 37.1889, -113.0000
+Springdell, 40.3281, -111.6236
+Springville, 40.1653, -111.6100
+Spry, 37.8167, -112.4333
+Squaw Crossing, 39.9689, -109.6686
+St Benedict Hospital, 41.2103, -111.9414
+St George, 37.1042, -113.5833
+St John, 40.3553, -112.4522
+St Marks Hospital(Salt Lake City), 40.7875, -111.8992
+St Marks Hospital(Millcreek), 40.6861, -111.8561
+Standardville, 39.7000, -110.9328
+Standrod, 41.9939, -113.4183
+Stansbury Park, 40.5333, -112.3000
+Starr, 39.8683, -111.8544
+State Mental Hospital, 40.2342, -111.6336
+Sterling, 39.1936, -111.6917
+Stockton, 40.4528, -112.3600
+Stoddard, 41.0669, -111.7106
+Storrs, 39.7039, -110.9189
+Strawberry Valley, 40.0667, -111.0667
+Strong, 39.4347, -112.4692
+Sugar House, 40.7258, -111.8644
+Sugarville, 39.4653, -112.6486
+Sulphurdale, 38.5603, -112.5811
+Summit, 37.8011, -112.9356
+Sundance, 40.2500, -111.6667
+Sunnyside, 39.5514, -110.3872
+Sunnyside Junction, 39.5256, -110.5722
+Sunset, 41.1364, -112.0303
+Sutherland, 39.3889, -112.6328
+Sutro, 40.0919, -111.5964
+Swan Creek, 41.9333, -111.3833
+Syracuse, 41.0894, -112.0639

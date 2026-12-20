@@ -1,0 +1,157 @@
+Hailstone, 40.6083, -111.4094
+Halivah, 37.7106, -113.1742
+Halls Crossing, 37.4569, -110.7122
+Hamiltons Fort, 37.6194, -113.1500
+Hamlin Valley, 37.9983, -113.9689
+Hanksville, 38.3731, -110.7133
+Hanna, 40.4042, -110.7644
+Harding, 39.2892, -112.4633
+Hardup, 41.8956, -113.1508
+Hardy, 40.3386, -111.7381
+Hardy Beet Spur, 40.3500, -111.7500
+Harrisburg, 37.2058, -113.3936
+Harrisburg Junction, 37.1619, -113.4308
+Harrisville, 41.2814, -111.9875
+Harrisville Heights, 41.2861, -112.0072
+Hatch, 37.6497, -112.4336
+Hatton, 38.8389, -112.4558
+Hayden, 40.4328, -109.9725
+Heber City, 40.5069, -111.4125
+Heiner, 39.7081, -110.8656
+Heist, 37.8531, -113.8478
+Helper, 39.6842, -110.8539
+Henefer, 41.0167, -111.4975
+Henrieville, 37.5628, -111.9936
+Heritage Park Care Center, 41.1622, -112.0439
+Hermitage, 41.2486, -111.8872
+Herriman, 40.5142, -112.0322
+Hiawatha, 39.4844, -111.0108
+Highland Ridge Hospital, 40.6722, -111.8403
+Hildale, 37.0167, -112.9667
+Hill Air Force Base, 41.2333, -111.9500
+Hill Creek, 39.7167, -109.5833
+Hill Top, 39.7147, -111.4694
+Hilldale, 37.0167, -112.9667
+Hillsdale, 37.7192, -112.3814
+Hillside, 39.9783, -112.0003
+Hinckley, 39.3250, -112.6703
+Hite, 37.8075, -110.4389
+Hogup, 41.2592, -113.1233
+Holden, 39.0989, -112.2700
+Holladay, 40.6689, -111.8239
+Holt, 41.6761, -111.8472
+Holy Cross Hospital, 40.7681, -111.8603
+Holy Cross Jordan Valley Hospital, 40.5878, -111.9697
+Homansville, 39.9750, -112.0833
+Honeyville, 41.6386, -112.0786
+Hooper, 41.1639, -112.1217
+Howell, 41.7961, -112.4436
+Hoytsville, 40.8744, -111.3797
+Humana Hospital Davis North, 41.0897, -111.9950
+Hunter, 40.6969, -112.0206
+Huntington, 39.3267, -110.9639
+Huntsville, 41.2608, -111.7692
+Hurricane, 37.1753, -113.2892
+Hyde Park, 41.7989, -111.8183
+Hyrum, 41.6342, -111.8514
+Ibapah, 40.0367, -113.9844
+Ibex, 38.8825, -113.4411
+Independence, 40.2481, -109.9344
+Indian Village, 37.6678, -109.6383
+Indianola, 39.8031, -111.4881
+Ioka, 40.2586, -110.1131
+Iron Basin, 38.9303, -112.9544
+Iron Mountain, 37.6175, -113.3900
+Iron Springs, 37.7497, -113.2339
+Ironton, 40.1986, -111.6175
+Ivins, 37.1686, -113.6786
+Jensen(Sevier), 38.7236, -112.0978
+Jensen(Uintah), 40.3697, -109.3342
+Jerusalem, 39.5639, -111.6569
+Jordan, 40.6000, -111.9500
+Jordanelle, 40.5944, -111.4267
+Joseph, 38.6264, -112.2164
+Joy, 39.5728, -113.0578
+Juab, 39.5197, -111.9397
+Junction, 38.2375, -112.2192
+Kamas, 40.6431, -111.2800
+Kanab, 37.0475, -112.5256
+Kanarraville, 37.5389, -113.1833
+Kane County Hospital, 37.0536, -112.5325
+Kanesville, 41.1906, -112.0831
+Kanosh, 38.8014, -112.4367
+Kanosh Indian Village, 38.8200, -112.4031
+Kaysville, 41.0353, -111.9378
+Kearns, 40.6600, -111.9956
+Keetley, 40.6356, -111.4139
+Keetley Junction, 40.6825, -111.4569
+Keigley, 40.0056, -111.8086
+Kelton, 41.7461, -113.1056
+Kema, 38.8039, -112.0242
+Kenilworth, 39.6883, -110.8050
+Kimball Junction, 40.7272, -111.5433
+Kingston, 38.2083, -112.1869
+Kingsville Junction, 41.1606, -112.0828
+Knight, 39.9433, -112.1953
+Knightville, 39.9539, -112.1000
+Knolls, 40.7231, -113.2889
+Knudsen Corner, 40.6333, -111.8333
+Knudsens Corner, 40.6381, -111.8114
+Koosharem, 38.5103, -111.8806
+Kyune, 39.8261, -110.9442
+La Sal, 38.3122, -109.2475
+La Sal Junction, 38.3106, -109.4044
+La Verkin, 37.2011, -113.2689
+Lago, 40.7047, -112.2589
+Laguna, 39.9919, -112.0308
+Laho, 38.2653, -113.1150
+Lake Point, 40.6808, -112.2622
+Lake Point Junction, 40.7231, -112.2253
+Lake Shore, 40.1219, -111.7297
+Lakeside, 41.2225, -112.8647
+Lakeside Resort, 38.5167, -111.8833
+Laketown, 41.8256, -111.3217
+Lakeview, 40.2581, -111.7117
+Lakeview Hospital, 40.8872, -111.8678
+Lakota, 41.9858, -111.4078
+Lampo Junction, 41.6364, -112.4228
+Lampton, 40.5589, -111.9006
+Lant, 39.9625, -111.9147
+Lapoint, 40.4039, -109.7928
+Lark, 40.5250, -112.0956
+Latimer, 38.1003, -113.3150
+Latter Day Saints Hospital, 40.7789, -111.8789
+Latuda, 39.7039, -110.9453
+Lawrence, 39.2956, -110.9283
+Layton, 41.0603, -111.9703
+Laytona, 41.0892, -111.9731
+Leamington, 39.5347, -112.2828
+Leeds, 37.2386, -113.3583
+Leeton, 40.3892, -109.9203
+Lehi, 40.3917, -111.8500
+Leland, 40.0989, -111.6894
+Leota, 40.1889, -109.6519
+Levan, 39.5586, -111.8611
+Lewis, 40.0856, -111.7031
+Lewiston, 41.9758, -111.8556
+Liberty, 41.3336, -111.8628
+Lincoln(Tooele), 40.5650, -112.2558
+Lincoln(Utah), 40.2789, -111.6944
+Lindon, 40.3433, -111.7200
+Little Bonanza, 40.0358, -109.2111
+Little Mountain, 41.2444, -112.2539
+Littleton, 41.0392, -111.7175
+Loa, 38.4028, -111.6422
+Lockerby, 37.8003, -109.0808
+Lofgreen, 40.0242, -112.3097
+Logan, 41.7356, -111.8336
+Logan Regional Hospital, 41.7561, -111.8214
+Lone Tree Crossing, 38.7647, -111.1261
+Long Valley Junction, 37.4881, -112.5106
+Low, 40.7856, -112.9397
+Lower Kimberly, 38.4903, -112.3900
+Lucin, 41.3483, -113.9042
+Lund, 38.0075, -113.4308
+Lyman, 38.3969, -111.5889
+Lynn, 41.8728, -113.7439
+Lynndyl, 39.5192, -112.3750

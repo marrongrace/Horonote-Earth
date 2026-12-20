@@ -1,0 +1,138 @@
+Dalton, 40.5611, -112.0597
+Daniels, 40.4708, -111.4139
+Defas Park, 40.4333, -110.8000
+Defense Depot Ogden, 41.2167, -111.9667
+Delle, 40.7600, -112.7767
+Delta, 39.3522, -112.5764
+Delta Community Medical Center, 39.3503, -112.5606
+Dennis, 39.8333, -112.0831
+Deseret, 39.2869, -112.6519
+Desert, 39.0881, -110.3181
+Desert Mound, 37.7106, -113.2728
+Devils Slide, 41.0636, -111.5425
+Dewey, 38.8103, -109.3011
+Deweyville(Dewey Station), 41.7106, -112.0894
+Diamond, 39.8817, -112.0967
+Dividend, 39.9547, -112.0606
+Dixie Medical Center, 37.0992, -113.5753
+Doxey-Hatch Medical Center, 40.6872, -111.8550
+Dragerton, 39.5425, -110.4206
+Dragon, 39.7858, -109.0728
+Draper, 40.5247, -111.8631
+Dry Fork, 40.5575, -109.6686
+Duchesne, 40.1633, -110.4022
+Duchesne County Hospital, 40.3042, -109.9956
+Ducket Crossing, 37.7436, -110.2792
+Dugway, 40.2333, -112.7500
+Dutch John, 40.9292, -109.3903
+East Carbon, 39.5478, -110.4142
+East Daggett, 40.9333, -109.2000
+East Layton, 41.0811, -111.9192
+East Millcreek, 40.7000, -111.8097
+East Wellington, 39.5500, -110.7333
+Eastland, 37.8036, -109.1333
+Eastwood Hills, 40.7167, -111.8500
+Echo, 40.9778, -111.4425
+Eden, 41.3006, -111.8114
+Edgemont, 40.2861, -111.6511
+Eggnog, 37.7725, -110.8447
+Eightmile Point, 38.7575, -112.5506
+Elba, 38.9500, -109.5061
+Elberta, 39.9528, -111.9556
+Elgin, 38.9881, -110.1447
+Elmo, 39.3897, -110.8144
+Elsinore, 38.6828, -112.1475
+Elwood, 41.6906, -112.1403
+Emery, 38.9231, -111.2481
+Emigration, 40.7167, -111.7833
+Emory, 41.0489, -111.3036
+Endot, 40.5881, -111.9025
+Enoch, 37.7733, -113.0236
+Enterprise(Morgan), 41.0997, -111.7356
+Enterprise(Washington), 37.5736, -113.7183
+Ephraim, 39.3597, -111.5856
+Erda, 40.6128, -112.3036
+Escalante, 37.7703, -111.6014
+Eskdale, 39.1072, -113.9517
+Etna, 41.6717, -113.9536
+Eureka, 39.9542, -112.1194
+Evans, 41.6236, -112.1761
+Evona, 41.2228, -112.0006
+Fairbanks Crossing, 39.7297, -109.7322
+Fairfield, 40.2622, -112.0922
+Fairgrounds, 40.8167, -111.9333
+Fairmont, 41.2408, -111.9019
+Fairview, 39.6264, -111.4389
+Farmington, 40.9806, -111.8867
+Farr West, 41.2972, -112.0269
+Faust, 40.1842, -112.3911
+Fayette, 39.2253, -111.8558
+Ferron, 39.0936, -111.1325
+Ferron Mill, 39.0997, -111.1836
+Fielding, 41.8147, -112.1153
+Fillmore, 38.9689, -112.3228
+Fillmore Community Medical Center, 38.9542, -112.3389
+Fish Lake, 38.7667, -112.0833
+Five Points, 41.2594, -111.9694
+Flowell, 38.9792, -112.4278
+Floy, 38.9244, -109.9353
+Flux, 40.6814, -112.5539
+Foothill, 40.7333, -111.8333
+Foothill Village, 40.7417, -111.8297
+Fort Douglas, 40.7636, -111.8311
+Fort Duchesne, 40.2881, -109.8539
+Fort Johnson, 37.7792, -113.0314
+Fountain Green, 39.6300, -111.6344
+Francis, 40.6106, -111.2800
+Freedom, 39.5425, -111.6486
+Freeport Center, 41.1167, -112.0167
+Fremont, 38.4575, -111.6189
+Fremont Junction, 38.7558, -111.3808
+Frisco, 38.4564, -113.2581
+Fruit Heights, 41.0322, -111.9014
+Fruita, 38.2856, -111.2461
+Fruitland, 40.2128, -110.8389
+Gandy, 39.4500, -113.9822
+Garden City, 41.9469, -111.3928
+Garfield, 40.7272, -112.1650
+Garfield Memorial Hospital, 37.8258, -112.4269
+Garland, 41.7411, -112.1608
+Garrison, 38.9344, -114.0322
+Geneva, 40.2825, -111.7314
+Genola, 39.9964, -111.8425
+Georgetown, 37.5356, -112.0542
+Gilluly, 39.9306, -111.1642
+Glen Canyon, 37.0167, -111.5667
+Glendale, 37.3178, -112.5964
+Glenwood, 38.7633, -111.9894
+Gold Hill, 40.1664, -113.8297
+Gomex, 40.0744, -111.5783
+Gooseberry, 38.9500, -111.8500
+Gorder, 41.2000, -111.9667
+Gorgosa, 40.7539, -111.5689
+Goshen, 39.9531, -111.9000
+Goshute, 39.8761, -113.9992
+Grafton, 37.1672, -113.0792
+Gramse, 38.7906, -112.0422
+Granger, 40.6967, -111.9667
+Granite, 40.5731, -111.8053
+Granite Park, 40.7000, -111.8833
+Grantsville, 40.6000, -112.4636
+Gravel Crossing, 37.7072, -110.2392
+Green Lake, 41.0000, -109.7167
+Green River, 38.9953, -110.1611
+Greendale, 40.9167, -109.4000
+Greenfield Village, 40.6667, -111.8333
+Greens Corner, 41.6469, -111.9108
+Greenville(Cache), 41.7664, -111.8475
+Greenville(Beaver), 38.2544, -112.7117
+Greenwich, 38.4311, -111.9222
+Greenwood, 39.1225, -112.3519
+Grouse Creek, 41.7094, -113.8825
+Grouse Creek Junction, 41.4217, -113.8886
+Grover, 38.2281, -111.3492
+Gunlock, 37.2861, -113.7625
+Gunnison, 39.1553, -111.8175
+Gunnison Valley Hospital, 39.1564, -111.8158
+Gusher, 40.3019, -109.8178
+Gypsum Mill, 39.7128, -111.8033
