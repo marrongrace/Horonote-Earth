@@ -1,0 +1,167 @@
+Nadvornaja, 48.6333, 24.5667
+Nagol'no-Tarasovka, 48.0000, 39.4833
+Nagornoje, 45.4333, 28.4500
+Narodici, 51.2167, 29.0500
+Nastaška, 49.6500, 30.3167
+Naucnyj, 44.7333, 34.0167
+Necajannoje, 46.9500, 31.5500
+Nechvorošca, 49.1500, 34.7333
+Nedancici, 51.5000, 30.6167
+Nedrigajlov, 50.8333, 33.8833
+Nemirov(L'vivs'ka Oblast), 50.1167, 23.4167
+Nemirov(Vinnyts'ka Oblast), 48.9667, 28.8333
+Nemovici, 51.2667, 26.6333
+Nesterov, 50.0667, 23.9667
+Nezin, 51.0500, 31.9000
+Nešceretovo, 49.4000, 38.8000
+Nikitovka, 48.3500, 38.0333
+Nikol'skoje, 47.7667, 37.3000
+Nikol'skoje-Na-Dnepre, 48.2000, 35.1667
+Nikopol', 47.5833, 34.4167
+Nizhankovici, 49.6667, 22.7833
+Nizn'aja Duvanka, 49.5833, 38.1667
+Nizn'aja Krynka, 48.1167, 38.1833
+Nizn'aja-Gerasimovka, 48.7667, 39.7333
+Nizn'aja-Ol'chovaja, 48.7333, 39.5833
+Nizne-Pokrovka, 49.2167, 38.6333
+Nizne-T'oploje, 48.8000, 39.3833
+Niznegorskij, 45.4500, 34.7333
+Nizneje, 48.7667, 38.6167
+Nizneje Platino, 48.8000, 39.5000
+Niznij Rogacik, 47.3500, 34.0333
+Niznije Serogozy, 46.8333, 34.3833
+Niznyj Nagol'cik, 48.0167, 39.0667
+Nizy, 50.7833, 34.7667
+Nogajsk, 46.7333, 36.3333
+Nosovka, 50.9167, 31.5833
+Nova Bila, 49.7667, 39.1833
+Novaja Astrachan', 49.1167, 38.6000
+Novaja Belokorovici, 51.1167, 28.0333
+Novaja Borovaja, 50.7000, 28.6500
+Novaja Ivanovka, 45.9167, 29.0833
+Novaja Janisol', 47.2833, 37.2667
+Novaja Kachovka(Nova Kakhovka), 46.7500, 33.3833
+Novaja Majacka, 46.6000, 33.2333
+Novaja Odessa, 47.3167, 31.7833
+Novaja Praga, 48.5500, 32.9000
+Novaja Sloboda, 51.3833, 34.1333
+Novaja Ušica, 48.8167, 27.2667
+Novaja Vodolaga, 49.7167, 35.8667
+Novaja Zburjevka, 46.4667, 32.4000
+Novgorod-Severskij, 51.9833, 33.2667
+Novgorodka, 48.3500, 32.6500
+Novgorodskoje, 48.3333, 37.8333
+Novoachtyrka, 48.9167, 38.8167
+Novoajdar, 48.9500, 39.0000
+Novoaleksandrovka(Luhans'ka Oblast,Starobilsk), 49.1333, 39.2833
+Novoaleksandrovka(Luhans'ka Oblast,Dovzhansk), 48.2833, 39.6167
+Novoaleksejevka(Khersons'ka Oblast,Skadovsk/Novooleksiyivka), 46.1000, 32.5000
+Novoaleksejevka(Khersons'ka Oblast,Henichesk), 46.2167, 34.6500
+Novoamvrosijevskoje, 47.8167, 38.4833
+Novoarchangel'sk, 48.6500, 30.8000
+Novoazorskoje(Novoazovs'k), 47.1333, 38.0833
+Novobachmutovka, 48.2500, 37.8000
+Novobogdanovka, 47.1000, 35.4833
+Novoborovaja, 49.2500, 38.5500
+Novodanilovka, 46.6333, 35.0000
+Novoderkul, 49.1333, 39.6333
+Novodruzesk, 48.9667, 38.3500
+Novoekonomiceskoje, 48.3000, 37.2500
+Novograd-Volynskij, 50.6000, 27.6000
+Novogrigorjevka, 46.4000, 34.9833
+Novogrodovka, 48.2167, 37.3333
+Novogupalovka, 48.0333, 35.4333
+Novoignatjevka, 47.6333, 37.6833
+Novoivanovka(Poltavs'ka Oblast), 49.7333, 33.4667
+Novoivanovka(Donets'ka Oblast), 47.6833, 38.3833
+Novojekaterinovka, 47.7167, 38.1167
+Novokrasn'anka, 49.1333, 38.3000
+Novokrasnoje, 48.0167, 31.3500
+Novolimarevka, 49.2833, 39.6000
+Novomichajlovka, 47.8500, 37.4833
+Novomirgorod, 48.7833, 31.6500
+Novomoskovs'k, 48.6167, 35.2000
+Novonikol'skoje, 49.3500, 39.8500
+Novonikolajevka(Khersons'ka Oblast), 46.2167, 32.7500
+Novonikolajevka(Zaporiz'ka Oblast), 47.9833, 35.9167
+Novoomel'kovo, 49.1333, 39.0833
+Novopokrovka, 48.0500, 34.6167
+Novopskov, 49.5500, 39.0833
+Novorossoš', 49.5333, 39.2500
+Novos'olovka, 49.0667, 37.7000
+Novos'olovskoje, 45.4333, 33.5667
+Novosel'skoje, 45.3333, 28.5500
+Novoselica, 48.2333, 26.2833
+Novoselišce, 49.8000, 25.0500
+Novoselovka Pervaja, 48.2000, 37.5167
+Novostrel'covka, 49.3333, 39.9167
+Novosvetlovka, 48.5000, 39.5000
+Novotroïtskoje(Donets'ka Oblast), 47.7167, 37.5833
+Novotroïtskoje(Khersons'ka Oblast), 46.3667, 34.3333
+Novoukrainka, 48.3167, 31.5333
+Novovasiljevka(Zaporiz'ka Oblast,Berdiansk), 46.8500, 36.7667
+Novovasiljevka(Zaporiz'ka Oblast,Melitopol), 46.8000, 35.7333
+Novovolynsk, 50.8333, 24.0833
+Novovoroncovka, 47.4833, 33.9000
+Novovoskresenskoje, 47.3500, 33.6167
+Novyj Bug, 47.6833, 32.5000
+Novyj Bykov, 50.6000, 31.6500
+Novyj Jarycev, 49.9167, 24.3000
+Novyj Svet, 47.8000, 38.0000
+Novyje Basy, 50.8833, 34.8500
+Novyje Senzary, 49.3500, 34.3167
+Obertin, 48.7000, 25.1833
+Obichody, 51.0333, 28.9833
+Obolon', 49.6000, 32.8667
+Obtovo, 51.6167, 33.2167
+Obuchov, 50.1333, 30.6167
+Obuchovici, 51.0000, 29.7667
+Ocakov, 46.6167, 31.5500
+Oceretino, 48.2333, 37.6000
+Odessa(Odesa), 46.4667, 30.7333
+Ogorodnoje, 45.8833, 28.8333
+Oktiabr'skoje(Kirovohrads'ka Oblast), 48.6333, 33.0667
+Oktiabr'skoje(Krym/Crimea), 45.3000, 34.1500
+Oktiabr'skoje(Donets'ka Oblast), 48.4667, 37.3667
+Ol'chovatka, 48.2500, 38.4167
+Ol'chovoje, 48.6667, 39.5667
+Ol'ginka, 47.7000, 37.5167
+Ol'gopol', 48.2000, 29.4833
+Ol'šana(Kharkivs'ka Oblast), 49.7833, 37.7667
+Ol'šana(Sums'ka Oblast), 50.8000, 34.0333
+Ol'šanka, 48.2333, 30.8667
+Ol'šany, 50.0500, 35.8833
+Oleksandrivka, 47.9167, 37.5833
+Olenevka, 45.3833, 32.5333
+Oleshky(Tsiurupynsk), 46.6167, 32.7167
+Olesko, 49.9667, 24.8833
+Olevsk, 51.2167, 27.6500
+Olišovka, 51.2167, 31.3000
+Olychovatka, 50.2000, 37.5167
+Olyka, 50.7000, 25.8500
+Olënovka, 47.8333, 37.6667
+Omel'nik, 49.2000, 33.5333
+Onufrijevka, 48.9000, 33.4333
+Opošn'a, 49.9667, 34.6167
+Oratov, 49.2000, 29.5333
+Ordzhonikidze(Dnipropetrovs'ka Oblast), 47.6667, 34.0667
+Ordzhonikidze(Krym/Crimea), 44.9500, 35.3667
+Orechov, 47.5667, 35.7833
+Orechovka, 48.2833, 39.2167
+Orinin, 48.7667, 26.4000
+Orlovka(Donets'ka Oblast), 48.1667, 37.6500
+Orlovka(Krym/Crimea), 45.6667, 33.3500
+Orlovka(Chernihivs'ka Oblast), 51.9000, 32.7833
+Orzhiv, 50.7500, 26.1167
+Orzica, 49.8000, 32.7000
+Osinovka, 49.5667, 39.0833
+Osipenko, 46.9181, 36.8386
+Ost'or(Ostër), 50.9500, 30.8833
+Ostapje, 49.5500, 33.7667
+Ostki, 51.2667, 27.3667
+Ostrog, 50.3333, 26.5167
+Otyn'a, 48.7333, 24.8500
+Ovidiopol', 46.2833, 30.4500
+Ovruc, 51.3500, 28.8167
+Oz'orsk, 51.7167, 26.4000
+Ozernoje, 50.1833, 28.7000

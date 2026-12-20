@@ -1,0 +1,194 @@
+Achtyrka, 50.3167, 34.9167
+Aeroflotskij, 45.0500, 34.0167
+Ajdar-Nikolajevka, 48.9667, 38.9667
+Akimovka, 46.7000, 35.1500
+Alchevsk(Kommunarsk), 48.5000, 38.7833
+Aleksandrija, 48.6667, 33.1167
+Aleksandrinka, 47.7833, 37.6833
+Aleksandro-Kalinovo, 48.4167, 37.6667
+Aleksandropol', 49.7000, 38.8333
+Aleksandrovka(Kirovohrads'ka Oblast), 48.9500, 32.2333
+Aleksandrovka(Mykolayivs'ka Oblast), 47.7000, 31.2667
+Aleksandrovka(Donets'ka Oblast), 48.7167, 36.9167
+Aleksandrovka(Zaporiz'ka Oblast), 46.5333, 35.4833
+Aleksandrovsk, 48.5833, 39.2000
+Aleksejevka(Zaporiz'ka Oblast), 47.2333, 36.5333
+Aleksejevka(Luhans'ka Oblast,Novoaidar), 49.0167, 39.1833
+Aleksejevka(Luhans'ka Oblast,South), 49.4167, 38.7667
+Aleksejevo-Druzkovka, 48.5667, 37.6000
+Altynovka, 51.4500, 33.1667
+Alupka, 44.4333, 34.0500
+Alušta, 44.7000, 34.4000
+Amvrosijevka, 47.7833, 38.4833
+Ananjev, 47.6667, 29.9167
+Anatoljevka, 46.8000, 31.2167
+Andrejevka(Zaporiz'ka Oblast), 47.1000, 36.5833
+Andrejevka(Donets'ka Oblast), 48.8167, 37.5500
+Andrejevka(Kharkivs'ka Oblast), 49.5333, 36.6333
+Andrejevo-Ivanovka, 47.4667, 30.4667
+Andriivka, 47.4667, 37.6500
+Andrušovka, 50.0167, 29.0167
+Antalovcy, 48.6333, 22.5167
+Antoniny, 49.8167, 26.8667
+Antonov, 49.6167, 29.7833
+Antracit(Bokovo-Antratsit), 48.1000, 39.1000
+Apostolovo, 47.6500, 33.7333
+Arbuzinka, 47.8833, 31.3167
+Arciz, 46.0000, 29.4333
+Arm'ansk, 46.1167, 33.6833
+Art'omovka(Poltavs'ka Oblast), 49.7667, 35.0667
+Art'omovka(Donets'ka Oblast,North-West), 48.4833, 37.3833
+Art'omovka(Donets'ka Oblast,Amvrosiivka), 47.8833, 38.6333
+Art'omovsk(Donets'ka Oblast), 48.5833, 38.0000
+Art'omovsk(Luhans'ka Oblast), 48.4500, 38.7000
+Aršincevo, 45.2833, 36.4167
+Askanija-Nova, 46.4500, 33.8667
+Astachovo, 47.8667, 39.6167
+Auly, 48.5500, 34.4667
+Avdejevka, 48.1333, 37.7667
+Avdotjino, 47.9167, 37.8500
+Azovskoje, 45.5667, 34.5667
+Babajkovka, 49.0167, 34.5333
+Babanka, 48.7167, 30.4333
+Babenkovo, 49.2500, 37.3500
+Bachcisaraj, 44.7500, 33.8500
+Bachmac, 51.2167, 32.7667
+Bachmutovka, 48.8667, 39.0500
+Bagerovo, 45.3833, 36.2833
+Bagrinovcy, 49.2833, 27.9333
+Bajracki, 48.3667, 38.5333
+Balabino, 47.7333, 35.2167
+Balaklava, 44.5000, 33.5833
+Balakleja(Kharkivs'ka Oblast), 49.4500, 36.8667
+Balakleja(Cherkas'ka Oblast), 49.2333, 31.7333
+Balin, 48.8667, 26.6667
+Balki, 47.3833, 34.9500
+Balta, 47.9167, 29.6167
+Bannovskij, 49.0333, 37.5833
+Bar, 49.0667, 27.6667
+Baranikovka, 49.1667, 39.8333
+Baranovka, 50.3000, 27.6667
+Baraši, 50.7167, 28.0167
+Barmašovo, 47.1167, 32.4333
+Barvenkovo, 48.9000, 37.0333
+Barykino, 49.2833, 38.4000
+Baryševka, 50.3667, 31.3167
+Baturin, 51.3500, 32.8500
+Bazalija, 49.7167, 26.4500
+Baštanka, 47.4000, 32.4167
+Begun', 51.4000, 28.2833
+Bel'ajevka, 46.4833, 30.2000
+Bel'skaja Vol'a, 51.4500, 25.8167
+Belaja Cerkov'(Belaya Tserkov'), 49.8167, 30.1167
+Belaja Krinica(Kyyivs'ka Oblast), 50.6333, 29.4833
+Belaja Krinica(Khersons'ka Oblast), 47.3500, 33.1667
+Belen'koje(Zaporiz'ka Oblast), 47.6167, 35.0500
+Belen'koje(Donets'ka Oblast), 48.7667, 37.6333
+Bilhorod-Dnistrovskyi(Akkerman,Cetatea Albă), 46.2000, 30.3333
+Belici, 50.4833, 30.3167
+Belickoje, 48.4167, 37.2167
+Beliki, 49.2500, 34.2667
+Belka, 50.8167, 28.1833
+Belogorje, 50.0167, 26.4167
+Belogorodka, 50.0000, 26.6500
+Belogorovka, 48.9167, 38.2500
+Belogorsk, 45.0500, 34.6000
+Beloje, 48.5167, 39.0667
+Belokorovici, 51.1167, 28.0333
+Belokurakino, 49.5500, 38.7333
+Beloluck, 49.6833, 39.0333
+Belopolje, 51.1500, 34.3000
+Belousovka, 49.9500, 32.3333
+Belovodsk, 49.2000, 39.5833
+Beloz'orje, 49.3000, 31.9000
+Beloz'orka, 46.6167, 32.4500
+Beloz'orskoje, 48.5500, 37.0667
+Belyj Kolodez', 50.2000, 37.1333
+Belz, 50.3833, 24.0167
+Ber'oza, 51.7333, 33.8667
+Ber'ozno, 51.0000, 26.7500
+Ber'ozovaja Rudka, 50.3167, 32.2333
+Ber'ozovka(Odes'ka Oblast), 47.2000, 30.9167
+Ber'ozovka(Krym/Crimea), 45.5833, 33.3333
+Ber'ozovka(Kirovohrads'ka Oblast), 47.8167, 32.4667
+Ber'ozovo, 51.5833, 27.3333
+Berd'ansk, 46.7500, 36.8167
+Berdicev, 49.9000, 28.6000
+Beregomet, 48.2000, 25.3500
+Beregovo, 48.2167, 22.6500
+Berestecko, 50.3833, 25.1167
+Berezan', 50.3167, 31.5000
+Berezany, 49.4500, 24.9333
+Berezdov, 50.4500, 27.0833
+Berezino, 46.2333, 29.2000
+Berezna, 51.5667, 31.7833
+Bereznegovatoje, 47.3333, 32.8167
+Berezniaky(Poltavs'ka Oblast), 49.8500, 33.0167
+Berezniaky(Cherkas'ka Oblast), 49.1500, 31.9500
+Bereznica, 51.4500, 26.4500
+Berislav, 46.8500, 33.4333
+Beršad', 48.3833, 29.5000
+Bezymennoje, 47.1000, 37.9333
+Bir'ukovo, 47.9500, 39.7333
+Blagodatnoje(Donets'ka Oblast,Volnovakha), 47.7000, 37.4167
+Blagodatnoje(Donets'ka Oblast,Amvrosiivka), 47.8833, 38.4833
+Blizn'uki, 48.8667, 36.5500
+Bobrikovo, 47.9333, 39.2167
+Bobrinec, 48.0500, 32.1500
+Bobrka, 49.6333, 24.3000
+Bobrovica, 50.7333, 31.3667
+Bogataja Cernešcina, 48.9833, 35.5833
+Bogoduchov, 50.1667, 35.5000
+Bogorodcany, 48.8000, 24.5333
+Bogorodicnoje, 49.0167, 37.5000
+Boguslav, 49.5500, 30.8833
+Bojarka, 50.3167, 30.3167
+Bokovo Platovo, 48.1167, 39.0167
+Bol'šecernigovka, 48.9500, 39.4167
+Bol'šoj Suchodol, 48.4167, 39.8833
+Bol'šovcy, 49.2000, 24.7333
+Bolechov, 49.0667, 23.8667
+Bolgrad, 45.6833, 28.6000
+Bondar'ov, 49.3667, 39.1667
+Bondar'ovka, 49.3833, 39.6167
+Borislav, 49.2667, 23.4500
+Borisov, 50.1833, 26.5167
+Borispol', 50.3500, 30.9500
+Borki, 49.7000, 36.0333
+Borod'anka, 50.6500, 29.9333
+Borodino, 46.3000, 29.2167
+Boroml'a, 50.6167, 34.9833
+Borovaja(Kyyivs'ka Oblast), 50.2000, 30.1167
+Borovaja(Kharkivs'ka Oblast), 49.4000, 37.6667
+Borovoje, 51.1000, 27.2167
+Borovskoje, 48.8500, 38.5667
+Bortnici, 50.3667, 30.6833
+Borzna, 51.2500, 32.4167
+Boršcov, 48.8000, 26.0500
+Botejevo, 46.6833, 35.8667
+Br'anka, 48.4833, 38.6500
+Braclav, 48.8333, 28.9167
+Braginovka, 48.4833, 36.3500
+Brailov, 49.1000, 28.1500
+Bratskoje, 47.8667, 31.5667
+Brody, 50.1000, 25.1667
+Bronickaja Guta, 50.9333, 27.3167
+Brovary, 50.5167, 30.7667
+Brošnev-Osada, 49.0000, 24.2167
+Brusilov, 50.2833, 29.5333
+Bucac, 49.0667, 25.3833
+Bucmany, 51.0667, 28.0667
+Budy, 49.8833, 36.0333
+Budylka, 50.5000, 34.4333
+Bugajevka(Kharkivs'ka Oblast), 49.4667, 37.3833
+Bugajevka(Luhans'ka Oblast), 48.4167, 38.8833
+Bukacevcy, 49.2500, 24.4833
+Bulavinovka, 49.4167, 38.9667
+Bulgakovka, 49.1833, 38.5500
+Buryn', 51.2167, 33.8167
+Burštyn, 49.2833, 24.6167
+Busk, 49.9667, 24.6167
+Buštyna, 48.0667, 23.4500
+Bykovka, 50.2833, 27.9667
+Bylbasovka, 48.8500, 37.5000
+Bytkov, 48.6333, 24.4333

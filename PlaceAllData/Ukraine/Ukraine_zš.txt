@@ -1,0 +1,114 @@
+Z'oltoje, 48.6500, 39.1167
+Zabje, 48.1833, 24.7667
+Zabolotje, 51.6333, 24.2500
+Zabolotov, 48.4833, 25.2667
+Zacepilovka, 49.2000, 35.2333
+Zachidnoje, 51.4833, 31.2500
+Zadovo, 52.0500, 32.6500
+Zagnitkov, 48.0500, 28.9000
+Zagryzovo, 49.5167, 37.7167
+Zajtsevo(Donets'ka Oblast North,Bakhmut), 48.5333, 38.0667
+Zajtsevo(Donets'ka Oblast South,Horlivka), 48.4000, 38.0333
+Zakitnoje(Donets'ka Oblast), 48.9000, 37.9667
+Zakotnoje(Luhans'ka Oblast), 49.4667, 38.9667
+Zalešciki, 48.6333, 25.7333
+Zalizne(Art'omovo), 48.3667, 37.8833
+Zaliznicnoje, 47.8833, 33.4833
+Zalozcy, 49.8000, 25.4000
+Zamglaj, 51.8167, 31.2167
+Zamoznoje, 47.3167, 37.8167
+Zaporozje(Zaporizhzhia,Zaporiz'ka Oblast), 47.8333, 35.1667
+Zaporozje(Luhans'ka Oblast), 48.2333, 38.6833
+Zarecnoje, 51.8000, 26.1000
+Zastavna, 48.5167, 25.8333
+Zatišje, 47.3167, 29.8500
+Zavalje, 48.2167, 30.0167
+Zaškov, 49.2500, 30.1000
+Zbaraz, 49.6500, 25.7833
+Zborov, 49.6500, 25.1333
+Zdany, 50.2000, 33.2167
+Zdolbunov, 50.5167, 26.2500
+Zel'onoje, 47.7167, 33.2000
+Zelannoje, 48.2167, 37.4167
+Zelenovka, 46.9833, 36.2333
+Zeleznoje, 48.3167, 37.8500
+Zen'kov, 50.2167, 34.3667
+Zgurovka, 50.5167, 31.7667
+Zhovten'(Odes'ka Oblast), 47.2333, 30.3333
+Zhovten'(Ivano-Frankivs'ka Oblast), 49.0500, 24.7500
+Zhovtnevoje(Mykolayivs'ka Oblast), 46.8667, 32.0333
+Zhovtnevoje(Zhytomyrs'ka Oblast), 51.2500, 28.1167
+Zhovtnevoje(Sums'ka Oblast), 50.9500, 34.3667
+Zhovtnevoje(Poltavs'ka Oblast), 49.6500, 34.1500
+Zhëltoje, 48.5000, 33.5167
+Zid'ki, 49.7000, 36.3500
+Zidacov, 49.3833, 24.1333
+Zigajlovka, 50.6333, 35.1167
+Zimogorje, 48.5833, 38.9333
+Zin'kov, 49.0667, 27.0667
+Zitomir(Zhytomyr), 50.2667, 28.6667
+Zlynka, 48.4667, 31.5333
+Zmerinka, 49.0333, 28.1000
+Zmiiv(Gotval'd,Zmijov), 49.6667, 36.3167
+Znamenka(Donets'ka Oblast), 48.8500, 37.3667
+Znamenka(Kirovohrads'ka Oblast), 48.7167, 32.6667
+Znamenka Vtoraja, 48.7167, 32.5833
+Znob'-Novgorodskoje, 52.2667, 33.6000
+Zolochev(Kharkivs'ka Oblast), 50.2833, 35.9833
+Zolochev(L'vivs'ka Oblast), 49.7833, 24.8667
+Zolotniki, 49.2833, 25.3833
+Zolotoj Kolodec, 48.5333, 37.2500
+Zolotoj Potok, 48.9000, 25.3333
+Zolotoje(Zolote), 48.6833, 38.5167
+Zolotonoša, 49.6667, 32.0333
+Zoltoje, 47.7833, 33.8333
+Zorinsk, 48.4167, 38.5667
+Zovnino, 49.3833, 32.6833
+Zovtyje Vody(Zhovti Vody), 48.3500, 33.5167
+Zozov, 49.3167, 29.0167
+Zubkovici, 51.0333, 27.6833
+Zugres, 48.0167, 38.2500
+Zuja, 45.0500, 34.3333
+Zujevka, 48.0667, 38.2500
+Zuravici, 50.9833, 25.7167
+Zuravl'ovka, 48.2167, 38.9667
+Zvenigorodka, 49.0667, 30.9500
+Šabel'kovka, 48.7500, 37.4833
+Šabo, 46.1333, 30.3833
+Šacht'orsk, 48.0500, 38.4667
+Šachtnoje, 47.9500, 38.2833
+Šalygino, 51.5667, 34.1167
+Šamrajevka, 49.7667, 29.8167
+Šandrovka, 48.9500, 35.7667
+Šargorod, 48.7333, 28.0833
+Šarovka, 50.0167, 35.4500
+Šatsk, 51.5167, 23.9500
+Šcerbinovka, 48.4333, 37.8333
+Šcors, 51.8167, 31.9833
+Šcorsk, 48.3667, 34.1000
+Šcot'ovo, 48.1500, 39.0667
+Šebelinka, 49.4500, 36.5000
+Šepetovka, 50.1833, 27.0667
+Šestakovka, 48.5333, 31.9667
+Šestern'a, 47.5500, 33.2667
+Ševchenkovo(Kharkivs'ka Oblast), 49.6833, 37.1667
+Ševchenkovo(Sums'ka Oblast), 51.6667, 33.6500
+Ševchenkovo(Odes'ka Oblast), 45.5500, 29.3333
+Ševchenkovo Vtoroje, 47.4833, 36.1333
+Šipovatoje, 49.9333, 37.4000
+Šir'ajevo, 47.3833, 30.2167
+Širmovka, 49.5667, 29.1000
+Širokino, 47.1000, 37.8167
+Širokoje(Dnipropetrovs'ka Oblast,Kryvyi Rih), 47.6833, 33.2333
+Širokoje(Donets'ka Oblast), 47.9667, 38.2167
+Širokoje(Dnipropetrovs'ka Oblast,Northeast), 48.1333, 34.8167
+Širokolanovka, 47.1667, 31.4000
+Šišaki, 49.8833, 34.0000
+Šostka, 51.8667, 33.5000
+Špikov, 48.7667, 28.5833
+Špola, 49.0167, 31.4000
+Šramkovka, 50.1667, 32.0833
+Šterovka, 48.3167, 38.9500
+Štormovo, 49.1000, 38.9167
+Šul'ginka, 49.1333, 38.9333
+Šumskoje, 50.1167, 26.1167

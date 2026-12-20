@@ -1,0 +1,142 @@
+Gad'ac, 50.3667, 34.0000
+Gajsin, 48.8000, 29.4000
+Gajvoron, 48.3667, 29.8667
+Galic, 49.1333, 24.7167
+Galitsinovka, 48.0833, 37.4500
+Gannovka, 48.5500, 38.5833
+Gaspra, 44.4500, 34.1167
+Gavrilovka, 48.6167, 37.5167
+Gel'm'azov, 49.8167, 31.8167
+Genicesk, 46.1833, 34.8000
+Georgijevka, 48.4333, 39.2833
+Gerca, 48.1500, 26.2667
+Gladkovka, 46.3833, 32.6000
+Glin'any, 49.8167, 24.5000
+Globino, 49.3833, 33.2833
+Gluchov, 51.6833, 33.8833
+Glybokaja, 48.1167, 25.9333
+Gnivan', 49.1000, 28.3333
+Gogolevo, 49.9333, 33.8000
+Gol'movskij, 48.4167, 38.0833
+Golaja Pristan', 46.5167, 32.5167
+Goloby, 51.1000, 24.9833
+Golovanevsk, 48.3833, 30.4667
+Golovno, 51.3500, 24.0667
+Golubovka, 48.8833, 35.3167
+Gorbacevo Michajlovka, 47.8333, 38.0000
+Gorlovka, 48.3000, 38.0500
+Gorn'ackoje, 47.7000, 34.1333
+Gorn'ak(L'vivs'ka Oblast), 50.3333, 24.1667
+Gorn'ak(Donets'ka Oblast), 48.0667, 37.4000
+Gornostajevka, 47.0167, 33.7333
+Gorochov, 50.5000, 24.7500
+Gorochovatka, 49.3500, 37.5167
+Gorod'onka(Gorodënka), 48.6833, 25.4833
+Gorodec, 51.2833, 26.3167
+Gorodišce(Luhans'ka Oblast,Alchevsk), 48.3167, 38.6500
+Gorodišce(Cherkas'ka Oblast), 49.2833, 31.4500
+Gorodišce(Luhans'ka Oblast,Bilovodsk), 49.0500, 39.6333
+Gorodkovka, 48.3833, 28.7000
+Gorodn'a, 51.8833, 31.6000
+Gorodnica, 50.8000, 27.3333
+Gorodok(L'vivs'ka Oblast), 49.7833, 23.6500
+Gorodok(Khmel'nyts'ka Oblast), 49.1667, 26.5667
+Gorskoje, 48.7667, 38.5000
+Gosudarev Bajrak, 48.3500, 38.1333
+Gošca, 50.6000, 26.6833
+Gradizsk, 49.2167, 33.1167
+Granitnoje, 47.4500, 37.8667
+Granov, 48.8667, 29.5667
+Greb'onki, 49.9500, 30.2000
+Grebenka, 50.1167, 32.4167
+Greciškino, 48.8667, 38.9000
+Gricev, 49.9667, 27.2333
+Grigorjevka, 46.2833, 33.7333
+Grigorovka(Kyyivs'ka Oblast), 50.0833, 30.6500
+Grigorovka(Chernihivs'ka Oblast), 51.0500, 32.8500
+Grimajlov, 49.3333, 26.0167
+Griškovcy, 49.9333, 28.6000
+Grodovka, 48.2500, 37.3833
+Gromovka, 46.3167, 34.1000
+Grun', 50.2667, 34.6000
+Gruzsko-Zor'anskoje, 47.9333, 38.1000
+Gruzskoje, 48.5500, 37.3000
+Gubinicha, 48.8000, 35.2500
+Gul'ajpole, 47.6333, 36.2667
+Gurzuf, 44.5500, 34.2833
+Gus'atin, 49.0833, 26.1833
+Gusarka, 47.3833, 36.5167
+Guty, 50.1333, 35.3500
+Gvardejskoje(Khmel'nyts'ka Oblast), 49.3333, 26.7000
+Gvardejskoje(Dnipropetrovs'ka Oblast), 48.7333, 35.3167
+Gvardejskoje(Krym/Crimea), 45.1167, 34.0167
+Gvizdec, 48.5667, 25.2833
+Hryniava, 47.9833, 24.8167
+Icn'a, 50.8667, 32.4000
+Iljincy, 49.1167, 29.2000
+Illarionovo, 48.4167, 35.2667
+Ilovajsk, 47.9333, 38.2167
+Ingulec, 47.7167, 33.2333
+Ingulo-Kamenka, 48.2833, 32.5000
+Irdyn', 49.3833, 31.7333
+Irklijev, 49.5333, 32.3000
+Irpen', 50.5167, 30.2500
+Iršava, 48.3333, 23.0500
+Ivane-Puste, 48.6500, 26.1833
+Ivanica, 50.7833, 32.6000
+Ivanici, 50.6500, 24.3333
+Ivankov, 50.9333, 29.9000
+Ivano-Frankovo, 49.9167, 23.7167
+Ivano-Frankovsk, 48.9167, 24.7167
+Ivanopol', 49.8667, 28.2000
+Ivanopolje, 48.4667, 37.7667
+Ivanov(Janov), 49.4667, 28.3500
+Ivanovka(Donets'ka Oblast), 47.5833, 37.3167
+Ivanovka(Luhans'ka Oblast), 48.2333, 38.9667
+Ivanovka(Odes'ka Oblast), 46.9667, 30.4667
+Ivanovka(Khersons'ka Oblast), 46.7167, 34.5500
+Ivnica, 50.1500, 29.0500
+Ivot, 51.9667, 33.4667
+Iz'aslav, 50.1167, 26.8500
+Iz'um, 49.2000, 37.3167
+Izmail, 45.3500, 28.8333
+Izvarino, 48.2833, 39.8667
+Jablocnoje, 50.3000, 35.2333
+Jablonov, 48.4000, 24.9500
+Jachniki, 50.4333, 33.1667
+Jaduty, 51.3667, 32.3167
+Jagotin, 50.2833, 31.7667
+Jalta(Donets'ka Oblast), 46.9667, 37.2667
+Jalta(Yalta,Krym/Crimea), 44.5000, 34.1667
+Jaltuškov, 48.9667, 27.5000
+Jama, 48.8667, 38.1000
+Jampol'(Sums'ka Oblast), 51.9500, 33.7667
+Jampol'(Khmel'nyts'ka Oblast), 49.9667, 26.2333
+Jampol'(Donets'ka Oblast), 48.9333, 37.9667
+Jampol'(Vinnyts'ka Oblast), 48.2667, 28.2833
+Jaremca, 48.4500, 24.5500
+Jarmolincy, 49.2000, 26.8333
+Jaroslavec, 51.5500, 33.6667
+Jarovaja, 49.0500, 37.6167
+Jasenovskij, 48.1667, 39.1667
+Jasin'a, 48.2667, 24.3333
+Jasinovataja, 48.1333, 37.8500
+Jasinovka, 48.1333, 37.9500
+Jasnogorka, 48.7833, 37.5500
+Javkino, 47.2667, 32.6167
+Javorov, 49.9333, 23.3833
+Jel'onovka, 48.6500, 38.0167
+Jelanec, 47.7000, 31.8500
+Jelisejevka, 47.0333, 36.4000
+Jelizarovo, 48.2000, 34.5500
+Jelizavetgradka, 48.8000, 32.4000
+Jemeljanovka, 45.5333, 34.8833
+Jemil'cino, 50.8667, 27.8000
+Jenakijevo, 48.2333, 38.2167
+Jerki, 48.9833, 31.0000
+Jesaulovka, 48.0500, 39.0333
+Jevpatorija, 45.2000, 33.3667
+Jevsug, 49.2167, 39.3000
+Jurjevka(Dnipropetrovs'ka Oblast), 48.7333, 36.0333
+Jurjevka(Luhans'ka Oblast), 48.5000, 39.0000
+Jurovo, 51.3667, 27.8333

@@ -1,0 +1,218 @@
+T'aginka, 46.7833, 33.0667
+Tal'noje, 48.8833, 30.7000
+Talakovka, 47.1667, 37.7167
+Talalajevka, 50.8500, 33.1333
+Talovoje, 48.3000, 39.6667
+Taranovka(Kharkivs'ka Oblast), 49.6167, 36.1333
+Tarasovka(Donets'ka Oblast), 48.3500, 37.5500
+Tarasovka(Luhans'ka Oblast), 49.6667, 38.3833
+Tarašca, 49.5667, 30.4833
+Tarutino, 46.2000, 29.1500
+Tatarbunary, 45.8167, 29.6000
+Tel'mana, 48.5000, 39.3000
+Tel'manovo, 47.4000, 38.0333
+Teofipol', 49.8333, 26.4167
+Teplik, 48.6667, 29.7333
+Terebovl'a, 49.3000, 25.7167
+Teresva, 48.0167, 23.7000
+Ternopol', 49.5667, 25.6000
+Ternovatoje, 47.8333, 36.1500
+Ternovka(Mykolayivs'ka Oblast), 47.0333, 32.0167
+Ternovka(Vinnyts'ka Oblast), 48.5333, 29.9667
+Tetijev, 49.3833, 29.6833
+Tiachiv, 48.0333, 23.5667
+Tichonovici, 51.9333, 32.1500
+Tiligulo-Berezanka, 46.8667, 31.4000
+Tiškovka, 48.4833, 30.9333
+Tlumac, 48.8667, 25.0167
+Tokmak, 47.2500, 35.7167
+Tokovskoje, 47.6333, 33.9833
+Tolstoje, 48.8333, 25.7333
+Tomakovka, 47.8000, 34.7333
+Tomašgorod, 51.3167, 27.0333
+Tomašpol', 48.5500, 28.5167
+Torcin, 50.7667, 24.9833
+Torez, 48.0167, 38.6167
+Toškovskij, 48.7667, 38.5667
+Tr'ochizbenka, 48.7500, 38.9667
+Toretsk(Dzerzhynsk), 48.4333, 37.8333
+Triduby, 48.1000, 30.4000
+Trilesy, 49.9833, 29.8333
+Tripolje, 50.1167, 30.7667
+Troicko-Charcyzsk, 47.9667, 38.2667
+Troitskoje(Luhans'ka Oblast,Sievierodonetsk), 48.5333, 38.3833
+Troitskoje(Odes'ka Oblast), 47.6333, 30.3167
+Troitskoje(Luhans'ka Oblast,Svatove), 49.9167, 38.3167
+Trojanov, 50.1167, 28.5167
+Trojanóvka, 51.3333, 25.2833
+Trost'anets(Sums'ka Oblast), 50.4667, 34.9833
+Trost'anets(Vinnyts'ka Oblast), 48.5167, 29.2000
+Trudovaja, 48.3500, 38.0667
+Truskavec, 49.2667, 23.5500
+Tul'cin, 48.6500, 28.8667
+Tupicov, 51.7667, 31.4333
+Turbov, 49.3500, 28.7333
+Turijsk, 51.1167, 24.5167
+Turka, 49.1667, 23.0333
+Turopin, 51.0000, 24.4500
+Tuzly, 45.8667, 30.0833
+Tynicja, 51.1333, 32.9000
+Tysmenica, 48.9000, 24.8167
+Tyvrov, 49.0167, 28.5000
+Tërny(Donets'ka Oblast), 49.0833, 37.9500
+Tërny(Sums'ka Oblast), 50.9833, 33.9833
+Tërny(Dnipropetrovs'ka Oblast), 48.1500, 33.5500
+Udy, 50.4000, 36.0500
+Uglegorsk(Vuhlehirsk), 48.3167, 38.2833
+Ugly-Zavod, 52.1833, 32.8833
+Ugnev, 50.3833, 23.7333
+Ugrojedy, 50.8667, 35.2833
+Ukrainsk, 48.1000, 37.3000
+Ulanov, 49.7000, 28.1333
+Ulanovo, 51.7667, 34.3000
+Uljanovka(Kirovohrads'ka Oblast), 48.3333, 30.2167
+Uljanovka(Sums'ka Oblast), 50.9667, 34.3000
+Uman', 48.7333, 30.2333
+Uralovo, 52.1833, 33.5667
+Uspenka(Donets'ka Oblast), 47.7167, 38.7000
+Uspenka(Luhans'ka Oblast), 48.3833, 39.1667
+Ust'-Corna, 48.3000, 23.9333
+Ustilug, 50.8500, 24.1500
+Ustinovka(Luhans'ka Oblast), 48.8167, 38.5667
+Ustinovka(Kirovohrads'ka Oblast), 47.9500, 32.5333
+Uzgorod(Uzhhorod), 48.6167, 22.3000
+Uzin, 49.8333, 30.4000
+V'azovok, 49.1833, 31.4167
+Vachruševo, 48.1667, 38.7667
+Valki, 49.8333, 35.6167
+Valok, 45.7833, 34.9500
+Vapn'arka, 48.5333, 28.7333
+Varva, 50.5167, 32.6833
+Varvarovka(Dnipropetrovs'ka Oblast), 48.7000, 36.0333
+Varvarovka(Luhans'ka Oblast), 49.0833, 38.4000
+Varvarovka(Poltavs'ka Oblast), 49.5500, 35.2000
+Vasil'kov, 50.2000, 30.3167
+Vasil'kovka, 48.2167, 36.0333
+Vasiljevka, 47.4333, 35.2667
+Vatutino, 49.0333, 31.0667
+Vaškovci, 48.4000, 27.1333
+Vaškovcy, 48.3833, 25.5000
+Velikaja Bagacka, 49.7833, 33.7167
+Velikaja Beloz'orka, 47.2667, 34.7000
+Velikaja Danilovka, 50.0667, 36.3167
+Velikaja Dymerka, 50.6000, 30.9167
+Velikaja Gluša, 51.8167, 25.0333
+Velikaja Kochnovka, 49.1167, 33.4500
+Velikaja Korenicha, 46.9500, 31.9000
+Velikaja Kosnica, 48.1500, 28.4500
+Velikaja Lepeticha, 47.1833, 33.9333
+Velikaja Michajlovka, 47.0667, 29.8667
+Velikaja Novos'olka, 47.8333, 36.8333
+Velikaja Oleksandrovka, 47.3333, 33.3000
+Velikaja Pisarevka, 50.4333, 35.4667
+Velikaja Rublevka, 49.8833, 34.8167
+Velikaja Vradijevka, 47.8667, 30.5833
+Velikij Ber'oznyj, 48.8833, 22.4500
+Velikij Burluk(Velikij Buruluk), 50.0833, 37.4000
+Velikij Bychkiv, 47.9667, 24.0500
+Velikij Chutor, 49.8667, 32.1000
+Velikij Glubocek, 49.6167, 25.5333
+Velikij Log, 48.2500, 39.5500
+Velikij Zvancik, 48.7667, 26.9833
+Velikije Borki, 49.5333, 25.7500
+Velikije Dederkaly, 50.0333, 26.1167
+Velikije Kopani, 46.4833, 32.9833
+Velikije Korovincy, 49.9833, 28.2833
+Velikije Krynki, 49.4500, 33.4833
+Velikije Lucki, 48.4333, 22.5833
+Velikije Mosty, 50.2333, 24.1000
+Velikije Sorocincy, 50.0500, 33.9333
+Velikockoje, 49.3500, 40.0333
+Velikodolinskoje, 46.3500, 30.5833
+Velikoploskoje, 47.0167, 29.6667
+Velimce, 51.6000, 24.7333
+Velyka Blagovešcenka, 46.8500, 34.0500
+Vendicany, 48.6167, 27.8000
+Vengerovka, 48.7167, 38.4000
+Veprik, 50.3833, 34.1833
+Verba, 50.2833, 25.6167
+Verbl'uzka, 48.3833, 32.9000
+Verchn'acka, 48.8167, 30.0333
+Verchn'aja Chortica, 47.8500, 35.0167
+Verchn'aja Cuginka, 48.9167, 39.6500
+Verchne-T'oploje, 48.8500, 39.4333
+Verchnedneprovsk, 48.6500, 34.3500
+Verchneduvannyj, 48.3333, 39.8000
+Verchneje, 48.8833, 38.4667
+Verchneje Sinevidnoje, 49.1000, 23.5667
+Verchnesadovoje, 44.7000, 33.7000
+Verchnij Rogacik, 47.2333, 34.3500
+Verchnyj Nagol'cik, 48.0833, 39.1000
+Verchovcevo, 48.4833, 34.2333
+Verchovina, 48.1500, 24.7833
+Veresoc', 51.3167, 31.7667
+Vergulëvka, 48.4000, 38.5333
+Vertijevka, 51.1667, 31.8500
+Ves'olaja Gora, 48.7167, 39.2667
+Ves'oloje, 47.0167, 34.9167
+Ves'olyj Podol, 49.6000, 33.2667
+Ves'olyje Terny, 48.1167, 33.5333
+Veselinovo, 47.3500, 31.2333
+Vikno, 48.5667, 25.9667
+Vil'ca, 51.3667, 29.4000
+Vil'šana, 49.2167, 31.2167
+Vilkovo, 45.4167, 29.5833
+Vin'kovcy, 49.0333, 27.2333
+Vinnica(Vinnytsia), 49.2333, 28.4833
+Vinniki, 49.8000, 24.1333
+Vinogradov, 48.1500, 23.0333
+Vit'azevka, 48.0167, 31.8833
+Viznica, 48.2500, 25.2000
+Višn'ovec, 49.9000, 25.7500
+Višnevcik, 49.0333, 26.4667
+Višnevoje, 48.4500, 33.9333
+Vladimir-Volynskij(Volodymyr), 50.8500, 24.3333
+Vladimirovka(Donets'ka Oblast), 47.7333, 37.3833
+Vladimirovka(Mykolayivs'ka Oblast), 47.5333, 32.9167
+Voinka, 45.8667, 33.9833
+Vojkovo(Krym/Crimea), 45.5167, 33.8667
+Vojkovo(Donets'ka Oblast), 48.0000, 38.0333
+Vojkovskij, 47.7667, 38.3333
+Vojnilov, 49.1333, 24.5000
+Vol'nogorsk, 48.4833, 34.0167
+Volcansk, 50.3000, 36.9500
+Volcje, 49.2333, 22.8833
+Volnovacha, 47.6000, 37.5167
+Volocisk, 49.5333, 26.1833
+Volodarka, 49.5167, 29.9167
+Volodarsk, 48.1000, 39.5833
+Volodarsk-Volynskij(Khoroshiv), 50.6167, 28.4167
+Volodarskoje, 47.2000, 37.3333
+Volodymirets, 51.4167, 26.1333
+Volosskaja Balaklejka, 49.6167, 37.3333
+Volovets, 48.7167, 23.1833
+Volynka, 51.6167, 32.4333
+Vorobjovo, 45.3333, 33.2500
+Vorochta, 48.3000, 24.6000
+Voron'ki, 50.2333, 33.0333
+Voroncovka, 45.8500, 33.7833
+Voronez, 51.7667, 33.4667
+Voronovica, 49.1000, 28.6833
+Vorozba, 51.2000, 34.2333
+Vorošilovgrad(Lugansk), 48.5667, 39.3333
+Vorzel', 50.5500, 30.1500
+Voskresenskoje, 47.0333, 32.1500
+Vovcejarovka, 48.8333, 38.3667
+Vovkovincy, 49.2167, 27.6500
+Vozdvizenka, 47.7667, 36.0833
+Voznesenka, 46.8500, 35.4333
+Voznesensk, 47.5667, 31.3333
+Vozsijatskoje, 47.6833, 32.1167
+Vrubovka, 48.7333, 38.3333
+Vrubovskij, 48.4333, 39.1167
+Vygoda, 48.9333, 23.9167
+Vysock, 51.7167, 26.6500
+Vysokopolje, 47.4833, 33.5333
+Vystupovici, 51.5667, 29.0667
+Vysšaja Dubecn'a, 50.7333, 30.6667
+Yasnozir'ia, 49.4833, 31.5833

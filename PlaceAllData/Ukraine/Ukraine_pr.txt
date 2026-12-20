@@ -1,0 +1,188 @@
+P'atichatki, 48.4000, 33.7000
+Pan'utino, 48.9333, 36.2833
+Pancevo, 48.7333, 31.8500
+Pantajevka, 48.6833, 32.8833
+Pantelejmonovka, 48.2000, 37.9833
+Parafijevka, 50.8833, 32.6333
+Parchomenko, 48.5667, 39.7167
+Parchomovka, 50.1333, 35.0167
+Parutino, 46.7167, 31.8833
+Pavlograd(Pavlohrad), 48.5333, 35.8833
+Pavlopol', 47.2667, 37.7833
+Pavlovka(Luhans'ka Oblast,Svatove), 49.6000, 38.7000
+Pavlovka(Luhans'ka Oblast,Dovzhansk), 48.1333, 39.5500
+Pavlovka(Donets'ka Oblast), 47.7500, 37.2333
+Pavlyš, 48.9167, 33.3500
+Pecenegi, 49.8667, 36.9167
+Pecenezin, 48.5333, 24.9000
+Pecora, 48.8667, 28.7000
+Pelagejevka, 48.1000, 38.6000
+Perebrody, 51.7167, 27.0000
+Perecin, 48.7333, 22.4333
+Pereginskoje, 48.8167, 24.2000
+Peregonovka, 48.5333, 30.5167
+Perejaslav-Chmel'nickij(Pereiaslav), 50.1000, 31.5000
+Perejezdnoje, 48.7833, 38.0667
+Perekopovka, 50.6167, 33.4167
+Peremyšl'any, 49.6833, 24.5500
+Pereval'sk, 48.4333, 38.7833
+Perešcepino, 49.0167, 35.3667
+Pervomajka, 49.1500, 37.9667
+Pervomajsk(Mykolayivs'ka Oblast), 48.0667, 30.8667
+Pervomajsk(Luhans'ka Oblast,Pervomaisk/Petromarivka), 48.6167, 38.5833
+Pervomajsk(Luhans'ka Oblast,Northeast), 49.0833, 39.6167
+Pervomajskij(Donets'ka Oblast), 47.9667, 38.7833
+Pervomajskij(Kharkivs'ka Oblast), 49.4000, 36.2000
+Pervomajskoje, 45.7167, 33.8500
+Peršotravensk(Zhytomyrs'ka Oblast), 50.2000, 27.6500
+Peršotravensk(Dnipropetrovs'ka Oblast), 48.3667, 36.4000
+Peršotravnevoje(Zhytomyrs'ka Oblast), 51.4000, 28.8833
+Peršotravnevoje(Donets'ka Oblast), 47.0500, 37.3000
+Pescanaja, 48.1333, 29.7333
+Pescanka, 48.2000, 28.8833
+Pescanyj, 47.0333, 37.4667
+Peschanoje(Cherkas'ka Oblast), 49.7333, 31.8333
+Peschanoje(Kharkivs'ka Oblast), 49.5667, 37.8500
+Peski(Poltavs'ka Oblast), 50.3833, 33.4500
+Peski(Luhans'ka Oblast), 49.4333, 38.9833
+Peski-Rad'kovskije, 49.2833, 37.6000
+Peskovka, 50.7000, 29.6333
+Pesocin, 49.9500, 36.1000
+Petrikovka, 48.7167, 34.6167
+Petropavlovka(Dnipropetrovs'ka Oblast), 48.4500, 36.4333
+Petropavlovka(Kharkivs'ka Oblast), 49.7167, 37.7000
+Petrovka(Odes'ka Oblast), 46.9000, 30.7333
+Petrovka(Luhans'ka Oblast West, Shchastia/Petrovka), 48.8833, 39.8667
+Petrovka(Luhans'ka Oblast,East), 48.8000, 39.2667
+Petrovo, 48.3333, 33.2667
+Petrovskoje(Kharkivs'ka Oblast), 49.1667, 36.9000
+Petrovskoje(Luhans'ka Oblast), 48.3000, 38.8667
+Pidgajcy, 49.2667, 25.1333
+Pidkamen', 49.9500, 25.3167
+Pidvolocisk, 49.5500, 26.1500
+Pir'atin, 50.2500, 32.5000
+Pirogovka, 51.9000, 33.3000
+Pis'mennoje, 48.2167, 35.8000
+Plachtejevka, 46.1167, 29.7167
+Planerskoje, 44.9500, 35.2333
+Plet'onyj Tašlyk, 48.4833, 31.6667
+Pliski, 51.1167, 32.4000
+Pliskov, 49.3833, 29.3000
+Pocajev, 50.0167, 25.5167
+Podbuz, 49.3667, 23.2500
+Podgorodnaja, 48.1167, 30.8500
+Podgorodnoje, 48.5667, 35.1333
+Podlesnoje, 48.7833, 32.2500
+Pogrebišce, 49.4833, 29.2667
+Pogreby(Rubl'ovka), 49.2500, 33.3167
+Pokrovka(Pokrovskoje), 47.9833, 36.2333
+Pokrovo-Kirejevo, 47.6333, 38.2667
+Pokrovsk(Krasnoarmiisk), 48.2833, 37.1833
+Pokrovskij, 46.5333, 31.6333
+Pokrovskoje(Luhans'ka Oblast), 49.7333, 38.2167
+Pokrovskoje(Donets'ka Oblast), 48.6167, 38.1500
+Polesskoje, 51.2333, 29.3667
+Pologi, 47.4833, 36.2500
+Polonnoje, 50.1167, 27.5000
+Polovinkino, 49.2333, 38.9167
+Poltava, 49.5833, 34.5667
+Pomor'any, 49.6333, 24.9333
+Pomošnaja, 48.2333, 31.4333
+Poninka, 50.2000, 27.5333
+Ponornica, 51.7167, 32.8167
+Popasnaja, 48.6167, 38.3333
+Popasnoje, 48.8000, 35.5167
+Popel'n'a, 49.9500, 29.4500
+Popel'nastoje, 48.6500, 33.7167
+Poroškovo, 48.6833, 22.7500
+Potijevka, 50.6167, 28.9667
+Povorsk, 51.2667, 25.1167
+Pr'adovka, 48.9167, 34.6833
+Praskovejevka, 48.6667, 38.0000
+Predmostnoje, 45.9500, 34.6167
+Preobrazennoje, 49.5333, 38.1667
+Priazovskoje, 46.7167, 35.6333
+Pridneprovsk, 48.4000, 35.1500
+Prikolotnoje, 50.1500, 37.3500
+Priluki, 50.6000, 32.4000
+Primorsk, 46.7333, 36.3333
+Primorskij, 45.1167, 35.4833
+Primorskoje, 47.1833, 37.7000
+Priputni, 50.9500, 32.2333
+Pristen', 49.6000, 37.6333
+Privetnoje, 44.8333, 34.6833
+Privol'noje(Mykolayivs'ka Oblast), 47.4833, 32.2833
+Privol'noje(Zdanovo,Dnipropetrovs'ka Oblast), 48.2333, 34.7333
+Privolje(Luhans'ka Oblast), 49.0167, 38.3000
+Privolje(Donets'ka Oblast), 48.8667, 37.2667
+Prišib, 47.2667, 35.3500
+Proletarsk, 48.9333, 38.3833
+Pros'anaja, 48.1167, 36.3833
+Pros'anoje, 49.7000, 35.8000
+Prud'anka, 50.2333, 36.1500
+Pryp'iat', 51.4167, 30.1667
+Pul'mo, 51.5167, 23.7833
+Pustomyty, 49.7000, 23.9333
+Putila, 48.0167, 25.0500
+Putivl', 51.3500, 33.8667
+Puškar'ovka, 48.6667, 34.2667
+R'asnopol', 47.0667, 31.2000
+Rachmanovka, 47.8000, 33.2167
+Rachny Lesovyje, 48.7833, 28.4833
+Rachov, 48.0500, 24.2000
+Radechov, 50.3000, 24.6167
+Radivilov, 50.1333, 25.2667
+Radomka, 51.9333, 32.5333
+Radomyšl', 50.5000, 29.2333
+Radul', 51.8167, 30.7000
+Radušnoje, 47.8167, 33.4833
+Rafalovka, 51.3667, 25.8667
+Raj-Aleksandrovka, 48.8000, 37.8500
+Rajgorodka(Luhans'ka Oblast,Shchastia), 48.8333, 39.0667
+Rajgorodka(Luhans'ka Oblast,Svatove), 49.3667, 37.9500
+Rajgorodok, 48.9000, 37.7167
+Rajskoje, 48.5667, 37.4167
+Rakitnoje(Kyyivs'ka Oblast), 49.7000, 30.4500
+Rakitnoje(Rivnens'ka Oblast), 51.2833, 27.2333
+Rassypnoje, 48.1333, 38.5667
+Ratno, 51.6667, 24.5167
+Rava-Russkaja, 50.2333, 23.6167
+Razdel'naja, 46.8500, 30.0833
+Razdol'noje(Krym/Crimea), 45.7833, 33.4833
+Razdol'noje(Donets'ka Oblast), 47.6167, 38.0167
+Razdory, 48.3500, 35.7000
+Raševka, 50.2333, 33.9000
+Recki, 51.1167, 34.5000
+Reni, 45.4500, 28.2833
+Repki, 51.8000, 31.0833
+Rešetilovka, 49.5667, 34.0667
+Rešn'ovka, 49.7833, 27.4167
+Rodakovo, 48.5500, 39.0333
+Rogan', 49.9000, 36.4833
+Rogatin, 49.4167, 24.6167
+Rogozov, 50.2333, 31.0500
+Roja, 47.9833, 37.3333
+Rojl'anka, 46.2833, 29.7667
+Romaniv(Dzerzhynsk), 50.1500, 27.9333
+Romankovcy, 48.4833, 27.2167
+Romny, 50.7500, 33.5000
+Romodan, 49.9833, 33.3167
+Roven'ki, 48.0833, 39.3500
+Rovno(Rivne), 50.6167, 26.2500
+Rovnoje, 48.2500, 31.7500
+Rozhišce, 50.9000, 25.2500
+Rozn'atov, 48.9333, 24.1500
+Rozovka, 47.3833, 37.0667
+Rubanovka, 47.0000, 34.1667
+Rubcy, 49.2000, 37.5500
+Rubeznoje(Rubizhne), 49.0167, 38.3833
+Rudki, 49.6500, 23.4833
+Rudnica, 48.2500, 28.9167
+Rudovka, 49.4000, 38.4500
+Rusanov, 50.4833, 31.1500
+Rusanovka, 50.5333, 33.7333
+Rutcenkovo, 47.9500, 37.7333
+Ruzicnaja, 49.4000, 26.9667
+Ruzin, 49.7167, 29.2333
+Rybakovka, 46.6167, 31.3333
+Rzišcov(Rzhyschiv), 49.9667, 31.0500

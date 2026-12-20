@@ -1,0 +1,145 @@
+Sachnovšcina, 49.1333, 35.8833
+Sagunovka, 49.2833, 32.3833
+Saki, 45.1500, 33.5833
+Sal'nica, 49.7333, 28.0333
+Sambor, 49.5333, 23.1833
+Sarata, 46.0333, 29.6333
+Sarny, 51.3500, 26.6000
+Satanov, 49.2500, 26.2667
+Savincy, 49.4000, 37.0667
+Savran', 48.1500, 30.0667
+Scastje, 48.7333, 39.2333
+Sedn'ov, 51.6500, 31.5667
+Sedovo, 47.0500, 38.1667
+Sedovo-Vasiljevka, 47.2333, 38.1333
+Sel'atin, 47.8833, 25.2000
+Selidovo, 48.1333, 37.3000
+Semejkino, 48.3167, 39.5333
+Semipolki, 50.7167, 30.9333
+Semënovka(Chernihivs'ka Oblast), 52.1667, 32.5833
+Semënovka(Poltavs'ka Oblast), 49.6000, 33.1667
+Sen'kovo, 49.5167, 37.7167
+Senca, 50.2667, 33.3333
+Senkevicevka, 50.5333, 25.0333
+Serditoje, 48.0333, 38.4000
+Serebr'anka, 48.9167, 38.1333
+Serechovici, 51.4167, 24.6667
+Seredina-Buda, 52.1833, 34.0167
+Sergejevka, 48.6667, 37.3667
+Serniki, 51.8167, 26.2333
+Serpnevoje, 46.3000, 29.0333
+Sevastopol', 44.6000, 33.5333
+Severnoje, 48.0667, 38.7333
+Severodoneck(Siverskodonetsk), 48.9667, 38.4500
+Simeiz, 44.4333, 34.0167
+Simferopol', 44.9500, 34.1000
+Sinel'nikovo, 48.3333, 35.5167
+Sinevir, 48.5000, 23.6333
+Sinevka, 50.5500, 34.1000
+Sinicha, 49.5167, 37.5667
+Sirotino, 48.9167, 38.5167
+Sitkovcy, 48.9000, 29.2000
+Sivašskoje, 46.3833, 34.5667
+Skadovs'k, 46.1333, 32.9000
+Skala-Podol'skaja, 48.8500, 26.2000
+Skalat, 49.4333, 25.9833
+Skole, 49.0333, 23.4833
+Skomoroški, 49.3333, 29.4333
+Skotovataja, 48.2167, 37.9000
+Skvira, 49.7333, 29.6667
+Slatino, 50.2000, 36.1833
+Slav'anka, 48.4000, 36.7167
+Slav'anogorsk, 49.0333, 37.5167
+Slav'anoserbsk, 48.7000, 38.9833
+Slav'ansk, 48.8667, 37.6167
+Slavgorod(Zaporiz'ka Oblast), 48.1000, 35.5167
+Slavgorod(Sums'ka Oblast), 50.6000, 35.3500
+Slavskoje, 48.8167, 23.4000
+Slavuta, 50.3000, 26.8667
+Sloboda, 51.1833, 33.6167
+Slobodka(Nestoita), 47.8833, 29.3500
+Slovecno, 51.3833, 28.3500
+Smela, 49.2333, 31.8833
+Smeloje, 50.9167, 33.6000
+Smotric, 48.9333, 26.5667
+Sn'atyn, 48.4667, 25.5667
+Sneznoje(Snizhne), 48.0167, 38.7667
+Snigir'ovka, 47.1000, 32.7833
+Sobic, 51.8667, 33.2333
+Sobolevka, 48.6000, 29.5000
+Sofijevka(Khersons'ka Oblast), 46.5500, 34.0500
+Sofijevka(Dnipropetrovs'ka Oblast), 48.0667, 33.8667
+Sofijevskij, 48.2000, 38.8667
+Sofje-Kondratjevka, 48.3000, 38.2000
+Sokal', 50.4833, 24.2833
+Sokir'any, 48.4500, 27.4167
+Sokirincy, 50.7000, 32.7667
+Sokologornoje, 46.4833, 34.9667
+Sokolova Gora, 50.3167, 28.6000
+Sol', 48.7167, 38.0333
+Solotvin, 48.7000, 24.4167
+Solotvina, 47.9500, 23.8667
+Solënoje(Kharkivs'ka Oblast), 49.3000, 37.6500
+Solënoje(Dnipropetrovs'ka Oblast), 48.2167, 34.8667
+Solënoje Ozero, 45.8833, 34.4500
+Sosnicja, 51.5333, 32.4667
+Sosnovoje, 50.8167, 27.0000
+Sovetskij, 45.3333, 34.9333
+Spevakovka, 49.0500, 38.9000
+Srednyj, 48.1500, 39.8333
+Stachanov(Kadiyevka), 48.5667, 38.6667
+Stajki, 50.0833, 30.9000
+Stanicno-Luganskoje, 48.6500, 39.5000
+Stanislav, 46.5667, 32.1500
+Stanislavcik, 48.9667, 28.1167
+Staraja Majacka, 46.5000, 33.1833
+Staraja Sin'ava, 49.6000, 27.6167
+Staraja Ušica, 48.5833, 27.1167
+Staraja Vyzevka, 51.4500, 24.4000
+Starcenkovo, 47.2833, 36.9833
+Starobel'sk, 49.2667, 38.9333
+Starobeševo, 47.7333, 38.0500
+Staroignatjevka, 47.5333, 37.7833
+Starokazacje, 46.3500, 29.9833
+Starokonstantinov, 49.7667, 27.2167
+Starolaspa, 47.5667, 37.9833
+Staromichajlovka, 47.9667, 37.6000
+Staromlinovka, 47.7000, 36.8167
+Staroverovka, 49.5500, 35.7000
+Staryj Cartorijsk, 51.2500, 25.9000
+Staryj Krym(Donets'ka Oblast), 47.1667, 37.5000
+Staryj Krym(Krym/Crimea), 45.0500, 35.0833
+Staryj Mercik, 49.9667, 35.7667
+Staryj Sambor, 49.4500, 22.9833
+Staryj-Ajdar, 48.7167, 39.1833
+Staryje Popel'uchi, 48.3000, 28.9167
+Staryje Senzary, 49.4167, 34.4500
+Stavišce, 49.3833, 30.2000
+Stavnoje, 48.9833, 22.6667
+Stebl'ov, 49.4000, 31.1000
+Stepan', 51.1667, 26.3000
+Stepancy, 49.7000, 31.3000
+Stepano-Krynka, 47.9167, 38.3500
+Stepanovka, 50.9667, 34.6167
+Stol'noje, 51.5167, 31.9167
+Storozinec, 48.1667, 25.7167
+Strel'covka, 49.3000, 39.8667
+Strelkovoje, 45.9000, 34.8833
+Strizavka, 49.3167, 28.4667
+Stryj, 49.2500, 23.8500
+Stud'onok, 51.7000, 34.1167
+Styla, 47.6833, 37.8333
+Sudak, 44.8667, 34.9833
+Sudovaja Višn'a, 49.8167, 23.3667
+Sumy, 50.9167, 34.7500
+Suvorovo(Katlabuh), 45.5667, 28.9833
+Sv'atogorskaja, 49.0667, 37.5333
+Sval'ava, 48.5500, 22.9833
+Svatovo, 49.3833, 38.2167
+Sverdlovs'k(Dovzhansk), 48.0833, 39.6667
+Svessa, 51.9500, 33.9000
+Svetlanovo, 48.7000, 38.4667
+Svetlovodsk(Kremges), 49.0667, 33.2500
+Svistunovka, 49.4833, 38.3333
+Svobodnoje, 47.5333, 37.5667
+Svobodnyj Port, 46.3333, 31.8500
