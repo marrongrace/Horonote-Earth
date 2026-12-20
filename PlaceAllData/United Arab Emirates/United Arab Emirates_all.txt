@@ -1,0 +1,10 @@
+Abu Zaby(Abu Dhabi), 24.4667, 54.3667
+Al-Buraymi, 24.2500, 55.7500
+Al-Fujayrah, 25.1000, 56.3500
+Ash-Shariqah, 25.3667, 55.3833
+Dadnah, 25.5500, 56.3500
+Dubayy(Dibay,Dubai), 25.3000, 55.3000
+Kalba', 25.0500, 56.3500
+Ra's al-Khaymah, 25.7833, 55.9500
+Umm al-Qaywayn, 25.5833, 55.5667
+‘Ujman, 25.4167, 55.4500
