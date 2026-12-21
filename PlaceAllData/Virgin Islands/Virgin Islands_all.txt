@@ -1,0 +1,9 @@
+Charlotte Amalie(St Thomas), 18.3500, -64.9333
+Christiansted, 17.7500, -64.7000
+Cruz Bay, 18.3333, -64.8000
+East End, 18.3500, -64.6667
+Frederiksted, 17.7167, -64.8833
+Kingshill, 17.7333, -64.8000
+Nadir, 18.3167, -64.8833
+Road Town, 18.4500, -64.6167
+Spanish Town, 18.4500, -64.4333
