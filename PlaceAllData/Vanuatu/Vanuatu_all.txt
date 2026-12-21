@@ -1,0 +1,62 @@
+Ambrim Island, -16.2500, 168.1667
+Aname, -20.1333, 169.7833
+Aneityum Island, -20.2000, 169.7500
+Anelgauhat, -20.2333, 169.7333
+Anelngauhat, -20.2333, 169.7333
+Autoua, -16.3500, 167.7500
+Banks Islands, -13.8333, 167.5000
+Dillon Bay, -18.7667, 168.9667
+Duin Dui, -15.4000, 167.7667
+Efate Island, -17.6667, 168.4167
+Epi Island, -16.7167, 168.2500
+Eromanga Island, -18.7500, 169.0833
+Espíritu Santo Island, -15.8333, 166.8333
+Forari, -17.6500, 168.5333
+Ipota, -18.8000, 169.2667
+Isangel, -19.5333, 169.2667
+Lamap, -16.4333, 167.7167
+Lamenu, -16.5667, 168.1833
+Loanatit, -19.3667, 169.2333
+Lolowaï, -15.3000, 168.0000
+Losolava, -14.1833, 167.5667
+Luganville, -15.5333, 167.1333
+Lénakel, -19.5333, 169.2667
+Maewo Island, -15.1667, 168.1667
+Malau, -15.1667, 166.8000
+Malekula Island, -16.2500, 167.5000
+Marino, -15.0000, 168.1500
+Narovorovo, -15.2167, 168.1500
+Nasawa, -15.2167, 168.1500
+Nazareth(Pentecost Island), -15.4833, 168.1667
+Nazareth(Oba Island), -15.3500, 167.8333
+Nduindui, -15.4000, 167.7667
+New Hebrides Islands, -16.0000, 167.0000
+Nokuku, -14.8833, 166.5833
+Norsup, -16.0833, 167.3833
+Nul, -16.8167, 168.4000
+Oba Island, -15.4167, 167.8333
+Pallier, -14.8833, 166.5833
+Pentecost Island, -15.7000, 168.1667
+Port Patrick, -20.1333, 169.7833
+Port Patterson, -13.8167, 167.5500
+Port Sandwich, -16.4167, 167.8000
+Port Stanley, -16.0500, 167.4167
+Port Vila, -17.7333, 168.3167
+Pusei, -15.3667, 166.6000
+Retelimba, -16.1000, 167.4167
+Sakau, -16.8167, 168.4000
+Santa María Island, -14.2500, 167.5000
+Santo, -15.5333, 167.1333
+Talomako, -15.1667, 166.8000
+Tana Island, -19.5000, 169.3333
+Tanoriki, -14.9833, 168.1500
+Torari, -17.6500, 168.5333
+Torres Islands, -13.2500, 166.6167
+Vaimali, -16.5667, 168.1833
+Vanua Lava Island, -13.8000, 167.4667
+Ver, -14.1833, 167.5667
+Vila, -17.7333, 168.3167
+Vunmarama, -15.4833, 168.1667
+Walurigi, -15.3500, 167.8333
+Whitesands, -19.4667, 169.4167
+Wusi, -15.3667, 166.6000
