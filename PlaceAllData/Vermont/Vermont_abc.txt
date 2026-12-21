@@ -1,0 +1,172 @@
+Abnaki, 44.8167, -73.3000
+Adamant, 44.3292, -72.5033
+Adams Landing, 44.7361, -73.3325
+Addison, 44.0886, -73.3031
+Albany, 44.7308, -72.3803
+Albany Center, 44.7367, -72.3500
+Alburg, 44.9750, -73.3006
+Alburg Center, 44.9536, -73.2703
+Alburg Springs, 44.9833, -73.2167
+Alfrecha, 43.5642, -72.9731
+Alpine Village, 44.0686, -72.8347
+Ames Hill, 42.8547, -72.6881
+Amsden, 43.4058, -72.5064
+Andover, 43.2772, -72.6972
+Arlington, 43.0747, -73.1544
+Arnold Bay, 44.1667, -73.2500
+Ascutney, 43.4069, -72.4075
+Athens, 43.1336, -72.5683
+Avalon Beach, 43.6400, -73.2256
+Averill, 44.9981, -71.7108
+Bailey Mills, 43.5053, -72.5703
+Baileys Mills, 43.2978, -72.6053
+Bakersfield, 44.7819, -72.8033
+Baltimore, 43.3603, -72.5736
+Barnard, 43.7286, -72.6194
+Barnet, 44.2969, -72.0497
+Barnumtown, 44.2081, -73.1639
+Barnumville, 43.1897, -73.0217
+Barre, 44.1969, -72.5025
+Barton, 44.7481, -72.1767
+Bartonsville, 43.2256, -72.5361
+Basin Harbor, 44.1667, -73.2500
+Bayside, 44.5000, -73.1833
+Beanville, 43.9144, -72.2814
+Beartown, 43.1897, -73.1300
+Beaulieus Corner, 44.9467, -73.0161
+Beebe Plain, 45.0053, -72.1411
+Beecher Falls, 45.0081, -71.5083
+Beldens, 44.0511, -73.1758
+Bellows Falls, 43.1333, -72.4444
+Belmont, 43.4156, -72.8228
+Belvedere Junction, 44.7369, -72.7431
+Belvidere, 44.7500, -72.6917
+Belvidere Corners, 44.7500, -72.6833
+Belvidere Junction, 44.6833, -72.7667
+Bennington, 42.8781, -73.1972
+Bennington College, 42.8833, -73.2000
+Benson, 43.7069, -73.3117
+Benson Landing, 43.7283, -73.3681
+Berkshire, 44.9717, -72.7758
+Berlin, 44.2100, -72.5764
+Bethel, 43.8333, -72.6344
+Bethel Gilead, 43.9167, -72.6667
+Binghamville, 44.6750, -72.9239
+Birdland, 44.8167, -73.3000
+Birdport, 43.9850, -73.3131
+Bliss Pond, 44.3333, -72.5167
+Blissville, 43.5931, -73.2303
+Bloomfield, 44.7539, -71.6328
+Blossoms Corners, 43.3500, -73.2500
+Bolton, 44.3728, -72.8811
+Bolton Valley, 44.4000, -73.0000
+Boltonville, 44.1708, -72.1003
+Bomoseen, 43.6436, -73.1992
+Bondville, 43.1500, -72.8833
+Bordoville, 44.8433, -72.8192
+Bouplon Corner, 42.9947, -73.2669
+Bowlsville, 43.4478, -72.8525
+Bowman Corners, 44.5736, -73.0575
+Bradford, 43.9925, -72.1294
+Bradford Center, 44.0131, -72.1711
+Bragg, 43.7197, -72.3394
+Braintree, 43.9667, -72.7167
+Brandon, 43.7981, -73.0881
+Brattleboro, 42.8508, -72.5583
+Bread Loaf, 43.9533, -72.9931
+Brewers Corner, 43.6192, -72.8772
+Bridgewater, 43.5881, -72.6256
+Bridgewater Center, 43.6164, -72.6597
+Bridgewater Corners, 43.5883, -72.6564
+Bridport, 43.9833, -73.3500
+Brighton, 44.8000, -71.8667
+Brimstone Corner, 43.9378, -72.2661
+Brimstone Corners, 43.3500, -73.1833
+Bristol, 44.1333, -73.0794
+Brockways Mills, 43.2069, -72.5167
+Brookfield, 44.0422, -72.6039
+Brookfield Center, 44.0203, -72.6050
+Brookline, 43.0317, -72.6019
+Brookside(Chittenden), 44.6167, -73.0167
+Brookside(Windham), 42.9500, -72.7667
+Brooksville, 44.0656, -73.1733
+Brownington Center, 44.8228, -72.1486
+Brownington Village, 44.8308, -72.1722
+Browns Corners, 44.9683, -72.9692
+Browns Mill, 44.6856, -71.6350
+Brownsville, 43.4686, -72.4714
+Brunswick, 44.7333, -71.6667
+Brunswick Springs, 44.7364, -71.6328
+Buck Hollow, 44.6667, -73.0167
+Buels Gore, 44.2167, -72.9500
+Bullthroat, 44.6639, -71.6489
+Burke, 44.6167, -71.9333
+Burke Hollow, 44.6225, -71.9500
+Burke Mountain, 44.5833, -71.9333
+Burlington, 44.4758, -73.2125
+Burnham Hill, 44.5000, -72.3667
+Burnham Hollow, 43.4842, -73.1478
+Butternut, 43.3753, -73.2028
+Buttlers Corners, 44.5103, -73.0844
+Button Bay, 44.1667, -73.2500
+Cabot, 44.4014, -72.3128
+Cadys Falls, 44.5781, -72.6122
+Calais, 44.3667, -72.4500
+Cambridge, 44.6447, -72.8767
+Cambridge Junction, 44.6492, -72.8139
+Cambridgeport, 43.1514, -72.5608
+Camp Brook, 43.8503, -72.6936
+Camp Grounds, 44.9089, -72.8839
+Camp Maquam, 44.9028, -73.1661
+Campbell Corner, 43.8336, -72.3114
+Canaan, 44.9961, -71.5389
+Castleton, 43.6106, -73.1803
+Castleton Corners, 43.6083, -73.2083
+Cavendish, 43.3819, -72.6086
+Cavendish Center, 43.4100, -72.6061
+Cedar Beach, 44.2917, -73.3033
+Center Rutland, 43.6044, -73.0119
+Centertown, 43.6608, -72.3817
+Centerville(Lamoille), 44.6192, -72.5867
+Centerville(Windsor), 43.6764, -72.3869
+Charleston, 44.8500, -72.0167
+Charlotte, 44.3097, -73.2614
+Chateauguay, 43.6603, -72.6953
+Checkerberry, 44.6292, -73.1444
+Chelsea, 43.9897, -72.4481
+Chester, 43.2628, -72.5956
+Chester Depot, 43.2667, -72.5833
+Chimney Corner, 44.5881, -73.1667
+Chimney Point, 44.0361, -73.4186
+Chipman Lake, 43.3500, -73.0000
+Chipmans Point, 43.8000, -73.3000
+Chippenhook, 43.5183, -73.0144
+Chiselville, 43.0711, -73.1350
+Chittenden, 43.7078, -72.9486
+Clarendon, 43.5161, -72.9703
+Clarendon Springs, 43.5478, -73.0228
+Cleveland Corners, 44.5936, -72.5631
+Cloverdale, 44.6064, -72.9317
+Colbyville, 44.3503, -72.7428
+Colchester, 44.5439, -73.1483
+Cold River, 43.5394, -72.8756
+Cold Spring, 43.6714, -73.4072
+Coleman Corner, 44.2586, -73.2222
+Coles Corner, 44.4936, -72.0581
+Concord, 44.4289, -71.8906
+Concord Corner, 44.4014, -71.8619
+Cookville(Corinth P O), 44.0236, -72.2903
+Copper Flat, 43.8350, -72.3344
+Copperfield, 43.9667, -72.3167
+Corinth, 44.0333, -72.2833
+Corinth Corner, 44.0222, -72.2731
+Corinth Corners, 44.0100, -72.3494
+Cornwall, 43.9608, -73.2108
+Coventry, 44.8656, -72.2653
+Cozy Corner, 44.6236, -73.1183
+Craftsbury, 44.6367, -72.3731
+Craftsbury Common, 44.6500, -72.3833
+Cream Hill, 43.9314, -73.3403
+Crown Point, 44.1667, -73.2500
+Crystal Beach, 43.6594, -73.1906
+Cuttingsville, 43.4883, -72.8828

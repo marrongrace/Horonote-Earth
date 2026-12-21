@@ -1,0 +1,176 @@
+Halifax, 42.7697, -72.7458
+Halls Lake, 44.1500, -72.0667
+Hammondsville, 43.4903, -72.5536
+Hancock, 43.9261, -72.8417
+Hanksville, 44.2478, -72.9625
+Hardscrabble, 43.2617, -72.4764
+Hardwick, 44.5047, -72.3686
+Hardwick Center, 44.5297, -72.3375
+Hardwick Street, 44.5497, -72.3000
+Harmonyville, 43.0383, -72.6631
+Harrisville, 42.8156, -72.7428
+Hartford, 43.6606, -72.3389
+Hartland, 43.5406, -72.3994
+Hartland Four Corners, 43.5464, -72.4250
+Hartwellville, 44.6467, -71.8936
+Harvey, 44.3833, -72.1439
+Healdville, 43.4314, -72.7661
+Heartwellville, 42.8297, -72.9881
+Hectorville, 44.8383, -72.6089
+Hewitts Corners, 43.7233, -72.4992
+Highgate, 44.9667, -73.0333
+Highgate Center, 44.9389, -73.0439
+Highgate Falls, 44.9275, -73.0503
+Highgate Springs, 44.9794, -73.1058
+Hinesburg(Windham), 42.8500, -72.5667
+Hinesburg(Chittenden), 44.3292, -73.1111
+Holden, 43.7000, -73.0167
+Holland, 44.9669, -72.0028
+Hortonia, 43.7453, -73.2236
+Hortonville, 43.4697, -72.8053
+Hough Crossing, 43.8264, -73.3181
+Houghtonville, 43.1972, -72.6464
+Hubbard Corner, 44.7464, -73.1133
+Hubbardton, 43.7072, -73.1847
+Huntington, 44.3253, -72.9878
+Huntington Center, 44.2969, -72.9681
+Huntsville, 44.6997, -72.9844
+Hutchins, 44.8594, -72.6103
+Hyde Manor, 43.7833, -73.2031
+Hyde Park, 44.5939, -72.6169
+Hydeville, 43.6056, -73.2286
+Indian Point, 44.9333, -72.2167
+Inwood, 44.3000, -72.0500
+Ira, 43.5344, -73.0625
+Irasburg, 44.8033, -72.2800
+Irasville, 44.1814, -72.8408
+Island Pond, 44.8147, -71.8808
+Isle la Motte, 44.8769, -73.3392
+Ithiel Falls, 44.6492, -72.7250
+Jackson Corner, 44.0872, -72.5175
+Jacksonville, 42.7969, -72.8222
+Jamaica, 43.1003, -72.7789
+Jay, 44.9475, -72.4375
+Jay Peak, 45.0000, -72.4000
+Jeffersonville, 44.6439, -72.8297
+Jenneville, 43.5344, -72.4897
+Jericho(Windsor), 43.7028, -72.3736
+Jericho(Chittenden), 44.5039, -72.9981
+Jericho Center, 44.4689, -72.9728
+Jerusalem(Addison), 44.1697, -72.9708
+Jerusalem(Windsor), 43.8383, -72.7742
+Joes Pond, 44.4167, -72.2000
+Johnson, 44.6356, -72.6808
+Jonesville, 44.3839, -72.9381
+Kansas, 43.0578, -73.1314
+Keeler Bay, 44.6597, -73.3200
+Kendall, 43.8167, -72.1833
+Kendricks Corner, 43.3456, -72.5217
+Kents Corners, 44.3686, -72.4856
+Kerbs Hospital, 44.8075, -73.0722
+Killington, 43.6667, -72.7667
+Kimball, 44.7500, -72.1833
+Kirby, 44.5167, -71.9333
+Kirby Corner, 44.4550, -73.1236
+Lake Dunmore, 43.9089, -73.0875
+Lake Elmore, 44.5425, -72.5258
+Lake Fairlee, 43.8833, -72.1833
+Lake Hortonia, 43.6000, -73.2667
+Lake Morey, 43.9167, -72.1500
+Lake Park, 44.9944, -72.1947
+Lake Raponda, 42.8667, -72.8667
+Lake Rescue, 43.4000, -72.7000
+Lake Saint Catherine, 43.5167, -73.2333
+Lakeside, 44.2517, -72.2628
+Lakewood, 44.9167, -73.1167
+Landgrove, 43.2667, -72.8500
+Lanesboro, 44.3072, -72.3117
+Lapham Bay, 43.9833, -73.3167
+Larrabees Point, 43.9000, -73.3167
+Leicester, 43.8667, -73.1083
+Leicester Junction, 43.8558, -73.1508
+Lemington, 44.8833, -71.5667
+Lennington, 44.8581, -71.5514
+Lewiston, 43.7039, -72.3006
+Lilliesville, 43.8194, -72.6944
+Lincoln, 44.1058, -72.9975
+Lindsay Beach, 44.9708, -72.1892
+Londonderry, 43.2264, -72.8069
+Long Point, 44.2500, -73.2167
+Lost Nation, 44.6969, -71.8442
+Lowell, 44.7992, -72.4486
+Lower Cabot, 44.3903, -72.3331
+Lower Granville, 43.9683, -72.8433
+Lower Narrows, 44.4167, -72.2000
+Lower Plain, 44.0000, -72.1167
+Lower Village, 44.4561, -72.6947
+Lower Waterford, 44.3544, -71.9075
+Lower Websterville, 44.1681, -72.4786
+Ludlow, 43.3958, -72.7011
+Lunenburg, 44.4631, -71.6825
+Lyman, 43.6500, -72.3167
+Lympus, 43.8222, -72.7194
+Lyndon, 44.5142, -72.0114
+Lyndon Center, 44.5372, -72.0133
+Lyndonville, 44.5336, -72.0036
+MacIntyre, 43.0239, -73.0717
+Mackville, 44.4900, -72.3686
+Mad River Glen, 44.1833, -72.8333
+Madonna, 44.6500, -72.8333
+Maidstone, 44.6486, -71.5725
+Maidstone Lake, 44.7500, -71.6167
+Mallets Bay, 44.5444, -73.2158
+Manchester, 43.1636, -73.0728
+Manchester Center, 43.1769, -73.0575
+Manchester Depot, 43.1739, -73.0361
+Maple Corners(Calais P O), 44.3758, -72.4953
+Maple Dell, 43.3000, -72.4833
+Maquam, 44.9175, -73.1614
+Marlboro, 42.8594, -72.7264
+Marlboro College, 42.8667, -72.7167
+Marshfield, 44.3508, -72.3544
+Mary Meyer, 43.0500, -72.6667
+McIndoe Falls(McIndoes Station), 44.2614, -72.0631
+Mechanicsville, 44.3439, -73.1058
+Medburyville, 42.8703, -72.9208
+Melville, 44.8167, -73.0833
+Melville Landing, 44.7614, -73.1658
+Mendon, 43.6514, -72.9275
+Merrill Corner, 44.7033, -72.3392
+Michigan, 43.7894, -72.8853
+Middlebury, 44.0153, -73.1678
+Middlesex, 44.2928, -72.6797
+Middletown, 43.2839, -72.7306
+Middletown Springs, 43.4856, -73.1186
+Mile Point, 44.1667, -73.2500
+Miles Pond, 44.4472, -71.7969
+Mill Village(Orange), 43.9606, -72.2994
+Mill Village(Orleans), 44.6661, -72.3758
+Mill Village(Washington), 44.3414, -72.7483
+Mill Village(Essex), 44.4975, -71.6603
+Millbrook, 43.7244, -72.4567
+Milton, 44.6397, -73.1108
+Miltonboro, 44.6967, -73.1875
+Missisquoi, 45.0000, -72.6667
+Moccasin Mill, 44.6003, -71.8019
+Monkton, 44.2375, -73.1444
+Monkton Ridge, 44.2544, -73.1247
+Montgomery, 44.9025, -72.6386
+Montgomery Center, 44.8781, -72.6028
+Montpelier, 44.2600, -72.5758
+Montpelier Junction, 44.2569, -72.6083
+Moretown, 44.2508, -72.7614
+Morgan, 44.9136, -72.0147
+Morgan Center, 44.9092, -71.9794
+Morgan Corners, 43.7361, -72.6431
+Morristown, 44.5572, -72.6242
+Morrisville, 44.5617, -72.5989
+Morses Line, 45.0122, -72.9786
+Morses Mill, 44.5883, -72.7919
+Morses Mills, 44.3800, -72.0925
+Moscow, 44.4414, -72.7158
+Mosquitoville, 44.2703, -72.1444
+Mount Holly, 43.4522, -72.8253
+Mount Pleasant, 43.8083, -73.0894
+Mount Snow, 42.9333, -72.8333
+Mount Tabor, 43.3667, -72.9333

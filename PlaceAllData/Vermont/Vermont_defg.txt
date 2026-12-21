@@ -1,0 +1,167 @@
+Damon Crossing, 44.5278, -71.8189
+Danby, 43.3461, -72.9958
+Danby Four Corners, 43.3547, -73.0472
+Danville, 44.4111, -72.1397
+Danville Center, 44.4200, -72.1208
+Derby Center(Derby P O), 44.9478, -72.1333
+Derby Line, 45.0050, -72.0994
+Deweys Mills, 43.6414, -72.4056
+Dorset, 43.2547, -73.0992
+Dothan, 43.6972, -72.3436
+Dover, 42.9436, -72.8044
+Dowdey Corner, 43.8914, -72.6275
+Downers, 43.4003, -72.5147
+Downingville, 44.1331, -72.9828
+Dows, 44.5000, -72.3667
+Dows Crossing, 44.5008, -72.2872
+Dowsville, 44.2725, -72.8247
+Dummerston, 42.9333, -72.5833
+Dummerston Center, 42.9367, -72.5728
+Duxbury, 44.3269, -72.7531
+Eagle Point, 44.9333, -72.2167
+East Albany, 44.7311, -72.3167
+East Alburg, 44.9731, -73.2300
+East Arlington, 43.0603, -73.1411
+East Barnard, 43.7458, -72.5433
+East Barnet Inwood Station, 44.3267, -72.0381
+East Barre, 44.1581, -72.4508
+East Berkshire, 44.9353, -72.7097
+East Bethel, 43.8733, -72.5847
+East Braintree, 43.9958, -72.6519
+East Brighton, 44.7858, -71.8075
+East Brookfield, 44.0275, -72.5719
+East Burke, 44.5892, -71.9408
+East Cabot, 44.3897, -72.2517
+East Calais, 44.3664, -72.4303
+East Cambridge, 44.6500, -72.8333
+East Charleston, 44.8381, -71.9900
+East Charlotte, 44.3197, -73.1892
+East Clarendon, 43.5247, -72.9394
+East Concord, 44.4247, -71.7542
+East Corinth, 44.0639, -72.2228
+East Craftsbury, 44.6425, -72.3436
+East Dorset, 43.2397, -73.0097
+East Dover, 42.9511, -72.7694
+East Dummerston, 42.9322, -72.5536
+East Elmore, 44.5500, -72.4500
+East Enosburg, 44.8631, -72.7367
+East Fairfield, 44.7844, -72.8589
+East Fletcher, 44.7131, -72.8383
+East Franklin, 44.9961, -72.8325
+East Georgia, 44.6800, -73.0836
+East Granville, 44.0169, -72.7600
+East Greensboro, 44.5714, -72.2511
+East Hardwick, 44.5217, -72.3092
+East Haven, 44.6642, -71.8889
+East Highgate, 44.9272, -72.9883
+East Hubbardton, 43.6931, -73.1386
+East Jamaica, 43.0739, -72.7353
+East Johnson, 44.6400, -72.6619
+East Kansas, 43.0578, -73.1189
+East Lyndon, 44.5197, -71.9583
+East Middlebury, 43.9733, -73.1067
+East Monkton, 44.2089, -73.1150
+East Montpelier, 44.2711, -72.4875
+East Montpelier Center, 44.2836, -72.5258
+East Orange, 44.0947, -72.3419
+East Peacham, 44.3381, -72.1578
+East Pittsford, 43.6711, -72.9433
+East Poultney, 43.5264, -73.2050
+East Putney, 42.9939, -72.4839
+East Randolph, 43.9400, -72.5556
+East Richford, 45.0111, -72.5864
+East Roxbury, 44.0797, -72.6522
+East Rupert, 43.2731, -73.1256
+East Ryegate, 44.2050, -72.0617
+East Saint Johnsbury, 44.4386, -71.9461
+East Sheldon, 44.8989, -72.8744
+East Shoreham(Shoreham Station), 43.8603, -73.2533
+East Sutton Ridge, 44.6333, -72.0333
+East Thetford, 43.8117, -72.1892
+East Topsham, 44.1211, -72.2333
+East Wallingford, 43.4494, -72.8764
+East Warren, 44.1094, -72.8203
+East Wells, 43.4217, -73.1417
+Ecole Champlain, 44.2417, -73.2969
+Eden, 44.7072, -72.5461
+Eden Mills, 44.7069, -72.5461
+Edgewater, 44.3236, -72.3347
+Egypt(Caledonia), 44.5742, -71.9878
+Egypt(Franklin), 44.7833, -72.8667
+Elmore, 44.5000, -72.5000
+Ely, 43.8833, -72.1833
+Emerson, 43.8408, -72.7975
+English Mills, 43.6492, -72.5608
+Enosburg Center, 44.8833, -72.7553
+Enosburg Falls, 44.9069, -72.8069
+Essex, 44.5119, -73.0600
+Essex Junction, 44.4906, -73.1114
+Ethan Allen Shopping Center, 44.5000, -73.1833
+Evansville, 44.8031, -72.1308
+Ewells Mills, 44.3600, -72.1719
+Fair Haven, 43.5947, -73.2661
+Fairfax, 44.6653, -73.0092
+Fairfax Falls, 44.6503, -72.9883
+Fairfield, 44.8019, -72.9461
+Fairground, 44.8833, -72.9500
+Fairlee, 43.9075, -72.1439
+Fanny Allen Hospital, 44.4967, -73.1594
+Farmingdale, 43.9647, -73.1356
+Fays Corner, 44.4017, -73.0417
+Fayston, 44.2167, -72.8500
+Fayville, 43.0061, -73.1119
+Felchville, 43.4564, -72.5383
+Ferdinand, 44.7333, -71.7667
+Fernville, 43.8608, -73.0683
+Ferrisburg, 44.2056, -73.2467
+Fieldsville, 43.5386, -72.4439
+Fletcher, 44.6833, -72.9142
+Florence, 43.7164, -73.0619
+Folsom, 44.5842, -71.9808
+Fonda, 44.8714, -73.0981
+Forest Dale, 43.8278, -73.0542
+Foxville, 44.1372, -72.4828
+Franklin, 44.9819, -72.9167
+Freedleyville, 43.2575, -73.0083
+French Hollow, 43.1792, -72.8822
+Gageville, 43.1333, -72.4500
+Gallup Mills, 44.5750, -71.7847
+Garfield, 44.6025, -72.5367
+Gassetts, 43.3244, -72.6072
+Gaysville, 43.7783, -72.6994
+Gebbie Corner, 44.6319, -72.2853
+Georgia Center, 44.7275, -73.1181
+Georgia Plains, 44.7211, -73.1644
+Gilberts Tannery, 44.8625, -72.7606
+Gilman, 44.4122, -71.7228
+Glover, 44.7044, -72.2142
+Goodrich Corner, 44.0964, -73.3794
+Goodrich Four Corners, 43.7550, -72.2797
+Goose City, 42.9611, -72.7919
+Goose Green, 44.0167, -72.2833
+Gordon Landing, 44.6886, -73.3472
+Gorhamtown, 43.5728, -73.1911
+Goshen(Addison), 43.8494, -73.0225
+Goshen(Orange), 44.0492, -72.1486
+Goslants Mill, 44.4644, -72.2197
+Goulds Mill, 43.2711, -72.4497
+Grafton, 43.1717, -72.6067
+Grahamville, 43.4197, -72.7072
+Granby, 44.5706, -71.7592
+Grand Isle, 44.7225, -73.2928
+Grand Isle Station, 44.7006, -73.3297
+Graniteville, 44.1511, -72.4933
+Granville, 43.9847, -72.8467
+Green Bay, 44.3047, -72.2028
+Green Mountain, 44.4000, -73.0000
+Green River, 42.7758, -72.6686
+Greenbush, 43.4169, -72.5183
+Greens Corners, 44.8603, -73.0328
+Greensboro, 44.5764, -72.2961
+Greensboro Bend, 44.5489, -72.2653
+Groton, 44.2103, -72.1958
+Grout, 43.0833, -72.4500
+Grove, 42.7528, -72.7106
+Guildhall, 44.5650, -71.5603
+Guilford, 42.8178, -72.5769
+Guilford Center, 42.7922, -72.6253

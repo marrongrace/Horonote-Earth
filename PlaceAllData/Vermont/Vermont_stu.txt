@@ -1,0 +1,145 @@
+Salisbury, 43.8964, -73.1003
+Salisbury Station, 43.9181, -73.1614
+Samsonville, 44.9236, -72.7331
+Sanderson Corner, 44.6711, -72.9742
+Sandgate, 43.1481, -73.1994
+Satans Kingdom, 43.8764, -73.0647
+Saxtons River, 43.1378, -72.5103
+Scottsville, 43.3925, -73.0083
+Searsburg, 42.8903, -72.9528
+Shadow Lake, 44.7000, -72.1833
+Shady Rill, 44.3442, -72.5897
+Shaftsbury, 43.0086, -73.1917
+Shaftsbury Center, 42.9825, -73.2069
+Sharon, 43.7844, -72.4547
+Shawville, 44.9197, -72.9661
+Sheddsville, 43.4892, -72.4972
+Sheffield, 44.6019, -72.1144
+Sheffield Square, 44.6225, -72.1572
+Shelburne, 44.3806, -73.2281
+Shelburne Falls, 44.3706, -73.2158
+Shelburne Road Section, 44.4500, -73.2000
+Sheldon, 44.8817, -72.9433
+Sheldon Junction, 44.9017, -72.9481
+Sheldon Springs, 44.9061, -72.9781
+Sherburne Center, 43.6592, -72.7744
+Shipman Hill, 44.5269, -73.2069
+Shoreham, 43.8936, -73.3164
+Shrewsbury, 43.5089, -72.8672
+Simmons Hill, 44.8603, -71.5886
+Simonsville, 43.2578, -72.7164
+Simpsonville, 43.0725, -72.6503
+Skeels Corner, 44.8989, -73.0669
+Smith Corner, 44.4667, -72.2717
+Smith Four Corners, 44.5000, -72.3667
+Smithville, 43.3881, -72.6683
+Sodom, 42.9361, -73.2661
+Somerset, 42.9503, -72.9869
+South Albany, 44.6914, -72.3125
+South Alburg, 44.8875, -73.2789
+South Barre, 44.1769, -72.5061
+South Burlington, 44.4669, -73.1714
+South Cabot, 44.3675, -72.2761
+South Cambridge, 44.6100, -72.8108
+South Corinth, 44.0161, -72.2331
+South Danville, 44.3772, -72.1217
+South Dorset, 43.2225, -73.0739
+South Duxbury, 44.2486, -72.7869
+South End, 43.3172, -72.9931
+South Franklin, 44.9114, -72.8667
+South Hero, 44.6453, -73.3028
+South Hinesburg, 44.2922, -73.0703
+South Lincoln, 44.0714, -72.9731
+South Londonderry, 43.1928, -72.8147
+South Lunenburg, 44.4292, -71.6797
+South Newbury, 44.0461, -72.0853
+South Newfane, 42.9381, -72.7058
+South Newport, 44.8803, -72.3361
+South Northfield, 44.1153, -72.6547
+South Peacham, 44.3147, -72.1664
+South Pomfret, 43.6650, -72.5400
+South Poultney, 43.4756, -73.2364
+South Randolph, 43.8947, -72.5767
+South Reading, 43.4742, -72.5897
+South Richford, 44.9342, -72.6522
+South Royalton, 43.8208, -72.5217
+South Ryegate, 44.1883, -72.1414
+South Shaftsbury, 42.9464, -73.2111
+South Starksboro, 44.1625, -73.0142
+South Strafford, 43.8353, -72.3667
+South Tunbridge, 43.8553, -72.5033
+South Vernon, 42.7269, -72.4650
+South Vershire, 43.9222, -72.3172
+South Walden, 44.4744, -72.2903
+South Wallingford, 43.4128, -72.9931
+South Wardsboro, 43.0114, -72.7839
+South Washington, 44.0281, -72.4133
+South Wheelock, 44.5333, -72.0000
+South Windham, 43.1281, -72.7117
+South Woodbury, 44.4150, -72.4219
+South Woodstock, 43.5656, -72.5328
+Spoonerville, 43.3119, -72.5469
+Springfield, 43.2983, -72.4828
+St Albans, 44.8108, -73.0836
+St Albans Bay, 44.8078, -73.1397
+St Albans Hill, 44.8167, -73.0833
+St George, 44.3833, -73.1333
+St Johnsbury, 44.4192, -72.0156
+St Johnsbury Center, 44.4567, -72.0161
+St Rocks, 44.8508, -72.9447
+Stacy Crossroads, 43.7550, -73.3100
+Stamford, 42.7561, -73.0683
+Stannard, 44.5422, -72.2147
+Starksboro, 44.2272, -73.0578
+Starr Farm Beach, 44.5103, -73.2739
+Stevens, 44.5981, -71.5611
+Stevens Mills, 44.9953, -72.6144
+Stevensville, 44.5050, -72.8669
+Stockbridge, 43.7861, -72.7542
+Stowe, 44.4653, -72.6850
+Stowe Fork, 44.5022, -72.7567
+Strafford, 43.8664, -72.3783
+Stratton, 43.0428, -72.9114
+Stratton Mountain, 43.2000, -72.8167
+Stump Station, 43.9000, -73.3167
+Sudbury, 43.7992, -73.2050
+Summer Point, 44.1667, -73.2500
+Summit, 43.4500, -72.8167
+Sunderland, 43.1133, -73.1036
+Sunmit, 44.6903, -72.0578
+Sutton, 44.6331, -72.0261
+Swanton, 44.9181, -73.1247
+Swanton Junction, 44.8778, -73.0992
+Tafts Corner, 43.6333, -72.4667
+Taftsville, 43.6306, -72.4694
+Talcville, 43.8586, -72.8058
+Tarbellville, 43.4086, -72.8417
+Taylor Bridge, 44.4842, -72.2931
+Taylorville, 44.5000, -72.3667
+Texas, 44.4178, -71.8250
+The Bluffs, 44.9333, -72.2167
+The Four Corners, 44.5942, -72.2297
+The Island, 43.2544, -72.7953
+Thetford, 43.8286, -72.2467
+Thetford Hill, 43.8194, -72.2292
+Thompson's Point, 44.3167, -73.2500
+Thompsonburg, 43.2078, -72.7806
+Tice, 44.9797, -72.0356
+Tillotson Mill, 44.7819, -72.5181
+Tinmouth, 43.4486, -73.0500
+Tolman Corner, 44.5675, -72.3072
+Topsham, 44.1333, -72.2500
+Topsham Four Corners, 44.0989, -72.2250
+Townshend, 43.0472, -72.6681
+Trow Hill, 44.2000, -72.5000
+Troy, 44.9014, -72.4019
+Tunbridge, 43.8908, -72.4917
+Tupper, 43.8072, -72.7853
+Twin Orchards, 44.4372, -73.2106
+Tyson, 43.4000, -72.7000
+Una Bella, 42.8833, -73.2000
+Underhill, 44.5258, -72.9456
+Underhill Center, 44.5075, -72.9000
+Union Village, 43.7886, -72.2558
+Upper Graniteville, 44.1417, -72.4769
+Upper Narrows, 44.4167, -72.2000

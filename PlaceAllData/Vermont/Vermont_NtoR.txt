@@ -1,0 +1,161 @@
+Nashville, 44.4519, -72.9389
+Nelsons Corner, 43.4103, -72.4900
+Neshobe Beach, 43.6392, -73.2089
+Nevesville(Walden P O), 44.4500, -72.2231
+New Boston, 43.8208, -72.7647
+New Haven, 44.1244, -73.1542
+New Haven Junction, 44.1233, -73.1842
+New Haven Mills, 44.0917, -73.1092
+Newark, 44.7000, -71.9167
+Newark Hollow, 44.6997, -71.9294
+Newbury, 44.0792, -72.0589
+Newbury Center, 44.1236, -72.1489
+Newfane, 42.9856, -72.6564
+Newport, 44.9364, -72.2056
+Newport Center, 44.9508, -72.3069
+North Bennington, 42.9303, -73.2431
+North Burlington, 44.4833, -73.2167
+North Calais, 44.3900, -72.4469
+North Cambridge, 44.6869, -72.8575
+North Chester, 43.2728, -72.5897
+North Chittenden, 43.7403, -72.9764
+North Clarendon, 43.5667, -72.9658
+North Concord, 44.4683, -71.8558
+North Danville, 44.4589, -72.0944
+North Derby, 45.0056, -72.1717
+North Dorset, 43.2839, -73.0028
+North Duxbury, 44.3583, -72.8294
+North Enosburg, 44.9203, -72.7578
+North Fairfax, 44.7606, -73.0625
+North Fayston, 44.2419, -72.8386
+North Ferrisburg, 44.2594, -73.2117
+North Hartland(Evarts Station), 43.5928, -72.3522
+North Hero, 44.8175, -73.2897
+North Hyde Park, 44.6706, -72.5986
+North Landgrove, 43.2597, -72.8492
+North Montpelier, 44.3036, -72.4469
+North Orwell, 43.8000, -73.3000
+North Pawlet, 43.3828, -73.2044
+North Peacham, 44.4167, -72.2000
+North Pomfret, 43.7228, -72.4803
+North Pownal, 42.7975, -73.2650
+North Randolph, 43.9739, -72.5564
+North Royalton, 43.8272, -72.5669
+North Rupert, 43.2994, -73.1461
+North Shaftsbury, 43.1333, -73.0667
+North Sheldon, 44.9106, -72.9075
+North Sherburne, 43.7103, -72.8278
+North Shrewsbury, 43.5289, -72.8275
+North Springfield, 43.3328, -72.5258
+North Thetford, 43.8431, -72.1861
+North Troy, 44.9944, -72.4003
+North Tunbridge, 43.9147, -72.4789
+North Underhill, 44.5853, -72.9328
+North Vernon, 42.7822, -72.5242
+North Westminster, 43.1189, -72.4556
+North Williston, 44.4669, -73.0467
+North Windham, 43.2175, -72.7403
+North Wolcott, 44.6111, -72.4608
+Northfield, 44.1511, -72.6569
+Northfield Center, 44.1347, -72.6614
+Northfield Falls, 44.1719, -72.6514
+Norton, 45.0100, -71.7953
+Norwich, 43.7153, -72.3083
+Notown, 43.6950, -72.7186
+Oakland, 44.7431, -73.0853
+Oil City, 43.8667, -72.3833
+Old Bennington, 42.8833, -73.2139
+Old Church, 43.9167, -72.6667
+Old City, 43.8803, -72.3683
+Olympus, 43.8333, -72.6333
+Orange, 44.1483, -72.4031
+Orchard Lane, 43.3000, -72.4833
+Orleans, 44.8117, -72.2036
+Orwell, 43.8039, -73.2983
+Packer Corner, 42.7389, -72.6436
+Pages Corner, 44.5347, -73.0753
+Palmer Corner, 44.0044, -73.3736
+Panton, 44.1486, -73.3408
+Paper Mill Village, 42.9117, -73.2361
+Passumpsic, 44.3767, -72.0281
+Pawlet, 43.3467, -73.1767
+Peach Four Corners, 44.0664, -72.0936
+Peacham, 44.3289, -72.1694
+Peacham Corner, 44.3400, -72.2689
+Pearl, 44.6875, -73.3272
+Peaseville, 43.2667, -72.6000
+Pedden Acres, 43.3000, -72.4833
+Pekin, 44.2833, -72.4167
+Perkinsville, 43.3736, -72.5142
+Perry, 44.6961, -72.0867
+Peru, 43.2297, -72.8983
+Peth, 43.9700, -72.6683
+Pierces Corner, 43.5411, -72.9544
+Pikes Falls, 43.0969, -72.8556
+Piper Crossing, 43.9689, -73.1653
+Pittsfield, 43.7722, -72.8133
+Pittsford, 43.7067, -73.0286
+Plainfield, 44.2781, -72.4269
+Pleasant Valley, 44.5925, -72.8631
+Plymouth, 43.5358, -72.7219
+Plymouth Kingdom, 43.5333, -72.7167
+Plymouth Union, 43.5300, -72.7392
+Podunk, 43.0086, -72.8592
+Point of Pines, 43.6228, -73.2311
+Pomfret, 43.7047, -72.5164
+Pompanoosuc, 43.7556, -72.2314
+Porter Hospital, 43.9997, -73.1694
+Post Mills, 43.8856, -72.2611
+Potash Bay, 44.1667, -73.2500
+Potash Point, 44.1667, -73.2500
+Pottersville, 44.5389, -72.4531
+Poultney, 43.5169, -73.2367
+Pownal, 42.7656, -73.2364
+Pownal Center, 42.7964, -73.2236
+Prindle Corners, 44.3014, -73.1622
+Proctor, 43.6606, -73.0361
+Proctorsville, 43.3822, -72.6389
+Prospect Hill, 43.6569, -72.9742
+Prosper, 43.6333, -72.5167
+Putnam Hosipital, 42.8742, -73.2072
+Putnamville, 44.3417, -72.5664
+Putney, 42.9747, -72.5222
+Quechee, 43.6461, -72.4189
+Queen City Park, 44.4433, -73.2206
+Ralston Corner, 44.4292, -71.8342
+Ramsey Corner, 44.5706, -72.1111
+Randolph, 43.9250, -72.6664
+Randolph Center, 43.9408, -72.6081
+Rawsonville, 43.1458, -72.8408
+Reading, 43.5000, -72.5667
+Readsboro, 42.7717, -72.9478
+Readsboro Falls, 42.8033, -72.9753
+Red Village, 44.5333, -72.0000
+Reedville, 43.2619, -72.6583
+Reid Hollow, 42.8103, -72.7192
+Rhode Island Corner, 44.3611, -73.0744
+Rices Mills, 43.8247, -72.2864
+Richford, 44.9969, -72.6717
+Richmond, 44.4053, -72.9933
+Richville(Addison), 43.8739, -73.2722
+Richville(Bennington), 43.1558, -73.0522
+Ricker Mills, 44.2386, -72.2397
+Ripton, 43.9736, -73.0344
+Riverside(Chittenden), 44.5203, -72.9481
+Riverside(Windsor), 43.7592, -72.7239
+Riverton, 44.2000, -72.6333
+Robinson, 43.8592, -72.8728
+Rochester, 43.8744, -72.8083
+Rock Landing, 44.1989, -73.3156
+Rockingham, 43.1875, -72.4894
+Rockville, 44.2456, -73.0647
+Rocky Dale, 44.1292, -73.0494
+Round Pond, 44.1833, -72.1500
+Roxbury, 44.0942, -72.7333
+Roxbury Flat, 44.0667, -72.7333
+Royalton, 43.8158, -72.5461
+Rupert, 43.2597, -73.2233
+Russellville, 43.4833, -72.8833
+Russtown, 43.6169, -72.3556
+Rutland, 43.6106, -72.9731
+Ryegate, 44.2083, -72.1042

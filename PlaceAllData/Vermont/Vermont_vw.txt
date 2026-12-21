@@ -1,0 +1,123 @@
+Vergennes, 44.1672, -73.2544
+Vermont Sanatorium, 43.7144, -73.0183
+Vernon, 42.7619, -72.5139
+Vershire, 43.9697, -72.3231
+Vershire Center, 43.9528, -72.3381
+Vershire Heights, 43.9875, -72.3694
+Victory, 44.5094, -71.8464
+Waits River, 44.0894, -72.2825
+Waitsfield, 44.1900, -72.8253
+Waitsfield Common, 44.1900, -72.7981
+Walden, 44.4833, -72.2500
+Walden Heights, 44.4522, -72.2575
+Wallingford, 43.4717, -72.9778
+Wallispond, 45.0000, -71.5333
+Walnut Ledge, 44.6000, -73.1975
+Waltham, 44.1333, -73.2333
+Wardsboro, 43.0417, -72.7917
+Wardsboro Center, 43.0361, -72.8083
+Warren, 44.1119, -72.8564
+Warrens Gore, 44.9167, -71.8667
+Washington, 44.1056, -72.4331
+Washington Heights, 44.0897, -72.4594
+Waterbury, 44.3378, -72.7567
+Waterbury Center, 44.3781, -72.7164
+Waterford, 44.3833, -71.9500
+Waterville, 44.6903, -72.7694
+Weathersfield, 43.3833, -72.4667
+Weathersfield Bow, 43.3539, -72.4078
+Websterville, 44.1606, -72.4700
+Wells, 43.4172, -73.2047
+Wells River, 44.1542, -72.0475
+Wenlock, 44.7764, -71.7536
+West Addison, 44.0817, -73.3947
+West Arlington, 43.1033, -73.2131
+West Barnet, 44.3100, -72.1378
+West Berkshire, 44.9892, -72.8142
+West Berlin, 44.2000, -72.6333
+West Bolton, 44.4456, -72.8983
+West Braintree, 43.9722, -72.7472
+West Branch, 44.4742, -72.7164
+West Brattleboro, 42.8558, -72.6036
+West Bridgewater, 43.6000, -72.7492
+West Bridport, 43.9567, -73.3964
+West Brookfield, 44.0208, -72.6725
+West Burke, 44.6414, -71.9792
+West Castleton, 43.6589, -73.2322
+West Charleston, 44.8989, -72.0600
+West Corinth, 44.0414, -72.3364
+West Cornwall, 43.9436, -73.2350
+West Danville, 44.4094, -72.1956
+West Derby, 44.9333, -72.2167
+West Dover, 42.9392, -72.8533
+West Dummerston, 42.9264, -72.6158
+West Enosburg, 44.8719, -72.7983
+West Fairlee, 43.9092, -72.2636
+West Fairlee Center, 43.9433, -72.2258
+West Fletcher, 44.7050, -72.9372
+West Georgia, 44.7025, -73.1544
+West Glover, 44.7283, -72.2244
+West Groton, 44.2181, -72.2439
+West Guilford, 42.8083, -72.6639
+West Halifax, 42.7872, -72.7711
+West Hartford, 43.7122, -72.4181
+West Haven, 43.6514, -73.3478
+West Hill, 44.8647, -72.6600
+West Jamaica, 43.0683, -72.8519
+West Lincoln, 44.1189, -73.0206
+West Milton, 44.6306, -73.1722
+West Newbury, 44.0644, -72.1253
+West Norwich, 43.7633, -72.3733
+West Pawlet, 43.3536, -73.2525
+West Rupert, 43.2386, -73.2433
+West Rutland, 43.5931, -73.0456
+West Salisbury, 43.9228, -73.1517
+West Sandgate, 43.1628, -73.2464
+West Settlement, 44.6200, -72.7217
+West Springfield, 43.2911, -72.5222
+West Swanton, 44.9689, -73.2128
+West Tinmouth, 43.4189, -73.1197
+West Topsham, 44.1150, -72.3122
+West Townshend, 43.0842, -72.7122
+West View, 44.6256, -73.1369
+West Wardsboro, 43.0294, -72.8531
+West Waterford, 44.3575, -71.9561
+West Windsor, 43.4833, -72.4833
+West Woodstock, 43.6169, -72.5425
+Westfield, 44.8894, -72.4289
+Westford, 44.6119, -73.0092
+Westminster, 43.0678, -72.4592
+Westminster Station, 43.0856, -72.4397
+Westminster West, 43.0639, -72.5411
+Westmore, 44.7714, -72.0553
+Weston, 43.2911, -72.7936
+Weston Priory, 43.2833, -72.8000
+Weybridge, 44.0664, -73.2161
+Weybridge Hill, 44.0383, -73.2136
+Wheelock, 44.5881, -72.0889
+White River Junction, 43.6489, -72.3197
+Whites Corner, 44.4122, -71.8850
+Whitesville, 43.3917, -72.5947
+Whiting, 43.8639, -73.2008
+Whitingham, 42.7892, -72.8856
+Whitneyville, 42.7939, -72.7433
+Wilder, 43.6728, -72.3092
+Williamstown, 44.1217, -72.5419
+Williamsville, 42.9467, -72.6794
+Williamsville Station, 42.9469, -72.6419
+Williston, 44.4375, -73.0686
+Williston Road Section, 44.4667, -73.1667
+Willow Point, 44.0225, -73.4006
+Wilmington, 42.8683, -72.8719
+Windham, 43.1792, -72.7264
+Windsor, 43.4803, -72.3853
+Winhall, 43.1667, -72.9333
+Winooski, 44.4914, -73.1861
+Winooski Park, 44.5000, -73.1833
+Wolcott, 44.5464, -72.4589
+Woodbury, 44.4408, -72.4169
+Woodford, 42.8803, -73.0800
+Woodford Hollow, 42.8833, -73.2000
+Woodstock, 43.6242, -72.5189
+Worcester, 44.3736, -72.5503
+Wrightsville, 44.3114, -72.5792
