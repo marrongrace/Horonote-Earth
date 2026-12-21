@@ -1,0 +1,144 @@
+Maca, 10.4667, -66.8000
+Macarao, 10.4333, -67.0333
+Machiques, 10.0667, -72.5667
+Macuro, 10.6500, -61.9333
+Macuto, 10.6167, -66.8833
+Maiquetía, 10.6000, -66.9500
+Mamera, 10.4500, -66.9833
+Mantecal, 7.5500, -69.1500
+Mapire, 7.7500, -64.7000
+Maracaibo, 10.6667, -71.6167
+Maracay, 10.2500, -67.6000
+Maripa, 7.4333, -65.1500
+Maroa, 2.7167, -67.5500
+Maturín, 9.7500, -63.1833
+Mene de Mauroa, 10.7167, -71.0167
+Mene Grande, 9.8167, -70.9333
+Moitaco, 8.0167, -64.3500
+Montalbancito, 10.4667, -66.9833
+Morganito, 5.0667, -67.7333
+Morón, 10.4833, -68.1833
+Motatán, 9.4000, -70.6000
+Mucuchíes, 8.7500, -70.9167
+Mérida, 8.6000, -71.1333
+Naranjal, 10.4667, -67.0333
+Nirgua, 10.1500, -68.5667
+Ocumare del Tuy, 10.1167, -66.7667
+Onoto, 9.6000, -65.2000
+Ortiz, 9.6167, -67.2833
+Ospino, 9.3000, -69.4500
+Palmar de Cariaco, 10.5667, -66.9167
+Palmarito, 7.6167, -70.1667
+Palo Negro, 10.1833, -67.5500
+Papelón, 10.4500, -66.7833
+Paraguaipoa, 11.3500, -71.9500
+Parapara, 9.7333, -67.3000
+Pariaguán, 8.8500, -64.7167
+Pedernales, 9.9667, -62.2667
+Pedregal, 11.0167, -70.1333
+Petare, 10.4833, -66.8167
+Porlamar, 10.9500, -63.8500
+Pozuelos, 10.1833, -64.6500
+Pregonero, 8.0167, -71.7667
+Pueblo Nuevo, 11.9667, -69.9167
+Puerto Ayacucho, 5.6667, -67.5833
+Puerto Cabello, 10.4667, -68.0167
+Puerto Cumarebo, 11.4833, -69.3500
+Puerto de Nutrias, 8.0833, -69.3000
+Puerto la Cruz, 10.2167, -64.6333
+Puerto Páez, 6.2167, -67.4667
+Puerto Píritu, 10.0667, -65.0500
+Punta de Mata, 9.7167, -63.6333
+Punta de Piedras, 10.9000, -64.1000
+Punto Fijo, 11.7000, -70.2167
+Píritu(Portuguesa), 9.3833, -69.2000
+Píritu(Falcon), 11.3667, -69.1333
+Quiriquire, 9.9833, -63.2167
+Quíbor, 9.9333, -69.6167
+Rosario, 10.3167, -72.3167
+Rubio, 7.7167, -72.3667
+Río Caribe, 10.7000, -63.1167
+Río Grande, 10.5833, -66.9500
+Sabana de Mendoza, 9.4333, -70.7667
+Sabaneta, 8.7667, -69.9333
+Sacupana, 8.5833, -61.6500
+Samariapo, 5.2500, -67.8000
+San Antonio de Galipán, 10.5500, -66.8833
+San Antonio de Tamanaco, 9.6833, -66.0500
+San Antonio del Golfo, 10.4500, -63.8333
+San Antonio del Táchira, 7.8333, -72.4500
+San Carlos, 9.6667, -68.6000
+San Carlos de Río Negro, 1.9167, -67.0667
+San Carlos del Zulia, 9.0167, -71.9167
+San Cristóbal, 7.7667, -72.2333
+San Felipe, 10.3333, -68.7333
+San Fernando de Apure, 7.9000, -67.4667
+San Fernando de Atabapo, 4.0500, -67.7000
+San José, 10.5667, -66.9500
+San José de Galipán, 10.5833, -66.9000
+San José de Gauribe, 9.8667, -65.8000
+San José de Guanipa, 8.9000, -64.1500
+San José de Río Chico, 10.3000, -65.9833
+San José de Tiznados, 9.3833, -67.5500
+San Juan de Colón, 8.0333, -72.2667
+San Juan de Dios, 10.5833, -66.9167
+San Juan de los Cayos, 11.1667, -68.4167
+San Juan de los Morros, 9.9167, -67.3500
+San Juan de Payara, 7.6500, -67.6000
+San Lorenzo, 9.7833, -71.0667
+San Luis, 11.1167, -69.7000
+San Mateo, 9.7500, -64.5500
+San Pedro, 8.8333, -71.9667
+San Rafael, 10.9667, -71.7333
+San Timoteo, 9.8000, -71.0667
+San Tomé, 8.9667, -64.1333
+Santa Ana de Barcelona, 9.3167, -64.6500
+Santa Bárbara(Amazonas), 3.9500, -67.1000
+Santa Bárbara(Barinas), 7.7833, -71.1667
+Santa Cruz(Distrito Federal), 10.4333, -67.0167
+Santa Cruz(Merida), 8.4167, -71.6500
+Santa Elena de Uairén, 4.6167, -61.1333
+Santa Lucía, 8.1167, -69.7667
+Santa María de Ipire, 8.8167, -65.3167
+Santa Rita, 10.5333, -71.5333
+Santa Rosa(Miranda), 10.5000, -66.7667
+Santa Rosa(Barinas), 8.4333, -69.4000
+Santa Rosa de Amanadona, 1.4833, -66.9167
+Santa Rosalía, 9.0333, -69.0167
+Santa Teresa del Tuy, 10.2333, -66.6667
+Santo Tomás, 8.8833, -64.5500
+Sarare, 9.7833, -69.1667
+Sinamaica, 11.0833, -71.8500
+Siquisique, 10.5667, -69.7000
+Soledad, 8.1667, -63.5667
+Tanaguarena, 10.6167, -66.8167
+Temblador, 8.9833, -62.7333
+Timotes, 8.9833, -70.7333
+Tinaco, 9.7000, -68.4333
+Tinaquillo, 9.9167, -68.3000
+Tocuyo de la Costa, 11.0333, -68.3833
+Torunos, 8.5000, -70.0667
+Tovar, 8.3333, -71.7667
+Trujillo, 9.3667, -70.4333
+Tucacas, 10.8000, -68.3167
+Tucupido, 9.2833, -65.7833
+Tucupita, 9.0667, -62.0500
+Tumeremo, 7.3000, -61.5000
+Táriba, 7.8167, -72.2167
+Tía Juana, 10.2667, -71.3667
+Upata, 8.0167, -62.4000
+Uracoa, 9.0000, -62.3500
+Ureña, 7.9167, -72.4667
+Valencia, 10.1833, -68.0000
+Valera, 9.3167, -70.6167
+Valle de Guanape, 9.9000, -65.6833
+Valle de la Pascua, 9.2167, -66.0000
+Victorino, 2.8000, -67.8333
+Villa Bruzual, 9.3333, -69.1000
+Villa de Cura, 10.0333, -67.4833
+Yaguaraparo, 10.5667, -62.8167
+Yaritagua, 10.0833, -69.1333
+Yavita, 2.9167, -67.4333
+Yoco, 10.6000, -62.4000
+Yumare, 10.6167, -68.6833
+Zaraza, 9.3500, -65.3167
