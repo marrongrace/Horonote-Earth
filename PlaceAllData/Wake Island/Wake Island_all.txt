@@ -1,0 +1,9 @@
+Flipper Point, 19.3000, 166.5833
+Heel Point, 19.3167, 166.6167
+Kuku Point, 19.3000, 166.5667
+Peacock Point, 19.2667, 166.6167
+Peale Island, 19.3167, 166.5833
+Settlement, 19.3000, 166.6167
+Toki Point, 19.3167, 166.5833
+Wake Island, 19.2833, 166.6167
+Wilkes Island, 19.3000, 166.5667
