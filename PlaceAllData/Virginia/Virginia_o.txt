@@ -1,0 +1,173 @@
+O'Neal, 38.3461, -78.2678
+Oak, 37.4000, -76.9167
+Oak Corner, 37.9969, -77.3167
+Oak Forest(Cumberland), 37.5000, -78.2500
+Oak Forest(Hanover), 37.6753, -77.3519
+Oak Grove(Suffolk), 36.6603, -76.8450
+Oak Grove(Carroll), 36.7822, -80.9028
+Oak Grove(Loudoun), 38.9839, -77.4042
+Oak Grove(Montgomery), 37.1133, -80.3667
+Oak Grove(Northumberland), 37.8333, -76.4333
+Oak Grove(Washington), 36.6444, -82.1803
+Oak Grove(Westmoreland), 38.1817, -76.9972
+Oak Grove(Chesapeake), 36.7325, -76.2403
+Oak Hall, 37.9333, -75.5500
+Oak Hill(Albemarle), 38.0050, -78.5233
+Oak Hill(Augusta), 38.0508, -78.9242
+Oak Hill(Grayson), 36.5989, -81.3381
+Oak Hill(Henrico), 37.5628, -77.3994
+Oak Hill(Page), 38.7344, -78.4131
+Oak Hill(Pittsylvania), 36.5544, -79.5969
+Oak Hill Corner, 37.1592, -77.0697
+Oak Level(Halifax), 36.7667, -78.9333
+Oak Level(Henry), 36.8153, -79.9358
+Oak Park, 38.8025, -77.0894
+Oak Ridge(Fairfax), 38.9167, -77.2333
+Oak Ridge(Pittsylvania), 36.5814, -79.5461
+Oak Row, 38.0600, -76.8822
+Oak Shade, 38.5814, -77.7892
+Oak Valley, 38.9167, -77.2333
+Oak Valley Estates, 38.9167, -77.2333
+Oak View, 37.6000, -77.4833
+Oakcrest, 38.8453, -77.0586
+Oakdale, 37.7361, -79.5969
+Oakdale Farms, 36.9219, -76.2572
+Oakhurst, 37.2167, -77.4333
+Oakland(Suffolk), 36.8514, -76.5900
+Oakland(Henrico), 37.4969, -77.4056
+Oakland(Louisa), 38.0883, -78.0458
+Oakland Park, 37.5106, -75.8217
+Oaklette, 36.8267, -76.2386
+Oakley(Essex), 37.7747, -76.7553
+Oakley(Roanoke), 37.2833, -80.0500
+Oakley Landing, 37.7986, -76.6528
+Oakpark, 38.3667, -78.1603
+Oakridge, 36.7333, -76.5833
+Oakridge Estates(Suffolk), 36.7333, -76.5833
+Oakridge Estates(Prince William), 38.7833, -77.4667
+Oakton, 38.8808, -77.3011
+Oaktree(Loudoun), 39.0000, -77.4000
+Oaktree(York), 37.3333, -76.7050
+Oakville, 37.4317, -78.8564
+Oakwood(Rockingham), 38.5186, -78.7181
+Oakwood(Arlington), 38.8972, -77.1628
+Oakwood(Buchanan), 37.2133, -82.0064
+Oakwood(Fairfax), 38.7186, -77.0958
+Oakwood Forest, 37.7978, -80.0083
+Oatlands, 39.1167, -77.5667
+Occoquan, 38.6836, -77.2606
+Occupacia, 38.0403, -77.0178
+Ocean Park, 36.9092, -76.1017
+Ocean View, 36.9497, -76.2467
+Oceana, 36.8419, -76.0133
+Oceana Gardens, 36.8000, -76.0167
+Oceana Naval Air Station, 36.8167, -76.0333
+Oceanair, 36.9367, -76.2456
+Ocoonita, 36.7333, -83.1375
+Ocran, 37.6603, -76.3494
+Odricks Corner, 38.9386, -77.2317
+Office Hall, 38.2389, -77.1506
+Offutt Village, 38.8931, -77.1867
+Ogburn, 36.7967, -78.2261
+Oilville, 37.7039, -77.7856
+Olaf, 37.2833, -80.0500
+Old, 36.6167, -80.9500
+Old Bandana, 37.8914, -77.6656
+Old Church, 37.6444, -77.2214
+Old Cold Harbor, 37.5908, -77.2708
+Old Courthouse, 38.9139, -77.2381
+Old Creek Estates, 38.8500, -77.2500
+Old Dominion, 37.8275, -78.6664
+Old Dominion Gardens, 38.9439, -77.1917
+Old Glade Spring, 36.7692, -81.7808
+Old Gun, 37.5344, -77.5925
+Old Hall Landing, 37.8017, -77.0925
+Old Liberty, 36.6550, -79.8239
+Old Mill, 37.3908, -79.5042
+Old Orchard, 37.1072, -76.5453
+Old Somerset, 38.2236, -78.2203
+Old Tavern, 38.8314, -77.8122
+Old Trap, 38.1381, -77.5458
+Old Trower, 37.5917, -75.7058
+Old Well, 37.0833, -78.7500
+Olde Forge, 38.8500, -77.2500
+Olde Towne, 38.8167, -77.0833
+Oldewood, 38.9000, -77.2167
+Oldfield, 36.8667, -76.0000
+Oldhams, 38.0025, -76.6692
+Oldhouse Landing, 37.4197, -77.0253
+Oldtown, 36.6550, -80.9586
+Olean, 37.3906, -80.6597
+Olinger, 36.8172, -82.8647
+Olive(Portsmouth), 36.8167, -76.3500
+Olive(Caroline), 38.2194, -77.4414
+Oliver, 37.8581, -77.5331
+Oliver Estates, 39.0000, -77.2500
+Oliver Landing, 37.3100, -76.5561
+Olivers Corner, 38.2058, -77.6561
+Olney Corner, 38.2344, -77.3267
+Omaha, 37.0975, -82.4347
+Omega, 36.6717, -78.8069
+Onan, 37.9881, -78.8244
+Onancock, 37.7117, -75.7494
+Onemo, 37.3956, -76.2731
+Onley, 37.6908, -75.7164
+Ontario, 36.9883, -78.4864
+Opal, 38.6208, -77.8003
+Opequon, 39.1572, -78.2469
+Ophelia, 37.9100, -76.2839
+Opie, 36.7686, -78.1831
+Oral Oaks, 36.9150, -78.1961
+Oranda, 39.0275, -78.3336
+Orange, 38.2453, -78.1111
+Orange Hunt, 38.7500, -77.2000
+Orapax Farms, 37.5336, -77.2058
+Orbit, 36.8167, -76.7500
+Orchid, 37.8289, -77.8956
+Ordinary, 37.3153, -76.5136
+Ordsburg, 36.9503, -77.8756
+Ore Bank, 37.6833, -78.3333
+Oregon Acres, 36.8167, -76.3575
+Oreton, 36.8156, -82.7817
+Orgainville, 36.7175, -78.5850
+Oriana, 37.1336, -76.5253
+Oriskany, 37.6164, -79.9839
+Orkney Springs, 38.7953, -78.8147
+Orlando, 36.7333, -76.5833
+Orlean, 38.7497, -77.9622
+Orleans Village, 38.8167, -77.1500
+Oronoco, 37.7372, -79.2539
+Osaka, 36.9469, -82.8108
+Osborn Landing, 37.4136, -76.9689
+Osborn Rock, 36.8961, -82.5847
+Osbornes Chapel, 36.6333, -83.0500
+Osborns Gap, 37.1500, -82.4500
+Osborns Store, 36.9667, -81.6333
+Osbos, 37.4500, -79.5167
+Osceola, 36.6731, -81.8628
+Osso, 38.3097, -77.2308
+Otey, 37.1667, -80.2500
+Othma, 37.7725, -77.9800
+Otter Hill, 37.2578, -79.4481
+Otter River, 37.1500, -79.3000
+Otterville, 37.4308, -79.4861
+Ottobine, 38.4314, -79.0397
+Ottoman, 37.7017, -76.5203
+Overall, 38.8061, -78.3478
+Overlee Knolls, 38.8894, -77.1481
+Overton, 37.9572, -78.4678
+Owen Corner, 36.6425, -82.4944
+Owens(Sussex), 36.8536, -77.4247
+Owens(Botetourt), 37.6183, -79.8219
+Owens(King George), 38.3386, -77.0867
+Owens Landing, 37.2822, -76.0108
+Owensville, 38.1011, -78.5753
+Owenton, 37.8836, -77.1006
+Ox Hill, 38.9000, -77.4333
+Ox Place, 36.8394, -82.6650
+Oxford, 37.5392, -77.5481
+Oxford Ford, 36.6619, -83.1011
+Oxford Furnace, 37.3756, -79.0414
+Oyster, 37.2864, -75.9228
+Oyster Point, 37.1053, -76.5078
+Ozeana, 37.8250, -76.8017

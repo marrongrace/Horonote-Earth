@@ -1,0 +1,647 @@
+Sabot, 37.6131, -77.7472
+Saddlers Crossroads, 36.9047, -76.9478
+Sadler Heights, 36.7650, -76.5914
+Sago, 36.8886, -79.6414
+Salem(Page), 38.6442, -78.5481
+Salem(Salem), 37.2933, -80.0550
+Salem(Virginia Beach), 36.7894, -76.1250
+Salem(Culpeper), 38.5172, -78.0792
+Sales Corner, 38.1828, -77.3044
+Salisbury(Chesterfield), 37.4833, -77.5667
+Salisbury(Botetourt), 37.6075, -79.7825
+Salona Village, 38.9392, -77.1689
+Salt Creek, 37.5067, -79.2214
+Saltpetre, 37.6333, -79.8000
+Saltville, 36.8814, -81.7622
+Saluda, 37.6058, -76.5953
+Saluda Landing, 37.6222, -76.5817
+Salvation Army Hospital, 37.5647, -77.4175
+Salvia, 37.9492, -77.1331
+Sam, 37.2397, -81.3411
+Samos, 37.7006, -76.6383
+Sampson, 38.1739, -78.8478
+Samuel Miller, 37.9833, -78.7167
+Samuels Corner, 38.1722, -77.2578
+Sanburne Park, 37.5208, -77.3375
+Sand Lick, 37.1500, -82.2833
+Sandbridge Beach, 36.7458, -75.9444
+Sandidges, 37.6639, -79.1400
+Sandston, 37.5233, -77.3161
+Sandy Bottom(Rockingham), 38.3508, -78.5775
+Sandy Bottom(Suffolk), 36.8717, -76.5450
+Sandy Fork, 36.6147, -78.6094
+Sandy Hook, 37.7525, -77.9128
+Sandy Landing, 36.5786, -76.9094
+Sandy Level, 36.5667, -79.7333
+Sandy Point(Westmoreland), 38.0606, -76.5336
+Sandy Point(Northumberland), 37.8200, -76.3081
+Sandy River, 36.7231, -79.6517
+Sandybottom, 37.4131, -77.0447
+Sanford, 37.9250, -75.6647
+Sangerville, 38.3886, -79.0836
+Sanville, 36.7197, -80.0594
+Sapony, 36.9667, -77.6167
+Sarah, 37.3886, -76.2822
+Saratoga(Fairfax), 38.7833, -77.2000
+Saratoga(Clarke), 39.0831, -78.0597
+Saratoga Place, 36.7167, -76.6000
+Sardis, 37.6214, -79.1131
+Sassafras, 37.4067, -76.6069
+Saumsville, 38.9356, -78.4994
+Saunders(Richmond), 37.5500, -77.4500
+Saunders(Suffolk), 36.6400, -76.5758
+Savage Crossing, 36.7333, -76.5833
+Savage Town, 37.5519, -75.8017
+Savageville, 37.6808, -75.7572
+Savedge, 37.1336, -77.0194
+Sawmill Corner, 37.2400, -76.6006
+Saxe, 36.9297, -78.6636
+Saxis, 37.9239, -75.7222
+Sayersville, 37.1828, -81.6181
+Scaggs Ford, 37.0044, -80.4614
+Scarboroughs Neck, 37.5333, -75.8667
+Scenic Park, 36.6000, -82.1833
+Schenck Estates, 37.3317, -76.7122
+Schley, 37.3894, -76.4553
+Schneider Crossroads, 38.8814, -77.4858
+Scholfield, 37.1028, -78.3250
+Schoolfield, 36.5636, -79.4275
+Schuyler, 37.7922, -78.6986
+Scotchtown, 37.8442, -77.5869
+Scotland, 37.1836, -76.7867
+Scotland Landing, 37.6886, -76.9675
+Scott, 38.9167, -77.8000
+Scott Addition, 36.7203, -81.9417
+Scott Ford, 36.7681, -82.1117
+Scottie Farms, 37.5333, -77.3167
+Scotts Corner, 37.8833, -76.6067
+Scotts Crossroad, 36.8156, -78.4044
+Scotts Fork, 37.3181, -77.8906
+Scottsburg, 36.7572, -78.7900
+Scottsville, 37.7986, -78.4958
+Scottswood, 36.7044, -76.9828
+Scrabble, 38.5819, -78.1597
+Screamersville, 37.3294, -77.3314
+Scruggs, 37.0797, -79.6619
+Scuffleburg, 38.9419, -77.9542
+Scuffletown, 38.2586, -78.2986
+Sea Pines, 36.8667, -76.0000
+Seaboard, 37.1403, -81.7825
+Seacock Corner, 36.8575, -76.9256
+Seaford, 37.1981, -76.4333
+Seaford Shores, 37.1925, -76.4219
+Sealston, 38.2614, -77.3322
+Seatack, 36.8414, -75.9967
+Seaview, 37.2617, -75.9461
+Seawright Spring, 38.2500, -78.9667
+Sebrell, 36.7836, -77.1278
+Sedalia, 37.4875, -79.4406
+Seddon, 37.1167, -81.1167
+Sedgefield, 37.0439, -76.4597
+Sedgefield Manor, 37.6000, -77.4833
+Sedley, 36.7758, -76.9844
+Selden, 37.3561, -76.4694
+Selma(Alleghany), 37.8064, -79.8483
+Selma(Staunton), 38.1622, -79.0753
+Selton, 36.9833, -82.2833
+Seminary, 36.8106, -82.8336
+Seminary Valley, 38.8183, -77.1178
+Seneca, 37.0931, -79.1264
+Seng Camp, 37.1833, -81.8000
+Senora, 37.6764, -76.5214
+Septa, 37.0083, -76.6986
+Seven Corners, 38.8719, -77.1556
+Seven Fountains, 38.8611, -78.3997
+Seven Mile Ford, 36.8103, -81.6297
+Seven Pines, 37.5203, -77.3031
+Seven Pines Villa, 37.5500, -77.3667
+Severn, 37.2942, -76.4158
+Severn Manor, 37.3069, -76.4711
+Sewells Gardens, 36.8964, -76.2456
+Shacklefords, 37.5514, -76.7325
+Shacklefords Fork, 37.5439, -76.7039
+Shad Landing, 37.9394, -75.6714
+Shadow, 37.3492, -76.2969
+Shadow Valley, 36.6000, -82.1833
+Shadowlawn Heights, 36.8667, -76.0000
+Shadwell, 38.0128, -78.3958
+Shady Grove(Halifax), 36.5978, -78.8442
+Shady Grove(Washington), 36.7236, -81.9697
+Shady Grove(Greene), 38.2603, -78.5928
+Shady Grove(Bedford), 37.3197, -79.7214
+Shady Grove Corner, 38.2217, -77.7114
+Shady Lane, 37.7144, -79.0228
+Shady Oak, 39.0000, -77.2500
+Shadyside, 37.3978, -75.9125
+Shakerag, 38.0556, -79.8000
+Shakesville, 36.6094, -82.1392
+Shaklefords Fork, 37.5500, -76.7333
+Shanghai, 37.6081, -76.7789
+Shannandale, 37.2144, -81.3622
+Shannon Hill, 37.8817, -78.0386
+Shannon Hills, 36.5500, -79.8500
+Sharon(Bland), 37.0333, -81.3167
+Sharon(Pittsylvania), 36.6583, -79.5306
+Sharon Springs, 37.0494, -81.2864
+Sharps, 37.8239, -76.7011
+Shavertown, 38.6636, -78.6264
+Shawnee, 39.1500, -78.1500
+Shawnee Land, 39.1914, -78.3458
+Shawsville, 37.1683, -80.2556
+Shawver Mill, 37.1533, -81.3539
+Shea Terrace, 36.8419, -76.3253
+Sheep Point, 38.2050, -76.9703
+Sheep Town, 36.8239, -80.9147
+Sheffield Court, 37.5311, -77.5653
+Shelby, 38.3211, -78.3083
+Shelfar, 37.8106, -77.8678
+Shelleys, 36.6369, -82.3383
+Shelors Mill, 36.8756, -80.3736
+Shelton, 36.8833, -76.1333
+Shenandoah(Page), 38.4850, -78.6253
+Shenandoah(Hopewell), 37.2833, -77.3000
+Shenandoah Caverns, 38.6833, -78.6833
+Shenandoah Farms, 38.9817, -78.0758
+Shenandoah Hills, 39.1847, -78.1186
+Shenandoah Hospital, 37.2706, -79.9547
+Shenandoah Iron Works, 38.5333, -78.5833
+Shenandoah Place, 37.5833, -77.5167
+Shenandoah Shores, 38.9603, -78.1433
+Shepherd Hill, 36.8431, -82.9444
+Shepherds Store, 37.7833, -78.1667
+Sheppards, 37.3906, -78.4856
+Sheppards Mill, 36.5442, -80.0969
+Sheps End, 37.4347, -75.8686
+Sherando, 37.9811, -78.9542
+Sherry Park, 36.8206, -76.2178
+Sherwill, 37.2822, -78.9600
+Sherwood, 38.8833, -77.2167
+Sherwood Farms, 38.0147, -78.5406
+Sherwood Forest(South Boston), 36.7167, -78.9000
+Sherwood Forest(Augusta), 38.1500, -79.0833
+Sherwood Forest(Charles City), 37.3339, -77.0203
+Sherwood Hall, 38.7500, -77.1000
+Sherwood Hills, 37.2753, -77.4206
+Sherwood Park, 37.0578, -76.3492
+Sheva, 36.8658, -79.3350
+Shields(Accomack), 37.5700, -75.8539
+Shields(Prince Edward), 37.2667, -78.6478
+Shifflet Corner, 38.3086, -78.2733
+Shiloh(Stafford), 38.5036, -77.5067
+Shiloh(King George), 38.2214, -77.1114
+Shiloh(Pulaski), 37.0247, -80.7144
+Shiloh(Southampton), 36.6094, -77.2000
+Shiloh(Wythe), 36.8011, -81.0836
+Shilsons Corner, 37.2517, -76.5561
+Shiny Rock, 36.5531, -78.5975
+Shipman, 37.7236, -78.8394
+Ships Corner, 36.7919, -76.0803
+Shipyard Landing, 37.3417, -76.8722
+Shirley, 37.3417, -77.2608
+Shirley Acres, 38.7000, -77.2333
+Shirley Duke, 38.8153, -77.1094
+Shirley Gate Park, 38.8433, -77.3394
+Shirley Springs, 38.7500, -77.2000
+Shirlington, 38.8417, -77.0886
+Shockeysville, 39.3858, -78.2442
+Shockoe, 36.8086, -79.2642
+Shooters Hill, 38.8106, -77.0711
+Shore Park, 37.1100, -76.5531
+Shores, 37.8500, -78.2667
+Shorewood, 36.8333, -76.4106
+Short Lane, 37.4167, -76.5333
+Short Pump, 37.6503, -77.6128
+Shorts Creek, 36.8386, -80.8461
+Shorts Store, 38.0667, -76.6500
+Shortsville, 36.7722, -81.9078
+Shortt Gap, 37.1572, -81.8731
+Shoulders Hill, 36.8192, -76.4692
+Shreveport Park, 37.5333, -77.3167
+Shrevewood, 38.9000, -77.2167
+Shumansville, 37.9322, -77.2792
+Shumate, 37.3147, -80.8483
+Shupe, 36.9833, -81.1617
+Siddon, 36.5714, -78.6800
+Side Landing, 37.9894, -76.8192
+Sideburn, 38.8000, -77.3092
+Sigma(Lee), 36.8300, -82.9367
+Sigma(Virginia Beach), 36.7317, -75.9864
+Sign Post, 37.9964, -75.4611
+Sign Rock, 36.8286, -79.1111
+Signboard, 37.8994, -77.4128
+Signpine, 37.4436, -76.6453
+Silcott Spring, 39.1017, -77.7422
+Siler, 39.3506, -78.2392
+Silica, 36.6903, -82.3489
+Siloam, 36.9106, -80.9664
+Silva, 37.9833, -75.5333
+Silver Beach, 37.4853, -75.9608
+Silver Hill, 38.4828, -77.6964
+Silver Springs, 38.7839, -77.1294
+Silverwood, 36.8550, -76.4000
+Simeon, 37.9914, -78.4444
+Simmerman, 36.8164, -81.1406
+Simmonsville, 37.3842, -80.3619
+Simons Corner, 37.8519, -76.6867
+Simonsdale, 36.8236, -76.3781
+Simonson, 37.8067, -76.6339
+Simpkins, 37.3242, -75.9439
+Simpkins Corner, 37.5903, -77.3175
+Simpkinstown, 37.0128, -80.5706
+Simplicity, 37.0797, -78.4244
+Simpsons, 37.0378, -80.2047
+Sinai, 36.7389, -78.9369
+Sinclair Farms, 37.0531, -76.3525
+Singer, 37.2833, -80.0500
+Singerly, 38.0803, -76.8967
+Singers Glen, 38.5525, -78.9136
+Sinking Creek, 37.4189, -80.2653
+Sinnickson, 37.9861, -75.4297
+Sirons Mill, 38.3975, -79.4733
+Sissons Corner, 37.9372, -76.4458
+Six Mile, 37.3931, -79.0603
+Skeetertown, 36.6603, -76.5800
+Skeetrock, 37.2219, -82.4139
+Skeggs, 37.1672, -82.0147
+Skidmore Corner, 38.4681, -77.5217
+Skimino, 37.3469, -76.7050
+Skimino Farms, 37.3556, -76.6894
+Skinkers Corner, 38.2064, -77.2842
+Skinquarter, 37.3969, -77.7817
+Skippers, 36.6117, -77.5469
+Skipwith, 36.6942, -78.4911
+Skipwith Farms(Wiliamsburg), 37.2983, -76.7314
+Skipwith Farms(Henrico), 37.6000, -77.5333
+Skipworth Farms, 37.2833, -76.7167
+Sky View Park, 38.7500, -77.1333
+Skyland, 38.5936, -78.3822
+Skyland Estates, 38.9231, -78.0825
+Skymont, 38.1697, -79.0753
+Slabtown(Lancaster), 37.6758, -76.4969
+Slabtown(Smyth), 36.7578, -81.4706
+Slabtown(Scott), 36.6500, -82.5506
+Slabtown(Russell), 36.9053, -82.0900
+Slash, 37.9753, -76.6286
+Slate, 37.3056, -81.9492
+Slate Hill, 37.6319, -78.3872
+Slate Mills, 38.5314, -78.1831
+Slate River, 37.6833, -78.5000
+Slaterville, 37.4989, -76.9425
+Slates Corner, 36.6833, -77.5333
+Sleep Hollow Manor, 38.8658, -77.1558
+Sleepy Hole, 36.8000, -76.5167
+Sleepy Hollow, 38.8672, -77.1650
+Sleepy Hollow Estates(Fairfax), 38.8533, -77.1658
+Sleepy Hollow Estates(Henrico), 37.6000, -77.5333
+Sleepy Hollow Manor, 38.8667, -77.2000
+Sleepy Hollow Run, 38.8333, -77.2000
+Sleepy Hollow Woods, 38.8408, -77.1806
+Sliders, 37.4569, -78.6850
+Sloantown, 36.6464, -82.7856
+Smedley, 38.6983, -78.2169
+Smiley, 36.6925, -83.2875
+Smith Beach, 37.3628, -75.9911
+Smith Hill, 38.1736, -77.0167
+Smith Lake Terrace, 36.8819, -76.1383
+Smith Landing, 38.1678, -76.9250
+Smith Mount Landing, 38.0861, -76.9567
+Smith River, 36.7667, -80.2167
+Smithfield(Isle of Wight), 36.9822, -76.6314
+Smithfield(Russell), 36.9364, -81.9667
+Smiths Crossroads(Powhatan), 37.5661, -78.0122
+Smiths Crossroads(Mecklenburg), 36.6597, -78.1850
+Smiths Mill, 38.1719, -77.5192
+Smithville, 37.6669, -75.8439
+Smoky, 36.7667, -77.8500
+Smoots, 38.0167, -77.2786
+Smoots Landing, 38.0367, -76.9094
+Smothers, 36.9044, -79.3825
+Snake Creek, 36.7667, -80.7333
+Snapp, 36.8000, -81.7667
+Sneads Corner, 36.9072, -78.1497
+Sneads Spring, 37.1083, -78.1094
+Snell, 38.1478, -77.6017
+Snodgrass Ford, 36.6200, -83.2514
+Snow Hill, 37.5397, -76.7503
+Snowden(Fairfax), 38.7303, -77.0517
+Snowden(Amherst), 37.6017, -79.3967
+Snowflake, 36.6897, -82.4900
+Snowville, 37.0325, -80.5614
+Snyder, 38.1431, -79.1417
+Soapstone, 36.6725, -79.6456
+Soles, 37.4928, -76.4372
+Solitude, 37.5636, -79.6067
+Solomons Store, 37.6394, -77.4597
+Solsburg, 38.4031, -78.6533
+Somers, 37.7881, -76.5667
+Somerset, 38.2075, -78.2183
+Somerset Beach, 38.3411, -77.1833
+Somerton, 36.5681, -76.7517
+Somerville, 38.5217, -77.6097
+Sonans, 36.8858, -79.3175
+Sorocco, 36.7333, -76.5833
+Sorrell, 37.9542, -77.1961
+Soudan, 36.5628, -78.5208
+South, 38.8667, -77.1000
+South Anna(Hanover), 37.8033, -77.4225
+South Anna(Louisa), 37.8589, -77.9056
+South Boston, 36.6986, -78.9017
+South Chesconessex, 37.7431, -75.7789
+South Clinchfield, 36.9625, -82.1761
+South Fairlington, 38.8325, -77.0900
+South Fairview, 36.8250, -76.2444
+South Gap, 37.2167, -81.0883
+South Garden, 37.9500, -78.6333
+South Grundy, 37.2667, -82.0833
+South Hill(Mecklenburg), 36.7264, -78.1292
+South Hill(Chesapeake), 36.8333, -76.2667
+South Jackson, 38.7381, -78.6428
+South Martinsville, 36.6667, -79.8667
+South Norfolk, 36.8333, -76.2667
+South Quay, 36.6222, -76.8889
+South River, 37.7744, -79.3883
+South Roanoke, 37.2333, -79.9500
+South Salem, 37.2833, -80.0500
+South Suffolk, 36.7333, -76.5833
+South Woodley, 38.8667, -77.2167
+Southampton, 37.0333, -76.3500
+Southeast, 36.9167, -79.7500
+Southern Pine, 37.2167, -77.4333
+Southern Points, 36.8619, -76.0556
+Southland Acres, 37.3539, -79.1886
+Southport, 38.6500, -77.2667
+Southridge, 38.9186, -77.1836
+Southside(Appomattox), 37.3000, -78.8500
+Southside(Richmond), 37.4833, -77.4833
+Southwest, 36.9333, -80.0167
+Southwestern State Hospital, 36.8328, -81.5114
+Sowego, 38.5989, -77.5767
+Sowers, 37.0033, -80.3794
+Spainville, 37.1886, -77.9164
+Spanish Grove, 36.7956, -78.5356
+Sparkling Springs, 38.5514, -78.9519
+Sparta, 37.9917, -77.2306
+Spec, 37.4544, -79.7717
+Speedwell, 36.8136, -81.1719
+Spencer, 36.6197, -80.0075
+Sperryville, 38.6569, -78.2264
+Spillmans Landing, 38.3450, -77.3514
+Spitler, 38.6667, -78.4500
+Spivey Ford, 36.6594, -82.7033
+Spivey Mill, 36.6628, -82.6567
+Spivey Store, 36.6333, -82.5667
+Splashdam, 37.2000, -82.3000
+Spotswood, 38.2333, -78.1167
+Spotsylvania, 38.2008, -77.5894
+Spottswood, 37.9550, -79.2139
+Spout Spring, 37.3497, -78.9094
+Spratleys Mill, 37.0772, -76.9250
+Spring Bank, 38.7819, -77.0758
+Spring City, 36.9183, -82.1078
+Spring Creek, 38.4008, -79.0344
+Spring Garden(Pittsylvania), 36.7803, -79.3050
+Spring Garden(Bristol), 36.6106, -82.1828
+Spring Grove, 37.1656, -76.9736
+Spring Hill(Fairfax), 38.9167, -77.1833
+Spring Hill(Augusta), 38.2561, -79.0528
+Spring Meadows, 37.6142, -77.3494
+Spring Mills, 37.2450, -78.9194
+Spring Valley(Stafford), 38.3311, -77.4608
+Spring Valley(Grayson), 36.7381, -81.0661
+Springbrook Forest, 38.8500, -77.2500
+Springdale(Henrico), 37.5850, -77.3969
+Springdale(Giles), 37.2161, -80.7117
+Springdale(Washington), 36.6000, -82.1833
+Springfield(Rockbridge), 37.6272, -79.5875
+Springfield(Page), 38.7044, -78.4464
+Springfield(Fairfax), 38.7892, -77.1875
+Springfield Estates, 38.7833, -77.1750
+Springfield Forest, 38.7736, -77.1642
+Springfield Woods, 38.7500, -77.2000
+Springhaven Estates, 38.9167, -77.1833
+Springvale, 38.7739, -77.1947
+Springville, 37.1964, -81.4031
+Springwood, 37.5489, -79.7450
+Sprouses Corner, 37.5292, -78.4922
+St Albans Hospital, 37.1394, -80.5778
+St Brides, 36.6064, -76.1978
+St Charles, 36.8017, -83.0575
+St Clair, 37.2381, -81.3194
+St Clair Bottom, 36.8000, -81.6833
+St Davids Church, 38.8000, -78.4500
+St Elmo, 38.8311, -77.0561
+St Josephs Villa, 37.6314, -77.4617
+St Joy, 37.5386, -78.6472
+St Just, 38.2667, -77.9667
+St Louis, 39.0014, -77.7931
+St Luke, 38.9033, -78.5808
+St Lukes Hospital, 37.5497, -77.4533
+St Paul, 36.9053, -82.3111
+St Peters, 37.5167, -77.0667
+St Stephens, 38.6500, -77.6500
+St Stephens Church, 37.8000, -77.0500
+St Vincent De Paul Hospital, 36.8992, -76.2819
+Stacher Ford, 36.6933, -82.2964
+Stacy, 37.3208, -81.9964
+Stafford, 38.4219, -77.4086
+Staffordshire, 37.5350, -77.5858
+Staffordsville, 37.2414, -80.7169
+Stage Bridge, 37.7167, -78.8500
+Stage Junction, 37.7908, -78.1536
+Staley Crossroads, 36.9097, -81.2736
+Stampers, 37.5397, -76.4328
+Stanards Mill, 38.1478, -77.5158
+Stanardsville, 38.2972, -78.4403
+Stanley, 38.5753, -78.5028
+Stanleytown(Henry), 36.7442, -79.9631
+Stanleytown(Scott), 36.7708, -82.6894
+Staples Mill, 37.6000, -77.4833
+Stapleton, 37.4689, -78.9789
+Star Fort, 39.2061, -78.1644
+Star Tannery, 39.0833, -78.4333
+Starkey, 37.2006, -79.9989
+Starlings Crossroads, 36.5578, -79.7269
+Starnes, 36.7347, -82.6236
+Statesville, 36.5458, -77.0719
+Station Hills, 38.8006, -77.3442
+Staunton, 38.1494, -79.0719
+Staunton Park, 38.1639, -79.0928
+Staunton River, 37.0333, -79.2667
+Stave Landing, 38.2450, -76.9831
+Stearnes, 37.7003, -78.2392
+Steeleburg, 37.0833, -81.7667
+Steeles Tavern, 37.9256, -79.2028
+Steelmans Landing, 37.1819, -75.9406
+Steinman, 37.1786, -82.3417
+Stella, 36.6306, -80.0850
+Stemphleytown, 38.4108, -78.9594
+Stephens, 36.9919, -82.6025
+Stephens City, 39.0833, -78.2183
+Stephens Fort, 39.0781, -78.3258
+Stephenson, 39.2333, -78.1167
+Sterling, 39.0061, -77.4289
+Sterling Park, 39.0036, -77.4008
+Sterling Point, 36.8422, -76.3828
+Stevens Creek, 36.7286, -80.9992
+Stevensburg, 38.4431, -77.9000
+Stevensville, 37.7278, -76.9200
+Stewardsburg, 37.7511, -79.3742
+Stewart, 37.5667, -77.4833
+Stewarts Landing, 37.5086, -75.9044
+Stewartsburg, 37.7333, -79.3500
+Stewartsville, 37.2706, -79.7928
+Stickleys, 38.7833, -77.1167
+Stickleyville, 36.7069, -82.9072
+Stingray Point, 37.5586, -76.3056
+Stith, 36.8333, -78.7333
+Stockton, 36.6667, -79.7167
+Stoddert, 37.3503, -78.2953
+Stoke, 38.9753, -77.6667
+Stokesland, 36.5494, -79.4608
+Stokesville, 38.3525, -79.1492
+Stone Bridge, 39.0500, -78.1000
+Stone Bruise, 36.8811, -82.0742
+Stone Creek, 36.7764, -83.0569
+Stone Mill, 36.6981, -81.9917
+Stone Mountain, 37.3333, -79.5167
+Stone Springs, 38.4500, -78.8667
+Stonega, 36.9531, -82.7914
+Stonehouse, 37.4000, -76.8000
+Stones Corner, 38.3281, -77.3908
+Stones Mill(Lunenburg), 36.8278, -78.0586
+Stones Mill(Wythe), 36.9353, -81.0733
+Stones Store, 36.7442, -80.0772
+Stonewall, 37.4103, -78.9606
+Stonewall Acres, 38.7722, -77.4894
+Stonewall Jackson Hospital, 37.7789, -79.4411
+Stonewall Manor, 38.8922, -77.2353
+Stonewall Mills, 37.4481, -78.9161
+Stoney Brook Estates, 37.1486, -76.5556
+Stony, 36.8333, -82.4667
+Stony Battery, 36.7447, -81.5653
+Stony Creek, 36.9478, -77.4011
+Stony Man, 38.6306, -78.4347
+Stony Mill, 36.6394, -79.5442
+Stony Point, 38.1128, -78.3717
+Stony Point Mills, 37.5000, -78.2500
+Stony Ridge, 37.1883, -81.5339
+Storck, 38.4192, -77.6139
+Stormont, 37.5969, -76.5686
+Story, 36.7167, -77.0667
+Stott, 36.8167, -76.7500
+Stotts Crossroads, 36.9261, -76.7706
+Stovall, 36.9967, -79.0467
+Stover, 38.2719, -79.1472
+Straightstone, 37.0158, -79.1497
+Strangeway Landing, 37.9906, -76.8458
+Strasburg, 38.9886, -78.3589
+Strasburg Junction, 38.9969, -78.3783
+Stratford(Westmoreland), 38.1500, -76.8500
+Stratford(Fairfax), 38.7500, -77.0667
+Stratford Hall, 38.1514, -76.8347
+Stratford Hills(Arlington), 38.9086, -77.1408
+Stratford Hills(Chesterfield), 37.5517, -77.5364
+Stratford Landing, 38.7217, -77.0744
+Stratford Mill, 38.1622, -76.8317
+Stratford On The Potomac, 38.7139, -77.0672
+Stratford Village, 37.5667, -77.4333
+Strathmeade Springs, 38.8536, -77.2336
+Strathmore, 37.7000, -78.3000
+Strathouse, 37.7236, -78.3322
+Stratton, 37.0878, -82.3606
+Stribling Springs, 38.3086, -79.1747
+Stringtown(Wythe), 36.9769, -81.0339
+Stringtown(Scott), 36.7733, -82.4450
+Stringtown(Clarke), 39.1881, -77.9783
+Strom, 37.6917, -79.8903
+Stroupes Store, 36.9500, -81.0833
+Stuart, 36.6408, -80.2658
+Stuart Corner, 38.1494, -77.3167
+Stuarts Draft, 38.0300, -79.0339
+Stubbs, 38.1503, -77.8289
+Studley, 37.6756, -77.2911
+Stukeley Hall Farms, 37.6000, -77.4500
+Stultz Mill, 38.5139, -78.9486
+Stumptown(Loudoun), 39.2083, -77.5517
+Stumptown(Northampton), 37.3403, -75.9469
+Sturgeon, 36.8333, -77.7500
+Sturgeonville, 36.9006, -77.8106
+Subletts, 37.5856, -77.7494
+Suburban Acres, 36.9064, -76.2644
+Suburban Apartments, 37.5667, -77.4833
+Success, 38.9972, -78.1508
+Sudley, 38.7833, -77.4667
+Sudley Springs, 38.8411, -77.5381
+Suffolk, 36.7281, -76.5839
+Sugar Grove(Montgomery), 37.1017, -80.3289
+Sugar Grove(Smyth), 36.7756, -81.4125
+Sugar Hill, 37.0750, -78.9169
+Sugar Loaf, 37.2500, -80.0167
+Sugarland Run, 39.0000, -77.4000
+Suiter, 37.1197, -81.2136
+Sulgrave Manor, 38.7169, -77.1011
+Sully Plantation, 38.9075, -77.4308
+Sulphur Springs(Carroll), 36.7667, -80.8833
+Sulphur Springs(Lee), 36.7256, -83.0808
+Sulphur Springs(Scott), 36.8333, -82.4667
+Sumerduck, 38.4600, -77.7283
+Summerdean, 38.0750, -79.2564
+Summit(Wythe), 36.8922, -81.3008
+Summit(Spotsylvania), 38.3833, -77.4500
+Sun(Midway-Russell), 36.9417, -82.2858
+Sunbeam, 36.5875, -77.0281
+Sunbright, 36.7300, -82.7614
+Sunlight, 38.2000, -77.5833
+Sunny Point, 36.8200, -82.3761
+Sunny Ridge, 38.7167, -77.1500
+Sunny Side(Buckingham), 37.6347, -78.4278
+Sunny Side(Cumberland), 37.4792, -78.1594
+Sunnybank, 37.8861, -76.2675
+Sunnybrook Estates, 38.7719, -77.4922
+Sunnyside(Carroll), 36.7300, -80.7083
+Sunnyside(Frederick), 39.2061, -78.1728
+Sunnyview, 38.7336, -77.0878
+Sunray, 36.7806, -76.4114
+Sunset Heights, 37.5333, -77.4000
+Sunset Hills, 38.9547, -77.3500
+Sunset Manor, 38.8444, -77.1281
+Sunset Village, 37.2994, -80.0217
+Supply, 38.1000, -77.1333
+Surber, 37.6311, -79.9431
+Surprise Hill, 37.8700, -76.3142
+Surrey Square, 38.8500, -77.2500
+Surry, 37.1378, -76.8356
+Susan, 37.3658, -76.3139
+Sussex(Sessex), 36.9150, -77.2794
+Sussex(Norfolk), 36.9169, -76.2864
+Sussex At Hampton, 37.0056, -76.3531
+Sutherland(Dinwiddie), 37.1958, -77.5600
+Sutherland(Wise), 36.9747, -82.6358
+Sutherland(Wythe), 36.9575, -81.1614
+Sutherlin, 36.6247, -79.1972
+Sutton Place, 38.8500, -77.2500
+Swannanoa, 38.0283, -78.8706
+Swans Corner, 37.9467, -77.4331
+Swansons Mill, 36.7908, -79.6483
+Swansonville, 36.7364, -79.5792
+Sweet Briar, 37.5528, -79.0667
+Sweet Briar Park, 37.6203, -77.5319
+Sweet Chalybeate, 37.6447, -80.2381
+Sweet Hall, 37.5500, -76.8000
+Sweet Hall Landing, 37.5692, -76.9050
+Swift Creek, 37.3833, -77.4667
+Swift Run, 38.3683, -78.5811
+Swimley, 39.2428, -78.0078
+Swinks Mill, 38.9581, -77.2050
+Switch Back, 38.0128, -79.8431
+Swoope, 38.1581, -79.2067
+Swords Creek, 37.0361, -81.9181
+Sycamore, 37.0242, -79.3586
+Sycamore Crossroads, 36.9850, -76.8339
+Sycamore Landing, 37.4406, -76.7456
+Sycolin, 39.0636, -77.5519
+Sydnorsville, 36.8919, -79.8656
+Sylvania Heights, 38.2739, -77.4450
+Sylvatus, 36.8583, -80.7639
+Syria, 38.4878, -78.3264
+Syringa, 37.5789, -76.4569

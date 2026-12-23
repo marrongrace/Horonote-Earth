@@ -1,0 +1,130 @@
+U S Public Health Service Hospital, 36.9014, -76.3031
+Union(Floyd), 36.8103, -80.4419
+Union(Bedford), 37.3269, -79.6678
+Union Hall, 37.0000, -79.6833
+Union Hill(Amherst), 37.5581, -79.0203
+Union Hill(Buckingham), 37.5378, -78.3294
+Union Level, 36.7161, -78.2353
+Union Mills, 37.9392, -78.3008
+Uniontown, 38.8208, -77.4519
+Unionville, 38.2597, -77.9686
+Unison, 39.0350, -77.7908
+Unity, 36.8125, -76.8900
+University Gardens Apartment, 38.0333, -78.4833
+University Heights, 37.6000, -77.5333
+University of Richmond, 37.5333, -77.4667
+University of Virginia, 38.0333, -78.4833
+Uno, 38.2589, -78.2311
+Unthanks, 36.6667, -83.1167
+Upper Brandon, 37.2886, -77.0272
+Upper Mount Landing, 37.9472, -76.9389
+Upper Pocosin, 38.4008, -78.4822
+Upper Zion, 38.0653, -77.2433
+Upperville, 38.9939, -77.8850
+Upright, 37.8097, -76.8381
+Upshaw, 37.7939, -77.1472
+Upton Hill, 38.8742, -77.1467
+Urbanna, 37.6375, -76.5747
+Vadens Mill, 36.9128, -79.3714
+Vails Mill, 36.6400, -81.8111
+Valaho, 36.8333, -82.4667
+Vale, 38.8908, -77.3486
+Valentine Hills, 37.6000, -77.4833
+Valentines, 36.5883, -77.8303
+Valley, 37.3833, -79.8833
+Valley Brook, 38.8497, -77.1856
+Valley Creek, 36.7500, -82.4167
+Valley Mill, 37.3792, -80.3481
+Valley Mills, 38.1667, -79.2000
+Valley Ridge, 37.7833, -79.9833
+Valley Springs, 37.9500, -79.8500
+Valley Stream, 36.8167, -76.2333
+Valley View(Fairfax), 38.7650, -77.0892
+Valley View(Alleghany), 37.9022, -79.9017
+Valleyview Corner, 38.2056, -77.3078
+Valleywood, 38.6500, -77.2667
+Van, 36.6136, -83.1556
+Van Buren Furnace, 38.9761, -78.5564
+Vance, 36.6661, -79.5586
+Vanderpool, 38.3694, -79.6256
+Vandola, 36.5778, -79.5117
+Vandyke, 37.1419, -81.9228
+Vanlear, 38.0167, -79.0333
+Vannoy Acres, 38.8306, -77.3728
+Vannoy Park, 38.8117, -77.3825
+Vansant, 37.2322, -82.0992
+Varina, 37.5000, -77.3333
+Varina Grove, 37.4431, -77.3489
+Varsity Park, 38.8236, -77.1125
+Vashti, 36.8633, -79.6397
+Vaucluse, 39.0581, -78.2472
+Vaughn, 38.7186, -78.3978
+Vawter Corner, 38.1289, -78.0144
+Vawters Shore, 38.0333, -78.0000
+Velma, 37.6469, -76.7161
+Venia, 37.0911, -82.0500
+Venter, 37.7622, -77.1356
+Ventosa, 36.8461, -76.2303
+Vera, 37.4133, -78.7639
+Verbena, 38.4653, -78.6164
+Verdi, 36.6833, -82.7500
+Verdiersville, 38.2717, -77.9028
+Verdon, 37.8781, -77.5058
+Vernon Hill, 36.7564, -79.1031
+Vernon Mills, 38.8031, -77.9564
+Vernon Square, 38.7058, -77.1036
+Verona, 38.2019, -79.0086
+Vertain Park, 38.8500, -77.2500
+Vesta, 36.7167, -80.3581
+Vests Store, 37.4833, -77.9167
+Vesuvius, 37.9061, -79.1975
+Veterans Administration Hospital, 37.5500, -77.4333
+Vicco, 36.9603, -82.4244
+Vicey, 37.2069, -82.2286
+Vicker, 37.1636, -80.4881
+Vicker Heights, 37.1650, -80.4778
+Vicksville, 36.8133, -77.0225
+Victoria, 36.9947, -78.2275
+Victoria Hills, 37.3833, -77.4333
+Victory Park, 36.7931, -76.3519
+Vienna, 38.9011, -77.2656
+Vienna Woods, 38.8878, -77.2478
+Viers, 37.1719, -82.2364
+Viewtown, 38.6392, -78.0397
+Villa Heights, 36.6667, -79.8667
+Villa Loring, 38.9167, -77.2333
+Village, 37.9489, -76.6044
+Villamay, 38.7583, -77.0544
+Villamont, 37.3953, -79.7764
+Villboro, 38.1350, -77.3897
+Vincent Corner, 37.1419, -78.7036
+Vine, 36.5714, -76.0769
+Vinita, 37.5819, -77.6828
+Vint Hill Farms, 38.7333, -77.7333
+Vint Hill Farms Station, 38.7500, -77.6833
+Vinton, 37.2808, -79.8972
+Vir-Mar Beach, 37.9292, -76.3061
+Virgilina, 36.5433, -78.7753
+Virginia Beach, 36.8528, -75.9783
+Virginia City, 36.9183, -82.3450
+Virginia Estates, 38.7000, -77.2333
+Virginia Forest, 38.8833, -77.1897
+Virginia Gardens, 36.9125, -76.2861
+Virginia Heights(Arlington), 38.8508, -77.1167
+Virginia Heights(Henrico), 37.5200, -77.3464
+Virginia Heights(Bristol), 36.6183, -82.1683
+Virginia Highlands, 38.8583, -77.0650
+Virginia Hills(Fairfax), 38.7786, -77.0997
+Virginia Hills(Washington), 36.6000, -82.1833
+Virginia Mineral Springs, 37.5275, -80.0664
+Virginia Union University, 37.5500, -77.4500
+Virginia Village Apartments, 38.8167, -77.1500
+Virso, 37.0936, -78.4061
+Virts Corner, 39.0864, -77.5881
+Viscose City, 38.9161, -78.2056
+Vista, 37.1500, -79.2833
+Vista Acres, 37.3478, -79.1925
+Volens, 36.9350, -79.0125
+Volney, 36.6250, -81.3883
+Vontay, 37.7575, -77.7506
+Vulcan, 38.2147, -77.9228

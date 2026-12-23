@@ -1,0 +1,255 @@
+Dabneys, 37.7633, -77.8019
+Daffan, 38.3567, -77.4083
+Dahlgren, 38.3311, -77.0514
+Dahlgren Junction, 38.3142, -77.4481
+Dahlgrens Corner, 37.7089, -76.9250
+Dahlia, 36.5697, -77.5392
+Daingerfield Landing, 38.0203, -76.9300
+Daisy, 37.7611, -76.9219
+Dalbys, 37.2300, -75.9706
+Dale, 37.4167, -77.5000
+Dale City, 38.6369, -77.3114
+Dale Enterprise, 38.4544, -78.9397
+Dale Ridge, 37.0000, -82.4667
+Dalecrest, 38.8144, -77.1039
+Daleville, 37.4097, -79.9128
+Dalhart, 36.6667, -80.9167
+Daltons, 38.1353, -77.4197
+Dam Neck, 36.7833, -75.9667
+Dam Neck Corner, 36.7861, -75.9994
+Damascus, 36.6336, -81.7839
+Damon, 37.8228, -78.6594
+Damtown, 38.2083, -78.9256
+Dan, 38.1569, -77.8819
+Danbury Forest, 38.8167, -77.2167
+Dandy, 37.2119, -76.4300
+Daniel, 38.1736, -78.0222
+Daniel Boone, 36.6333, -82.5667
+Daniel Corner, 38.0775, -77.1881
+Daniels Mill, 38.6486, -77.6017
+Danieltown, 36.9044, -77.9600
+Danripple, 36.6297, -79.0242
+Dante, 36.9783, -82.2978
+Danton, 38.1831, -77.9156
+Danville, 36.5858, -79.3953
+Daphna, 38.5797, -78.8053
+Darbyville, 36.8303, -83.0525
+Dare, 37.1689, -76.4386
+Darlington Heights, 37.2000, -78.6044
+Darnell Town, 36.8589, -82.9031
+Darvills, 37.0631, -77.8342
+Darwin, 37.1003, -82.4911
+Daugherty, 37.6894, -75.6664
+Davenport, 37.1006, -82.1369
+Davids Crossroads, 38.5611, -77.5353
+Davis(Shenandoah), 39.0167, -78.3833
+Davis(Rockbridge), 37.9186, -79.2639
+Davis Corner(Stafford), 38.4925, -77.5611
+Davis Corner(Virginia Beach), 36.8542, -76.1769
+Davis Landing, 37.1639, -76.8350
+Davis Mill, 37.2042, -79.5828
+Davis Wharf, 37.5528, -75.8783
+Daw, 37.0525, -81.8572
+Dawley Corners, 36.6869, -76.0006
+Dawn, 37.8667, -77.4500
+Dawsonville, 38.2653, -78.3153
+Dayton, 38.4147, -78.9389
+De Haven, 39.3497, -78.1861
+De Jarnette State Sanatorium, 38.1308, -79.0450
+De Kalb, 36.7500, -82.5833
+Deanes, 36.8394, -76.4628
+Deanwood, 39.0294, -77.3053
+Dearington, 37.4117, -79.1628
+Deatonville, 37.3281, -78.1686
+DeBree, 36.8667, -76.2833
+DeBusk Mill, 36.7447, -81.7719
+Decapolis, 38.4422, -78.2383
+Decatur, 37.8764, -79.3358
+Deel, 37.2361, -82.0883
+Deep Bottom, 37.4067, -77.3097
+Deep Creek(Chesapeake), 36.7422, -76.3428
+Deep Creek(Accomack), 37.7672, -75.7531
+Deep Creek(Newport News), 37.0825, -76.5150
+Deep Hole, 37.9372, -75.3536
+Deep Landing, 37.8708, -76.4381
+Deep Springs, 36.7833, -82.8669
+Deer Park(Prince William), 38.7833, -77.4667
+Deer Park(Newport News), 37.0756, -76.4783
+Deerfield, 38.1964, -79.4069
+Deerfield Estates, 37.3833, -77.5208
+Deerock, 37.8333, -78.7333
+DeJarnette, 37.9992, -77.3211
+Del Ray, 38.8211, -77.0631
+Delaplane, 38.9150, -77.9206
+Delaware, 36.6500, -77.0006
+Delhart, 36.5814, -80.9853
+Delila, 36.5842, -79.1406
+Delk Crossroads, 37.0442, -76.7922
+Delmar, 36.6333, -81.7833
+Delos, 38.0964, -77.2722
+Delta, 38.8119, -77.0964
+Deltaville, 37.5547, -76.3372
+Delton, 37.0000, -80.7500
+Delvale, 36.8197, -82.9522
+Denaro, 37.2450, -77.9844
+Denbigh, 37.1278, -76.5397
+Denby Park, 36.9153, -76.2625
+Dendron, 37.0453, -76.9364
+Denmark, 37.8672, -79.5497
+Denniston, 36.5706, -78.9400
+Dentons Corner, 37.5556, -78.5847
+Derby, 36.9356, -82.8264
+Derrings Mill, 37.0758, -76.8111
+Desha, 37.9156, -76.9206
+Deshazo Corner, 37.7333, -76.9167
+Deskins, 37.1814, -82.0775
+Detrick, 38.8453, -78.4150
+Devon Park, 38.9139, -77.1858
+Devonshire Gardens, 38.8708, -77.1878
+Dewey(Bedford), 37.3667, -79.8167
+Dewey(Wise), 37.0803, -82.6589
+DeWitt, 37.0386, -77.6436
+DeWitt Hospital, 38.7003, -77.1369
+Diamond Grove, 36.7086, -77.9372
+Diamond Hill(Bedford), 37.1917, -79.6878
+Diamond Hill(Campbell), 37.2008, -79.0453
+Diamond Lake Estates, 36.8794, -76.1836
+Diamond Springs, 36.8833, -76.1333
+Diascund, 37.3942, -76.8708
+Dickensdale, 37.5667, -77.4833
+Dickensonville, 36.8417, -82.2253
+Dickinson, 36.9203, -79.7072
+Dickinson Store, 37.9667, -77.7667
+Dickinsons Corner, 38.2103, -77.0683
+Diggs, 37.4369, -76.2686
+Dilbeck, 38.8958, -78.3694
+Dillon, 37.5394, -79.6381
+Dillons Fork, 36.6956, -80.0064
+Dillons Mill, 37.0761, -80.0394
+Dillwyn, 37.5428, -78.4575
+Dinwiddie, 37.0778, -77.5869
+Dinwiddie Gardens, 37.2167, -77.4333
+Disputanta, 37.1242, -77.2261
+Ditchley, 37.7331, -76.3247
+Dixiana, 37.0272, -82.6697
+Dixie(Fluvanna), 37.7814, -78.2358
+Dixie(Mathews), 37.5006, -76.4147
+Dixie Hill, 38.8517, -77.3625
+Dixie Hospital, 37.0108, -76.3683
+Dixon Landing, 37.5833, -76.7919
+Dobyns, 36.6381, -80.3369
+Dockery, 36.7333, -78.1167
+Dodds Corner, 38.4469, -77.5914
+Dodds Store, 37.5833, -79.0500
+Dodlyt, 37.8969, -76.5106
+Dodson, 36.8328, -80.1083
+Dodson Corner, 36.7339, -78.4300
+Doe Hill, 38.4319, -79.4447
+Doggetts Fork, 37.8986, -77.3522
+Dogue, 38.2319, -77.2161
+Dogwood Hill, 38.1411, -79.0764
+Dogwood Knoll, 37.6175, -77.3328
+Doles Crossroads, 36.8600, -76.9047
+Dolphin, 36.8292, -77.7872
+Dominion, 36.8108, -83.0714
+Dominion Heights, 38.8928, -77.1081
+Dominion Hills, 38.8758, -77.1414
+Dona, 36.5942, -82.9911
+Donaldsburg, 37.8436, -79.3089
+Dongola, 37.7683, -77.8392
+Donkey, 37.1333, -82.6000
+Donna Lee Gardens, 38.8817, -77.1942
+Donovans Corner, 38.7667, -77.3142
+Dooley, 36.9306, -82.6544
+Dooms, 38.1089, -78.8578
+Doran, 37.0925, -81.8336
+Dorcas, 38.3500, -79.0833
+Dorchester, 36.9417, -82.6436
+Dorchester Junction, 36.9281, -82.6542
+Dorset, 37.4681, -77.8056
+Dorset Woods, 37.5772, -77.5975
+Dorter Mill, 36.6203, -82.5256
+Dorton Fort, 36.7350, -82.4350
+Dory, 36.8611, -77.0464
+Doswell, 37.8600, -77.4644
+Dot, 36.7667, -83.0333
+Double Tollgate, 39.0500, -78.1000
+Douglas Landing, 36.6372, -76.3733
+Douglas Park, 36.8156, -76.3397
+Douglass Park, 38.8497, -77.0933
+Dover(Arklington), 38.9067, -77.1061
+Dover(Loudoun), 38.9764, -77.6747
+Dover(Goochland), 37.6500, -77.7167
+Doveville, 38.8369, -77.2594
+Dowden Terrace, 38.8372, -77.1283
+Downings, 37.8444, -76.6233
+Downings Corner, 37.8903, -76.3800
+Doylesville, 38.1506, -78.6681
+Doziers Corner, 36.7589, -76.2747
+Dragonville, 37.6972, -76.7783
+Drakes Branch, 36.9928, -78.6014
+Drakes Corner, 36.6117, -77.0047
+Dranesville, 39.0006, -77.3461
+Draper, 37.0058, -80.7475
+Drapersville, 36.7914, -78.3417
+Drenn, 36.6194, -80.7783
+Drewrys Bluff, 37.4264, -77.4581
+Drewryville, 36.7156, -77.3067
+Drill, 37.0167, -81.9833
+Driver, 36.8231, -76.5028
+Drouin Hill, 37.5833, -77.6114
+Drowning Ford, 36.6514, -81.8411
+Druid Hills, 37.2500, -76.7419
+Drummonds Corner, 37.0933, -76.3928
+Dry Branch, 37.2344, -80.6183
+Dry Fork(Wise), 36.9142, -82.3950
+Dry Fork(Smith), 36.7333, -81.6206
+Dry Fork(Pittsylvania), 36.7544, -79.4000
+Dry Pond, 36.5833, -80.3447
+Dryburg, 36.7311, -78.7219
+Dryden, 36.7775, -82.9417
+Drytown, 37.1472, -81.4919
+Duane, 37.8664, -77.2469
+Duane Fork, 37.8742, -77.2308
+Dublin, 37.1056, -80.6856
+Dudie, 38.7450, -77.8844
+Dudley, 36.8031, -78.9106
+Duet, 38.4747, -78.2567
+Duffield, 36.7189, -82.7961
+Dugspur, 36.8178, -80.6100
+Dugwell, 37.0400, -79.9592
+Duke Gardens, 38.8106, -77.0997
+Dumbarton, 37.6036, -77.4917
+Dumfries, 38.5675, -77.3283
+Dunavant, 38.3622, -77.6650
+Dunbar, 36.9739, -82.7472
+Dunbrooke, 37.8942, -76.9642
+Duncan, 36.9119, -80.4900
+Duncan Gap, 37.0167, -82.5833
+Duncan Mill, 36.7631, -82.6475
+Duncanville, 36.8233, -81.9886
+Dundalow, 36.7333, -76.5833
+Dundas, 36.9147, -78.0219
+Dundee(Bedford), 37.1156, -79.5119
+Dundee(Roanoke), 37.2408, -79.8819
+Dundee(Pittsylvania), 36.5914, -79.3761
+Dunford Town, 37.1500, -81.7000
+Dunford Village, 37.1742, -81.6303
+Dungadin Heights, 38.8881, -78.2306
+Dungannon, 36.8283, -82.4725
+Dunlop, 37.2694, -77.4042
+Dunn Loring, 38.8933, -77.2219
+Dunn Loring Woods, 38.8822, -77.2389
+Dunns Corner, 36.7461, -78.2744
+Dunnsville, 37.8575, -76.8200
+Durand, 36.7200, -77.5883
+Durrett Town, 37.9831, -78.8083
+Dutch Gap, 37.3597, -77.4156
+Dutton, 37.4978, -76.4578
+Duty, 37.0814, -82.1519
+Dwale, 37.1911, -82.4056
+Dwight(Buchanan), 37.2578, -81.9269
+Dwight(Isle of Wight), 36.8531, -76.8125
+Dwina, 36.9078, -82.3672
+Dye, 37.0706, -81.9250
+Dyke, 38.2536, -78.5400

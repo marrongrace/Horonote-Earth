@@ -1,0 +1,523 @@
+Mabe, 36.6833, -82.7500
+Mabelton, 37.8408, -77.7425
+Mabry Mill, 36.7500, -80.4050
+Macanie, 38.7758, -78.7578
+Mace Springs, 36.6500, -82.4667
+Macedonia, 37.8258, -75.6050
+Machipongo, 37.4058, -75.9019
+Machodoc, 38.0803, -76.6969
+Mack Creek Village, 36.9853, -80.6903
+Mackall Hill, 38.9167, -77.1833
+Macon, 37.5217, -77.9622
+Macons Corner, 36.8000, -76.0044
+Madison, 38.3803, -78.2578
+Madison College, 38.4500, -78.8667
+Madison Heights, 37.4308, -79.1233
+Madison Manor, 38.8803, -77.1475
+Madison Mills, 38.2808, -78.1411
+Madison Run, 38.1967, -78.1306
+Madisonville, 37.1881, -78.6903
+Madrid, 38.1394, -78.8808
+Madrillon Farms, 38.9081, -77.2303
+Maggie, 37.4233, -80.3822
+Magnet, 36.9811, -76.7011
+Magnolia, 36.7458, -76.5408
+Magnolia Gardens, 36.7333, -76.5833
+Magotha, 37.1800, -75.9492
+Magruder, 37.2833, -76.7167
+Maiden Spring, 37.0281, -81.6825
+Maidens, 37.6689, -77.8822
+Major(Bedford), 37.5578, -79.3703
+Major(Grayson), 36.5833, -81.3333
+Makemie Park, 37.9000, -75.5500
+Makleys Corner, 38.7586, -77.3406
+Malbrook, 38.8478, -77.1678
+Malcolm, 36.6000, -82.1833
+Malibu, 36.8467, -76.0956
+Mallow, 37.7708, -79.9728
+Malmaison, 36.6833, -79.3667
+Mammoth Oak, 37.0833, -76.5044
+Manakin, 37.6014, -77.7025
+Manakin Farms, 37.6039, -77.7142
+Manassas, 38.7508, -77.4756
+Manassas Park, 38.7839, -77.4700
+Manbur, 37.5344, -77.3425
+Manchester, 37.4667, -77.5000
+Maness, 36.7822, -83.0578
+Mangohick, 37.8100, -77.2731
+Mann Ford, 36.6333, -82.5667
+Mannboro, 37.2514, -77.8236
+Manning, 36.7050, -76.6486
+Mannoni, 37.1333, -80.4000
+Manquin, 37.7100, -77.1531
+Manry, 36.8917, -77.0350
+Mantapike, 37.6964, -76.9211
+Manteo, 37.6767, -78.6636
+Mantua, 38.8536, -77.2597
+Mantua Hills, 38.8544, -77.2667
+Manville, 36.6333, -82.5667
+Maple Grove(Westmoreland), 38.2517, -77.0317
+Maple Grove(Rockbridge), 37.8067, -79.6019
+Maple Grove(Newport News), 37.1061, -76.5244
+Maple Grove Estates, 38.7842, -77.1458
+Maple Hills, 38.8383, -77.3003
+Maple Terrace(Fairfax), 38.8500, -77.2500
+Maple Terrace(Virginia Beach), 36.8667, -76.0000
+Mapleton, 36.8000, -76.0858
+Maplewood, 37.3161, -78.0489
+Mappsburg, 37.5775, -75.7639
+Mappsville, 37.8458, -75.5669
+Marble Valley, 38.1353, -79.4256
+Marcem, 36.6303, -82.6086
+Marengo, 36.6383, -78.1197
+Marford, 36.7333, -76.5833
+Margo, 38.1606, -77.7244
+Marion, 36.8347, -81.5150
+Marion Hill, 37.5333, -77.4000
+Marionville, 37.4525, -75.8550
+Markham, 38.9039, -78.0022
+Markham, 36.8792, -79.2419
+Marksville, 38.5750, -78.4797
+Marlan Forest, 38.7667, -77.0667
+Marlbank, 37.2086, -76.4822
+Marlboro(Frederick), 39.0814, -78.3225
+Marlboro(Chesterfield), 37.4833, -77.4833
+Marlbrook, 37.8619, -79.2533
+Marlin Forest, 38.7608, -77.0556
+Marlo Heights, 38.8581, -77.1692
+Marmora, 37.1833, -77.6333
+Marrowbone Heights, 36.5500, -79.8500
+Marshall, 38.8647, -77.8581
+Marshall Farms, 38.8333, -77.4333
+Marshall Heights, 37.2683, -76.4972
+Marshalls Beach, 37.9506, -76.3558
+Marshalltown, 37.5381, -80.0600
+Martha Gap, 37.2000, -82.3000
+Martha Jefferson Hospital, 38.0319, -78.4719
+Martin Ford, 36.6908, -82.3142
+Martins Corner(Nottoway), 37.1139, -78.1369
+Martins Corner(Caroline), 38.0878, -77.2078
+Martins Siding, 37.3900, -75.9100
+Martins Store(Halifax), 36.9333, -78.9500
+Martins Store(Nelson), 38.0333, -78.8333
+Martins Store(Amherst), 37.4167, -79.1333
+Martinsville, 36.6914, -79.8728
+Marumsco Acres, 38.6431, -77.2597
+Marumsco Hills, 38.6436, -77.2753
+Marumsco Village, 38.6614, -77.2581
+Marumsco Woods, 38.6219, -77.2608
+Marvin, 37.1822, -81.9464
+Mary Gray, 38.1311, -79.0528
+Mary Lee Park, 38.7500, -77.1333
+Mary Washington Hospital, 38.3122, -77.4725
+Marye, 38.0800, -77.5842
+Maryes Heights, 38.2989, -77.4769
+Marysville, 37.1089, -79.1225
+Maryton, 38.2378, -77.3378
+Maryus, 37.2794, -76.4031
+Mascot, 37.6269, -76.7075
+Mason(Fairfax), 38.8667, -77.1667
+Mason(Sussex), 36.7594, -77.3856
+Mason Cove, 37.3708, -80.0675
+Mason Creek, 37.2833, -80.0500
+Masons Corner, 37.4328, -77.8931
+Masonville, 38.8461, -77.2031
+Massanetta Springs, 38.4003, -78.8344
+Massaponax, 38.1933, -77.5092
+Massie, 37.1167, -80.7833
+Massies Corner, 38.7236, -78.1150
+Massies Mill, 37.7769, -79.0014
+Mastins Corner, 38.1897, -77.7753
+Mathews, 37.4369, -76.3203
+Matney, 37.3139, -81.9797
+Matoaca, 37.2303, -77.4778
+Mattaponi, 37.5347, -76.7731
+Mattoax, 37.4269, -77.8728
+Mauck, 38.5833, -78.5000
+Maurertown, 38.9297, -78.4639
+Mauzy, 38.5642, -78.7425
+Mavisdale, 37.1983, -82.0081
+Max, 36.6667, -80.9167
+Max Creek, 36.9667, -80.7167
+Max Meadows, 36.9703, -80.9497
+Maxie, 37.3011, -82.1744
+Maxwell, 37.1050, -81.6231
+Maxwell Garden, 37.0911, -76.5133
+Mayberry, 36.7333, -80.4167
+Maybrook, 37.3031, -80.5394
+Mayfair Place, 37.5711, -77.3875
+Mayfield(Henrico), 37.5667, -77.4833
+Mayfield(Fredeicksburg), 38.2856, -77.4561
+Mayfield Farms, 37.6228, -77.3825
+Mayflower(Amherst), 37.5833, -79.0500
+Mayflower(Lee), 36.8297, -83.0808
+Mayland, 38.5883, -78.7714
+Maynards Crossroads, 36.7419, -76.8761
+Mayo(Halifax), 36.5719, -78.8836
+Mayo(Henry), 36.6167, -80.0000
+Mayo River, 36.6333, -80.1500
+Maysville, 37.5500, -78.5500
+Maytown, 36.9378, -82.4622
+McAdam, 37.0303, -80.7250
+McBryant Corner, 37.9314, -77.4025
+McCall Gap, 36.8111, -81.7656
+McCarthys Corner, 38.3092, -77.3978
+McChesney Heights, 36.6142, -82.1586
+McClung, 38.0531, -79.6931
+McClung Mill, 37.9353, -79.3436
+McClure, 37.1025, -82.3764
+McConnell, 36.7311, -82.4803
+McConnell Mill, 36.6964, -82.4494
+McCorkle, 36.6500, -82.4667
+McCowan Spring, 38.1033, -79.5753
+McCoy, 37.2169, -80.5981
+McCoys Ford, 38.8703, -78.2856
+McCready, 36.9033, -81.7364
+McCullough, 37.7569, -78.6156
+McDonald's Small Farms, 37.6667, -77.5000
+McDonalds Mill, 37.3000, -80.2758
+McDowell, 38.3356, -79.4908
+McDuff, 37.9556, -77.4611
+McFadden Ford, 36.7114, -82.2775
+McGaheysville, 38.3711, -78.7325
+McGuire Veterans Hosptial, 37.4953, -77.4667
+McHenry, 38.1719, -77.7064
+McKendree, 36.7667, -78.9333
+McKenney, 36.9867, -77.7233
+McKinley, 38.0425, -79.2992
+McKnights Mill, 36.6089, -80.9028
+McLean, 38.9342, -77.1778
+McLean Estates, 38.9167, -77.1833
+McLean Hamlet, 38.9397, -77.2192
+McLean Manor, 38.9269, -77.1789
+McMullen, 38.3483, -78.4581
+McMullin, 36.8142, -81.5783
+McNeals Corner, 37.7917, -76.4753
+McRae, 37.4611, -78.2828
+Meade(Essex), 37.8778, -76.9639
+Meade(Wise), 37.1297, -82.5614
+Meador, 37.2003, -79.6567
+Meadow Mills, 39.0231, -78.3061
+Meadow View, 37.4500, -77.4667
+Meadowbrook(Chesterfield), 37.4500, -77.4667
+Meadowbrook(Norfolk), 36.9133, -76.3039
+Meadowbrook Forest, 36.9067, -76.2264
+Meadowcreek, 36.6667, -80.9167
+Meadowcrest, 36.6000, -82.1833
+Meadowdale, 38.3761, -79.6653
+Meadowfield, 36.5958, -80.4439
+Meadowood, 37.6000, -77.4500
+Meadows of Dan, 36.7333, -80.4167
+Meadows of Newgate, 38.8333, -77.4333
+Meadowview, 36.7603, -81.8631
+Meadowville(Chesterfield), 37.3706, -77.3228
+Meadowville(Fauquier), 38.7981, -77.8156
+Meadville, 36.8344, -79.0322
+Mears Corner, 36.7803, -76.1919
+Mears Station, 37.8561, -75.6058
+Mearsville, 37.8592, -75.6242
+Mechanicsburg, 37.1481, -80.9414
+Mechanicsville(Hanover), 37.6086, -77.3736
+Mechanicsville(Loudoun), 39.2197, -77.7447
+Mechanicsville(Rockbridge), 37.7131, -79.4061
+Mechanicsville(Rockingham), 38.6678, -78.7881
+Mechums River, 38.0333, -78.4833
+Media Park, 37.5333, -77.4000
+Medley, 37.3156, -80.0053
+Meems, 38.7253, -78.6619
+Meetze, 38.6825, -77.7594
+Meherrin, 37.1031, -78.3669
+Melfa, 37.6492, -75.7417
+Melrose(Campbell), 37.0494, -79.0553
+Melrose(Rockingham), 38.4972, -78.8036
+Melrose(Roanoke), 37.3000, -79.9833
+Melrose Gardens, 38.5500, -77.3167
+Melrose Landing, 37.6372, -76.8553
+Melton, 38.1108, -78.1436
+Memorial Heights, 38.7686, -77.0792
+Memorial Hospital(Page), 38.6622, -78.4683
+Memorial Hospital(Danville), 36.5781, -79.4053
+Memorial Hospital(Roanoke), 37.2517, -79.9411
+Menchville, 37.0872, -76.5283
+Mendota, 36.7108, -82.3017
+Menokin Landing, 38.0011, -76.8078
+Mentow, 37.1925, -79.4272
+Mercer, 39.0167, -77.7500
+Merchant, 36.6781, -77.9522
+Meredithville, 36.8067, -77.9569
+Meridan Park, 38.8833, -77.2167
+Merrifield(Fairfax), 38.8742, -77.2272
+Merrifield(Portsmouth), 36.8792, -76.3828
+Merrimac(Culpeper), 38.4525, -78.0789
+Merrimac(Montgomery), 37.1894, -80.4258
+Merrimac Mines, 37.1333, -80.4000
+Merrimac Shores, 37.0078, -76.3503
+Merrimack Park, 36.9400, -76.2731
+Merritt Hills, 36.7167, -78.9000
+Merry Oaks, 38.9167, -77.2333
+Merry Point, 37.7336, -76.4828
+Merry Point Estates, 37.0636, -76.5194
+Messongo, 37.9144, -75.6397
+Meter, 38.1253, -76.6336
+Metompkin, 37.7692, -75.6031
+Mew, 36.8592, -82.3431
+Mica, 38.1406, -77.3558
+Michaelwood, 36.8703, -76.1006
+Michaux, 37.6486, -77.9022
+Mid-Town, 36.8333, -76.3333
+Middle River, 38.2000, -78.8833
+Middlebrook, 38.0511, -79.2142
+Middleburg, 38.9686, -77.7358
+Middleridge, 38.8500, -77.2500
+Middlesex, 37.5844, -75.8100
+Middleton(Henrico), 37.6000, -77.4833
+Middleton(Virginia Beach), 36.8858, -76.1800
+Middleton Gardens, 37.2833, -80.0500
+Middletons Corner, 37.9453, -76.4456
+Middletown(Northampton), 37.4839, -75.8678
+Middletown(Frederick), 39.0275, -78.2808
+Middletowne Farms, 37.2678, -76.6811
+Midland, 38.5994, -77.7247
+Midlothian, 37.5058, -77.6494
+Midvale, 37.8358, -79.2869
+Midway(Albemarle), 38.0275, -78.7067
+Midway(Bath), 37.9842, -79.8386
+Midway(Halifax), 36.7981, -78.7786
+Midway(King William), 37.7556, -77.1267
+Midway(Mecklenburg), 36.6714, -78.2586
+Midway Island, 38.4986, -77.3692
+Midway Mills, 37.6658, -78.7225
+Mike, 37.3500, -78.9833
+Mila, 37.8422, -76.3278
+Milan, 36.8833, -76.3000
+Mildred Crossing, 38.0419, -78.0458
+Miles, 37.4167, -76.3667
+Milestone, 37.7681, -76.4467
+Milford, 38.0231, -77.3736
+Milford Landing, 37.4956, -76.2908
+Milk Landing, 36.6111, -76.9069
+Mill Creek(Grayson), 36.6175, -81.4619
+Mill Creek(Franklin), 36.8356, -80.0211
+Mill Creek Landing, 36.5833, -76.9808
+Mill Creek Park, 38.8369, -77.2258
+Mill Farms, 37.1328, -76.4569
+Mill Gap, 38.3217, -79.7042
+Mill Run Acres, 39.0000, -77.2500
+Millboro, 37.9750, -79.6031
+Millboro Springs, 37.9833, -79.6000
+Milldale, 39.0019, -78.0983
+Millenbeck, 37.6697, -76.4889
+Miller Landing, 37.4703, -76.6539
+Miller Park, 37.4000, -79.1667
+Miller School, 38.0333, -78.4833
+Millers Tavern, 37.8281, -76.9453
+Millington, 38.1233, -78.6125
+Millstone, 36.8767, -79.0156
+Milltown, 39.2353, -77.6261
+Millville, 36.7472, -76.3067
+Millwood, 39.0694, -78.0381
+Milteer Acres, 36.7333, -76.5833
+Milton(Charles City), 37.3072, -77.0247
+Milton(Albemarle), 38.0050, -78.4028
+Mine Run, 38.2572, -77.8378
+Minebank Ford, 39.0411, -78.3328
+Mineral, 38.0106, -77.9089
+Miners Store, 36.6667, -83.1167
+Minnieville, 38.6358, -77.3525
+Minor, 37.8392, -76.9831
+Mint Spring, 38.0744, -79.1011
+Miona, 37.9719, -75.5775
+Miskimon, 37.8378, -76.4764
+Mission Home, 38.2833, -78.6167
+Mitchell Crossroads, 36.8622, -80.7181
+Mitchell Mill, 37.1564, -79.1192
+Mitchells, 38.3769, -78.0286
+Mitchells Mill, 36.5953, -77.5717
+Mitchells Store, 37.8667, -77.4500
+Mitchelltown, 38.0128, -79.8117
+Mobjack, 37.3750, -76.3478
+Moccasin Gap, 36.6333, -82.5500
+Mock Mill, 36.7167, -81.8317
+Modern, 37.0167, -76.4167
+Modest Town, 37.8128, -75.5653
+Moffats Creek, 38.0500, -79.2167
+Moffett, 36.6308, -78.7539
+Mogarts Beach, 37.0319, -76.6011
+Mollusk, 37.7300, -76.5383
+Monarch, 36.8353, -83.0311
+Monaskon, 37.7375, -76.5658
+Moncure Corner, 37.9506, -77.4678
+Monday, 36.7333, -80.4167
+Moneta, 37.1811, -79.6175
+Money Point, 36.8333, -76.2667
+Moneys Corner, 38.9244, -77.3725
+Mongle Spring, 36.7850, -82.0458
+Monitor, 37.6172, -79.0836
+Monroe, 37.5019, -79.1281
+Monroe Corner, 38.1553, -77.2656
+Monroe Gardens, 37.0456, -76.3450
+Monroe Hall, 38.2397, -76.9925
+Monrovia, 38.1550, -77.9992
+Montague(King George), 38.2444, -77.1878
+Montague(Essex), 37.7681, -76.7378
+Montague Landing, 37.6183, -77.0894
+Montebello, 37.8636, -79.1381
+Monterey, 38.4122, -79.5808
+Montevideo, 38.3644, -78.7697
+Montevue, 38.0333, -78.4833
+Montezuma, 38.4092, -78.9883
+Montezuma Gardens, 37.5500, -77.4000
+Montford, 38.2406, -78.1681
+Montgomery, 37.1564, -80.3192
+Monticello, 38.0333, -78.4833
+Monticello Forest, 38.7853, -77.1906
+Monticello Park, 38.8322, -77.0692
+Monticello Village, 36.9211, -76.2628
+Monticello Woods, 38.7872, -77.1706
+Montpelier(Charles City), 37.3764, -77.1597
+Montpelier(Hanover), 37.8211, -77.6847
+Montpelier Station, 38.2333, -78.1833
+Montrose, 37.5333, -77.4000
+Montrose Heights, 37.5194, -77.3925
+Montrose Terrace, 37.5333, -77.4000
+Montross, 38.0950, -76.8278
+Montvale, 37.3844, -79.7314
+Montvue, 38.0706, -78.5136
+Monument Heights, 37.5833, -77.5167
+Monumental Mills, 38.5997, -78.0061
+Moodys Corner, 37.8703, -77.7122
+Moon, 37.4433, -76.2931
+Moon Corner, 37.8683, -76.5481
+Moonlight(Greenville), 36.7300, -77.5094
+Moonlight(Isle of Wight), 37.0336, -76.7225
+Mooreland, 37.5689, -77.5989
+Mooreland Farms, 37.5733, -77.5908
+Moores, 37.1267, -76.4103
+Moores Corner(Stafford), 38.4508, -77.4889
+Moores Corner(Lunenburg), 37.0028, -78.3336
+Moores Mill, 37.9183, -76.6589
+Moores Store, 38.6833, -78.6833
+Mooretown, 38.1042, -79.9014
+Mooring, 37.0947, -76.8639
+Moran, 37.2292, -78.2597
+Morattico, 37.7892, -76.6294
+Morefield, 36.9136, -82.3022
+Morgan Ford, 38.9583, -78.1217
+Morgan Landing, 37.5367, -76.9431
+Morgantown, 38.8456, -77.8792
+Morgarts Beach, 36.9833, -76.6333
+Morning Star, 38.6461, -78.3661
+Morningside Hills, 36.7267, -81.9425
+Morrisdale, 37.3833, -77.4333
+Morrison, 37.0553, -76.4631
+Morrison Farms, 37.5333, -77.3167
+Morrisonville, 39.2231, -77.6686
+Morrisville, 38.5017, -77.7003
+Morven, 37.4181, -78.0758
+Mosby, 38.8667, -77.2167
+Mosby Woods, 38.8664, -77.2972
+Moscow, 38.3169, -79.0892
+Moseley, 37.4750, -77.7792
+Moss Crest, 38.9167, -77.2333
+Moss Neck, 38.2206, -77.2994
+Moss Run, 37.7883, -80.1019
+Mossingford, 36.9639, -78.6425
+Mossy Creek, 38.3833, -78.9833
+Motley, 37.0694, -79.3414
+Motleys Mill, 36.8219, -79.3114
+Motorun, 37.3372, -76.3008
+Mount Airy(Charles City), 37.3511, -76.9183
+Mount Airy(Pittsylvania), 36.9428, -79.1925
+Mount Airy(Shenandoah), 38.7197, -78.6292
+Mount Alto, 37.8333, -78.6000
+Mount Blanco, 37.3833, -77.4333
+Mount Carmel(Halifax), 36.5833, -79.0667
+Mount Carmel(Smith), 36.8533, -81.4783
+Mount Clifton(Shenandoah), 38.7614, -78.7117
+Mount Clinton(Rockingham), 38.4861, -78.9600
+Mount Crawford, 38.3569, -78.9411
+Mount Cross, 36.6389, -79.4881
+Mount Daniel, 38.8975, -77.1828
+Mount Elliott Springs, 38.1267, -79.2836
+Mount Garland, 37.9356, -77.8122
+Mount Gilead, 39.1000, -77.7167
+Mount Hebron Park, 38.7917, -77.1511
+Mount Hermon, 36.6783, -79.4225
+Mount Heron, 37.1878, -82.0047
+Mount Holly, 38.0911, -76.7183
+Mount Ida, 38.8300, -77.0661
+Mount Jackson, 38.7458, -78.6425
+Mount Landing, 37.9400, -76.9217
+Mount Laurel, 36.8753, -78.7878
+Mount Meridian, 38.2667, -78.8167
+Mount Nebo(Accomack), 37.6744, -75.8033
+Mount Nebo(Chesterfield), 37.5106, -77.5797
+Mount Olive(Northumberland), 37.7936, -76.3661
+Mount Olive(Shenandoah), 38.9778, -78.4575
+Mount Olivet, 37.0444, -80.8103
+Mount Pisgah, 38.2533, -79.0031
+Mount Pleasant(Chesapeake), 36.7100, -76.1361
+Mount Pleasant(Amherst), 37.5833, -79.0500
+Mount Pleasant(Fairfax), 38.8328, -77.1628
+Mount Pleasant(Frederick), 39.1719, -78.2953
+Mount Pleasant(Surry), 37.2044, -76.8253
+Mount Pleasant(Spotsylvania), 38.1150, -77.6444
+Mount Pleasant Estates, 38.3364, -77.4542
+Mount Rush, 37.5375, -78.6147
+Mount Sidney, 38.2572, -78.9597
+Mount Solon, 38.3447, -79.0853
+Mount Tabor, 37.2664, -80.4003
+Mount Torry Furnace, 37.9453, -78.9642
+Mount Union, 37.4517, -79.9703
+Mount Vernon, 38.7078, -77.0864
+Mount Vernon Cedars, 38.7500, -77.1333
+Mount Vernon Forest, 38.7500, -77.1333
+Mount Vernon Grove, 38.7500, -77.1333
+Mount Vernon Hills, 38.7500, -77.1333
+Mount Vernon Manor, 38.7189, -77.1103
+Mount Vernon Park, 38.7500, -77.1333
+Mount Vernon Square Apartment, 38.7500, -77.1000
+Mount Vernon Terrace, 38.7500, -77.1333
+Mount Vernon Valley, 38.7500, -77.1333
+Mount Vernon Woods, 38.7403, -77.1050
+Mount Vinco, 37.5922, -78.6017
+Mount Williams, 39.1519, -78.3331
+Mount Zephyr, 38.7500, -77.1333
+Mount Zion, 37.2156, -79.0400
+Mountain Falls, 39.1172, -78.3958
+Mountain Gap, 39.1167, -77.5667
+Mountain Grove, 38.0986, -79.8869
+Mountain Hill, 36.5567, -79.3189
+Mountain Lake, 37.3553, -80.5381
+Mountain View(Pulaski), 37.0881, -80.6206
+Mountain View(Rockingham), 37.9011, -79.2836
+Mountain View(Washington), 36.7167, -81.9667
+Mountain View(Giles), 37.2892, -80.6561
+Mountain View(King George), 38.3833, -77.4500
+Mountcastle, 37.4533, -77.0942
+Mountfair, 38.1697, -78.6744
+Mountville, 39.0253, -77.7122
+Mouth of Laurel, 37.1169, -81.7119
+Mouth of Wilson, 36.5894, -81.3367
+Mud Fork, 37.2186, -81.4586
+Muddy Cross, 36.9225, -76.6006
+Mulberry Hill, 36.9064, -78.6997
+Mulch, 37.9033, -76.5711
+Mumpower, 36.6000, -82.1833
+Munden, 36.5778, -76.0361
+Mundy Point, 37.9667, -76.5667
+Municipal Hospital, 36.8672, -76.2056
+Munson Hill, 38.8597, -77.1458
+Murat, 37.7458, -79.5261
+Murdens Corner, 36.7872, -76.0525
+Murdocks, 37.0269, -78.0603
+Murpheyville, 36.8919, -81.2889
+Murphy, 37.1264, -82.1744
+Murrayfield, 36.7239, -81.6903
+Museville, 36.9122, -79.5917
+Musket Hills, 38.7833, -77.4667
+Mustoe(King George), 38.3086, -77.2800
+Mustoe(Highland), 38.3236, -79.6406
+Mutt, 37.1897, -78.1722
+Mutton Hunk, 37.7839, -75.6000
+Myrtle, 36.7728, -76.6922

@@ -1,0 +1,646 @@
+C And O Hospital, 37.8103, -79.8422
+Cabin Point, 37.1667, -76.9667
+Cadet, 36.8603, -82.7947
+Cady, 37.7425, -77.3622
+Caira, 37.5000, -78.2500
+Caledonia, 37.8211, -78.1067
+California, 37.9089, -79.5872
+California Crossroads, 37.1086, -76.7744
+Callaghan, 37.8119, -80.0744
+Callahans Corner, 36.7114, -78.2842
+Callahans Hills, 36.6042, -79.5189
+Callands, 36.8200, -79.5869
+Callao, 37.9692, -76.5600
+Callaville, 36.8283, -77.6678
+Callaway, 37.0114, -80.0497
+Callison, 37.9786, -79.9117
+Calno, 37.8131, -77.3017
+Calvary, 38.8733, -78.5519
+Calverton, 38.6319, -77.6708
+Calvin, 36.8519, -82.9417
+Cambria, 37.1333, -80.4000
+Cambridge, 37.5303, -77.5800
+Camden Heights, 36.8825, -76.2033
+Camellia Shores, 36.9136, -76.2047
+Camelot, 38.8397, -77.2319
+Cameron, 38.8014, -77.1342
+Cameron Hills, 37.3425, -77.3433
+Cameron Valley, 38.8081, -77.0864
+Cameron Villa Farms, 38.7803, -77.1378
+Camm, 37.6458, -78.5933
+Camp, 36.7833, -81.4167
+Camp Appalachia, 37.7833, -79.9833
+Camp Barrett, 38.5000, -77.4333
+Camp Corner, 36.9003, -76.9308
+Camp Pickett, 37.0833, -78.0000
+Campbell, 38.0317, -78.3025
+Campbell Corner, 37.8592, -77.4042
+Campbell Corner, 37.6594, -78.2850
+Campbells Corner, 37.9258, -77.3442
+Campbells Landing, 36.6067, -75.9914
+Campostella Heights, 36.8336, -76.2606
+Camps Mill, 36.7333, -76.5833
+Cana, 36.5894, -80.6719
+Candlewax, 37.0167, -81.9833
+Cannady, 37.1650, -82.2042
+Cannon, 38.7942, -77.0978
+Canova, 38.6769, -77.4422
+Canterburg, 39.1000, -78.2167
+Canterbury, 37.6017, -77.6028
+Canterbury Hills, 38.0589, -78.5086
+Canterbury Hills, 37.2619, -76.7433
+Canterbury Woods, 38.8167, -77.2386
+Canton, 36.6575, -82.9208
+Cap, 36.7167, -80.8167
+Capahosic, 37.3808, -76.6333
+Cape Charles, 37.2678, -76.0178
+Cape Henry Shores, 36.8667, -76.0000
+Cape Junction, 37.2700, -75.9844
+Cape Story By The Sea, 36.9100, -76.0578
+Capeville, 37.2028, -75.9575
+Capitol View, 37.4758, -77.3908
+Capon Road, 39.0000, -78.3667
+Capron, 36.7108, -77.2003
+Captain, 37.3922, -80.4550
+Carbo, 36.9283, -82.1944
+Cardina Forest, 38.7831, -77.2361
+Cardinal, 37.4203, -76.3819
+Cardinal Estates, 36.7972, -76.0750
+Cardinal Forest, 38.8167, -77.2333
+Cardova, 38.5322, -78.0383
+Cardwell, 37.6725, -77.7944
+Cardwell Town, 36.9019, -81.7792
+Caret, 37.9825, -76.9617
+Carfax, 36.8906, -82.3778
+Carlisle, 36.6617, -79.7869
+Carloover, 37.9242, -79.8889
+Carlson Store, 37.9167, -76.4667
+Carlton Corner, 37.7300, -76.8331
+Carmel, 38.8269, -78.4325
+Carmines Landing, 37.2850, -76.5347
+Carnot, 37.0417, -81.0964
+Carolanne Farms, 36.8286, -76.1764
+Carolina Junction, 36.8156, -76.2603
+Caroline Pines, 37.8961, -77.4361
+Carps Corner, 37.5236, -77.0092
+Carriage Ford, 38.6425, -77.5881
+Carriage Hill(Fairfax), 38.9167, -77.2333
+Carriage Hill(Newport News), 37.1192, -76.5369
+Carrico Mill, 36.7211, -82.5358
+Carrie, 37.0322, -82.2067
+Carrol Mill, 36.6758, -83.2622
+Carrollton, 36.9467, -76.5608
+Carrsbrook, 38.0931, -78.4581
+Carrsville, 36.7117, -76.8264
+Carruthers Corner, 38.2686, -77.0989
+Carsley, 37.0956, -77.0061
+Carson, 37.0353, -77.3956
+Carsonville, 36.6772, -81.0697
+Carters Bridge, 38.0333, -78.4833
+Carters Corner, 38.0497, -77.2881
+Carters Mill, 36.6044, -80.4767
+Carters Store, 38.2000, -77.5833
+Cartersville, 37.6672, -78.0886
+Carterton, 36.9133, -82.2211
+Carthage, 36.9675, -80.4961
+Carver Court, 37.0406, -76.3519
+Carver Gardens, 37.2508, -76.6589
+Carys Corner, 38.0619, -76.6242
+Carysbrook, 37.8122, -78.2428
+Casanova, 38.6575, -77.7172
+Cascade, 36.5644, -79.6700
+Casco, 37.7489, -77.6544
+Cash, 37.4167, -76.5333
+Cash Corner(Albemarle), 38.0881, -78.2764
+Cash Corner(Caroline), 38.1258, -77.2422
+Cashs Corner, 36.9153, -77.1117
+Cashville, 37.7019, -75.8086
+Caski, 37.5394, -78.8303
+Caskie, 37.5500, -78.8667
+Castle Craig, 37.2333, -79.2833
+Castle Heights, 36.6158, -78.3089
+Castleton, 38.6058, -78.1069
+Castlewood, 36.8900, -82.2797
+Catalpa, 38.5106, -77.9881
+Catawba(Halifax), 36.9222, -78.9506
+Catawba(Roanoke), 37.3825, -80.1097
+Catawba Hospital, 37.3925, -80.1111
+Catawba Sanatorium, 37.3925, -80.1111
+Catharpin, 38.8542, -77.5722
+Catherine Furnace, 38.5575, -78.6358
+Catherton, 38.7833, -77.4667
+Cathole Landing, 36.5583, -76.8922
+Catlett, 38.6536, -77.6408
+Cats Bridge, 37.5517, -75.7822
+Cauthornville, 37.8811, -77.0656
+Cavalcade, 38.8333, -77.2000
+Cavalier Manor, 36.7997, -76.3636
+Cavalier Park, 36.8736, -75.9886
+Cave Mountain, 37.6167, -79.5000
+Cave Spring, 37.2275, -80.0131
+Cavetown, 38.6153, -78.4492
+Caylor, 36.6306, -83.4944
+Cedar Bluff(Tazewell), 37.0875, -81.7592
+Cedar Bluff(Washington), 36.6356, -81.8600
+Cedar Branch, 36.8900, -81.7464
+Cedar Creek(Bath), 38.0333, -79.8500
+Cedar Creek(Frederick), 39.0333, -78.2833
+Cedar Creek Battlefield, 39.0172, -78.2931
+Cedar Creek Wayside, 39.0067, -78.3239
+Cedar Crest, 38.8186, -77.2053
+Cedar Forest, 37.0464, -79.1108
+Cedar Fork, 37.9617, -77.5483
+Cedar Green, 38.1508, -79.1289
+Cedar Grove(Halifax), 36.6178, -78.9900
+Cedar Grove(Mecklenburg), 36.7333, -78.1167
+Cedar Grove(Northampton), 37.1728, -75.9656
+Cedar Grove(Rockbridge), 37.8825, -79.3839
+Cedar Grove(Frederick), 39.2681, -78.1894
+Cedar Grove Acres, 36.7928, -76.4042
+Cedar Hill(Frederick), 39.2764, -78.1142
+Cedar Hill(Lee), 36.6642, -83.2417
+Cedar Hill(Pittsylvania), 36.8500, -79.3133
+Cedar Landing, 37.1164, -76.3683
+Cedar Lawn, 37.5333, -77.4000
+Cedar Level, 37.2733, -77.3183
+Cedar Mountain, 38.4000, -78.0333
+Cedar Park, 37.0511, -76.3439
+Cedar Point, 37.6917, -77.9097
+Cedar Run, 38.6667, -77.6667
+Cedar Springs(Fairfax), 38.8333, -77.4333
+Cedar Springs(Smith), 36.8281, -81.2906
+Cedar View, 37.6136, -75.8761
+Cedarville(Warren), 38.9769, -78.1844
+Cedarville(Washington), 36.7667, -81.8667
+Cedon, 38.0611, -77.5189
+Celt, 38.3000, -78.4333
+Centenary, 37.7092, -78.5117
+Center Cross, 37.8044, -76.7792
+Center Star, 37.1833, -77.6333
+Centerville(Audusta), 38.3383, -79.0058
+Centerville(Bedford), 37.3739, -79.4997
+Centerville(Goochland), 37.6708, -77.6878
+Centerville(Halifax), 36.7356, -78.9186
+Centerville(Accomack), 37.7572, -75.6214
+Centerville(James City), 37.3167, -76.7894
+Centerville(Montgomery), 37.1697, -80.5386
+Central(Arlington), 38.8833, -77.1167
+Central(Richmond), 37.5500, -77.4333
+Central Garage, 37.6833, -77.0167
+Central Gardens, 37.5569, -77.4050
+Central Hill, 36.9106, -76.7408
+Central Point, 37.9833, -77.1333
+Central State Hospital, 37.2089, -77.4517
+Centralia, 37.3808, -77.4603
+Centre Heights, 38.8408, -77.4553
+Centreville, 38.8389, -77.4278
+Centreville Farms, 38.8436, -77.4153
+Ceres, 37.0178, -81.3431
+Chadswyck, 36.8178, -76.4097
+Chalk Level, 36.9183, -79.2781
+Chamberlain Village, 38.5289, -77.2950
+Chamberlayne Farms, 37.6331, -77.4378
+Chamberlayne Heights, 37.6272, -77.4325
+Chamblissburg, 37.2542, -79.7072
+Champlain, 38.0133, -76.9931
+Chance, 38.0569, -77.0086
+Chancellor, 38.2839, -77.6014
+Chancellorsville, 38.3083, -77.6347
+Chancetown, 37.6322, -75.7008
+Chandler Crossing, 37.8958, -77.4644
+Chandlers Forks, 37.0197, -78.7003
+Chantilly, 38.8942, -77.4314
+Chap, 37.2544, -78.8317
+Chapel, 39.1000, -78.0167
+Chapel Acres, 38.7414, -77.2456
+Chapel Hill, 38.8192, -77.0881
+Chapel Village, 37.0372, -76.3814
+Chapin, 38.1486, -79.2775
+Chapman Landing, 38.8453, -78.5292
+Charity, 36.8197, -80.2186
+Charlemont, 37.4669, -79.4053
+Charles City, 37.3500, -77.0667
+Charles Corner, 37.2500, -76.6194
+Charleston Heights, 37.2711, -76.6711
+Charlie Hope, 36.7000, -78.0333
+Charlotte Court House, 37.0564, -78.6386
+Charlottesville, 38.0292, -78.4769
+Charlton, 37.5828, -80.0114
+Chase City, 36.7992, -78.4586
+Chase Crossing, 37.7625, -75.6678
+Chatham, 36.8256, -79.3983
+Chatham Heights, 38.3083, -77.4506
+Chatham Hill, 36.9556, -81.5233
+Chatmoss, 36.6567, -79.8125
+Cheapside, 37.2011, -75.9844
+Check, 37.0333, -80.1667
+Chenaults Shop, 37.9853, -77.2850
+Chericoke, 37.6347, -77.1128
+Cheriton, 37.2894, -75.9717
+Cherry Acres, 37.0408, -76.3436
+Cherry Grove(Rockingham), 38.5867, -78.8717
+Cherry Grove(Suffolk), 36.5717, -76.9183
+Cherry Hill, 38.5697, -77.2672
+Cherrydale, 38.8969, -77.1086
+Cherrystone, 37.3061, -76.0019
+Chesapeake(Northampton), 37.3078, -75.9522
+Chesapeake(Chesapeake), 36.8189, -76.2753
+Chesapeake Beach(Northumberland), 37.8408, -76.2506
+Chesapeake Beach(Virginia Beach), 36.9153, -76.1206
+Chesapeake Heights, 37.0353, -76.3039
+Chesconessex, 37.7519, -75.7667
+Chesopeian Colony, 36.8458, -76.0625
+Chester, 37.3567, -77.4419
+Chester Estates, 36.6000, -82.1833
+Chester Gap, 38.8533, -78.1353
+Chester Park, 38.7000, -77.2333
+Chesterbrook, 38.9214, -77.1536
+Chesterbrook Estates, 38.9281, -77.1331
+Chesterbrook Gardens, 38.9161, -77.1711
+Chesterbrook Mews, 38.9167, -77.1833
+Chesterbrook Woods, 38.9258, -77.1394
+Chesterfield, 37.3769, -77.5061
+Chestnut Fork, 37.2042, -79.4964
+Chestnut Grove(Lancaster), 37.8222, -76.4397
+Chestnut Grove(Hanover), 37.6933, -77.3017
+Chestnut Grove Landing, 37.5444, -76.9397
+Chestnut Hill(Fairfax), 38.8319, -77.2300
+Chestnut Hill(King George), 38.2992, -77.1111
+Chestnut Hill Landing, 37.9942, -76.8044
+Chestnut Knob, 36.6239, -79.9108
+Chestnut Level, 36.6833, -79.3667
+Chestnut Yard, 36.7167, -80.8167
+Chevalle, 38.7833, -77.4667
+Chewings Corner, 38.0506, -77.6622
+Chickahominy, 37.6081, -77.4133
+Chickahominy Haven, 37.3708, -76.8956
+Chickahominy Shores, 37.3936, -76.9414
+Childrens Hospital, 37.5706, -77.4503
+Childress, 37.0561, -80.5047
+Childry, 36.9333, -78.9500
+Chilesburg, 37.9994, -77.5928
+Chilhowie, 36.7983, -81.6825
+Chiltons, 38.1289, -76.8067
+Chimney Corner, 37.4083, -77.4344
+Chincoteague, 37.9331, -75.3792
+Chinese Corner, 36.8456, -76.1561
+Chinquapin Village, 38.8203, -77.0825
+Chippokes, 37.1411, -76.7256
+Chisford, 38.1428, -76.8003
+Christ Church, 37.6817, -76.4233
+Christensons Corner, 37.3878, -76.7089
+Christian, 38.1822, -79.2278
+Christianburg, 37.1297, -80.4092
+Christiansburg, 37.1297, -80.4092
+Christie, 36.5489, -78.8436
+Christopher Fork, 38.0406, -77.2231
+Chuckatuck, 36.8617, -76.5806
+Chula, 37.3883, -77.9033
+Church Hill, 37.5375, -77.4089
+Church Road, 37.1833, -77.6333
+Church View, 37.6775, -76.6786
+Churchill, 38.9011, -77.1681
+Churchland, 36.8644, -76.3969
+Churchville, 38.2261, -79.1625
+Cifax, 37.4108, -79.4078
+Cismont, 38.0575, -78.3139
+City Farm, 37.3256, -79.1897
+City Gomingo, 37.4300, -79.0908
+Civic Center, 37.5500, -77.4333
+Claiborne, 38.1597, -77.4558
+Clam, 37.8136, -75.6706
+Clancie, 37.5803, -76.6933
+Claraville, 37.9172, -76.4458
+Claremont(Arlington), 38.8431, -77.1050
+Claremont(Surry), 37.2278, -76.9644
+Claremont Manor, 37.2364, -76.9778
+Clarendon, 38.8858, -77.0972
+Claresville, 36.6225, -77.4511
+Clarkes Gap, 39.1167, -77.5667
+Clarks Corner, 38.7706, -77.9497
+Clarks Crossing, 38.9211, -77.2858
+Clarks Landing, 37.1667, -76.8461
+Clarksville(Mecklenburg), 36.6239, -78.5572
+Clarksville(Washington), 36.7986, -81.7653
+Clarkton, 36.9831, -78.9061
+Clary, 39.0253, -78.3650
+Claudville, 36.5894, -80.4186
+Clay, 37.3833, -79.2461
+Clay Bank, 37.3475, -76.6078
+Claybank Landing, 37.2650, -76.8600
+Claypool Hill, 37.0625, -81.7519
+Clays Corner, 37.1961, -77.9631
+Clays Mill, 36.8264, -78.8683
+Claytonville, 39.0914, -78.0219
+Clayville, 37.4597, -77.8172
+Clear Brook, 39.2564, -78.0964
+Clear Fork, 37.2119, -81.1875
+Clearbrook, 37.1992, -79.9439
+Clearfield, 38.8167, -77.2167
+Clearview Manor, 38.9167, -77.1833
+Clearwater Park, 37.8369, -79.9861
+Clell, 37.1378, -81.9678
+Clementown Mills, 37.4408, -78.0906
+Cleopus, 36.5928, -76.8303
+Clermont Woods, 38.7972, -77.1108
+Cleveland, 36.9436, -82.1519
+Clifdale, 37.7833, -79.9833
+Cliff Mills, 38.7208, -77.9086
+Cliffield, 37.0978, -81.6569
+Clifford, 37.6433, -79.0225
+Cliffview, 36.6811, -80.9150
+Clifton(Fairfax), 38.7800, -77.3869
+Clifton(Russell), 37.0294, -81.8306
+Clifton(Orange), 38.2833, -78.0283
+Clifton Forge, 37.8161, -79.8247
+Cliftondale, 37.8167, -79.8333
+Cliftondale Park, 37.8233, -79.7989
+Climax, 36.8869, -79.4894
+Clinch, 36.8164, -82.4978
+Clinchburg, 36.8319, -81.8147
+Clinchco, 37.1611, -82.3600
+Clinchfield, 36.9556, -82.1839
+Clinchport, 36.6769, -82.7422
+Cline, 36.9331, -81.1683
+Clines Hacking, 38.5644, -79.0261
+Clinton, 37.5425, -78.1258
+Clintwood, 37.1500, -82.4561
+Clito, 36.7167, -80.9833
+Clito Mill, 36.6933, -81.0742
+Cliveden, 37.1556, -76.5258
+Clocks Corner, 38.1167, -77.4167
+Clopton, 37.3456, -76.5400
+Clover(Alexandria), 38.8117, -77.0792
+Clover(Halifax), 36.8325, -78.7336
+Clover Creek, 38.2700, -79.5492
+Clover Hill, 38.4519, -79.0303
+Cloverdale(Chesapeake), 36.8211, -76.2661
+Cloverdale(Botetourt), 37.3650, -79.9058
+Cloverdale(Fluvanna), 37.7503, -78.2361
+Cloverland, 37.5925, -77.4300
+Cloverleaf Farm Estates, 38.8069, -77.3981
+Cloyd, 37.1500, -80.6667
+Club Court, 37.6000, -77.4500
+Cluster Springs, 36.6208, -78.9219
+Coal Kiln Crossing, 37.5708, -75.7947
+Coal Landing, 38.4458, -77.3867
+Coal Mine, 39.0000, -78.3667
+Coalcreek, 36.6667, -80.9167
+Coaldan, 37.1614, -81.7900
+Coan, 37.9583, -76.4806
+Coatesville, 37.8786, -77.6086
+Cobbdale, 38.8650, -77.3150
+Cobbs, 37.2667, -76.0000
+Cobbs Corner, 38.8269, -77.3847
+Cobbs Creek, 37.5056, -76.3972
+Cobham(Albemarle), 38.0628, -78.2683
+Cobham(Surry), 37.1167, -76.7833
+Cobham Park, 37.9406, -76.7467
+Cochran, 36.8431, -77.9053
+Cody, 36.9775, -79.0986
+Coeburn, 36.9439, -82.4642
+Coffee, 37.4308, -79.3089
+Coffey Corner, 37.9506, -77.5433
+Cohasset, 37.7694, -78.3033
+Cohoke, 37.5792, -76.9464
+Coke, 37.2833, -76.5000
+Colchester, 38.6686, -77.2344
+Colchester Acres, 38.8133, -77.3731
+Cold Harbor, 37.6167, -77.2500
+Cold Harbor Farms, 37.5914, -77.3147
+Cold Spring, 37.9944, -79.1347
+Coldwater, 37.6542, -76.7347
+Coleman Falls, 37.5014, -79.3039
+Coleman Place, 36.8706, -76.2447
+Colemans Mill, 38.1161, -77.5244
+Colemans Mill Crossing, 37.9589, -77.4297
+Coles, 38.7167, -77.4500
+Coles Hill, 36.8756, -79.3008
+Coles Point, 38.1436, -76.6358
+Colier, 36.8167, -81.1833
+Colleen, 37.7092, -78.9314
+College, 38.3833, -77.4500
+College Park(Alexandria), 38.8114, -77.0831
+College Park(Newport News), 37.1106, -76.5228
+College Park(Staunton), 38.1717, -79.0553
+Colley, 37.1539, -82.2456
+Collier, 36.8178, -81.2094
+Collier Mill, 36.7147, -83.0303
+Collierstown, 37.7856, -79.5894
+Collingwood, 38.7317, -77.0453
+Collins, 38.1167, -77.4167
+Collins Crossing, 38.1008, -77.3992
+Collinsville(Frederick), 39.3167, -78.3000
+Collinsville(Henry), 36.7150, -79.9156
+Collinwood, 36.7389, -82.3247
+Collosse, 36.7611, -76.8219
+Cologne, 37.5306, -76.6914
+Colonial Beach, 38.2544, -76.9639
+Colonial Farms, 38.7500, -77.1333
+Colonial Forest, 37.6828, -77.3550
+Colonial Heights(Nofolk), 36.9247, -76.2464
+Colonial Heights(Bristol), 36.6333, -82.1206
+Colonial Heights(Colonial Heights), 37.2439, -77.4106
+Colonial Park, 37.2567, -76.6661
+Colonial Place, 36.8847, -76.2914
+Colonial Port Trailer Park, 38.6500, -77.2667
+Colonial Village, 38.8931, -77.0864
+Colony, 37.4142, -79.1181
+Colony Acres, 36.7794, -76.0486
+Colosse, 36.7167, -76.8333
+Colthurst, 38.0664, -78.5250
+Coltons Mill, 37.4619, -79.4633
+Columbia, 37.7528, -78.1628
+Columbia Forest, 38.8539, -77.1106
+Columbia Furnace, 38.8761, -78.6258
+Columbia Heights, 38.8575, -77.1214
+Columbia Park, 37.2833, -77.3000
+Columbia Pines, 38.8406, -77.1875
+Columbian Grove, 36.8667, -78.2000
+Colvin Run, 39.0000, -77.2500
+Comans Well, 36.7667, -77.2833
+Combat Village, 38.5994, -77.4536
+Comers Rock, 36.7442, -81.2364
+Comertown, 38.4983, -78.5878
+Comet, 36.9847, -76.7442
+Commodore Park, 36.9367, -76.2678
+Community, 38.7500, -77.1000
+Comorn, 38.2803, -77.2214
+Compton, 38.7825, -78.3692
+Comptons Corner, 38.8097, -77.4492
+Conaway, 37.3522, -82.2119
+Concord(Campbell), 37.3425, -78.9753
+Concord(Stafford), 38.4731, -77.5447
+Concord(Brunswick), 36.9500, -77.7833
+Concord Heights, 38.2700, -77.4889
+Concord Wharf, 37.4500, -75.9167
+Conde, 38.7592, -77.9242
+Confederate Heights, 37.5667, -77.4333
+Confederate Ridge, 38.2792, -77.4869
+Conicville, 38.8294, -78.6903
+Conklin, 38.8964, -77.5169
+Conners Grove, 36.7964, -80.4183
+Conners Valley, 37.0000, -80.7500
+Contra, 37.7606, -76.8439
+Contreville, 38.0475, -77.8172
+Coocheyville, 37.6475, -75.8525
+Cook Landing, 37.5378, -76.9672
+Cook Terrace Annex, 37.2000, -76.4500
+Cooks Corner, 37.6014, -76.5664
+Cookstown, 38.2950, -77.7019
+Cooktown, 38.9867, -77.3836
+Cool Spring, 36.8339, -77.8261
+Coolspring, 38.7500, -77.0667
+Coolwell, 37.5275, -79.0908
+Cooper, 37.6106, -76.5189
+Cooper Landing, 37.8714, -76.4189
+Coopers Landing, 37.8614, -76.3844
+Cootes Store, 38.6167, -78.8000
+Copeland, 37.8881, -79.6997
+Copenhavers, 36.8925, -81.1981
+Cople, 38.0667, -76.6333
+Copper Hill, 37.0817, -80.1344
+Copper Valley, 37.1333, -80.5667
+Corbin, 38.1994, -77.3892
+Cordova, 38.4667, -78.0000
+Corinth(Carroll), 36.7886, -80.8797
+Corinth(Southampton), 36.8311, -76.9458
+Corinth Fork, 37.7661, -77.2456
+Corn Valley, 36.8997, -81.9350
+Corneals Store, 37.6167, -77.3667
+Corner, 36.9531, -82.0372
+Cornetts Store, 36.7000, -81.4333
+Cornland, 36.6267, -76.3217
+Cornwall, 37.8044, -79.3189
+Cornwell, 38.6889, -77.4417
+Coronado, 36.9014, -76.2467
+Cottage Green, 38.2642, -77.4872
+Cotton Town, 37.3967, -78.3022
+Coulson, 36.7167, -80.8167
+Coulwood, 36.9933, -82.0544
+Council, 37.0803, -82.0686
+Countis Corner, 36.6000, -82.1833
+Country Club Hills(Fairfax), 38.8575, -77.2939
+Country Club Hills(Arlington), 38.9139, -77.1311
+Country Club Lake, 38.6000, -77.3167
+Country Club Manor, 38.9136, -77.1381
+Country Club View, 38.8200, -77.3161
+Counts, 36.9833, -82.2833
+County Line Cross Roads, 37.1408, -78.5289
+County Memorial Hospital, 37.3508, -79.5175
+Court House, 38.8833, -77.1000
+Courthouse, 36.9167, -77.3000
+Courthouse Landing, 37.6578, -76.8800
+Courtland, 36.7161, -77.0683
+Courtland Park, 38.8489, -77.1397
+Courtney, 37.6667, -77.5000
+Cove Colony, 37.6889, -76.4936
+Cove Creek, 37.1781, -81.2936
+Coverly, 37.4067, -77.8836
+Covesville, 37.8900, -78.7050
+Covingston Corner, 37.8597, -77.3786
+Covington, 37.7933, -79.9942
+Cowan, 37.1853, -80.5772
+Cowan Mill, 36.6286, -83.4669
+Cowart, 37.9953, -76.4722
+Cowie Corner, 36.7742, -77.5719
+Cox Corner(Mecklenburg), 36.8253, -78.3306
+Cox Corner(Staffod), 38.2986, -77.3597
+Cox Landing, 36.5897, -76.9097
+Cox Mill(Scott), 36.6919, -82.5794
+Cox Mill(Grayson), 36.6311, -80.8997
+Coxs Chapel, 36.5833, -81.3333
+Coyner Mountain Overlook, 37.3408, -79.8478
+Crab Orchard, 36.9269, -82.4322
+Crabbe Mill, 37.8875, -76.4506
+Cracker Neck, 36.8467, -82.7092
+Crackers Neck, 36.7806, -82.4308
+Craddockville, 37.5817, -75.8692
+Cradock, 36.7958, -76.3208
+Craft Mill, 36.7086, -82.6517
+Crafton, 37.9194, -78.2953
+Craig, 36.6147, -80.0311
+Craig Springs, 37.4847, -80.2922
+Craigs Mill, 36.7483, -82.1619
+Craigsville, 38.0786, -79.3833
+Crandon, 37.1472, -80.9633
+Crane, 37.9097, -79.6758
+Cranes Corner, 38.3619, -77.4578
+Cranes Nest, 36.9747, -82.4725
+Craney Island Estates, 37.6481, -77.4108
+Creeds, 36.6047, -76.0267
+Creek Junction, 36.6472, -81.6783
+Crescent Hill, 37.2833, -77.3000
+Crescent Hills, 38.9047, -77.1461
+Cresthill, 38.7675, -78.0086
+Crestview, 37.6011, -77.5281
+Crestwood, 36.7653, -76.2861
+Crestwood Manor, 38.8253, -77.1900
+Creswell, 36.8219, -82.2089
+Crewe, 37.1731, -78.1236
+Cricket Hill, 37.4831, -76.3100
+Criders, 38.7514, -79.0044
+Criglersville, 38.4578, -78.3014
+Crimora, 38.1539, -78.8506
+Cripple Creek, 36.8208, -81.0986
+Crittenden, 36.9100, -76.4964
+Critz, 36.6300, -80.1450
+Croaker, 37.3967, -76.7536
+Croaker Landing, 37.4272, -76.7256
+Crockett, 36.8861, -81.1922
+Crockett Springs, 37.1667, -80.2500
+Crockett Town, 37.6803, -75.8122
+Cromwell, 38.5381, -77.5686
+Crooked Oak, 36.7200, -80.6081
+Cropp, 38.4739, -77.6103
+Cross Creek Landing, 37.1761, -76.8272
+Cross Junction, 39.3203, -78.2936
+Cross Keys(Rockingham), 38.3592, -78.8422
+Cross Keys(Southampton), 36.6203, -77.1878
+Cross Roads, 38.7500, -78.6500
+Crossbrook, 36.9167, -82.8000
+Crosses Corner, 37.7267, -77.3664
+Crossroads(Halifax), 36.9267, -78.8347
+Crossroads(Albemarle), 37.9567, -78.6592
+Crossroads(Fauquier), 38.6047, -77.6442
+Crossroads(Franklin), 37.0831, -79.7503
+Crossroads Mall Shopping Center, 37.3169, -79.9600
+Crossroads Store, 37.8244, -79.3289
+Crosswinds, 38.7833, -77.2000
+Crouch, 37.7622, -76.8975
+Crowdertown, 38.0092, -79.8511
+Crowells Corner, 38.9522, -77.3111
+Crowgeys, 36.9619, -81.1044
+Crows, 37.7194, -80.2028
+Crozet, 38.0694, -78.7008
+Crozier, 37.6367, -77.7975
+Cruise, 36.6333, -80.2667
+Crumps Mill, 37.5400, -77.0889
+Crymes Store, 36.9833, -78.2333
+Crystal Acres, 36.8667, -76.0000
+Crystal Beach, 37.7167, -75.7333
+Crystal Hill, 36.8556, -78.9092
+Crystal Spring Knolls, 38.9033, -77.1053
+Crystal Springs, 38.8411, -77.3842
+Cuckoo, 37.9519, -77.9003
+Cullen, 37.1175, -78.6494
+Culls, 37.2781, -75.9567
+Culmore, 38.8558, -77.1403
+Culpeper, 38.4731, -77.9969
+Cumberland, 37.4958, -78.2456
+Cummings Heights, 36.7217, -82.0156
+Cumnor, 37.7250, -76.8836
+Cunningham, 37.8739, -78.3203
+Curdsville, 37.4156, -78.4561
+Currioman Landing, 38.1542, -76.7617
+Currituck Farms, 37.5092, -77.2328
+Curtis, 37.4767, -79.4839
+Cusco Willa, 36.5931, -78.3436
+Cushmans Landing, 37.1756, -75.9414
+Customhouse, 36.9000, -76.2667
+Cutalong, 38.1211, -78.0528
+Cypress, 36.6833, -76.5333
+Cypress Bank Landing, 37.4047, -76.9667
+Cypress Chapel, 36.7333, -76.5833
+Cypress Manor, 36.7008, -76.9764
+Cyrandall Valley, 38.9167, -77.2333

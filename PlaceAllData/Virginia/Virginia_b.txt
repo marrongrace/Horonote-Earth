@@ -1,0 +1,659 @@
+Bachelors Hall, 36.6031, -79.5314
+Back Creek, 39.1667, -78.2833
+Back Landing, 37.1122, -76.3492
+Back River, 37.0603, -76.3386
+Backbay, 36.8500, -76.1000
+Backbone, 37.7731, -80.1556
+Bacon, 36.8500, -78.6167
+Bacons Fork, 36.8522, -78.0603
+Bacova, 38.0539, -79.8439
+Bacova Junction, 38.0103, -79.8747
+Baden, 37.1344, -82.5325
+Bagby, 37.9261, -77.2317
+Bagdad, 37.9053, -77.4236
+Bagleys Mills, 36.8400, -78.1900
+Bailey, 37.2242, -81.3861
+Baileys, 37.3864, -76.4625
+Baileys Beach, 37.0836, -76.6642
+Baileys Crossroads, 38.8503, -77.1300
+Baileys Ford, 39.3336, -78.1997
+Baileytown, 36.8047, -76.5114
+Baird Landing, 38.0492, -76.9422
+Bakers Crossing, 36.6719, -76.6714
+Balcony Falls, 37.6278, -79.4561
+Baldwin, 37.7397, -79.8508
+Ballards Crossroads, 36.7167, -76.8333
+Ballentine Place, 36.8692, -76.2528
+Balls Ford, 38.8117, -77.4922
+Balls Hills, 38.9411, -77.1944
+Balls Mill, 38.6303, -77.7394
+Ballston, 38.8800, -77.1142
+Ballsville, 37.4983, -78.0672
+Ballylynn Shores, 36.8311, -76.2214
+Baltimore Corner, 37.0989, -77.7272
+Balty, 37.9975, -77.4453
+Banco, 38.4511, -78.2819
+Bandy, 37.1428, -81.7011
+Bane, 37.2672, -80.7128
+Bangor, 36.8767, -82.4072
+Banister, 36.7717, -79.5344
+Banner, 36.9494, -82.4297
+Banners Corner, 36.8717, -82.3003
+Bannockburn Estates, 38.8500, -77.2500
+Barbour, 38.2000, -78.2667
+Barbours Creek, 37.5553, -80.0531
+Barboursville, 38.1708, -78.2819
+Barcroft, 38.8558, -77.1042
+Barcroft Hills, 38.8406, -77.1706
+Barcroft Woods, 38.8417, -77.1708
+Barcroft, Lake, 38.8478, -77.1561
+Barfoot, 36.9783, -79.9297
+Barham, 37.1411, -77.1131
+Barhamsville, 37.4544, -76.8406
+Barker Crossroads, 36.6197, -78.0119
+Barker Mill, 36.7006, -82.3197
+Barkers Crossroads, 38.7583, -77.2164
+Barkers Mill, 37.5606, -77.2581
+Barlett, 36.9408, -76.5375
+Barley, 36.5639, -77.7244
+Barlows Corner, 37.3586, -76.7172
+Barnes Junction, 36.8206, -78.5958
+Barnesville, 36.7833, -78.6167
+Barnett, 36.9236, -82.0011
+Barnetts, 37.3669, -77.1581
+Barren Ridge, 38.1625, -78.9503
+Barren Springs, 36.9081, -80.8008
+Barrets Corner, 36.8125, -76.2056
+Barrett Acres, 36.7333, -76.5833
+Barrett Corner, 36.8833, -77.0422
+Barterbrook, 38.0667, -79.0272
+Bartlett, 36.9500, -76.5667
+Bartlick, 37.2469, -82.3247
+Barton Crossroad, 36.6572, -81.3522
+Bartonville, 39.1114, -78.2122
+Barytes, 36.6219, -82.1575
+Bascomb Church, 37.0000, -81.9833
+Basham, 37.0361, -80.3428
+Basic, 38.0667, -78.9000
+Baskerville, 36.6889, -78.2750
+Baskerville Mill, 36.9756, -77.7697
+Bassett, 36.7592, -79.9906
+Bassett Forks, 36.7408, -79.9344
+Bastian, 37.1519, -81.1503
+Basye, 38.8069, -78.7925
+Batesville, 37.9956, -78.7225
+Bath Alum, 38.0486, -79.7189
+Batna, 38.4014, -77.8908
+Batt, 37.5686, -76.6489
+Battersea, 37.2247, -77.4225
+Battery, 37.9656, -77.0242
+Battery Park(Henrico), 37.6000, -77.4833
+Battery Park(Isle of Wight), 36.9964, -76.5744
+Battle Creek, 38.6064, -78.5861
+Battle Park, 37.1975, -76.4931
+Battlefield Acres, 37.6667, -77.5000
+Battlefield Farms, 37.6167, -77.3667
+Battlefield Park, 37.2167, -77.4333
+Battletown, 39.1333, -77.9167
+Bavon, 37.3333, -76.2886
+Bay, 37.0167, -76.3167
+Bay Colony, 36.8781, -76.0064
+Bay Island, 36.9089, -76.0492
+Bay View Beach, 36.9389, -76.2358
+Bayberry Estates, 38.3333, -77.0500
+Bayford, 37.4778, -75.9331
+Baylake Beach, 36.9111, -76.1081
+Baylake Pines, 36.9086, -76.1156
+Baylortown, 38.0997, -77.3244
+Baynesville, 38.1478, -76.8828
+Bayport, 37.7544, -76.6739
+Bayside(Mathews), 37.3253, -76.2942
+Bayside(Accomack), 37.7478, -75.7178
+Bayside Park, 38.6378, -77.2444
+Bayview, 37.2767, -75.9678
+Bayville Park, 36.9022, -76.1242
+Baywood, 36.6103, -81.0122
+Beach, 37.3833, -77.5167
+Beachland, 37.0853, -76.8161
+Beacon Manor, 38.7667, -77.0667
+Beaconsdale, 37.0642, -76.4731
+Beales, 36.7972, -77.0344
+Bealeton, 38.5717, -77.7642
+Beamantown, 36.8681, -82.7631
+Beamon, 36.7950, -76.5278
+Bear Spring, 37.2475, -80.6339
+Bearwallow, 37.2414, -81.7444
+Beaties Mill, 37.6217, -77.2531
+Beaufont Hills, 37.5114, -77.5083
+Beaumont, 37.6653, -77.9083
+Beaver Park, 36.6633, -79.3456
+Beaverdam, 37.9411, -77.6547
+Beaverlett, 37.4061, -76.3092
+Beazley, 37.9647, -77.0703
+Beazley Ford, 37.3586, -78.5550
+Beckham, 37.4911, -78.9050
+Bedford(Shenandoah), 38.8167, -78.5667
+Bedford(Bedford), 37.3342, -79.5233
+Bee, 37.1150, -82.1722
+Beech Grove(Virgnia Beach), 36.8167, -76.1500
+Beech Grove(Nelson), 37.8756, -78.9392
+Beech Springs, 36.6667, -83.1167
+Beechmont, 37.1378, -76.5525
+Beechwood(Newport News), 37.1319, -76.5614
+Beechwood(Virginia Beach), 36.8986, -76.1364
+Beechwood(Mecklenburg), 36.6172, -78.2139
+Beechwood(Prince George), 37.2836, -77.1831
+Beechwood Hills, 37.3419, -79.2436
+Beechwood Manor, 37.2933, -77.2064
+Beechwood Park, 37.5333, -77.3167
+Beelers Ford, 39.0597, -78.3478
+Bel Air(Stafford), 38.3356, -77.4344
+Bel Air(Fairfax), 38.8631, -77.1769
+Bel-Aire, 36.9194, -76.2322
+Belair Springs, 36.6269, -80.4781
+Beldor, 38.3500, -78.6075
+Belfair Crossroads, 38.5792, -77.4281
+Belfast, 36.9836, -81.8544
+Belfast Mills, 36.9797, -81.8400
+Belfield, 36.7167, -77.5500
+Belinda, 37.9114, -75.6622
+Bell Air, 38.3833, -77.4500
+Bell Hospital, 37.2675, -76.7133
+Bell Spur, 36.7333, -80.4167
+Bellair, 38.0392, -78.5311
+Bellamy(Gloucester), 37.3978, -76.5728
+Bellamy(Scott), 36.6608, -82.6758
+Bellamytown, 36.6033, -82.7625
+Bellany Manor, 36.8114, -76.1578
+Bellbluff, 37.4500, -77.4667
+Belle Forest, 38.8500, -77.2500
+Belle Haven(Fairfax), 38.7853, -77.0633
+Belle Haven(Virginia Beach), 36.8500, -76.1167
+Belle Haven(Accomack), 37.5542, -75.8208
+Belle Meade, 38.9078, -78.0375
+Belle Meadows, 36.6000, -82.1833
+Belle View, 38.7725, -77.0578
+Belleair, 38.7756, -77.2978
+Bellefonte, 37.1167, -77.9500
+Belleview, 37.4839, -76.7347
+Belleville, 36.8650, -76.4361
+Bellevue(Richmond), 37.6000, -77.4500
+Bellevue(Bedford), 37.3597, -79.3722
+Bellevue Forest, 38.9142, -77.1139
+Bells Crossroad, 38.1581, -77.8242
+Bells Crossroads, 37.9622, -78.0819
+Bells Mill, 36.7233, -76.2725
+Bells Valley, 38.0275, -79.4489
+Bellview Terrace, 37.0467, -76.3369
+Bellvue, 38.2575, -77.4894
+Bellwood, 37.4217, -77.4378
+Bellwood Manor, 37.3997, -77.4200
+Belmont(Charlottesville), 38.0333, -78.4833
+Belmont(Spotsylvania), 38.1536, -77.8664
+Belmont(Loudoun), 39.0647, -77.5103
+Belmont(Montgomery), 37.1628, -80.4472
+Belmont Acres, 37.4500, -77.4667
+Belmont Farms, 37.1333, -80.4000
+Belmont Park, 38.6625, -77.2053
+Belona, 37.5211, -78.0089
+Belroi, 37.3872, -76.5883
+Belspring, 37.1908, -80.6083
+Belvedere(Fairfax), 38.8383, -77.1592
+Belvedere(Portsmouth), 36.8631, -76.3814
+Belvedere Beach, 38.3350, -77.2714
+Belvoir, 38.8594, -77.8206
+Ben Hur, 36.7328, -83.0822
+Bena, 37.2708, -76.4558
+Benbolt, 37.1278, -81.4939
+Benbow, 37.0656, -81.5103
+Benedict, 36.8431, -83.0300
+Benefit, 36.6286, -76.2847
+Benhams, 36.6786, -82.2183
+Bennett Corner, 36.8317, -76.5092
+Bennett Creek, 36.8639, -76.4861
+Bennett Harbor, 36.8497, -76.5014
+Bennett Springs, 37.3703, -80.0378
+Bennetts Mill, 37.2617, -80.3392
+Bennington Mill, 36.7233, -81.2292
+Benns Church, 36.9378, -76.5864
+Bensley, 37.4500, -77.4667
+Bensley Village, 37.4367, -77.4461
+Bent Creek, 37.5347, -78.8272
+Bent Mountain, 37.1411, -80.1194
+Bentonville, 38.8317, -78.3167
+Bentonville Landing, 38.8417, -78.3275
+Berea, 38.3619, -77.5200
+Bergton, 38.7656, -78.9492
+Berkeley(Albemarle), 38.0789, -78.4867
+Berkeley(Charles City), 37.3181, -77.1797
+Berkeley Hills, 37.2597, -76.7308
+Berkley, 36.8317, -76.2842
+Berkshire, 38.8978, -77.1517
+Berlin, 36.8575, -76.9778
+Berlin and Ivor, 36.8667, -76.9500
+Bermuda, 37.3833, -77.4167
+Bermuda Hundred, 37.3833, -77.4333
+Bernietown, 37.2942, -81.3614
+Berry Hill, 36.5531, -79.6133
+Berrymans Corner, 37.0267, -76.8353
+Berrys, 39.0386, -77.9969
+Berrytown, 38.3683, -78.6572
+Berryville, 39.1517, -77.9825
+Bertha, 36.9022, -80.8286
+Berthaville, 38.3333, -77.1261
+Berton, 37.2547, -80.6139
+Bertrand, 37.6689, -76.5178
+Bess, 37.7833, -79.9833
+Bessemer, 37.6500, -79.8186
+Bestland, 37.8072, -76.8828
+Bethany, 36.8436, -80.8806
+Bethel(Clarke), 39.0308, -78.0436
+Bethel(Washington), 36.6753, -81.8781
+Bethel(Fauquier), 38.7661, -77.8161
+Bethel(Prince William), 38.6553, -77.3072
+Bethel(Warren), 38.9428, -78.2592
+Bethel(York), 37.1167, -76.4333
+Bethel Manor, 37.1167, -76.5167
+Bethlehem Fork, 38.0139, -77.0897
+Betz Landing, 37.8719, -76.4325
+Beulah(Chesterfield), 37.4244, -77.4708
+Beulah(Gloucester), 37.3833, -76.4425
+Beulah Church, 37.9167, -76.8667
+Beulah Village, 37.4500, -77.4667
+Beulahville, 37.8547, -77.1789
+Beverley Hills, 38.8378, -77.0728
+Beverley Mill, 38.8242, -77.7111
+Beverly Forest, 38.7617, -77.1875
+Beverly Heights, 37.2869, -80.1122
+Beverly Hills(Henrico), 37.6000, -77.5333
+Beverly Hills(Newport News), 37.0775, -76.5153
+Beverly Manor(Fairfax), 38.9167, -77.1833
+Beverly Manor(Augusta), 38.1333, -79.0500
+Beverlytown, 37.6519, -79.3036
+Beverlyville, 37.8650, -76.2814
+Big Bethel, 37.0897, -76.4239
+Big Fork, 36.6714, -78.2131
+Big Hill, 36.6494, -81.6375
+Big Island, 37.5336, -79.3600
+Big Laurel, 37.0125, -82.6219
+Big Lick, 37.3167, -79.8500
+Big Meadows, 38.5264, -78.4400
+Big Otter Mill, 37.3903, -79.5050
+Big River, 37.9833, -79.5000
+Big Rock, 37.3583, -82.1875
+Big Spring, 38.7250, -78.4236
+Big Stone Gap, 36.8817, -82.7472
+Big Vein, 37.2961, -81.3569
+Biltmore, 37.6506, -77.4692
+Binns Hall, 37.3333, -77.0667
+Birch, 36.7147, -79.1672
+Birch Creek, 36.7000, -79.1000
+Birch Town, 37.9203, -75.3689
+Birchett Estate, 37.2603, -77.2772
+Birchleaf, 37.1772, -82.2722
+Birchwood Park, 37.2464, -76.7308
+Birchwood-Gardens, 36.8456, -76.1053
+Birdneck Acres, 36.8667, -76.0000
+Birdsnest, 37.4389, -75.8814
+Birmingham, 37.0725, -81.8139
+Biscoe, 37.8178, -77.0581
+Bishop, 37.2086, -81.5583
+Bishops Corner, 36.9233, -78.0897
+Black Branch, 36.8253, -78.4972
+Black Creek(New Kent), 37.5333, -77.1667
+Black Creek(Southampton), 36.7714, -76.9253
+Black Point Landing, 37.9094, -75.3836
+Black Walnut, 36.6333, -78.9167
+Blackberry, 36.7167, -80.0389
+Blackey, 37.3842, -81.9975
+Blackford, 36.9958, -81.9431
+Blacklick, 36.9431, -81.2569
+Blackridge, 36.6450, -78.0572
+Blacksburg(Montgomery), 37.2294, -80.4142
+Blacksburg(Washington), 36.7542, -81.8206
+Blacksburg(Rockbridge), 37.8186, -79.3194
+Blacksmith Corner, 37.2306, -76.5678
+Blackstone, 37.0803, -77.9975
+Blackwater(Lee), 36.6272, -83.0508
+Blackwater(Mathews), 37.4267, -76.4000
+Blackwater(Virginia Beach), 36.6058, -76.0869
+Blackwater Bridge, 36.8500, -76.1000
+Blackwells, 37.8542, -76.3575
+Blackwells Chapel, 36.7667, -81.8667
+Blackwood, 36.9250, -82.6931
+Blades Corner, 38.1222, -77.6164
+Blainesville, 38.6069, -78.4508
+Blairs(Madison), 36.6797, -79.3733
+Blairs(Prince George), 37.2972, -77.1311
+Blakes, 37.4992, -76.3678
+Bland, 37.1019, -81.1164
+Blandford, 37.2303, -77.3925
+Blanton Crossing, 37.7606, -77.3844
+Blantons, 38.0525, -77.5614
+Bleak, 38.5214, -77.6819
+Bledsoe Corner, 38.3281, -77.9067
+Blendon, 37.1500, -78.0500
+Blenheim, 37.9033, -78.4886
+Blessing, 36.9356, -81.2053
+Blevins Corner, 36.9806, -78.4369
+Blevinstown, 38.8261, -77.3708
+Bloom Crossing, 38.7642, -77.4431
+Bloomer Spring, 38.4144, -78.6975
+Bloomfield, 39.0533, -77.8208
+Bloomingdale, 37.6000, -77.4833
+Blowing Rock, 37.2264, -82.4308
+Bloxom, 37.8294, -75.6236
+Bloxoms Corner, 37.0594, -76.3006
+Blue Grass, 38.5000, -79.5500
+Blue Hole, 38.5056, -79.0489
+Blue Mountain, 38.9625, -78.0394
+Blue Oaks, 38.8200, -77.3083
+Blue Ridge, 37.3783, -79.8072
+Blue Ridge Farms, 37.4158, -79.2197
+Blue Ridge Mountains Estates, 38.8522, -78.1508
+Blue Ridge Sanatorium, 38.0089, -78.4719
+Blue Ridge Shores, 38.1050, -78.0250
+Bluefield, 37.2525, -81.2714
+Bluemont, 39.1111, -77.8342
+Bluemont Junction, 38.8747, -77.1336
+Bluemont Park, 38.8681, -77.1300
+Bluestone, 36.7167, -78.5333
+Bluestone Landing, 36.6642, -78.5706
+Bluff City, 37.3381, -80.7564
+Blundon Corner, 37.8922, -76.3636
+Boaz, 36.7467, -76.7619
+Bobtown, 37.6508, -75.7936
+Bocock, 37.3597, -79.1122
+Body Camp, 37.3333, -79.5167
+Boer, 37.7694, -76.5828
+Bohannon, 37.3967, -76.3603
+Boiling Spring(Albemarle), 37.7800, -78.5881
+Boiling Spring(Alleghany), 37.6881, -80.0936
+Boissevain, 37.2817, -81.3806
+Bolar, 38.2172, -79.6767
+Bolling Store, 36.7667, -80.7333
+Bolton, 36.8047, -82.1978
+Bon Air(Arlington), 38.8731, -77.1269
+Bon Air(Chesterfield), 37.5247, -77.5581
+Bondtown, 36.9506, -82.4708
+Bonney Landing, 36.6864, -76.0442
+Bonniemill Gardens, 38.7500, -77.2000
+Bonny Blue, 36.8167, -83.0500
+Bonsack, 37.3258, -79.8661
+Boody, 36.9058, -82.2972
+Booker, 36.9394, -77.2850
+Boom Furnace, 36.9206, -80.7694
+Boone, 36.8422, -76.4339
+Boones Mill, 37.1167, -79.9556
+Boonesville, 38.2361, -78.5981
+Boonsboro, 37.4492, -79.2617
+Booth Fork, 36.9792, -76.9472
+Bordeaux, 38.9667, -77.3667
+Borkey Store, 37.6167, -77.3667
+Boscobel, 37.5989, -77.7317
+Bosher, 37.5656, -77.5847
+Boston(Suffolk), 36.7333, -76.5833
+Boston(Accomack), 37.6092, -75.8431
+Boston, 38.5408, -78.1319
+Boswells Store, 38.4167, -77.4000
+Boswells Tavern, 38.1500, -78.1833
+Botha, 38.6067, -77.8381
+Boudar, 37.6269, -77.4992
+Boudar Gardens, 37.6000, -77.4833
+Boulder, 36.6744, -82.7433
+Boulevard Estates, 38.8669, -77.2614
+Boulevard Manor, 36.8478, -76.1678
+Bowens Corner, 36.5669, -77.8214
+Bowers Corner, 36.6361, -77.9611
+Bowers Hill, 36.7867, -76.4131
+Bowler, 37.2769, -78.7050
+Bowlers Wharf, 37.9167, -76.8667
+Bowling, 36.6667, -83.1167
+Bowling Green, 38.0494, -77.3469
+Bowmans, 38.8167, -78.5667
+Bowmans Crossing, 38.8075, -78.5922
+Boxley, 37.2689, -80.9542
+Boxley Hills(Roanoke), 37.3167, -79.9167
+Boxley Hills(Newport News), 37.1017, -76.5250
+Boxwood, 36.6389, -79.7144
+Boyce, 39.0931, -78.0597
+Boyd Tavern, 38.0333, -78.6667
+Boyds Mill, 38.8347, -78.2319
+Boydton, 36.6675, -78.3878
+Boykins, 36.5831, -77.2003
+Boys Home, 37.7833, -79.9833
+Bracey, 36.5994, -78.1433
+Brad Lee, 38.8303, -77.0947
+Braddock, 38.8208, -77.0683
+Braddock Heights, 38.8306, -77.0775
+Braddock Hills, 38.8333, -77.2000
+Bradford Acres, 36.8833, -76.1333
+Bradley Acres, 37.5175, -77.2317
+Bradley Forest, 38.6992, -77.4747
+Bradshaw, 37.2997, -80.2244
+Braehead Woods, 38.2803, -77.4800
+Braggs Corner, 38.4731, -77.9531
+Brambleton, 36.8481, -76.2714
+Branchville, 36.5703, -77.2489
+Brand, 38.1153, -79.0169
+Brandon, 37.2558, -76.9989
+Brandon Village, 38.8756, -77.1161
+Brandons Store, 37.0833, -78.0000
+Brandy Creek Estates, 37.6064, -77.3344
+Brandy Station, 38.5017, -77.8939
+Brandywine, 38.1150, -77.1808
+Brays, 37.8956, -76.8736
+Brays Landing, 37.3181, -76.4731
+Break Reed Ford, 36.5711, -79.7650
+Breaks, 37.2958, -82.2811
+Brecon Ridge, 38.8500, -77.2500
+Bremo Bluff, 37.7122, -78.2978
+Bren Mar Park, 38.7986, -77.1556
+Brents Landing, 37.9236, -76.3969
+Brentsville, 38.6881, -77.4964
+Brentwood, 36.7872, -76.3286
+Briarcliff, 37.3833, -79.8167
+Briarwood(Washington), 36.6000, -82.1833
+Briarwood(Portsmouth), 36.8658, -76.3800
+Brickhouse Landing, 37.5667, -76.9319
+Bridgeport, 37.7097, -78.3342
+Bridges Creek Landing, 38.2014, -76.9333
+Bridgetown, 37.4456, -75.9267
+Bridgewater, 38.3819, -78.9769
+Bridle Creek, 36.6189, -81.2436
+Briery, 37.0914, -78.4581
+Briery Branch, 38.4350, -79.0797
+Briggs, 39.1078, -78.0142
+Brighton Square, 38.8167, -77.1500
+Brights, 37.0286, -79.4325
+Brightwell Mill, 37.4583, -79.0475
+Brightwood, 38.4214, -78.1939
+Brilyn Park, 38.8986, -77.1747
+Brink, 36.6178, -77.6347
+Brinton, 37.0333, -80.1667
+Bristersburg, 38.5833, -77.6142
+Bristol, 36.5964, -82.1886
+Bristol Memorial Hospital, 36.5956, -82.2164
+Bristow(Prince William), 38.7228, -77.5364
+Bristow(Fairfax), 38.8119, -77.2142
+Britain, 39.2528, -77.6972
+Britton Hills Farms, 37.5667, -77.4833
+Broad Bay Colony, 36.9047, -76.0578
+Broad Rock, 37.4833, -77.4833
+Broad Run, 38.9833, -77.4833
+Broad Run Farms, 39.0586, -77.4331
+Broaddus(Nelson), 37.7167, -78.8500
+Broaddus(Caroline), 38.0672, -77.2956
+Broadford, 36.9272, -81.6728
+Broadmoor, 36.7744, -76.3211
+Broadwater, 37.3928, -75.7089
+Broadway, 38.6131, -78.7992
+Broadway Landing, 37.7122, -75.8311
+Brockroad, 38.2744, -77.6794
+Brodnax, 36.7064, -78.0317
+Broken Hill, 38.7511, -77.7083
+Brokenburg, 38.1456, -77.7192
+Brook Hill(Fairfax), 38.8114, -77.2050
+Brook Hill(Henrico), 37.6056, -77.4444
+Brook Vale, 37.7592, -76.4211
+Brooke, 38.3833, -77.3833
+Brookes Corner, 38.8667, -77.8192
+Brookeshire, 37.5272, -76.7794
+Brookfield(Fairfax), 38.9000, -77.4333
+Brookfield(Stafford), 38.3111, -77.4331
+Brookfield Park, 36.9314, -76.2331
+Brookhaven, 38.9303, -77.1636
+Brookland, 37.6333, -77.4833
+Brookland Estates, 38.7881, -77.1314
+Brookland Gardens, 37.6000, -77.4833
+Brookley Acres, 37.6667, -77.5000
+Brooklyn, 36.6728, -79.1583
+Brookneal, 37.0500, -78.9444
+Brookville(Alexandria), 38.8211, -77.1186
+Brookville(Lynchburg), 37.3600, -79.2086
+Brookwood(Augusta), 38.0775, -79.0894
+Brookwood(Virginia Beach), 36.8500, -76.1167
+Brosville, 36.6167, -79.6167
+Brown Field, 38.5167, -77.3000
+Brown Grove, 37.7161, -77.4256
+Browns Corner(Northumberland), 37.8231, -76.4189
+Browns Corner(New Kent), 37.5178, -77.0897
+Browns Cove, 38.0667, -78.7000
+Browns Mill, 38.9508, -77.2844
+Browns Store(Carroll), 36.7342, -80.8006
+Browns Store(Lunenburg), 36.9667, -78.1000
+Browns Store(Northumberland), 37.8289, -76.4292
+Brownsburg, 37.9283, -79.3194
+Brownsville, 38.0517, -78.6994
+Browntown(Albemarle), 37.8361, -78.5650
+Browntown(Amherst), 37.6278, -79.1719
+Browntown(Campbell), 37.1072, -79.4069
+Browntown(Warren), 38.8108, -78.2339
+Broyhill Crest, 38.8464, -77.1944
+Broyhill Forest, 38.9153, -77.1228
+Broyhill Park, 38.8600, -77.1967
+Broyhill-Glen Gary Park, 38.9217, -77.1675
+Broyhill-Langley Estates, 38.9492, -77.1856
+Broyhill-McLean Estates, 38.9353, -77.1875
+Bruce, 36.8344, -76.3994
+Brucetown, 39.2544, -78.0669
+Bruceville, 37.0917, -78.3792
+Bruington, 37.7753, -76.9917
+Bruno, 36.6375, -82.4222
+Brunswick, 36.6475, -77.8708
+Brush Harbor, 37.1842, -80.2911
+Brush Tavern, 37.3289, -79.2464
+Bruton, 37.2833, -76.6667
+Brutus, 37.0108, -79.2694
+Bryan Park, 37.6000, -77.4833
+Bryant, 37.8008, -78.9567
+Bryant Corner, 37.8831, -76.4592
+Bryant Town, 38.1542, -76.8150
+Bryants Corner, 36.5883, -77.4158
+Bryn Mawr, 38.9308, -77.1778
+Buchanan, 37.5272, -79.6800
+Buck, 36.8044, -80.9306
+Buckeye, 37.6872, -77.3167
+Buckhall, 38.7317, -77.4314
+Buckhorn, 36.7333, -78.2500
+Buckingham(Chesterfield), 37.5081, -77.6778
+Buckingham(Arlington), 38.8733, -77.1069
+Buckingham(Buckinggham), 37.5500, -78.5558
+Buckingham Circle, 38.0294, -78.5308
+Buckland, 38.7803, -77.6742
+Bucknell Heights, 38.7647, -77.0778
+Bucknell Manor, 38.7681, -77.0694
+Buckner, 37.9619, -77.7731
+Buckners Corner, 38.6217, -78.2356
+Buckroe Beach, 37.0428, -76.2936
+Buckroe Gardens, 37.0500, -76.2925
+Buckton, 38.9553, -78.2542
+Bucu, 37.0686, -82.2136
+Buell, 36.7864, -76.2911
+Buena, 38.3414, -78.0483
+Buena Vista, 37.7342, -79.3542
+Buffalo Bend, 37.7164, -79.4728
+Buffalo Ford, 36.7475, -82.1861
+Buffalo Forge, 37.6867, -79.4333
+Buffalo Gap, 38.1869, -79.2397
+Buffalo Hill, 37.6128, -79.0169
+Buffalo Hills, 38.8694, -77.1558
+Buffalo Junction, 36.6042, -78.6319
+Buffalo Ridge, 36.7369, -80.2489
+Buffalo Springs(Mecklenburg), 36.6458, -78.6619
+Buffalo Springs(Nelson), 37.6094, -78.8622
+Bufford Crossroads, 36.7378, -77.6197
+Buford(Chesterfield), 37.4833, -77.5500
+Buford(Pittsylvania), 36.5667, -79.5464
+Bula, 37.7736, -78.0464
+Bull Run, 38.8333, -77.4333
+Bull Run Mountain Estates, 38.9036, -77.6619
+Bullbegger, 37.9578, -75.6147
+Bullocks Corner, 38.1558, -77.3347
+Bulls Landing, 37.1775, -75.9406
+Bumpass, 37.9633, -77.7375
+Bundick, 37.9606, -76.4875
+Bundy, 36.8297, -82.9311
+Bungalow City, 37.5333, -77.3167
+Bungletown, 37.8711, -78.6439
+Bunker Hill(Warren), 39.0133, -78.2058
+Bunker Hill(Berford), 37.2750, -79.5531
+Burdette, 36.7683, -76.8986
+Burgess(Northumberland), 37.8831, -76.3481
+Burgess(Dinwiddie), 37.1425, -77.5119
+Burgundy Farms, 38.7167, -77.1500
+Burgundy Manor, 38.7833, -77.0833
+Burgundy Village, 38.7986, -77.0878
+Burkdale, 37.1022, -76.5383
+Burke, 38.7933, -77.2719
+Burke Heights, 38.8000, -77.2667
+Burke Hills, 38.8000, -77.2667
+Burkes Corner, 37.3525, -76.7322
+Burkes Garden, 37.0981, -81.3411
+Burkes Shop, 38.1167, -77.4167
+Burkes Tavern, 37.1947, -78.2386
+Burketown, 38.3028, -78.9347
+Burkeville, 37.1875, -78.2017
+Burks Fork, 36.8167, -80.4833
+Burlington Mills, 37.0897, -80.6850
+Burners Ford, 38.8006, -78.3672
+Burning Knolls, 39.1608, -78.1042
+Burnley, 38.1678, -78.3403
+Burnley Town, 37.2833, -81.3833
+Burnside Farms, 37.6261, -77.3942
+Burnsville, 38.1778, -79.6478
+Burnt Chimney, 37.1050, -79.8158
+Burnt Factory, 39.1944, -78.0764
+Burnt Store, 36.7000, -78.1000
+Burnt Tree, 38.2983, -78.1792
+Burr Hill, 38.3439, -77.8600
+Burrell Memorial Hospital, 37.2825, -79.9497
+Burrowsville, 37.2144, -77.0761
+Burruss Corner, 37.8931, -77.4164
+Burson Place, 36.6658, -82.1778
+Burtons, 36.8853, -76.1961
+Burtons Corner, 37.9289, -76.5542
+Burtons Ford, 36.8914, -82.3397
+Burtons Shop, 37.1333, -81.5167
+Burtonville, 38.2731, -78.3492
+Burwell Bay, 37.0553, -76.6686
+Bush Hill, 38.7167, -77.1500
+Bush Hill Woods, 38.7889, -77.1231
+Bush Mill, 36.7556, -82.4356
+Bushy, 37.5667, -76.4333
+Busthead, 37.1072, -81.6983
+Bustleburg, 37.8919, -79.3647
+Butlers Fork, 37.9542, -77.2344
+Butterworth, 37.0511, -77.6272
+Butts(Washington), 36.7322, -82.0367
+Butts(Chesapeake), 36.7433, -76.2242
+Butts Corner, 38.7811, -77.3278
+Butylo, 37.7708, -76.6883
+Butzner Corner, 38.2556, -77.3578
+Bybee, 37.9256, -78.2058
+Byllesby, 36.7844, -80.9353
+Byno, 36.6000, -82.1833
+Bynum Store, 36.8000, -78.4667
+Byrd, 37.7833, -78.0500
+Byrd Mill, 37.9883, -78.0811
+Byrdton, 37.7011, -76.3369

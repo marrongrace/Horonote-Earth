@@ -1,0 +1,168 @@
+Iberis, 37.7186, -76.4564
+Ida, 38.5889, -78.4242
+Idlewilde, 37.7531, -79.9839
+Idylwood, 38.8950, -77.2119
+Igo, 38.3833, -77.4500
+Ilda, 38.8381, -77.2517
+Imboden, 36.8867, -82.8047
+Independence, 36.6222, -81.1511
+Independent Hill, 38.6358, -77.4381
+Index, 38.2000, -77.0833
+Indian, 37.0833, -81.7667
+Indian Field, 37.9483, -76.7169
+Indian Gap, 37.2333, -82.1000
+Indian Neck, 37.9019, -77.0336
+Indian River, 36.8167, -76.2333
+Indian River Estates, 36.8500, -76.1500
+Indian River Park, 36.8100, -76.2219
+Indian Rock, 37.5333, -79.6833
+Indian Run Park, 38.8125, -77.1572
+Indian Springs, 38.8167, -77.1500
+Indian Town, 38.3689, -77.7989
+Indian Valley, 36.9086, -80.5522
+Indigo Terrace, 37.2731, -76.7453
+Indika, 36.8203, -76.6839
+Inez, 37.9667, -77.7667
+Ingham, 38.5289, -78.5783
+Ingles, 37.0333, -80.6500
+Ingleside(Fairfax), 38.9167, -77.1833
+Ingleside(Norfolk), 36.8486, -76.2364
+Inglewood, 38.3903, -78.6650
+Ingram, 36.7442, -79.1586
+Inlet(Virginia Beach), 36.8667, -76.0000
+Inlet(Culpeper), 38.4667, -78.0000
+Inman, 36.9103, -82.8028
+Ino, 37.7622, -76.7981
+Interior, 37.3833, -80.6667
+Intervale, 37.8197, -79.9861
+Ira, 37.4167, -82.1167
+Iraville, 38.0886, -77.0725
+Irby, 37.0314, -78.0428
+Irisburg, 36.6206, -79.7586
+Irish Creek, 37.8475, -79.1914
+Iriswood, 36.6667, -79.7833
+Iron Gate, 37.7975, -79.7914
+Iron Hill Springs, 37.6692, -80.2089
+Irondale, 36.8433, -82.7608
+Irongate, 38.7833, -77.4667
+Ironto, 37.2186, -80.2783
+Irving, 37.3586, -79.6708
+Irvington, 37.6614, -76.4194
+Irwin, 37.6939, -77.9233
+Isaac, 36.6942, -76.9658
+Island Creek, 36.7667, -80.7333
+Island Farm, 37.9075, -76.8253
+Island Ford, 38.3517, -78.6889
+Isle of Wight, 36.9075, -76.7081
+Islington Landing, 37.9094, -76.7778
+Isom, 37.1869, -82.4619
+Itata, 37.0489, -76.7858
+Ivakota, 38.7911, -77.4075
+Ivandale(Loudoun), 39.1450, -77.6703
+Ivandale(Richmond), 37.8517, -76.6686
+Ivanhoe, 36.8400, -80.9669
+Ivor, 36.9039, -76.9000
+Ivy, 38.0564, -78.5969
+Ivyview, 36.7500, -79.1000
+Jack, 37.1964, -77.5094
+Jacks Fork, 37.9186, -76.8792
+Jackson, 37.8722, -77.8219
+Jackson Creek, 37.5500, -76.3333
+Jackson Heights, 37.3911, -79.1339
+Jackson Hills, 39.0000, -77.2500
+Jackson River, 37.7833, -79.8667
+Jacksons Ferry, 36.8500, -80.9167
+Jaffa, 36.5833, -79.3833
+Jahile, 37.0372, -82.1614
+Jamaica, 37.7150, -76.6944
+James Crossroads, 37.3639, -75.9406
+James River, 37.6000, -78.6833
+James River Estates, 37.5772, -77.6625
+James River Junction, 36.7036, -77.4731
+James Store, 37.4667, -76.4667
+James Terrace, 37.2619, -76.6714
+Jamestown, 37.2081, -76.7744
+Jamestown Farms, 37.2586, -76.7483
+Jamesville, 37.5150, -75.9308
+Janey, 37.2219, -82.0306
+Jarman Gap, 38.0667, -78.7000
+Jarratt, 36.8142, -77.4686
+Jasper, 36.7681, -82.8231
+Java, 36.8358, -79.2281
+Jayne Mill, 36.6386, -82.5644
+Jefferson(Fairfax), 38.8667, -77.2167
+Jefferson(Powhatan), 37.6133, -77.9050
+Jefferson(Washington), 36.8333, -81.8833
+Jefferson Apartments, 38.8667, -77.2167
+Jefferson Manor, 38.7897, -77.0800
+Jefferson Mews, 38.9667, -77.3667
+Jefferson Park(Prince George), 37.2639, -77.3225
+Jefferson Park(Alexandria), 38.8275, -77.0733
+Jefferson Village, 38.8706, -77.1797
+Jeffersonton, 38.6369, -77.9153
+Jeffersonville, 37.1500, -81.5667
+Jeffress, 36.6536, -78.5372
+Jenkins Bridge, 37.9167, -75.6167
+Jenkins Ford, 37.9381, -79.9506
+Jenkins Landing, 37.9803, -76.9264
+Jennings, 37.1833, -78.1167
+Jennings Ford, 36.6575, -82.7117
+Jennings Gap, 38.2333, -79.1667
+Jennings Mission, 36.6333, -82.5667
+Jennings Ordinary, 37.2253, -78.1458
+Jennings Store, 36.6833, -82.7500
+Jericho(Suffolk), 36.7333, -76.5667
+Jericho(Carroll), 36.7167, -80.8167
+Jermantown, 38.8569, -77.3325
+Jerome, 38.8625, -78.7289
+Jersey, 38.2114, -77.1397
+Jerusalem, 36.7667, -77.0000
+Jessees Mill, 36.9142, -82.1675
+Jessup Farm Acres, 37.4528, -77.5078
+Jessup Farms, 37.4500, -77.4667
+Jester Gardens, 36.8214, -76.4192
+Jetersville, 37.2942, -78.0944
+Jett, 36.8950, -80.7842
+Jett Ford, 36.6739, -82.3661
+Jewell Hollow, 38.6667, -78.4500
+Jewell Ridge, 37.1847, -81.7886
+Jewell Valley, 37.2472, -81.8017
+Johnson, 36.7333, -82.4333
+Johnson Corner(Accomack), 37.9222, -75.5497
+Johnson Corner(Mecklenburg), 36.7672, -78.2594
+Johnson Corner(Southampton), 36.9753, -76.8603
+Johnson Creek, 36.6000, -80.5167
+Johnsons Corner(Fairfax), 38.8333, -77.4333
+Johnsons Corner(King George), 38.2767, -77.3311
+Johnsons Landing, 37.2314, -77.0714
+Johnsons Springs, 37.6981, -77.7114
+Johnsontown, 37.4253, -75.9144
+Johnston, 38.8667, -78.4333
+Joliffs, 36.8333, -76.4167
+Jolivue, 38.1097, -79.0733
+Jollett, 38.4639, -78.5242
+Jolliff, 36.8106, -76.4358
+Jones, 38.1700, -77.8094
+Jones Corner(Caroline), 38.0267, -77.1914
+Jones Corner(Fairfax), 38.9167, -77.1833
+Jones Corner(Hanover), 37.8650, -77.6925
+Jones Creek, 36.7058, -79.8769
+Jones Landing(Richmond), 38.0256, -76.9058
+Jones Landing(King William), 37.7792, -77.0800
+Jones Mill, 36.7636, -79.4656
+Jones Store, 36.7833, -78.6167
+Jonesboro(Brunswick), 37.0833, -78.0000
+Jonesboro(Nelson), 37.7833, -78.9786
+Jonestown, 37.8892, -79.2675
+Jonesville, 36.6889, -83.1111
+Jonesville Camp Ground, 36.6817, -83.1439
+Joplin, 38.5608, -77.3853
+Joppa Mill, 37.2664, -79.5881
+Jordan Mines, 37.6611, -80.1161
+Jordan Springs, 39.2153, -78.0842
+Josephine, 36.9281, -82.6658
+Joshua Falls, 37.4250, -79.0447
+Joyce Heights, 38.8461, -77.3225
+Joyceville, 36.5694, -78.0367
+Joyner, 36.7792, -77.2519
+Justisville, 37.7958, -75.6864

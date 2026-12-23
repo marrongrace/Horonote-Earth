@@ -1,0 +1,313 @@
+Faber, 37.8317, -78.7378
+Factory Hill, 36.5614, -76.8586
+Fagg, 37.1961, -80.3233
+Fair Haven, 38.7850, -77.0747
+Fair Hill(Fairfax), 38.8500, -77.2500
+Fair Hill(Henrico), 37.3953, -77.3300
+Fair Meadows, 36.8506, -76.1753
+Fair Oaks(Henrico), 37.5306, -77.3164
+Fair Oaks(Fairfax), 38.8408, -77.2900
+Fair Vernon, 38.7683, -77.1897
+Fairchester, 38.8567, -77.3225
+Fairfax, 38.8461, -77.3067
+Fairfax Acres, 38.8717, -77.3186
+Fairfax Circle, 38.8500, -77.2500
+Fairfax Farms, 38.8692, -77.3508
+Fairfax Forest, 38.8611, -77.2519
+Fairfax Heights, 38.8500, -77.2500
+Fairfax Hills, 38.8342, -77.2236
+Fairfax Hospital, 38.8578, -77.2278
+Fairfax Park, 38.7775, -77.2408
+Fairfax Station, 38.8008, -77.3258
+Fairfax Villa, 38.8500, -77.2500
+Fairfax Woods, 38.8606, -77.3142
+Fairfield(Essex), 37.8500, -76.8167
+Fairfield(Rockbridge), 37.8792, -79.2897
+Fairfield Landing, 37.5394, -76.4764
+Fairland, 38.8153, -77.1656
+Fairlawn(Pulaski), 37.1483, -80.5786
+Fairlawn(Covington), 37.7761, -79.9822
+Fairlawn Estates, 36.8578, -76.1997
+Fairlee, 38.8736, -77.2717
+Fairmount Park, 36.8783, -76.2556
+Fairplay, 37.8372, -76.6197
+Fairport, 37.8333, -76.2906
+Fairview(Essex), 37.8981, -76.8131
+Fairview(Fairfax), 38.9778, -77.2575
+Fairview(Mecklenburg), 36.8153, -78.4669
+Fairview(Montgomery), 37.0667, -80.4500
+Fairview(Wythe), 36.8567, -81.2764
+Fairview(Northampton), 37.2664, -75.9692
+Fairview(Page), 38.6542, -78.4294
+Fairview(Scott), 36.6344, -82.9025
+Fairview Beach, 38.3300, -77.2475
+Fairview Farms, 37.0475, -76.3517
+Fairview Heights(Alleghany), 37.8167, -79.8128
+Fairview Heights(Lynchburg), 37.3878, -79.1458
+Fairview Manor, 36.8167, -76.2333
+Fairwood, 36.6997, -81.4850
+Fairwood Acres, 38.7814, -77.3200
+Falconerville, 37.5833, -79.0500
+Falling Creek, 37.4500, -77.4667
+Falling Creek Farms, 37.4431, -77.5692
+Falling Spring, 37.8864, -79.9797
+Falls Church, 38.8833, -77.1667
+Falls Hill, 38.8919, -77.2011
+Falls Mills, 37.2764, -81.3086
+Fallville, 36.7456, -81.1033
+Falmouth, 38.3239, -77.4686
+False Cape Landing, 36.5942, -75.8881
+Fancy Gap, 36.6658, -80.6925
+Fancy Hill(Amherst), 37.6678, -79.1269
+Fancy Hill(Rockbridge), 37.6775, -79.5006
+Farley Park Corner, 37.6425, -76.6764
+Farmers, 38.1167, -77.4167
+Farmers Fork(Essex), 38.0611, -77.1064
+Farmers Fork(Richmond), 38.0378, -76.7953
+Farmers Shop Corner, 37.6419, -77.1956
+Farmers Store, 36.9297, -80.9411
+Farmingdale, 37.2833, -77.3000
+Farmington(Albemarle), 38.0511, -78.5444
+Farmington(Henrico), 37.6000, -77.5333
+Farmville, 37.3019, -78.3922
+Farnham, 37.8853, -76.6253
+Farrington, 37.7322, -77.5842
+Farrs Corner, 38.7422, -77.3411
+Faulconerville, 37.5322, -79.1006
+Fauquier Hospital, 38.7122, -77.8083
+Fauquier Springs, 38.7333, -77.7333
+Favonia, 36.9733, -81.1842
+Fawcett Gap, 39.1833, -78.1667
+Fayette Park, 37.5961, -77.4225
+Fears Corner, 37.0458, -78.7164
+Featherstone, 38.6350, -77.2642
+Featherstone Fork, 38.2017, -77.3294
+Featherstone Shores, 38.6297, -77.2492
+Featherstone Terrace, 38.6500, -77.2667
+Federal Reserve, 37.5333, -77.4667
+Felgates Crossing, 37.2586, -76.5775
+Fentress(Virginia Beach), 36.8928, -76.1372
+Fentress(Chesapeake), 36.7019, -76.1972
+Fenwick Park, 38.8689, -77.2028
+Fergusonville, 37.2175, -78.0708
+Ferncliff, 37.9331, -78.1103
+Ferndale Gardens, 37.2167, -77.4333
+Ferndale Park, 37.2214, -77.4747
+Ferrell, 38.2667, -77.1833
+Ferrol, 38.1086, -79.2856
+Ferrum, 36.9228, -80.0136
+Ferry Farms, 38.2931, -77.4378
+Fieldale, 36.7000, -79.9389
+Fields Crossroads, 36.8317, -77.5494
+Fieldstown, 37.3853, -77.9475
+Fife, 37.7492, -78.0622
+Fifty Seven Mile Siding, 37.0333, -77.1167
+Figsboro, 36.7864, -79.8589
+File, 38.0500, -77.3500
+Fincastle, 37.4992, -79.8775
+Finchley, 36.6522, -78.4925
+Fine Creek Mills, 37.5978, -77.8194
+Fines Corner, 38.3219, -77.3689
+Finneywood, 36.8753, -78.4806
+First Colony, 37.2383, -76.8028
+First Ford, 37.2664, -80.9633
+Fish Hole Landing, 37.4028, -76.9033
+Fishers Hill, 38.9833, -78.4000
+Fishersville, 38.0989, -78.9694
+Fitchetts, 37.4589, -76.2903
+Fitzhugh, 36.6656, -77.7644
+Five Forks(Amherst), 37.5181, -79.1211
+Five Forks(Bedford), 37.2817, -79.5178
+Five Forks(Carroll), 36.7636, -80.8006
+Five Forks(Lunenburg), 36.8914, -78.4639
+Five Forks(Madison), 38.2989, -78.1356
+Five Forks(Nelson), 37.5792, -78.8589
+Five Forks(Patrick), 36.5842, -80.2786
+Five Forks(Prince Edward), 37.2381, -78.5772
+Five Forks(Rappahannock), 38.6500, -78.1686
+Five Forks(Hopewell), 37.2800, -77.2953
+Five Forks(Halifax), 36.7183, -78.8603
+Five Forks(Chesterfield), 37.4072, -77.5672
+Five Forks(Dinwiddie), 37.1392, -77.6231
+Five Forks(Fairfax), 38.7767, -77.2761
+Five Forks(James City), 37.2531, -76.7658
+Five Oaks, 37.1494, -81.4889
+Fivemile Fork, 38.2900, -77.5536
+Flag Pond Landing, 37.9356, -75.6567
+Flagpond, 36.6333, -83.0500
+Flat Gap, 37.0742, -82.7031
+Flat Iron, 38.1478, -76.9214
+Flat Ridge, 36.6969, -81.3458
+Flat Rock(Powhatan), 37.5225, -77.8236
+Flat Rock(Scott), 36.6103, -82.8419
+Flat Run, 38.3647, -77.7667
+Flat Spur, 36.9833, -82.2833
+Flat Top, 37.0289, -82.3975
+Flatwood, 36.8531, -80.8875
+Flatwoods(Botetourt), 37.5450, -79.8797
+Flatwoods(Wise), 36.8906, -82.4289
+Fleeburg, 38.4728, -78.5950
+Fleenor Spring, 36.6819, -82.1381
+Fleenors, 36.6000, -82.1833
+Fleenortown, 36.7053, -83.1306
+Fleet(Norfolk), 36.9333, -76.3167
+Fleet(Washington), 36.7917, -81.7414
+Fleeton, 37.8150, -76.2814
+Flemingtown, 37.1753, -82.4253
+Fletcher, 38.3928, -78.4336
+Fletcher Ford, 36.6031, -83.2942
+Fletcher Mill, 38.6472, -78.2067
+Fletcherville, 38.7511, -77.8153
+Flint Hill(Bedford), 37.2578, -79.6375
+Flint Hill(Hairfax), 38.9167, -77.2333
+Flint Hill(Pittsylvania), 36.7953, -79.4944
+Flint Hill(Rappahannock), 38.7628, -78.1003
+Flood, 37.2922, -78.7339
+Flood, 38.3333, -79.4833
+Flordon, 38.0558, -78.5567
+Floris, 38.9369, -77.4131
+Floyd, 36.9111, -80.3203
+Folly, 37.8794, -76.3281
+Folly Creek Landing, 37.6939, -75.6322
+Folly Mills, 38.0983, -79.0989
+Foneswood, 38.1047, -76.9014
+Fontaine, 36.6447, -79.8600
+Ford, 37.1500, -77.7333
+Ford Park, 36.8167, -76.2333
+Fordham, 37.0375, -76.3144
+Fordsville, 38.4014, -78.1164
+Fordwick, 38.0733, -79.3742
+Forest, 37.3636, -79.2900
+Forest Hill(Rynchburg), 37.4158, -79.2039
+Forest Hill(Richmond), 37.4667, -77.4667
+Forest Hill Park, 37.2814, -76.6889
+Forest Hills, 36.8864, -76.0639
+Forest Lake Hills, 37.7031, -77.4069
+Forest Lodge Acres, 37.6667, -77.5000
+Forestville(Fairfax), 39.0000, -77.2500
+Forestville(Shenandoah), 38.7150, -78.7225
+Fork, 38.9167, -78.2667
+Fork Ridge, 37.1339, -81.8833
+Fork Shop, 37.6167, -76.7833
+Fork Union, 37.7631, -78.2625
+Forks of Buffalo, 37.6794, -79.2222
+Forksville, 36.7522, -78.0464
+Formosa, 36.8811, -78.6558
+Forrest Landing, 37.9411, -76.4844
+Fort Alexander, 37.4525, -77.3753
+Fort Barnard, 38.8481, -77.0922
+Fort Barnard Heights, 38.8464, -77.0897
+Fort Belvoir, 38.7167, -77.1500
+Fort Blackmore, 36.7744, -82.5869
+Fort Brady, 37.3914, -77.3619
+Fort C F Smith, 38.9008, -77.0906
+Fort Chiswell, 36.9469, -80.9417
+Fort Christanna, 36.7133, -77.8708
+Fort Darling, 37.4211, -77.4264
+Fort Davis, 37.1925, -77.3758
+Fort Defiance, 38.2403, -78.9722
+Fort Ellsworth, 38.8075, -77.0703
+Fort Emory, 37.1564, -77.4422
+Fort Ethan Allen, 38.9244, -77.1236
+Fort Eustis, 37.1500, -76.5833
+Fort Farnsworth, 38.7886, -77.0736
+Fort Fisher, 37.1750, -77.4542
+Fort Gilmer, 37.4475, -77.3814
+Fort Gregg, 37.4433, -77.3808
+Fort Harrison, 37.4278, -77.3733
+Fort Hill(Henrico), 37.5833, -77.5167
+Fort Hill(Lynchburg), 37.3861, -79.1833
+Fort Hoke, 37.4172, -77.3858
+Fort Hunt, 38.7167, -77.0667
+Fort Johnson, 37.4375, -77.3803
+Fort Lee(Dinwiddie), 37.2000, -77.4358
+Fort Lee(Henrico), 37.4956, -77.3356
+Fort Lewis, 38.1269, -79.6200
+Fort Lewis Terrace, 37.2833, -80.0500
+Fort Lyon, 38.7939, -77.0778
+Fort Lyons Heights, 38.7833, -77.0833
+Fort Marcy, 38.9356, -77.1264
+Fort McLean, 38.3908, -77.3436
+Fort Milroy, 39.1961, -78.1764
+Fort Mitchell, 36.9181, -78.4864
+Fort Monroe, 37.0031, -76.3078
+Fort Myer, 38.8833, -77.0667
+Fort Myer Heights, 38.8919, -77.0797
+Fort Nonsense, 37.4650, -76.4453
+Fort Norfolk, 36.8581, -76.3092
+Fort Nottoway, 36.8856, -77.4242
+Fort Powhatan, 37.2708, -77.0803
+Fort Story, 36.9167, -76.0167
+Fort Strong, 38.8969, -77.0881
+Fort Urmston, 37.1722, -77.4406
+Fort Wadsworth, 37.1661, -77.4175
+Fort Ward Heights, 38.8358, -77.1083
+Fort Welch, 37.1733, -77.4589
+Fort Wheaton, 37.1678, -77.4494
+Fort Willard, 38.7828, -77.0664
+Fort Wool, 36.9864, -76.3006
+Fort Worth, 38.8147, -77.0989
+Fortener Addition, 36.8333, -81.5167
+Foster, 37.4528, -76.3853
+Foster Fork, 38.7747, -77.7536
+Fosters Falls, 36.8833, -80.8525
+Fosters Landing, 38.7700, -78.4228
+Foundation Park, 36.8153, -76.2489
+Four Corners, 38.9303, -77.2714
+Four Forks, 37.5819, -78.8447
+Fourmile Fork, 38.2553, -77.4981
+Foursquare, 36.9642, -76.6922
+Fourway(Rappahannock), 38.7497, -78.2683
+Fourway(Burkes Garden Siding,Tazewell), 37.1328, -81.4936
+Foust Ford, 36.6361, -82.4897
+Fox, 36.6092, -81.2936
+Fox Corner, 37.0419, -76.4278
+Fox Hall Park, 36.8719, -76.2214
+Fox Hill, 37.0808, -76.2958
+Fox Mill Estates, 38.9667, -77.3667
+Foxlee, 39.0000, -77.4000
+Foxwells, 37.6292, -76.3114
+Fractionville, 36.7094, -82.0036
+Fraleytown, 36.7044, -82.8228
+Francisco, 37.4333, -78.5667
+Franconia, 38.7819, -77.1467
+Franklin, 36.6775, -76.9228
+Franklin City, 38.0078, -75.3839
+Franklin Forest, 38.9092, -77.1606
+Franklin Heights, 37.0000, -79.8833
+Franklin Junction, 36.6133, -76.6456
+Franklin Park, 38.9100, -77.1536
+Franks Mill, 38.2219, -79.1072
+Franktown, 37.4786, -75.8792
+Frederick Hall, 37.9833, -77.8167
+Frederick Heights, 39.1719, -78.1283
+Fredericksburg(Rockbridge), 37.8928, -79.4381
+Fredericksburg(Fredericksburg), 38.3031, -77.4608
+Free Shade Corner, 37.5603, -76.4506
+Free Union, 38.1547, -78.5647
+Freeling, 37.1742, -82.4861
+Freeman, 36.7547, -77.6936
+Freemont, 36.7667, -80.7333
+Freeport, 37.5394, -76.5075
+Fremac, 36.8667, -76.0000
+Fremont, 37.1256, -82.3853
+French Hay, 37.6869, -77.4622
+Freyco, 39.2411, -78.0981
+Friendship, 36.7300, -81.7417
+Fries, 36.7161, -80.9789
+Fries Junction, 36.7619, -80.9556
+Fringer, 37.5333, -79.6833
+Frisco, 36.5939, -82.6325
+Fritters Corner, 38.3781, -77.3567
+Frog Level, 37.0997, -81.5636
+Frogtown, 39.0661, -77.9339
+Front Royal, 38.9181, -78.1947
+Front Royal Junction, 38.9311, -78.1856
+Frytown, 38.7072, -77.7658
+Fugates Hill, 36.7492, -82.3050
+Fugua Farms, 37.4500, -77.4667
+Fulkerson, 36.6625, -82.4347
+Fulks Run, 38.6600, -78.9064
+Furnace, 38.4467, -78.5578
+Furnace Hill, 36.8236, -81.4908
+Furnace Mountain, 39.2594, -77.5447

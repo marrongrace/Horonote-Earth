@@ -1,0 +1,347 @@
+Rabat, 36.9769, -78.9489
+Raccoon Ford, 38.3631, -77.9417
+Rackettown, 36.8633, -80.8292
+Racume, 36.7481, -77.7222
+Radford(Bedford), 37.1381, -79.6181
+Radford(Radford), 37.1317, -80.5767
+Radford College, 37.1333, -80.5667
+Radiant, 38.3133, -78.2075
+Radium, 36.7317, -77.6286
+Radnor Heights, 38.8889, -77.0733
+Ragged Point Beach, 38.1486, -76.6167
+Raines Corner, 38.1931, -77.3333
+Raines Tavern, 37.3667, -78.3750
+Rainswood, 37.9169, -76.5489
+Raketown, 36.8200, -80.9594
+Ralco, 36.9667, -78.1167
+Raleigh Heights, 36.8333, -76.2667
+Raleigh Place, 36.8083, -76.4072
+Raleigh Terrace, 37.0042, -76.3681
+Ramey Fork, 38.0294, -76.8625
+Ramoth, 38.4219, -77.4697
+Ramsey, 36.9400, -82.5950
+Ramsey Flats, 37.2047, -82.4517
+Randolph(Charlotte), 36.8933, -78.6978
+Randolph(Cumberland), 37.3667, -78.3667
+Randolph Corner, 39.0289, -77.8289
+Randolph Hospital, 37.3078, -77.2914
+Random Hills, 38.8578, -77.3447
+Range Corner, 38.0719, -77.3128
+Rangeley, 36.6961, -79.9628
+Ransons, 37.6367, -78.5117
+Raphine, 37.9372, -79.2331
+Rapidan, 38.3125, -78.0661
+Rappahannock Academy, 38.1833, -77.2833
+Rapps Mill, 37.6703, -79.6342
+Raven, 37.0869, -81.8553
+Ravensworth, 38.8039, -77.2208
+Ravensworth Farms, 38.8167, -77.2167
+Ravensworth Grove, 38.8178, -77.2147
+Ravensworth Park, 38.8119, -77.2142
+Ravenwood(Fairfax), 38.8617, -77.1531
+Ravenwood(Prince William), 38.7214, -77.3931
+Rawhide, 36.8556, -82.9111
+Rawley Springs, 38.5053, -79.0567
+Rawlings, 36.9483, -77.7792
+Ray, 36.9361, -79.3111
+Raymondale, 38.8667, -77.2167
+Raymonds Fork, 38.0767, -77.3253
+Raynor, 36.9481, -76.7831
+Rayo, 38.2000, -77.5833
+Rayon Terrace, 37.7650, -79.9964
+Readus, 38.8558, -78.5911
+Reams, 37.1006, -77.4067
+Reavistown, 36.6400, -80.9669
+Reba, 37.4125, -79.6372
+Rectortown, 38.9211, -77.8617
+Red Apple Orchard, 37.7039, -78.7792
+Red Ash, 37.1133, -81.8711
+Red Bank(Northampton), 37.4444, -75.8422
+Red Bank(Halifax), 36.5950, -78.7539
+Red Bank Landing, 37.4608, -76.6617
+Red Fox Forest, 38.8128, -77.2558
+Red Hill(Accomack), 37.5925, -75.7522
+Red Hill(Albemarle), 37.9500, -78.6333
+Red Hill(Carroll), 36.7461, -80.6489
+Red Hill(Wythe), 36.9208, -80.8478
+Red Hill Village, 37.1275, -76.5117
+Red House, 37.1833, -78.8167
+Red Lane, 37.5467, -77.8497
+Red Mills(Rockbridge), 37.6397, -79.5608
+Red Mills(Augusta), 38.1500, -78.8500
+Red Oak(Brunswick), 36.9000, -77.8667
+Red Oak(Charlotte), 36.7833, -78.6167
+Red Oak Hollow, 36.7264, -79.1961
+Red Top, 36.7861, -76.5878
+Red Valley, 37.1350, -79.8617
+Redart, 37.4700, -76.3019
+Redeye, 36.9050, -79.4764
+Rediviva, 38.6847, -78.2022
+Redlawn, 36.6319, -78.2425
+Redwood, 37.0197, -79.8122
+Reed Creek(Lee), 36.8667, -82.9000
+Reed Creek(Henry), 36.7667, -79.9333
+Reed Junction, 36.9314, -80.7522
+Reeds, 37.3378, -78.4042
+Reedtown(Virginia Beach), 36.8778, -76.1322
+Reedtown(Northampton), 37.3797, -75.9153
+Reedville, 37.8419, -76.2761
+Reedy Church, 37.8833, -77.3667
+Reedy Mill, 37.9064, -77.3014
+Reekes Mill, 36.8225, -78.2831
+Reese Shop, 36.9000, -78.7000
+Reesedale, 37.2292, -80.2992
+Reflection Place, 38.9667, -77.3667
+Refuge, 39.1000, -78.2167
+Regent, 37.5881, -76.4419
+Regina, 37.8039, -76.4178
+Rehoboth, 36.9197, -78.3550
+Rehoboth Church, 37.7167, -76.3833
+Reids Ferry, 36.7333, -76.5833
+Reids Grove, 38.9167, -77.1833
+Reliance, 39.0064, -78.2506
+Relief, 39.1833, -78.1667
+Remington, 38.5336, -77.8086
+Remlik, 37.6614, -76.6192
+Remo, 37.8158, -76.3531
+Renan, 36.9747, -79.1942
+Repass, 36.9889, -81.8056
+Repton Mills, 38.3225, -78.2556
+Republican Grove, 36.9450, -79.0442
+Rescue, 36.9958, -76.5608
+Reservoir Hill, 37.7833, -79.9833
+Rest, 39.2903, -78.0831
+Reston, 38.9686, -77.3414
+Retreat, 37.0000, -79.8833
+Return, 38.1667, -77.2000
+Retz, 37.4289, -76.3539
+Reusens, 37.4581, -79.1883
+Reva, 38.4939, -78.1336
+Revercombs Corner, 38.5525, -78.2367
+Revis, 37.6706, -76.6556
+Rexburg, 37.9364, -76.9872
+Reynolds Corner, 37.9117, -76.5467
+Reynolds Mill, 36.6364, -80.1286
+Reynolds Store, 39.3167, -78.3000
+Rhoadesville, 38.2733, -77.9286
+Rhodes, 36.8167, -76.7500
+Rhoton Mill, 36.7156, -82.6606
+Ribbon, 38.0467, -77.9564
+Rice, 37.2750, -78.2917
+Riceville, 36.8911, -79.1692
+Rich Creek, 37.3822, -80.8228
+Rich Neck, 37.9750, -76.6606
+Rich Neck Heights, 37.2567, -76.7314
+Rich Patch, 37.7267, -79.9194
+Rich Patch Mines, 37.7553, -79.9167
+Rich Valley, 36.8833, -81.7667
+Richardson, 36.8242, -80.7811
+Richardsville, 38.4000, -77.7292
+Richfield, 37.2667, -80.0333
+Richland Hills, 37.3650, -79.2247
+Richlands, 37.0931, -81.7939
+Richmond, 37.5536, -77.4606
+Richmond Beach, 37.9147, -76.8381
+Richmond Heights, 37.4636, -77.3983
+Richmond Memorial Hospital, 37.5789, -77.4544
+Richtown, 37.7547, -76.4606
+Rickahock, 37.7106, -76.9722
+Ridge, 37.6000, -77.5333
+Ridge Manor, 38.8500, -77.2500
+Ridgecrest, 38.8833, -77.3000
+Ridgedale, 36.9406, -81.5739
+Ridgelea Estates, 38.8500, -77.2500
+Ridgeview, 38.7889, -77.1050
+Ridgeway(Pittsylvania), 36.9892, -79.4828
+Ridgeway(Halifax), 36.8067, -79.1442
+Ridgeway(Henry), 36.5767, -79.8586
+Ridings Mill, 39.0294, -78.2417
+Riggs, 36.6833, -82.7500
+Rileyville, 38.7650, -78.3883
+Riner, 37.0664, -80.4408
+Ringgold, 36.6081, -79.2956
+Rinkerton, 38.7558, -78.6697
+Rip Rap, 36.5500, -78.7833
+Ripplemead, 37.3369, -80.6864
+Rivanna, 38.1247, -78.4611
+River Bend Estates, 38.6572, -77.2439
+River Forest Shores, 36.8344, -76.2025
+River Jack, 37.1300, -81.5508
+River Oaks(Fairfax), 38.9575, -77.1833
+River Oaks(Norfolk), 36.8689, -76.2189
+River Park, 36.8442, -76.3458
+River Road Hills, 37.5758, -77.5536
+River Terrace, 37.0622, -76.3450
+Rivercrest, 38.9219, -77.1194
+Riverdale(Halifax), 36.6872, -78.9003
+Riverdale(Southampton), 36.5511, -76.9600
+Riverdale(Chesapeake), 36.8139, -76.2519
+Riverdale(Hampton), 37.0486, -76.3714
+Riverdale(Roanoke), 37.2550, -79.9142
+Riverhead, 38.0167, -79.1500
+Riverhill, 36.7567, -80.9342
+Rivermont(Augusta), 38.0086, -79.0275
+Rivermont(Chesterfield), 37.3183, -77.3122
+Rivermont(Covington), 37.8075, -79.9886
+Rivermont(Lynchburg), 37.4286, -79.1542
+Rivers Mill, 36.7511, -77.3114
+Riverside(Grayson), 36.6731, -81.0206
+Riverside(Roanoke), 37.2461, -80.1753
+Riverside(Rockbridge), 37.7894, -79.3406
+Riverside(Smyth), 36.9236, -81.6258
+Riverside(Warren), 38.9014, -78.2139
+Riverside(Newport News), 37.0478, -76.4981
+Riverside Estates, 38.7303, -77.0872
+Riverside Gardens, 38.7258, -77.0644
+Riverside Hospital, 37.0644, -76.4833
+Riverside Park Homes, 36.8167, -76.2333
+Riverton, 38.9464, -78.1997
+Riverton Junction, 38.9417, -78.1894
+Riverview(Norfolk), 36.8825, -76.2789
+Riverview(Wise), 36.9353, -82.4819
+Riverview Marina Apartments, 38.6500, -77.2667
+Riverville, 37.5250, -78.8969
+Riverwood, 38.9053, -77.1028
+Rives, 37.1833, -77.3500
+Rixey, 38.0789, -77.3825
+Rixeyville, 38.5797, -77.9792
+Rixlew, 38.7608, -77.5061
+Roaches Corner, 37.3908, -77.0531
+Roane, 37.4481, -76.7056
+Roanes, 37.3692, -76.5067
+Roanoke, 37.2708, -79.9417
+Roaring Fork, 36.9692, -82.7344
+Roaring Park, 36.9667, -82.7833
+Roaring Run, 37.5333, -79.6833
+Robbin Dale Farms, 37.5500, -77.3667
+Robbins Chapel, 36.8667, -82.9000
+Robbins Corner, 36.8947, -76.1439
+Roberson, 37.1000, -82.6000
+Roberts, 37.2167, -76.6333
+Roberts Mill, 36.7742, -81.4389
+Robertson, 38.4500, -78.2333
+Robertsons, 37.3333, -79.5167
+Robeys Mill, 38.8147, -77.3664
+Robin Park, 37.5333, -77.3167
+Robinhood Forest, 36.8647, -76.0636
+Robinson, 37.0500, -80.8333
+Robinwood, 37.5125, -77.3553
+Robious, 37.5219, -77.6125
+Robley, 37.8467, -76.5806
+Robnel, 38.7833, -77.4667
+Rochambeau Village, 37.2136, -76.5778
+Rochelle, 38.2903, -78.2728
+Rock Castle, 37.6833, -77.8833
+Rock Enon Springs, 39.2119, -78.3867
+Rock Hill(Loudoun), 39.0658, -77.8286
+Rock Hill(Stafford), 38.4500, -77.4667
+Rock Lick, 37.3333, -82.1667
+Rock Mills, 38.6550, -78.1297
+Rock Springs(Chesterfield), 37.4500, -77.4667
+Rock Springs(Fairfax), 38.8500, -77.1500
+Rockaway, 37.8514, -78.2642
+Rockbridge Baths, 37.9000, -79.4000
+Rockdell, 36.8906, -81.9539
+Rockfish, 37.8011, -78.7558
+Rockhouse, 37.0383, -81.6836
+Rockland, 38.9894, -78.1414
+Rockland Village, 38.9000, -77.4333
+Rocktown, 36.7122, -82.1403
+Rockville, 37.7258, -77.6786
+Rocky Bar, 38.3436, -78.7019
+Rocky Gap, 37.2422, -81.1075
+Rocky Mount, 36.9975, -79.8922
+Rocky Point, 37.5794, -79.6119
+Rocky Run, 37.0756, -77.6847
+Rocky Station, 36.7667, -83.0167
+Roda, 36.9678, -82.8331
+Rodden, 36.8319, -79.0783
+Rodophil, 37.3686, -78.1586
+Roebuck, 36.7739, -82.1133
+Roetown, 36.6431, -81.8275
+Rogers, 37.0917, -80.3903
+Rogers Corner, 36.7200, -78.4181
+Rohoic, 37.2000, -77.4500
+Roland Park, 36.8964, -76.2631
+Rolands Mill, 37.3297, -77.1817
+Rolling Brook, 38.6500, -77.2667
+Rolling Hill, 37.1833, -78.8167
+Rolling Hills, 38.7500, -77.1333
+Rolling Valley, 38.7500, -77.2000
+Rollins Fork, 38.1847, -77.0625
+Roman, 38.2825, -79.0153
+Romancoke, 37.5733, -76.8508
+Rondo, 36.8283, -79.5319
+Ronk, 37.4058, -80.6403
+Roosevelt Gardens, 36.9219, -76.2131
+Roosevelt Park, 37.5500, -77.4000
+Rosa, 36.8525, -79.0017
+Rose Bower, 37.3500, -78.8333
+Rose Hill(Lee), 36.6717, -83.3675
+Rose Hill(Rappahannock), 38.7164, -78.1256
+Rose Hill(Fairfax), 38.7833, -77.1167
+Rose Hill Farms, 38.7775, -77.1133
+Roseann, 37.3558, -82.0511
+Rosedale, 36.9592, -81.9314
+Roseland, 37.7475, -78.9761
+Rosemont(Fairfax), 38.9236, -77.1819
+Rosemont(Norfolk), 36.9011, -76.2328
+Roses Mill, 37.7014, -78.9967
+Rosespout, 37.7556, -77.0908
+Roseville, 38.4650, -77.5042
+Roslyn Hills, 37.5761, -77.5661
+Rosney, 37.5092, -78.4256
+Rosslyn, 38.8967, -77.0728
+Roth, 37.2447, -81.9731
+Rough Creek, 37.1200, -78.7583
+Round Bottom, 37.2544, -81.0558
+Round Hill(Frederick), 39.1919, -78.2322
+Round Hill(Rappahannock), 38.5597, -78.1583
+Round Hill(Loudoun), 39.1325, -77.7689
+Round Top, 37.0167, -82.5833
+Roundstone, 36.8900, -82.7125
+Roundtree, 38.8667, -77.2167
+Rourkes Gap, 37.1278, -81.6233
+Rowanta, 37.0333, -77.4000
+Rowanty, 37.0833, -77.5500
+Rowe, 37.1361, -82.0328
+Rowe Crossroads, 36.8492, -81.1600
+Rowes Landing, 37.9361, -76.4825
+Roxbury, 37.4647, -77.1411
+Royal City, 37.2597, -82.1008
+Royal Court, 38.8333, -77.2000
+Royal Oak, 36.8167, -81.5167
+Ruark, 37.5442, -76.3422
+Rubermont, 37.0625, -78.2064
+Ruby, 38.5042, -77.5158
+Ruckersville, 38.2331, -78.3694
+Rudee Heights, 36.8269, -75.9769
+Rue, 37.7872, -75.6064
+Ruff, 37.4100, -76.3128
+Ruffin, 37.7833, -78.7000
+Rugby(Grayson), 36.6106, -81.4508
+Rugby(Albemarle), 38.0136, -78.3281
+Rumford, 37.7247, -77.0897
+Runnymede, 37.0344, -76.8517
+Rural Retreat, 36.8936, -81.2761
+Rush Corner, 36.6958, -82.1917
+Rushmere, 37.0667, -76.6767
+Rushmere Shores, 37.0956, -76.6594
+Rushville, 38.4317, -78.9794
+Russell(Russell), 37.0167, -81.9833
+Russell(Suffolk), 36.6856, -76.5881
+Russell Corner, 36.7778, -78.2503
+Russell Creek, 36.9667, -82.3000
+Rust Hollow, 36.6981, -82.0644
+Rustburg, 37.2767, -79.1011
+Rustic, 37.2914, -76.9339
+Ruth, 38.3942, -78.3142
+Ruther Glen, 37.9286, -77.4561
+Rutherford, 38.8289, -77.2606
+Ruthland, 37.6000, -77.4833
+Ruthville, 37.3672, -77.0414
+Ryan, 39.0150, -77.4933
+Rye Cove, 36.7253, -82.6964
+Rye Valley, 36.7500, -81.5333
+Ryefield Landing, 37.5886, -76.7939
+Ryland Corner, 38.0386, -77.5175

@@ -1,0 +1,135 @@
+Ka, 36.8333, -82.4667
+Kamp Washington, 38.8500, -77.2500
+Kanodes Mill, 37.2381, -80.4736
+Karo, 38.8719, -78.2522
+Karo Landing, 38.8706, -78.2542
+Kasey, 37.0778, -79.5828
+Kathmoor, 38.7828, -77.1422
+Katrine, 37.5847, -78.5783
+Kayan, 37.8908, -76.2703
+Kayoulah, 36.9164, -80.7742
+Keats, 36.5439, -78.2969
+Kecoughtan, 37.0142, -76.3467
+Keeling, 36.7200, -79.2886
+Keen Mountain, 37.2022, -81.9864
+Keene, 37.8650, -78.5556
+Keene Homes, 38.7500, -77.0667
+Keene Mill Heights, 38.7731, -77.2597
+Keene Mill Manor, 38.7839, -77.2225
+Keever, 37.1667, -79.0833
+Keezletown, 38.4150, -78.8022
+Kegleys, 36.9817, -81.1419
+Keith, 37.8411, -77.2567
+Keller, 37.6192, -75.7642
+Kelley View, 36.9667, -82.7833
+Kells Corner, 36.8783, -78.4081
+Kelly, 37.3858, -79.0631
+Kelly View, 36.9244, -82.7444
+Kellys Ford, 38.4772, -77.7803
+Kelsa, 37.4406, -82.0689
+Kelso Mill, 37.3964, -79.5564
+Kemmerer Gem No 2, 36.8167, -83.0500
+Kemp Corner, 37.9294, -77.3733
+Kemps Place, 37.5333, -77.4000
+Kempsville, 36.8267, -76.1606
+Kempsville Colony, 36.8181, -76.1594
+Kempsville Gardens, 36.8256, -76.1561
+Kempsville Heights, 36.8342, -76.1575
+Kenady, 37.0833, -82.4500
+Kenbridge, 36.9619, -78.1253
+Kendall Grove, 37.3678, -75.9214
+Kenmore, 38.9544, -77.2694
+Kennard, 37.9156, -76.7481
+Kennelworth, 37.2156, -77.4367
+Kenner Army Hospital, 37.2381, -77.3478
+Kent, 36.9519, -81.0189
+Kent Gardens, 38.9117, -77.1731
+Kent Junction, 36.9206, -82.7283
+Kentland Farms, 38.9667, -77.3667
+Kents Store, 37.8792, -78.1292
+Kentuck, 36.6597, -79.2986
+Kentucky Farms, 37.1456, -76.4936
+Kenwood(Fairfax), 38.8386, -77.1944
+Kenwood(Hopewell), 37.2806, -77.3156
+Kenwood(Hanover), 37.7089, -77.4994
+Kenyon, 36.7333, -76.6553
+Keokee, 36.8589, -82.9031
+Kerfoot, 38.9603, -77.9025
+Kermit, 36.6253, -82.7206
+Kern Springs, 38.9272, -78.5950
+Kerns, 36.7572, -82.6181
+Kernstown, 39.1450, -78.1894
+Kerrs Creek, 37.8539, -79.4956
+Kessler Mill, 37.3128, -80.0336
+Kesterson Mill, 36.6272, -83.4944
+Keswick, 38.0225, -78.3594
+Ketron, 36.6428, -82.2894
+Ketrontown, 36.6019, -82.4867
+Key West, 38.0572, -78.4411
+Keysville, 37.0403, -78.4836
+Keywood, 36.8247, -81.7908
+Kibler, 36.6308, -80.4531
+Kidds Fork, 37.9425, -77.3008
+Kidds Store, 37.8033, -78.3619
+Kidville, 38.1108, -78.9439
+Kiels Gardens, 38.8489, -77.3433
+Kilby, 36.7319, -76.6294
+Kilby Shores, 36.7333, -76.5833
+Kildare Annex, 37.5667, -77.4833
+Kilmarnock, 37.7103, -76.3800
+Kilmarnock Wharf, 37.7167, -76.3833
+Kimages, 37.3525, -77.1947
+Kimball, 38.6869, -78.4028
+Kimballton, 37.3661, -80.6775
+Kimberling, 37.1617, -81.0361
+Kincaid, 37.9506, -79.9392
+Kincer Mill, 36.6344, -83.1061
+Kinderhook, 38.3697, -78.4283
+Kindrick, 36.9500, -81.0833
+King and Queen, 37.6667, -76.8833
+King and Queen Court House, 37.6697, -76.8778
+King George, 38.2681, -77.1847
+King William, 37.6872, -77.0139
+Kingman, 36.8706, -76.3703
+Kings Corner, 37.4006, -76.8739
+Kings Crossing, 38.7692, -78.4989
+Kings Crossroads(Prince William), 38.6664, -77.5839
+Kings Crossroads(Charlotte), 36.8239, -78.6078
+Kings Eddy, 38.8889, -78.2442
+Kings Fork, 36.7800, -76.6250
+Kings Grant, 36.8556, -76.0839
+Kings Hill, 37.5333, -77.4000
+Kings Manor, 38.9167, -77.1833
+Kings Park, 38.8061, -77.2436
+Kings Point, 37.2833, -76.7167
+Kings Store, 37.0833, -80.1333
+Kingsberry, 36.7092, -77.5675
+Kingsbury Manor, 38.0875, -78.9428
+Kingsdale, 36.6331, -76.9011
+Kingsland, 37.4500, -77.4667
+Kingston, 37.2081, -79.2019
+Kingstown, 37.3328, -79.9983
+Kingsville, 37.2458, -78.4442
+Kingswood(James City), 37.2483, -76.7406
+Kingswood(Nelson), 37.6867, -78.9467
+Kingswood Court, 37.6839, -77.4297
+Kingtown, 36.6022, -82.1675
+Kino, 37.9044, -76.9417
+Kinsale, 38.0294, -76.5811
+Kiptopeke, 37.1378, -75.9669
+Kiptopeke Beach, 37.2667, -76.0000
+Kire, 37.4400, -80.5192
+Kirkside, 38.7500, -77.1000
+Klines Mill, 39.0469, -78.2408
+Klocks Corner, 38.1167, -77.4167
+Klotz, 37.3422, -80.6758
+Knightly, 38.2333, -78.9281
+Knob Hill, 36.8144, -76.2108
+Knox, 37.4000, -82.0500
+Koehler, 36.6897, -79.9092
+Konnarock, 36.6658, -81.6383
+Kopp, 38.5900, -77.4461
+Korea, 38.6314, -78.0131
+Kremlin, 38.0294, -76.6917
+Kress, 36.9303, -77.8106
+Kyles Mills, 37.5492, -79.8331

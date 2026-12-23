@@ -1,0 +1,315 @@
+Gaines Mill, 37.5875, -77.3017
+Gaines Mill Estates, 37.6167, -77.3667
+Gainesboro, 39.2783, -78.2594
+Gainesville, 38.7956, -77.6142
+Gala, 37.6886, -79.8094
+Galax, 36.6611, -80.9242
+Galena, 36.8811, -80.8933
+Gallops Corner, 36.7997, -76.1297
+Galts Mill, 37.4478, -79.0128
+Galveston, 36.9197, -79.3836
+Gapstore, 37.0833, -81.7667
+Garden, 37.2167, -81.8833
+Garden City(Arlington), 38.9000, -77.1356
+Garden City(Roanoke), 37.2317, -79.9286
+Garden Wood Park, 36.8964, -76.1742
+Gardner, 37.0306, -81.9358
+Gardner Mills, 36.7386, -80.7531
+Gardners Crossroads, 37.8944, -77.8478
+Garfield Estates, 38.6056, -77.2978
+Gargatha, 37.8000, -75.5983
+Garland Heights, 37.4500, -77.4667
+Garners Mill, 36.5558, -77.6708
+Garnett Crossing, 37.8483, -77.4436
+Garrisonville, 38.4825, -77.4269
+Garrisonville Estates, 38.4728, -77.4747
+Gary, 36.8650, -78.2006
+Garysville, 37.2497, -77.1581
+Gasburg, 36.5667, -77.8958
+Gate City, 36.6378, -82.5811
+Gatewood, 38.0819, -77.6692
+Gatewood Park, 36.8336, -76.0478
+Gaylord, 39.1875, -77.9308
+Gaynor Heights, 36.6667, -79.8667
+Gayton, 37.6097, -77.6117
+Geer, 38.2981, -78.4989
+Geneva Park, 36.7808, -76.3364
+Genito, 37.4619, -77.8594
+Genoa, 38.6403, -78.9181
+George Washington(Atafford), 38.2833, -77.3833
+George Washington(Alexandria), 38.8333, -77.0667
+George Washington Park, 36.8500, -76.1167
+Georges Fork, 37.1489, -82.4864
+Georges Mill, 39.2878, -77.6631
+Georges Tavern, 37.7356, -78.0542
+Georgetown(Shenandoah), 38.7369, -78.6678
+Georgetown(Northumberland), 37.8317, -76.4467
+Georgetown South, 38.7433, -77.4756
+Georgetown Village, 38.5914, -77.2989
+Gera, 38.2339, -77.1800
+Germans Corner, 38.0022, -76.8556
+Germantown, 38.6136, -77.7419
+Gertie, 36.6833, -76.2667
+Gether, 37.9161, -77.2075
+Getz, 38.7500, -78.6500
+Getz Corner, 38.7431, -78.7628
+Ghent, 36.8625, -76.3011
+Gholsonville, 36.6475, -77.8956
+Gibeon, 37.9722, -76.6200
+Gibson Mill, 36.6061, -83.5761
+Gibson Station, 36.6042, -83.5975
+Gidsville, 37.6939, -79.1081
+Giesley Mill, 36.7794, -81.8817
+Gilbert, 38.1458, -78.3742
+Gilbert Gardens, 37.5192, -77.3706
+Gilbert Mill, 36.5850, -80.2450
+Gilberts Corner, 38.9689, -77.6228
+Giles, 37.3500, -77.9667
+Giles Memorial Hospital, 37.3222, -80.7225
+Gill Memorial Hospital, 37.2672, -79.9411
+Gillespie(Tazewell), 37.0917, -81.6708
+Gillespie(Bedford), 37.2139, -79.4325
+Gilley, 37.0992, -82.6750
+Gilliamsville, 37.6675, -78.2603
+Gillick Corner, 37.8922, -76.5014
+Gills, 37.3000, -78.1000
+Gills Corner, 36.8606, -78.0353
+Gilman, 37.7783, -77.5808
+Gilmerton, 36.7708, -76.3122
+Gilmore Mills, 37.6086, -79.5417
+Ginter Park, 37.5875, -77.4558
+Glade Spring, 36.7911, -81.7714
+Gladehill, 36.9894, -79.7631
+Gladesboro, 36.6858, -80.6100
+Gladeville, 37.0167, -82.6000
+Gladstone, 37.5467, -78.8497
+Gladys, 37.1631, -79.0739
+Glamorgan, 36.9986, -82.5944
+Glasgow, 37.6339, -79.4506
+Glass, 37.2833, -76.5000
+Glasses Store, 36.6667, -83.1167
+Glebe Mills, 37.4253, -79.9325
+Gleedsville, 39.0492, -77.6050
+Glen Alden(Fairfax), 38.8472, -77.3589
+Glen Allen(Henrico), 37.6658, -77.5067
+Glen Echo(Richmond), 37.5500, -77.4000
+Glen Echo(Warren), 38.8500, -78.2247
+Glen Forest, 38.8550, -77.1336
+Glen Gary, 38.9167, -77.1833
+Glen Lyn, 37.3681, -80.8644
+Glen Oaks, 38.8000, -77.2667
+Glen Rock, 36.8503, -76.1989
+Glen Roy Estates, 37.4044, -76.4839
+Glen Wilton, 37.7528, -79.8192
+Glenbrook Hills, 37.5803, -77.5631
+Glencarlyn, 38.8617, -77.1294
+Glendale(Newport News), 37.0706, -76.4933
+Glendale(Fairfax), 38.9697, -77.2494
+Glendale(Henrico), 37.4456, -77.2333
+Glendie, 38.3997, -77.5353
+Glendower, 37.8372, -78.5439
+Glenford, 36.7900, -81.9297
+Glenita, 36.6833, -82.7500
+Glenland, 36.9994, -79.2183
+Glenmore, 37.6714, -78.5903
+Glenns, 37.5656, -76.6131
+Glenora, 38.0886, -77.7944
+Glenrochie, 36.7167, -81.9667
+Glenvar, 37.2739, -80.1342
+Glenwood, 36.5886, -79.3664
+Glenwood Farms, 37.5764, -77.3856
+Glenwood Park, 36.9286, -76.3131
+Glimpses Corner, 37.6300, -77.1553
+Globe, 37.8122, -77.2000
+Gloucester, 37.4136, -76.5258
+Gloucester Point, 37.2539, -76.4972
+Gloversville, 36.8606, -76.5686
+Goad Heights, 37.3833, -79.8167
+Goblintown, 36.6333, -80.2667
+Goby, 38.3136, -77.2744
+Gogginsville, 37.0403, -79.9261
+Golansville, 37.9806, -77.5011
+Gold Dale, 38.2669, -77.8061
+Gold Hill, 37.6233, -78.3706
+Goldbond, 37.3800, -80.6667
+Goldmans Corner, 38.1133, -77.2058
+Goldvein, 38.4489, -77.6556
+Gonyon, 37.9036, -76.3389
+Goochland, 37.6842, -77.8856
+Good Luck, 37.7436, -76.3628
+Goodall, 37.7825, -77.6372
+Goode, 37.3586, -79.3919
+Goode Crossing, 37.4211, -77.8583
+Goodrich Fork, 37.0003, -76.9178
+Goods Mills, 38.3833, -78.8000
+Goodview, 37.2142, -79.7253
+Goodwin Neck Estates, 37.2083, -76.4233
+Goodwins Ferry, 37.3000, -80.5000
+Goose Pimple Junction, 36.5967, -82.1036
+Gordon, 38.2667, -77.8000
+Gordon Corner, 36.7231, -78.2808
+Gordon Crossing, 37.7400, -78.8172
+Gordonsville, 38.1372, -78.1881
+Gore, 39.2639, -78.3322
+Gose Mill, 37.1250, -81.3561
+Goshen, 37.9869, -79.4981
+Goshen Cross Road, 37.8722, -77.6392
+Gosport, 36.8103, -76.3233
+Gossan Junction, 36.6667, -80.9167
+Gouldin, 37.7722, -77.7014
+Government, 36.9500, -81.0833
+Grady, 36.7869, -79.6375
+Grafton(Middlesex), 37.5589, -76.4706
+Grafton(York), 37.1653, -76.4689
+Grafton Village, 38.3233, -77.4422
+Grahams Forge, 36.9397, -80.8850
+Grand View, 37.0778, -76.2758
+Grandin Road, 37.2500, -79.9833
+Grandy Park, 36.8428, -76.2483
+Grangeville, 37.6500, -75.7333
+Granite, 37.5328, -77.5075
+Granite Springs, 38.1883, -77.8547
+Grant, 36.6622, -81.4042
+Grant's Field, 37.2167, -77.4333
+Granville, 37.3819, -77.2417
+Grapefield, 37.1494, -81.2422
+Grass Ridge, 38.9167, -77.1833
+Grassfield, 36.7178, -76.3231
+Grassland, 38.2636, -77.9864
+Grassy Creek(Henry), 36.6428, -79.9214
+Grassy Creek(Russell), 36.7808, -82.3383
+Gratton, 37.1347, -81.4142
+Gravel Hill(Chesterfield), 37.5364, -77.5150
+Gravel Hill(Buckingham), 37.5839, -78.3750
+Gravel Lick, 36.9508, -82.2308
+Gravel Ridge, 37.1667, -79.0833
+Gravel Springs, 39.0750, -78.4406
+Graves Corner, 38.2567, -77.2814
+Graves Landing, 37.3850, -76.9372
+Graves Mill, 38.4225, -78.3678
+Graves Store, 37.1667, -79.4667
+Gray, 36.7967, -77.3439
+Grays, 36.8000, -82.5025
+Grays Corner(Westmoreland), 38.0236, -76.6125
+Grays Corner(Buckingham), 37.6500, -78.6322
+Grays Ford, 36.8036, -82.5047
+Grays Hill Village, 38.7000, -77.1500
+Grays Landing, 37.1703, -76.8256
+Grayson, 36.7675, -80.9489
+Graysontown, 37.0383, -80.5614
+Graysville, 37.7133, -75.6792
+Great Bridge, 36.7136, -76.2392
+Great Falls, 38.9981, -77.2886
+Great Neck Estates, 36.8817, -76.0503
+Great Neck Manor, 36.8822, -76.0422
+Green Acres(Chesapeake), 36.8422, -76.4031
+Green Acres(Fairfax), 38.8397, -77.3039
+Green Bay(Hanover), 37.9650, -77.6950
+Green Bay(Prince Edward), 37.1336, -78.3150
+Green Cove, 36.6175, -81.6433
+Green Hill, 37.0617, -79.0728
+Green Hill Farms, 36.8953, -76.2525
+Green Meadow Point, 36.8403, -76.4103
+Green Mount, 38.5194, -78.8911
+Green Plain, 36.6967, -77.4522
+Green Pond, 36.8811, -79.5092
+Green Spring(Frederick), 39.3042, -78.1697
+Green Spring(Louisa), 38.0833, -78.1500
+Green Spring(Washington), 36.6347, -81.9958
+Green Springs(Washington), 36.7167, -81.9667
+Green Springs(Louisa), 38.0858, -78.1119
+Green Valley(Bath), 38.0803, -79.5994
+Green Valley(Washington), 36.6000, -82.1833
+Greenbackville, 38.0114, -75.3906
+Greenbriar(Portmouth), 36.8497, -76.3469
+Greenbriar(Fairfax), 38.8500, -77.2500
+Greenbush, 37.7408, -75.6814
+Greendale(Washington), 36.7472, -82.0511
+Greendale(Henrico), 37.6139, -77.4969
+Greendale Manor, 37.5667, -77.4833
+Greenes Corner, 37.9758, -77.7203
+Greenfield(Nelson), 37.9275, -78.8383
+Greenfield(Pittsylvania), 36.9381, -79.2828
+Greenfield(Spotsylvania), 38.2481, -77.4214
+Greenfield(Washington), 36.7314, -81.8411
+Greenfield Farms, 36.8597, -76.3817
+Greenlee, 37.6144, -79.4997
+Greens Corner, 38.4706, -77.9425
+Greensprings, 37.2881, -76.7150
+Greensville Memorial Hospital, 36.7003, -77.5406
+Greentown, 36.6875, -77.7794
+Greenville(Fauquier), 38.7178, -77.6628
+Greenville(Augusta), 38.0033, -79.1561
+Greenway(Fairfax), 38.9667, -77.2333
+Greenway(Nelson), 37.5842, -78.8339
+Greenway(Charles City), 37.3408, -77.0819
+Greenway(Clarke), 39.0500, -78.0833
+Greenway Court, 39.0461, -78.1189
+Greenway Downs, 38.8769, -77.1836
+Greenway Hills, 38.8547, -77.2894
+Greenway Wharf, 37.3000, -76.4167
+Greenwich(Virginia Beach), 36.8417, -76.1869
+Greenwich(Prince William), 38.7492, -77.6483
+Greenwood(Albemarle), 38.0556, -78.7708
+Greenwood(Bath), 37.9539, -79.9667
+Greenwood(Henrico), 37.6625, -77.4683
+Greenwood(Buckingham), 38.4392, -78.6558
+Greenwood(Norfolk), 36.8825, -76.2367
+Greenwood Farms, 37.0294, -76.4142
+Greenwood Heights, 39.1650, -78.1178
+Gregory Corner, 36.8003, -78.3647
+Gressitt, 37.4872, -76.7081
+Greta, 37.9178, -75.5275
+Gretna, 36.9536, -79.3592
+Greyledge, 37.5722, -79.6667
+Greys Corner, 38.0333, -76.5833
+Griffins Landing, 37.7514, -76.5225
+Griffinsburg, 38.5219, -78.0986
+Griffith, 37.8658, -79.7269
+Griffiths Corner, 38.0333, -76.5833
+Grimes, 39.2781, -78.1264
+Grimes Landing, 37.6556, -77.1086
+Grimsleyville, 37.1681, -81.9031
+Grimstead, 37.5003, -76.3017
+Grindall Creek, 37.4500, -77.4667
+Grinels, 37.5697, -76.3586
+Grit, 37.0761, -79.2481
+Grizzard, 36.7264, -77.4378
+Groseclose, 36.8894, -81.3472
+Groseclose Store, 36.9853, -81.3956
+Groton Town, 37.8664, -75.5872
+Grotons, 37.9261, -75.6439
+Grottoes, 38.2672, -78.8261
+Grove, 37.2297, -76.6272
+Grove Hill, 38.5286, -78.6125
+Grove Hill Landing, 38.5272, -78.5942
+Grove Park, 36.8256, -76.3561
+Groveland, 36.8500, -76.1167
+Groveton(Prince William), 38.8125, -77.5486
+Groveton(Fairfax), 38.7672, -77.0850
+Groveton Gardens, 38.7833, -77.0833
+Groveton Heights, 38.7703, -77.0939
+Grubb, 36.9114, -81.1578
+Grubbs Store, 38.0333, -78.0000
+Grundy, 37.2778, -82.0992
+Guildfield Corner, 36.8989, -76.9122
+Guilford(Accomack), 37.8247, -75.6519
+Guilford(Fairfax), 38.7822, -77.1278
+Guilford(Surry), 37.1500, -76.9833
+Guinea, 38.1436, -77.4381
+Guinea Mills, 37.4369, -78.3319
+Gullysville, 37.8631, -78.8681
+Gulvey, 38.2428, -77.0950
+Gum, 36.6350, -77.0828
+Gum Fork, 37.3667, -76.5708
+Gum Spring, 37.7756, -77.8969
+Gum Springs, 38.7403, -77.0825
+Gum Tree, 37.8192, -77.4744
+Gunn Hall Manor, 36.7769, -76.0047
+Gunston Heights, 38.6739, -77.2119
+Gunston Manor, 38.6478, -77.1439
+Gunton Park, 36.9667, -80.9500
+Gwaltney Corner, 37.1117, -77.0242
+Gwathmey, 37.7339, -77.4897
+Gwynn, 37.5042, -76.2889
+Gwynn Island Landing, 37.4917, -76.3097

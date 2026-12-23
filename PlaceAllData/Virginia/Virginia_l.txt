@@ -1,0 +1,382 @@
+La Crosse, 36.7000, -78.1000
+Laban, 37.4003, -76.2839
+Laburnum Manor, 37.5667, -77.4333
+Lacey Forest, 38.8828, -77.1294
+Lacey Landing, 37.6128, -77.0900
+Lacey Spring, 38.5411, -78.7667
+Lackey, 37.2308, -76.5531
+Ladd, 38.0558, -78.9536
+Ladysmith, 38.0175, -77.5156
+Lafayette, 37.2361, -80.2117
+Lafayette Annex, 36.8775, -76.2639
+Lafayette Boulevard, 36.8833, -76.2667
+Lafayette Shores, 36.8844, -76.2658
+Lagrange, 38.4414, -77.8533
+Lahore, 38.1986, -77.9697
+Lake(Stafford), 38.3833, -77.4500
+Lake(Northumberland), 37.9742, -76.4700
+Lake Barcroft, 38.8500, -77.1500
+Lake Crystal Farms, 37.4742, -77.5864
+Lake Hills, 38.7000, -77.2333
+Lake Jackson, 38.7025, -77.4550
+Lake Ridge, 38.6500, -77.2667
+Lake Shores, 36.9028, -76.1514
+Lake Smith, 36.8908, -76.1681
+Lake Terrace, 36.8614, -76.1992
+Lakeland, 36.8997, -76.2217
+Lakes, 37.1833, -79.5000
+Lakeside(Henrico), 37.6075, -77.4772
+Lakeside(Salem), 37.2833, -80.0500
+Lakeside Hills, 37.6000, -77.4833
+Lakeside Homes, 37.1433, -76.4497
+Lakeside Village, 37.6633, -78.1786
+Lakesmith Terrace, 36.8833, -76.1333
+Lakeview, 37.2694, -77.4256
+Lakeview Heights, 37.7428, -78.8694
+Lakeview Park, 36.8894, -76.1508
+Lakeview Shores, 36.8883, -76.1417
+Lakeville Estates, 36.8186, -76.2033
+Lakewood(James City), 37.2372, -76.7511
+Lakewood(Pittsylvania), 36.5806, -79.3053
+Lakewood(Norfolk), 36.8908, -76.2697
+Lakewood(Fairfax), 38.8414, -77.1506
+Lakewood Estates, 38.7428, -77.3533
+Lakota, 38.5828, -77.8783
+Lamberts Point, 36.8808, -76.3081
+Lambs, 36.9914, -77.2567
+Lambs Creek, 38.2636, -77.2694
+Lambsburg, 36.5853, -80.7614
+Lanahan, 36.9167, -80.0167
+Lancaster, 37.7697, -76.4667
+Land O'Pines, 37.4308, -77.5292
+Land of Promise, 36.8500, -76.1000
+Landmark Square, 38.7833, -77.4667
+Landtown, 36.7789, -76.0856
+Lanes Corner(Hanover), 37.7444, -77.5425
+Lanes Corner(Spotsylvania), 38.1594, -77.7364
+Lanes Ford, 37.7533, -78.9864
+Lanesville, 37.6144, -76.9789
+Laneview, 37.7586, -76.7250
+Lanexa, 37.4236, -76.9014
+Langhorne Acres, 38.8500, -77.2500
+Langley, 38.9464, -77.1592
+Langley Air Force Base, 37.0833, -76.3500
+Langley Forest, 38.9558, -77.1786
+Langley Ridge, 38.9167, -77.1833
+Langley View, 37.0764, -76.3347
+Laniers Mill, 36.6650, -79.4606
+Lankford Corner, 37.7803, -76.4014
+Lano, 36.7964, -82.5967
+Lansdale, 36.8769, -76.2131
+Lantz Mills, 38.8167, -78.5667
+Laprades Mill, 36.9136, -79.6353
+Lara, 37.8528, -76.5178
+Larchmont(Arlington), 38.8864, -77.1281
+Larchmont(Norfolk), 36.8978, -76.3031
+Lark, 37.1000, -81.8000
+Lark Downs, 36.8500, -76.1500
+Larkspur, 36.8200, -76.1378
+Larrymore Acres, 36.9261, -76.2156
+Larrymore Lawns, 36.9114, -76.2286
+Larwood Acres, 36.6000, -82.1833
+Laswell, 36.8942, -80.9092
+Latanes, 38.1767, -76.9633
+Lauraville, 37.9603, -77.1956
+Laurel(Russell), 37.0472, -81.9869
+Laurel(Wise), 36.9167, -82.8314
+Laurel(Henrico), 37.6428, -77.5092
+Laurel Branch, 36.9142, -80.3931
+Laurel Dell, 37.6000, -77.4833
+Laurel Fork, 36.7175, -80.5189
+Laurel Grove(Fairfax), 37.2667, -76.0000
+Laurel Grove(Pittsylvania), 36.6786, -79.2133
+Laurel Grove(Wise), 36.9797, -82.6528
+Laurel Grove Estates, 37.6589, -77.3906
+Laurel Heights, 37.6000, -77.4833
+Laurel Hill(Augusta), 38.1908, -78.9622
+Laurel Hill(Shenandoah), 39.0500, -78.3667
+Laurel Manor, 36.8547, -76.0192
+Laurel Mills, 38.6481, -78.0894
+Laurel Park, 37.6431, -77.4997
+Laurel Springs Crossroads, 37.1222, -77.1325
+Laureldale, 36.6236, -81.7622
+Lavender, 37.1667, -80.2500
+Lawford, 37.6164, -78.2772
+Lawndale Farms, 37.5214, -77.3611
+Lawrenceville, 36.7575, -77.8472
+Lawrenceville Hills, 36.7436, -77.8589
+Lawson, 37.0111, -76.6308
+Lawson Forest, 36.8744, -76.1775
+Lawsons Store, 36.8000, -78.4667
+Lawthorne Mill, 37.8275, -78.7878
+Lawyers, 37.2997, -79.2119
+Layman, 38.4500, -78.8667
+Layton, 38.0875, -76.9911
+Lazy Oak Corner, 37.1183, -76.8956
+LC Page, 36.9167, -76.2167
+Lead Mines, 36.8667, -80.9000
+Leaksville, 38.6264, -78.5264
+Leaksville Junction, 36.5419, -79.6597
+Leatherwood, 36.7408, -79.7467
+Leavells, 38.2447, -77.5256
+Lebanon, 36.9008, -82.0803
+Lebanon Church, 39.0500, -78.3667
+Lecato, 37.9389, -75.5503
+Leck, 37.0381, -82.4008
+Leda, 36.9042, -79.0864
+Lee, 37.6114, -77.8167
+Lee Boulevard Heights, 38.8664, -77.1447
+Lee Dale Shores, 37.8414, -76.3442
+Lee Forest, 38.8342, -77.2528
+Lee Hall, 37.1917, -76.5719
+Lee Heights, 38.9019, -77.1175
+Lee Hill, 38.2500, -77.4667
+Lee Manor, 38.8500, -77.2500
+Lee Meadows, 38.8367, -77.2656
+Lee Mont, 37.7786, -75.6814
+Lee Park, 37.5500, -77.3667
+Lee Town, 37.2833, -82.1000
+Lee-Hi Village, 38.8425, -77.3517
+Leedstown, 38.1114, -76.9989
+Leeland, 38.3497, -77.4339
+Leemaster, 37.1867, -82.1308
+Lees Corner, 38.9042, -77.4172
+Lees Mill(Isle of Wight), 36.6825, -76.8958
+Lees Mill(Prince George), 37.1089, -77.3247
+Leesburg, 39.1156, -77.5639
+Leesville, 37.1192, -79.3853
+Leetown, 39.2269, -78.0778
+Leewood, 38.8078, -77.1889
+Legato, 38.8478, -77.3661
+Leigh Mill, 39.0000, -77.2500
+Leighs, 39.0322, -77.3414
+Leithtown, 39.0133, -77.7592
+Lenah, 38.9528, -77.5806
+Lennig, 36.9008, -78.9103
+Lenox, 36.9428, -76.2550
+Lent, 38.1178, -77.2431
+Leon, 38.4375, -78.1386
+Leona Mines, 36.8167, -83.0500
+Leonard, 36.6981, -82.2453
+Leonardo Store, 36.6333, -83.4333
+Lerty, 38.1419, -76.8678
+Leslie, 37.2208, -79.8933
+Lester Manor, 37.6833, -77.0167
+LeSueur, 37.6828, -78.3544
+Level Run, 37.0397, -79.1994
+Levi, 38.9833, -77.6500
+Levisa, 37.3500, -82.2000
+Levy, 38.0356, -77.7081
+Lewinsville, 38.9289, -77.1981
+Lewinsville Heights, 38.9214, -77.1903
+Lewis Gale Hospital, 37.2694, -79.9464
+Lewis Gardens, 37.5133, -77.3389
+Lewis Park, 38.8208, -77.3767
+Lewis Store, 37.8000, -78.4833
+Lewisetta, 37.9978, -76.4631
+Lewiston(Lunenburg), 36.9833, -78.2667
+Lewiston(Spotsylvania), 38.0686, -77.7425
+Lewistown, 37.7178, -77.4544
+Lewisville, 39.1978, -77.9500
+Lexington, 37.7839, -79.4431
+Liberia Woods, 38.7833, -77.4667
+Liberty(Halifax), 36.8844, -78.9750
+Liberty(Highland), 38.2889, -79.4597
+Liberty(Tazewell), 37.0567, -81.6542
+Liberty(Caroline), 38.1433, -77.3536
+Liberty Fork, 38.0467, -77.1761
+Liberty Hill, 36.8308, -80.6975
+Liberty Mills, 38.2308, -78.2200
+Lick Fork, 37.0000, -82.4667
+Lick Run, 37.6333, -79.8000
+Lick Skillet, 36.8942, -81.7914
+Lickinghole, 37.7167, -77.9167
+Lifestyle, 38.9667, -77.3667
+Liggans Corner, 37.6217, -77.2258
+Lightfoot, 37.3406, -76.7547
+Lignite, 37.6272, -79.9986
+Lignum, 38.4158, -77.8269
+Lilian, 37.8617, -76.3000
+Lilly, 38.4664, -79.0142
+Lima, 36.5833, -79.3833
+Lime Hill, 36.6489, -82.2475
+Limeton, 38.8544, -78.2769
+Limstrong, 38.7158, -77.4650
+Lincoln, 39.1153, -77.6953
+Lincoln Park(Fairfax), 38.8281, -77.3608
+Lincoln Park(Norfolk), 36.9150, -76.2464
+Lincolnia, 38.8183, -77.1436
+Lincolnia Heights, 38.8294, -77.1492
+Lincolnia Park, 38.8156, -77.1453
+Lindell, 36.8044, -81.9008
+Linden(Warren), 38.9089, -78.0758
+Linden(Wise), 36.9153, -82.8211
+Lindenwood, 37.3833, -79.8167
+Lindsay, 38.0881, -78.2467
+Linkhorn, 36.8614, -76.0239
+Linkhorn Estates, 36.8650, -76.0186
+Linkhorn Park, 36.8669, -75.9933
+Linkhorn Shores, 36.8769, -76.0167
+Linlier, 36.8508, -76.0167
+Linville, 38.5203, -78.8378
+Lipps, 37.0042, -82.6514
+Lipscomb, 38.0192, -78.9789
+Lithia, 37.4781, -79.7517
+Little Baltimore, 38.1836, -79.3828
+Little Creek, 36.8833, -76.1333
+Little Duck, 36.7442, -82.3486
+Little Falls, 38.2728, -77.4208
+Little Ferry Landing, 38.2914, -77.0550
+Little Haven, 36.8633, -76.0769
+Little Johnsontown, 37.4333, -75.8561
+Little Mill, 36.8725, -77.4911
+Little Montgomery, 37.0233, -80.5472
+Little Neck Village, 36.8500, -76.1167
+Little Plymouth, 37.6272, -76.7931
+Little River, 36.9667, -80.2500
+Little River Crossing, 37.8208, -77.4261
+Little River Hills, 38.8475, -77.2906
+Little River Pines, 38.8500, -77.2500
+Little Run Estates, 38.8233, -77.2733
+Little Salisbury, 37.3206, -75.9353
+Little Texas, 36.6019, -77.3397
+Little Town, 37.1139, -81.3522
+Little Vienna Estates, 38.9167, -77.2333
+Littleton, 36.9025, -77.1494
+Littlevine, 36.7667, -80.7333
+Litwalton, 37.8008, -76.5700
+Litz, 36.8117, -81.7922
+Lively, 37.7775, -76.5139
+Livingston, 38.1667, -77.7833
+Lloyd Place, 36.7167, -76.5667
+Lloyds, 38.0008, -77.0153
+Loch Laird, 37.7333, -79.3500
+Loch Leven, 36.8500, -78.0667
+Loch Lomond, 38.7833, -77.4667
+Locher, 37.6333, -79.4500
+Lochhaven, 36.9144, -76.3111
+Lockes Landing, 39.1022, -77.9647
+Lockett, 37.2667, -78.2833
+Lockhart Flats, 37.1492, -82.4306
+Locklies, 37.5944, -76.4400
+Locks Corner, 38.1636, -77.3944
+Locust Creek, 37.8667, -77.7853
+Locust Dale, 38.3361, -78.1272
+Locust Grove(Floyd), 37.0500, -80.1667
+Locust Grove(Orange), 38.3000, -77.8167
+Locust Grove(King and Queen), 37.7233, -77.0081
+Locust Hill(Middlesex), 37.5992, -76.5114
+Locust Hill(Wythe), 36.9583, -80.9153
+Locust Mount, 37.6103, -75.7000
+Locustville, 37.6536, -75.6786
+Lodebar, 37.9036, -78.8492
+Lodge, 37.9919, -76.5433
+Lodi, 36.7147, -81.7775
+Lodore, 37.4392, -78.0228
+Lofton, 37.9550, -79.1647
+Log Landing, 37.6758, -76.9050
+Logan, 38.2175, -77.7614
+Lois, 38.5250, -77.7267
+Loisdale, 38.7500, -77.2000
+Loisdale Estates, 38.7617, -77.1808
+Lomax, 36.7667, -82.5833
+Lombardy Grove, 36.6842, -78.2064
+London Bridge, 36.8417, -76.0500
+London Towne, 38.8333, -77.4333
+Lone Ash, 36.9192, -80.8281
+Lone Fountain, 38.2467, -79.1836
+Lone Gum, 37.1667, -79.4667
+Lone Oak, 37.8153, -77.6597
+Lone Oak Mill, 37.1928, -77.1100
+Lone Star, 37.4619, -79.9933
+Long Branch(Dickenson), 36.9833, -82.2833
+Long Branch(Fairfax), 38.8167, -77.2500
+Long Branch(Caroline), 38.1875, -77.3936
+Long Island, 37.0783, -79.0944
+Long Marsh, 39.1833, -78.0167
+Long Mountain, 37.3167, -79.0500
+Long Ridge, 36.6303, -76.1633
+Long Spur, 37.1000, -80.6833
+Longbottom, 37.2817, -82.0856
+Longdale(Alleghany), 37.8333, -79.7758
+Longdale(Henrico), 37.6581, -77.4700
+Longdale Furnace, 37.8100, -79.6836
+Longfork, 38.3833, -78.9833
+Longist Forks, 37.8908, -76.9069
+Longshoal, 36.9333, -80.7333
+Longshop, 37.1333, -80.4000
+Longview(Isle of Wight), 36.8889, -76.6069
+Longview(Prince William), 38.7258, -77.4708
+Longwood Acres, 37.4500, -77.5531
+Looney, 37.4711, -80.1628
+Looney's Creek, 37.2833, -82.1000
+Lord Fairfax Estates, 38.8553, -77.3039
+Loretto, 38.0761, -77.0508
+Lorfax Heights, 38.7208, -77.2558
+Lorne, 37.8622, -77.3547
+Lorraine, 37.5678, -77.6203
+Lorton, 38.7042, -77.2281
+Lorton Valley, 38.7000, -77.2333
+Lost Corner, 39.0928, -78.0997
+Lottsburg, 37.9608, -76.5192
+Loudoun Heights, 39.3131, -77.7181
+Louisa, 38.0250, -78.0044
+Louise Obici Memorial Hospital, 36.7556, -76.5833
+Love, 37.8853, -79.0103
+Loves Mill(Lunenburg), 36.9058, -78.2842
+Loves Mill(Washington), 36.7472, -81.6875
+Loves Shop, 36.7667, -78.9333
+Lovettsville, 39.2725, -77.6369
+Loving Fork, 38.0964, -77.3533
+Lovingston, 37.7597, -78.8711
+Low Gap, 36.5669, -80.8989
+Low Moor, 37.7886, -79.8839
+Lower Brandon, 37.1667, -76.9667
+Lower Elk Creek, 36.7139, -81.1594
+Lower Exeter, 36.8800, -82.8303
+Lowery Hills, 36.6000, -82.1833
+Lowesville, 37.7189, -79.0650
+Lowland, 36.7725, -81.9833
+Lowry, 37.3506, -79.4311
+Loxley Gardens, 36.7753, -76.3342
+Loxley Place, 36.7986, -76.3378
+Lucas Gap, 38.5339, -78.4964
+Luck, 36.8333, -79.2333
+Lucketts, 39.2156, -77.5347
+Lucks, 36.8131, -79.2192
+Lucky Hill, 38.5333, -77.8167
+Lumberton, 36.8814, -77.2108
+Lummis, 36.6950, -76.7014
+Lunenburg, 36.9608, -78.2658
+Lunt, 38.8003, -77.1397
+Luray, 38.6653, -78.4597
+Lurich, 37.3808, -80.8411
+Lusters Gate, 37.2333, -80.4167
+Luttrellville, 37.9450, -76.5844
+Luttrels Corner, 37.9336, -76.4072
+Lydia, 38.3303, -78.4911
+Lyells, 37.9969, -76.7292
+Lyman Park, 38.5167, -77.3000
+Lynch Station, 37.1461, -79.3011
+Lynchburg, 37.4136, -79.1425
+Lynchburg Training School And Hospital, 37.4103, -79.1164
+Lyndhurst, 38.0292, -78.9453
+Lynhams, 37.7183, -76.3431
+Lynhaven, 38.8356, -77.0575
+Lynn Grove, 37.5869, -77.4022
+Lynn Haven Hills, 37.3833, -79.8167
+Lynn Shores, 36.8544, -76.1133
+Lynn Spring, 37.1044, -81.9339
+Lynndale Estates, 36.8500, -76.1167
+Lynnhaven(Hampton), 37.0481, -76.4097
+Lynnhaven(Virginia Beach), 36.8375, -76.0689
+Lynnhaven Acres, 36.8536, -76.0692
+Lynnhaven Colony, 36.9075, -76.0708
+Lynnhaven Shores, 36.9106, -76.0819
+Lynnwood(Rockingham), 38.3100, -78.7719
+Lynnwood(Virginia Beach), 36.8733, -76.0922
+Lynobrook, 38.7883, -77.1831
+Lynwood, 38.6500, -77.2667
+Lyon Park, 38.8806, -77.0906
+Lyon Village, 38.8947, -77.0953
+Lyons, 37.0136, -82.4678

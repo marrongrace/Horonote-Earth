@@ -1,0 +1,222 @@
+Aarons Creek, 36.6611, -78.7222
+Abbot, 37.4292, -80.1397
+Abbs Valley, 37.2439, -81.4525
+Aberdeen Gardens, 37.0322, -76.3989
+Abert, 37.4981, -79.2258
+Abilene, 37.1414, -78.5444
+Abingdon, 36.7097, -81.9775
+Academy Park, 36.8056, -76.3511
+Acca, 37.5783, -77.4703
+Accomac, 37.7194, -75.6658
+Accotink, 38.7083, -77.1597
+Accotink Heights, 38.8353, -77.2131
+Accotink Springs, 38.7500, -77.2000
+Achash, 38.3319, -78.1656
+Achilles, 37.2800, -76.4406
+Achsah, 38.3333, -78.1667
+Acorn(Halifax), 36.9661, -78.9828
+Acorn(Westmoreland), 38.0192, -76.6494
+Acors Corner, 38.0900, -77.3264
+Acquinton, 37.7167, -77.1000
+Acredale, 36.7969, -76.1747
+Acree Acres, 37.1756, -76.4689
+Ada, 38.8369, -77.9186
+Adams Grove, 36.6931, -77.3856
+Addington, 36.9767, -82.6214
+Addison, 37.1975, -77.5028
+Addison Heights, 38.8556, -77.0606
+Aden, 38.6550, -77.5375
+Adial, 37.8647, -78.8306
+Adkins Store, 37.4500, -77.0333
+Adner, 37.4986, -76.6336
+Adria, 37.1686, -81.5461
+Adsit, 36.8272, -77.6983
+Advance Mills, 38.1831, -78.4389
+Adwolf, 36.7892, -81.5822
+Afton, 38.0322, -78.8394
+Agnewville, 38.6692, -77.2861
+Agricola, 37.5311, -79.2442
+Ahoy Acres, 36.8008, -76.3975
+Aiken Summit, 36.5950, -79.7050
+Aily, 37.0869, -82.2856
+Airlie, 38.7569, -77.7919
+Airmont, 39.0847, -77.7872
+Airpoint, 37.1711, -80.1144
+Ajax, 36.9808, -79.5772
+Alanthus, 38.5419, -77.9331
+Alanton, 36.8825, -76.0222
+Alban Woods, 38.6500, -77.2667
+Albano, 38.2072, -78.3044
+Alberene, 37.8864, -78.6167
+Alberta, 36.8656, -77.8867
+Albin, 39.2217, -78.1989
+Alchie, 36.8922, -79.0167
+Alcoma, 37.5486, -78.5925
+Alcova Heights, 38.8644, -77.0975
+Aldie, 38.9756, -77.6417
+Alexander Corner, 36.8150, -76.3567
+Alexanders Corner, 37.5867, -77.2233
+Alexandria, 38.8047, -77.0472
+Alexandria Hospital, 38.8222, -77.1064
+Alfonso, 37.8086, -76.5083
+Algoma, 37.0558, -80.0875
+Algonquin Park, 36.9086, -76.2931
+Algren, 36.7747, -76.4467
+Alhambra, 37.7867, -79.0900
+Alice Heights, 37.4500, -77.4667
+Alleghany, 37.7472, -80.2406
+Alleghany Springs, 37.1281, -80.2653
+Allen, 37.1667, -82.3667
+Allen Shop Corner, 37.7056, -76.8450
+Allencrest, 38.8933, -77.1506
+Allens Creek, 37.5467, -78.8689
+Allens Mill, 37.2803, -78.5525
+Allenslevel, 37.5617, -78.4897
+Allentown, 37.6956, -75.6894
+Alliance, 37.1381, -76.7839
+Allison, 36.9306, -80.8364
+Allison Gap, 36.8942, -81.7769
+Allisonia, 36.9392, -80.7364
+Allmondsville, 37.3933, -76.6511
+Allnut, 38.3081, -77.1061
+Allwington, 38.7333, -77.7333
+Allwood, 37.6494, -79.2211
+Alma, 38.5911, -78.5578
+Almagro, 36.5706, -79.3886
+Almira, 37.1419, -82.6222
+Alonzaville, 38.9286, -78.5467
+Alpha, 37.5828, -78.4175
+Alpine(Fairfax), 38.8317, -77.1864
+Alpine(Shenandoah), 38.6706, -78.6350
+Alpine, 37.5817, -79.6056
+Alps, 38.0167, -77.3667
+Alsop, 38.2069, -77.6497
+Altavista, 37.1117, -79.2858
+Alto, 37.7719, -79.2281
+Alton, 36.5731, -79.0031
+Alum Ridge, 36.9667, -80.4000
+Alum Springs, 37.1597, -80.8047
+Alum Wells, 36.7578, -82.1836
+Alvarado, 36.6506, -81.8869
+Ambar, 38.3250, -77.1783
+Amburg, 37.5536, -76.3586
+Amelia Court House, 37.3428, -77.9808
+Americana Apartments, 38.8333, -77.2000
+Amherst(Amherst), 37.5850, -79.0517
+Amherst(Fairfax), 38.8000, -77.2667
+Amicus, 38.2556, -78.4803
+Amissville, 38.6714, -77.9958
+Ammon, 37.2111, -77.7683
+Amonate, 37.1908, -81.6389
+Ampt Hill, 37.4517, -77.4450
+Amsterdam, 37.4272, -79.9064
+Andersons Mill, 36.8819, -79.5394
+Andersonville, 37.4672, -78.5692
+Andover, 36.9236, -82.7967
+Andrew Lewis Place, 37.2833, -80.0500
+Angelico, 36.7169, -77.2369
+Angelo, 37.5439, -79.0744
+Angola, 37.4014, -78.2403
+Ankum, 36.6033, -77.8811
+Annalee Heights, 38.8597, -77.1808
+Annandale, 38.8303, -77.1967
+Annandale Acres, 38.8186, -77.1933
+Annandale Gardens, 38.8333, -77.2000
+Annandale Terrace, 38.8239, -77.2069
+Annex, 38.1611, -78.9858
+Ante, 36.6647, -77.7194
+Antioch(Prince William), 38.8589, -77.6864
+Antioch(Fluvanna), 37.8464, -78.4208
+Antioch Fork, 38.0175, -77.3381
+Antlers, 36.6706, -78.3206
+Appalachia, 36.9067, -82.7819
+Apple Grove, 37.8928, -77.8972
+Appomattox, 37.3569, -78.8256
+Aqua, 37.8833, -79.2833
+Aquia, 38.4822, -77.3869
+Aragona Acres, 36.8667, -76.0000
+Aragona Village, 36.8653, -76.1461
+Ararat, 36.5989, -80.5108
+Arbor Estates, 36.7333, -76.5833
+Arbor Hill, 38.0997, -79.1528
+Arbuckle Landing, 36.5928, -76.3850
+Arcadia(Botetourt), 37.5453, -79.6242
+Arcadia(Spotsylvania), 38.1064, -77.5300
+Arch Mills, 37.5333, -79.6833
+Arco, 38.8600, -78.1750
+Arcola, 38.9517, -77.5344
+Arcturus, 38.7386, -77.0450
+Ardmore, 38.8442, -77.3153
+Areanum, 37.4475, -78.5100
+Argyle Heights, 38.2869, -77.4325
+Ark, 37.4383, -76.5761
+Arkendale, 38.4383, -77.3428
+Arkton, 38.5731, -78.6956
+Arlandria, 38.8411, -77.0672
+Arlington(Arlington), 38.8833, -77.1167
+Arlington(Northampton), 37.2264, -76.0017
+Arlington(Hopewell), 37.2833, -77.2953
+Arlington Forest, 38.8686, -77.1133
+Arlington Hall, 38.8667, -77.1000
+Arlington Heights, 38.8694, -77.0925
+Arlington Hospital, 38.8883, -77.1275
+Arlington Village, 38.8617, -77.0856
+Arlingwood, 38.9275, -77.1222
+Armel, 39.0792, -78.1439
+Armistead Forest, 36.8728, -76.4117
+Armstrong, 38.1119, -79.5217
+Armstrong Gardens, 37.0081, -76.3594
+Arna Valley, 38.8442, -77.0767
+Arno, 36.9272, -82.8122
+Arnolds Corner, 38.2761, -77.2042
+Aroda, 38.3264, -78.2325
+Arringdale, 36.7178, -77.3364
+Arrington, 37.6839, -78.9014
+Arritt, 37.7833, -79.9833
+Arrowhead(Albemarle), 37.9792, -78.5944
+Arrowhead(Virginia Beach), 36.8342, -76.1872
+Arthur, 37.1667, -80.2500
+Artrip, 36.9639, -82.1186
+Arvonia, 37.6833, -78.3417
+Asberrys, 37.0114, -81.5389
+Ashburn, 39.0436, -77.4878
+Ashburn Junction, 39.0708, -77.4800
+Ashby(Warren), 39.0108, -78.1356
+Ashby(Cumberland), 37.5775, -78.1753
+Ashbys Corner, 38.6319, -78.2344
+Ashcake, 37.6917, -77.4028
+Ashland, 37.7589, -77.4803
+Ashland Mill, 37.8064, -77.4733
+Ashton Glen, 38.7833, -77.4667
+Ashville, 38.8642, -77.9225
+Ashwood, 37.9725, -79.8506
+Aspen, 37.0408, -78.8269
+Aspenwall, 37.0206, -78.8239
+Assawoman, 37.8667, -75.5333
+Athens, 37.9925, -77.4175
+Athlone, 38.5358, -78.7064
+Atkins, 36.8672, -81.4236
+Atlantic, 37.9006, -75.5081
+Atlantic Park, 36.8433, -76.0108
+Atlee, 37.6575, -77.4072
+Atoka, 38.9756, -77.8097
+Attoway, 36.8133, -81.4675
+Auburn, 38.7028, -77.7011
+Augusta Springs, 38.1019, -79.3183
+Aura Heights, 38.8500, -77.1500
+Aurora Hills, 38.8514, -77.0644
+Austinville, 36.8511, -80.9122
+Avalon(Northumberland), 37.9067, -76.4242
+Avalon(Chesapeake), 36.8061, -76.2756
+Avalon Hills, 36.8108, -76.1894
+Avalon Terrace, 36.8161, -76.1928
+Averett, 36.5747, -78.6517
+Avon, 37.9997, -78.8267
+Avon Forest, 38.7719, -77.3058
+Axtell, 37.7011, -78.6017
+Axton, 36.6594, -79.7122
+Aylett, 37.7858, -77.1053
+Aylett Mill, 37.7619, -77.0928
+Aylor, 38.4347, -78.3022
+Azalea Acres, 36.8914, -76.2169
+Azalea Court, 37.6000, -77.4500

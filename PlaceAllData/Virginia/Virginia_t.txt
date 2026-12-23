@@ -1,0 +1,207 @@
+Tabb, 37.1231, -76.4578
+Taber, 37.0731, -79.2033
+Tabernacle, 37.4231, -76.2967
+Tabors, 37.2572, -81.3783
+Tabscott, 37.8614, -78.0644
+Tacketts Mill, 38.5061, -77.5642
+Tacoma, 36.9378, -82.5342
+Taft, 37.6328, -76.3917
+Taggart, 37.7228, -78.4217
+Talbot Park, 36.9036, -76.2797
+Tall Oaks, 38.8333, -77.2000
+Tallent Town, 38.0131, -76.7697
+Tallysville, 37.5244, -77.0756
+Tamworth, 37.6481, -78.0811
+Tandy, 37.2100, -82.3872
+Tangier, 37.8261, -75.9919
+Tanglewood, 36.8328, -76.2328
+Tankards Beach, 37.3469, -76.0022
+Tanners, 38.3042, -78.1528
+Tannersville, 36.9733, -81.6256
+Tanyard Landing, 37.4547, -76.6672
+Tappahannock, 37.9253, -76.8594
+Tapscott, 37.7872, -78.5772
+Tara, 38.8903, -77.1353
+Taro, 37.1361, -78.6408
+Tarpon, 37.1858, -82.3514
+Tarrallton, 36.9206, -76.2203
+Tarters Store, 36.9500, -81.0833
+Tasley, 37.7103, -75.7008
+Tasso, 37.0167, -82.5833
+Tatum, 38.2111, -77.8956
+Tauxemont, 38.7500, -77.0667
+Taylor, 37.0986, -79.9050
+Taylors Corner(Caroline), 38.1328, -77.2942
+Taylors Corner(Prince George), 37.2292, -77.0406
+Taylors Store, 37.0667, -79.8833
+Taylors Valley, 36.6278, -81.7108
+Taylorstown, 39.2542, -77.5750
+Taylorsville, 37.8269, -77.4594
+Taylorwood Estates, 36.8361, -76.4250
+Tazewell, 37.1147, -81.5197
+TB Crossroads, 37.5114, -75.8436
+Teas, 36.7833, -81.4167
+Telegraph Spring, 39.1050, -77.7086
+Teman, 37.9369, -77.6289
+Temperance, 37.6667, -79.0500
+Temperanceville, 37.8928, -75.5475
+Temple Hill, 36.8786, -82.2758
+Templeman, 38.0706, -76.7753
+Templeton, 37.0822, -77.3553
+Tenso, 37.1575, -82.3311
+Tenth Legion, 38.5772, -78.7317
+Terrell Store, 37.9233, -77.6594
+Terrys Fork, 37.0458, -80.2647
+Terryville, 37.0297, -78.8822
+Tetotum, 38.2758, -77.0456
+Tettington, 37.2414, -76.9469
+Thalia, 36.8433, -76.1211
+Thalia Gardens, 36.8533, -76.1169
+Thalia Manor, 36.8486, -76.1158
+Thalia Shores, 36.8547, -76.1075
+Thalia Village, 36.8414, -76.1211
+Thaxton, 37.3528, -79.6167
+The Cedars, 36.8333, -81.5167
+The Cross Roads, 36.8428, -82.1572
+The English Hills, 38.8000, -77.3333
+The Hollow, 36.6000, -80.5167
+The Islands, 37.9333, -75.3667
+The Knolls, 38.6500, -77.2667
+The Manors, 38.6500, -77.2667
+The Meadows, 38.0333, -78.4833
+The Oaks, 37.8939, -75.5111
+The Plains, 38.8619, -77.7742
+The Ridge, 36.6831, -78.3456
+The Timbers, 38.7500, -77.2000
+The Villas, 38.6500, -77.2667
+Thelma, 38.0456, -78.2422
+Theological Seminary, 38.8167, -77.1167
+Thessalia, 37.2522, -80.7867
+Theta, 37.1667, -79.0833
+Thomas, 37.3450, -82.1681
+Thomas Bridge, 36.8333, -81.5167
+Thomas Corner, 36.8556, -76.2094
+Thomas Terrace, 37.3739, -79.0142
+Thomason Park, 38.5400, -77.3306
+Thomastown, 38.0081, -79.8408
+Thompson Ford, 36.7522, -82.3819
+Thompson Landing, 36.7733, -76.5575
+Thompson Valley, 37.0783, -81.5478
+Thompsons, 36.7667, -79.1172
+Thornburg, 38.1333, -77.5219
+Thorncliff, 37.6469, -77.8422
+Thornhill, 38.1542, -77.9683
+Thoroughfare, 38.8333, -77.7167
+Thoroughgood, 36.8917, -76.1294
+Three Chopt, 37.6167, -77.5333
+Three Forks(Campbell), 37.2425, -79.0511
+Three Forks(Scott), 36.8125, -82.6583
+Three Springs, 36.6186, -82.2439
+Three Square, 37.6650, -77.9950
+Threemile Corner, 37.9303, -77.8664
+Threeway, 37.9925, -76.6994
+Tibbstown, 38.1836, -78.2564
+Tibitha, 37.8383, -76.2625
+Ticktown, 37.7200, -75.6928
+Tidemill, 37.2678, -76.4833
+Tidewater, 37.8550, -76.6989
+Tidewater Memorial Hospital, 37.9011, -76.8783
+Tidwells, 38.1211, -76.6450
+Tignor, 37.9758, -77.1078
+Timber Ridge(Rockbridge), 37.8553, -79.3653
+Timber Ridge(Rockingham), 38.3322, -78.8650
+Timberlake, 37.3206, -79.2578
+Timberly Heights, 37.2167, -77.2833
+Timberville, 38.6389, -78.7742
+Timothy Park, 38.7500, -77.1333
+Tindall, 37.0039, -80.3381
+Tinkertown, 37.9408, -79.8761
+Tiny, 37.1056, -82.2397
+Tinytown, 36.9819, -80.6967
+Tipers, 37.8447, -76.3717
+Tiptop, 37.2108, -81.4342
+Tito, 36.7581, -82.8144
+Tivis, 37.2467, -82.3725
+Toano, 37.3797, -76.8044
+Tobaccoville, 37.4822, -78.0961
+Todds Tavern, 38.2481, -77.6689
+Toga, 37.4939, -78.6336
+Tola, 37.0833, -78.7500
+Tomahawk, 36.8333, -79.4000
+Toms Bottom, 37.2000, -82.3000
+Toms Brook, 38.9464, -78.4394
+Toms Creek, 36.9667, -82.4547
+Tookland, 37.2503, -82.1086
+Topnot, 39.0000, -78.3667
+Topping, 37.5881, -76.4747
+Toshes, 36.9692, -79.4864
+Totaro, 36.7472, -77.6958
+Totten, 38.9167, -78.2000
+Totuskey, 37.9439, -76.6175
+Towell Ford, 36.6339, -83.1753
+Town and Country Estates, 38.9167, -77.2333
+Town Point Landing, 37.4153, -76.3369
+Townsend, 37.1844, -75.9586
+Trammel, 37.0144, -82.2939
+Transco Village, 36.8314, -79.3347
+Trantwood Shores, 36.8692, -76.0519
+Trapp, 39.0581, -77.8658
+Travis Mill, 38.1483, -77.3269
+Tree Brooke, 38.8833, -77.3000
+Treherneville, 37.4269, -75.8906
+Tremont Gardens, 38.8728, -77.2019
+Trenholm, 37.5947, -78.0622
+Trent Mill, 37.5000, -78.2500
+Trenton Mills, 37.6292, -78.2286
+Trevilians, 38.0514, -78.0731
+Triangle, 38.5467, -77.3369
+Trigg, 37.2456, -80.6803
+Trimble, 38.3044, -79.6192
+Trimbles Mill, 38.1353, -79.2189
+Trimmers Crossing, 38.2889, -78.0881
+Trinity, 37.4558, -79.8900
+Triplet, 36.6103, -77.7661
+Trone, 39.2667, -78.3333
+Trout Dale, 36.7019, -81.4406
+Troutville, 37.4181, -79.8750
+Trower, 37.6058, -75.7422
+Troy, 37.9508, -78.2467
+True Blue, 38.3558, -77.9267
+Truhart, 37.6486, -76.8400
+Truxillo, 37.3708, -78.0419
+Tryme, 38.4536, -78.1719
+Tuck Fork, 37.8275, -77.2556
+Tuckahoe, 37.5900, -77.5567
+Tuckahoe Park, 37.6000, -77.5333
+Tuckahoe Village, 37.5978, -77.6239
+Tucker Hill, 38.0664, -76.5944
+Tuggle, 37.3058, -78.4889
+Tulip, 39.1000, -78.2167
+Tumbez, 36.7681, -82.2658
+Tumbling Creek, 36.8742, -81.8461
+Tunis, 38.7028, -78.8675
+Tunnels Mill, 37.9664, -75.5811
+Tunstall(New Kent), 37.5961, -77.1028
+Tunstall(Pittsylvania), 36.6167, -79.4833
+Turbeville, 36.6231, -79.0397
+Turkey Fork(Pittsylvania), 36.8161, -79.6336
+Turkey Fork(Grayson), 36.7167, -81.1833
+Turleytown, 38.6139, -78.8714
+Turnbull, 38.6675, -77.8606
+Turner Store, 36.8000, -77.9500
+Turners Crossroads, 36.5503, -77.5867
+Turners Siding, 36.8178, -83.0489
+Turpin, 37.7611, -77.1472
+Tuxamount, 38.7500, -77.0667
+Twin Pines, 36.8789, -76.3922
+Twin Poplars, 37.8606, -78.8042
+Twin Springs, 36.7747, -82.4644
+Twymans Mill, 38.3178, -78.1717
+Tye River, 37.6525, -78.9483
+Tyler Gardens, 38.8822, -77.1772
+Tyler Park, 38.8725, -77.1956
+Tylers, 37.9558, -77.7014
+Tylerton, 38.2817, -77.4347
+Tyro, 37.8214, -79.0050
+Tysons Corner, 38.9186, -77.2314
+Tysons Green, 38.9217, -77.2497
